@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 328 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 329 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10371,3 +10371,36 @@ Karıştırma riski: Haritaki (kara helile, *Terminalia chebula*) ile aynı cins
 
 ### İlginç bilgi
 C vitamini içeriği olağandışı yüksektir: Meat Science’taki 2023 tarihli ölçümde meyve tozunun kuru ağırlığının yüzde onundan fazlası (100 gramda 12,05 gram) L-askorbik asittir. Dayanak alınan kaynaklarda bu rakamı başka meyvelerle sıralayan bir ölçüm bulunmadığı için burada bir "en zengin" iddiası yazılmamıştır. Meyve büyük ölçüde yabandan toplandığı için ağaçtan ağaca değişen bu içeriği yerinde ölçmek sorun olmuş; araştırmacılar 2021’de elde taşınan bir kızılötesi cihazla meyveyi toplandığı yerde taramayı denemiş ve cihazın analitik ölçüm için yetmediğini, ama yüksek ile düşük C vitaminli partileri ayırmaya yarayabileceğini bildirmiştir.
+
+## Dişotu (Ammi visnaga (L.) Lam.)
+
+URL: https://bitkitabani.com/disotu/
+Familya: Apiaceae · Bölge: Anadolu ve Akdeniz, Afrika, Avrupa · Kullanılan kısım: Kurutulmuş olgun meyveleri
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- DSÖ monografı — meyve: Dünya Sağlık Örgütü monografı (Cilt 3, 2007): klinik veriyle desteklenen kullanım yok. Farmakopelerde tanımlanan kullanım: spazm çözücü, kas gevşetici, damar genişletici. Geleneksel tıpta: hafif anjina belirtileri; astım ve spastik bronşitte destekleyici; idrar yolu taşı sonrası; mide-bağırsak krampları, ağrılı adet; böbrek taşı. Günlük doz 0,05–0,15 g meyve.
+- Türkiye: TİTCK Tıbbi Bitki Listesi’nde dişotu için monograf yok. Bitki Akdeniz ve Ege kıyılarında yaygın; kuru şemsiyeleri kürdan olarak kullanılır, adı da buradan. Halk hekimliğinde böbrek taşı için kaynatıldığına dair kayıtlar var; monografın geleneksel kullanım başlığı bunu doğruluyor.
+- Mısır — kellinden kromoglikata: Dişotu meyvesinin etkin maddesi kellin, Mısır’da yüzyıllardır böbrek koliği için kullanılan bir halk ilacından 20. yüzyılda saflaştırıldı. 2002’de Die Pharmazie dergisinde yayımlanan tarihçe, alerjik bir hekim olan R. E. C. Altounyan’ın kendi üzerinde yaptığı antijen provokasyon denemeleriyle kellin türevi sodyum kromoglikatı nasıl bulduğunu anlatıyor: 1968’de piyasaya çıkan ilaç, kimyasal, farmakolojik ve tedavi açısından tam bir yenilikti.
+
+### Hazırlama
+DSÖ monografı ortalama günlük doz olarak 0,05–0,15 g meyve veriyor. Gebelikte kullanılmamalı. Emzirirken ve çocuklarda ancak hekim gözetiminde. Tedavi sırasında güneşe ve UV ışığına çıkılmamalı.
+
+### Araştırmalar ne gösteriyor
+Dişotunun kendisiyle yapılmış, tek bileşenli bir klinik çalışma yok; PubMed’de "Ammi visnaga clinical trial" araması ilgisiz sonuçlar getiriyor. DSÖ monografı 2007’de endikasyonları farmakope ve gelenekle sınırlı tutuyor. Bitkinin bilimsel mirası ise başka yerde: kellinin astımda bronş gevşetici olarak denenmesi, oradan sodyum kromoglikata (mast hücresi stabilizatörü) ve kalsiyum kanal blokerlerinin öncüsü bileşiklere giden yol. Bu ilaçlar bugün bitkiden değil sentezle üretiliyor ve onların kanıtı bitkinin kanıtı sayılmaz. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Gebelikte kullanılmamalı — geleneksel adet düzenleyici kullanımı var ve güvenliği gösterilmemiş. Kellin ışığa duyarlılık yapar; tedavi sırasında güneşten kaçınılmalı. Yüksek dozda kellin (günde 100 mg) karaciğer enzimlerini geri dönüşlü yükseltmiş; psödoalerjik tepkiler ve geri dönüşlü kolestatik sarılık bildirilmiş. Uzun kullanım ya da doz aşımı bulantı, baş dönmesi, kabızlık, iştahsızlık, baş ağrısı ve uykusuzluk yapabilir. Emzirirken ve çocuklarda ancak hekim gözetiminde.
+
+### İlaç etkileşimleri
+- CYP450 ile metabolize olan ilaçlar — siklosporin, varfarin, östrojenler, proteaz inhibitörleri: DSÖ monografı: bildirilmiş etkileşim yok, ama kellin sitokrom P450 alt enzimlerini inhibe ediyor ve bu yolla işlenen ilaçların serum düzeyini düşürebilir. (Beş tat meyvesinin tersi yönde bir liste; ikisi de aynı enzimleri hedefliyor.)
+- Işığa duyarlılaştırıcılar (kuramsal): Kellin ışığa duyarlılık yaptığı için diğer fotosensitizan ilaçlarla üst üste binmesi akılda tutulmalı.
+
+### Doğada
+Nerede yetişir: Akdeniz kökenli; Mısır, Kuzey Afrika ve Türkiye’nin kıyı bölgelerinde yaygın; Amerika ve Hindistan’da kültürü yapılıyor.
+Toplama mevsimi: Yazın beyaz şemsiye çiçekler; meyveler yaz sonunda olgunlaşır, kuruyan şemsiye sapları sertleşir.
+Yöresel adlar: Dişotu, kürdan otu, hıltan — yaygın Türkçe adlar; Arapça khella.
+Karıştırma riski: ⚠️ Büyük hıltan (Ammi majus) ile "hıltan" ve "khella" adlarını paylaşır; A. majus psoralen taşır ve fototoksiktir, dişotu kellin taşır. Maydanozgillerin tohumu doğadan toplanmamalı.
+
+### İlginç bilgi
+Astım ilaçlarının bir kuşağı bir kürdandan çıktı. Mısır’da böbrek koliği için kaynatılan dişotu meyvesinin kellini 1950’lerde bronşları gevşettiği için denendi; alerjik bir hekim kendi üzerinde yüzlerce provokasyon denemesi yaparak bir türevin astım krizini önlediğini buldu ve 1968’de sodyum kromoglikat doğdu. DSÖ monografı bitkinin kendisine "klinik veri yok" diyor; bitkiden çıkan ilaç ise kırk yıl standart tedavi oldu. Bir bitkinin mirası ile kanıtı ayrı defterlerde tutulabiliyor.

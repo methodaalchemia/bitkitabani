@@ -711,6 +711,18 @@ DESCRIPTION:Yapraklar yaz başında toplanır\; çiçekler yapraklardan
 URL:https://bitkitabani.com/disbudak/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-disotu@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Dişotu toplama mevsimi
+DESCRIPTION:Yazın beyaz şemsiye çiçekler\; meyveler yaz sonunda olgun
+ laşır\, kuruyan şemsiye sapları sertleşir. https://bitkitabani.com/d
+ isotu/
+URL:https://bitkitabani.com/disotu/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-dulavratotu@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260701
