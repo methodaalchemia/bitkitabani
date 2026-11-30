@@ -900,6 +900,18 @@ DESCRIPTION:Yaz boyunca papatyayı andıran beyaz-sarı çiçekler açar\
 URL:https://bitkitabani.com/gumusdugme/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-guzelavratotu@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Güzelavrat otu toplama mevsimi
+DESCRIPTION:Haziran–Eylül arasında kahverengi-mor çan çiçekler\; s
+ onbaharda parlak siyah\, kiraz büyüklüğünde meyveler. https://bitkit
+ abani.com/guzelavratotu/
+URL:https://bitkitabani.com/guzelavratotu/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-hatmi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260701

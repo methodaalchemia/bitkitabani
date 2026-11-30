@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 330 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 331 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10437,3 +10437,36 @@ Karıştırma riski: ⚠️ Safran (Crocus sativus) yerine satılır: safran bir
 
 ### İlginç bilgi
 Aspir üç ayrı hayat yaşamış bir bitki: önce boya (kumaşlara kırmızı ve sarı veren tinctorius), sonra Çin tıbbında kan hareket ettiren çiçek, bugün Türkiye’de kuraklığa dayanıklı yağ bitkisi. Ve dördüncü bir hayatı var ki istenmeyen bir hayat: kuru çiçekleri safranın onda biri fiyatına "safran" diye satılır. DSÖ monografı çiçeği yazıyor, bilim yağını ve pigmentini çalışıyor, pazar ise onu başka bir bitkinin adıyla satıyor.
+
+## Güzelavrat otu (Atropa belladonna L.)
+
+URL: https://bitkitabani.com/guzelavratotu/
+Familya: Solanaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Yaprakları ve kökü (ilaç hammaddesi); meyvesi (zehirlenme kaynağı)
+Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+
+### Geleneksel kullanım
+- Modern tıp — atropin ve skopolamin: Bitkinin tropan alkaloitleri — atropin, hiyosiyamin, skopolamin — modern farmakolojinin temel ilaçlarıdır: atropin göz muayenesinde göz bebeğini büyütmek, ameliyat öncesi salgıları azaltmak, kalp yavaşlamasını ve organofosfat (böcek ilacı, sinir gazı) zehirlenmesini tedavi etmek için kullanılır ve Dünya Sağlık Örgütü temel ilaç listesindedir; skopolamin yol tutmasına karşı bantta. Bu ilaçlar bugün sentezle de üretilir, ama kaynağı ve adı bu bitkidir.
+- Türkiye: TİTCK Tıbbi Bitki Listesi’nde güzelavrat otu yok — listede tıbbi bitki olarak değil, zehirli bitki olarak anılır (dulavrat otu monografı onu ölümcül karışma olarak sayar). Kuzey Anadolu’nun nemli ormanlarında yetişir; parlak siyah meyvesi yaban mersiniyle karıştırılarak çocukları zehirler. 2011’de Human & Experimental Toxicology dergisinde Türkiye’den bildirilen bir olgu, zehirlenmenin akut subdural hematomla seyrettiğini anlatıyor.
+- Avrupa — cadı merhemleri ve güzel kadınlar: 2026 Planta Medica derlemesi bitkinin "antik çağdan beri hem ritüel pratiklerde hem tıpta" kullanıldığını yazıyor. Orta Çağ ve Rönesans Avrupa’sında banotu ve adamotuyla birlikte "uçuş merhemlerinin" bileşeni sayılırdı — deriden emilen skopolamin uçma ve dönüşme sanrıları verir; "belladonna" adı ise Venedikli kadınların göz bebeklerini büyütmek için damlattığı özsuyundan. Kataloğumuzdaki banotu, tatula ve adamotu kayıtlarıyla aynı aile ve aynı alkaloit grubu.
+
+### Hazırlama
+Bu kayıt doz vermiyor ve bitkinin hiçbir biçimde evde kullanılmaması gerekir. Tropan alkaloitleri yalnızca ölçülü, saflaştırılmış ilaç biçimlerinde ve hekim elinde kullanılır. Homeopatik "Belladonna" ürünleri ayrı bir konudur; 2026 derlemesi bitkisel ve homeopatik preparatların yanlış kullanımına bağlı zehirlenmeleri de sayıyor.
+
+### Araştırmalar ne gösteriyor
+Güzelavrat otu, kataloğumuzda kanıt düzeyinin bitkiye değil alkaloitlerine ait olduğu kayıtlardan: atropin ve skopolamin yüz yılı aşkın farmakoloji ve klinik deneyimle yerleşik ilaçlardır, kanıt düzeyini bu yüzden "klinik" yazdık. Bitkinin kendisi için ise tablo tersine: 2026’da Planta Medica dergisinde yayımlanan kapsamlı toksikoloji derlemesi, Avrupa, Kuzey Afrika ve Batı Asya’nın üç patlıcangil türünü birlikte inceliyor ve güzelavrat otunu üçünün en sık zehirleyeni olarak tanımlıyor — kazara zehirlenmeler çoğunlukla yenilebilir bitkilerle karıştırmadan ve bitkisel/homeopatik preparatların yanlış kullanımından; tablo antikolinerjik sendrom. Bitkinin ham hâliyle bir hastalığı tedavi ettiğine dair klinik çalışma yoktur ve olamaz: doz aralığı ölçülemez.
+
+### Güvenlik
+Bütün bitki ölümcül zehirlidir; meyvesi çocuklar için en büyük tehlikedir. Belirtiler antikolinerjik sendromdur: ağız kuruluğu, genişlemiş göz bebekleri, kızarık sıcak deri, çarpıntı, idrar yapamama, ajitasyon, sanrılar, nöbet, koma. Türkiye’den 2011 olgu bildirimi zehirlenmenin akut subdural hematomla (beyin zarı altı kanama) seyrettiğini aktarıyor. Yendiğinden şüphelenildiğinde zehir danışma hattı aranmalı ve hastaneye gidilmeli; özgül panzehir (fizostigmin) hastanede uygulanır. Bitkiyle çalışırken eller göze değmemeli: alkaloitler deriden ve gözden emilir. Gebelikte, emzirirken ve her yaşta kullanılmaz. Güvenlik düzeyi "düşük" — kataloğumuzun en tehlikeli bitkilerinden.
+
+### İlaç etkileşimleri
+- Antikolinerjik ilaçlar: Bitkinin alkaloitleriyle aynı yönde etki eden ilaçlar — bazı antidepresanlar, antihistaminikler, antipsikotikler, idrar kaçırma ilaçları — zehirlenme tablosunu ağırlaştırır. Bu bir monograf etkileşimi değil, farmakolojinin düz sonucu.
+- Homeopatik ve bitkisel preparatlar: 2026 derlemesi zehirlenmelerin bir kısmının bitkisel ve homeopatik preparatların yanlış kullanımından kaynaklandığını yazıyor; "belladonna" içeren bir ürün etiketi ciddiye alınmalı.
+
+### Doğada
+Nerede yetişir: Avrupa, Kuzey Afrika ve Batı Asya’nın nemli, gölgeli ormanları ve kireçli toprakları. Türkiye’de Kuzey Anadolu ormanlarında.
+Toplama mevsimi: Haziran–Eylül arasında kahverengi-mor çan çiçekler; sonbaharda parlak siyah, kiraz büyüklüğünde meyveler.
+Yöresel adlar: Güzelavrat otu, belladonna; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: ⚠️ Siyah meyvesi yaban mersini, kuş üzümü ve köpek üzümüyle karıştırılır; hepsi ölümcül sonuç verebilir. Dulavrat otu (Arctium) kökü ile kök karışması TİTCK monografında ölümcül olarak kayıtlıdır. Banotu ve tatula aynı aileden, aynı alkaloitlerle.
+
+### İlginç bilgi
+Adı iki ucu birden taşıyor: cins adı Atropa, yaşam ipini kesen kader tanrıçası Atropos; tür adı belladonna, göz bebeklerini büyüten "güzel kadın". Aynı bitki hem ölüm hem güzellik — ve modern tıpta hem göz muayenesinin damlası hem sinir gazı zehirlenmesinin panzehiri. Kataloğumuza 265 bitkiden sonra girmesi bir ihmaldi: TİTCK’nin dulavrat otu monografı onu ölümcül karışma olarak yıllardır sayıyordu.
