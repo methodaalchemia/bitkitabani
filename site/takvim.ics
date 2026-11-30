@@ -398,6 +398,18 @@ DESCRIPTION:Yemeklik yaprak mayıs–haziranda\, bitki körpeyken toplan
 URL:https://bitkitabani.com/asmayapragi/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-aspir@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Aspir toplama mevsimi
+DESCRIPTION:Yazın turuncu-sarı\, dikenli bürgülü çiçek başları\;
+  çiçekler açıldıkça toplanıp kurutulur\, tohum yaz sonunda hasat e
+ dilir. https://bitkitabani.com/aspir/
+URL:https://bitkitabani.com/aspir/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-atkestanesi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260401

@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 329 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 330 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10404,3 +10404,36 @@ Karıştırma riski: ⚠️ Büyük hıltan (Ammi majus) ile "hıltan" ve "khell
 
 ### İlginç bilgi
 Astım ilaçlarının bir kuşağı bir kürdandan çıktı. Mısır’da böbrek koliği için kaynatılan dişotu meyvesinin kellini 1950’lerde bronşları gevşettiği için denendi; alerjik bir hekim kendi üzerinde yüzlerce provokasyon denemesi yaparak bir türevin astım krizini önlediğini buldu ve 1968’de sodyum kromoglikat doğdu. DSÖ monografı bitkinin kendisine "klinik veri yok" diyor; bitkiden çıkan ilaç ise kırk yıl standart tedavi oldu. Bir bitkinin mirası ile kanıtı ayrı defterlerde tutulabiliyor.
+
+## Aspir (Carthamus tinctorius L.)
+
+URL: https://bitkitabani.com/aspir/
+Familya: Asteraceae · Bölge: Anadolu ve Akdeniz, Asya ve Sibirya, Afrika · Kullanılan kısım: Kurutulmuş çiçekleri (DSÖ); tohum yağı (gıda ve klinik çalışmalar)
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- DSÖ monografı — çiçek: Dünya Sağlık Örgütü monografı (Cilt 3, 2007): klinik veriyle desteklenen kullanım yok. Farmakopelerde tanımlanan kullanım (Çin farmakopesi): amenore, dismenore, ağrılı ve şiş yaralar; ateroskleroz önleme. Geleneksel tıpta: ateş düşürücü, ishal kesici, gebelik önleyici, adet söktürücü, balgam söktürücü, laksatif; bronşit, çıban, basur. Günlük 3–9 g çiçek.
+- Türkiye — yağ bitkisi: TİTCK Tıbbi Bitki Listesi’nde aspir için monograf yok. Türkiye’de aspir bir tıbbi bitki değil, yağlık tohum bitkisi olarak ekiliyor; kuraklığa dayanıklı olduğu için İç Anadolu’da ekim alanı artıyor. Çiçeği eskiden kumaş boyasıydı — "boyacı aspiri" ve Latince tinctorius ("boyacı") adları bu kullanımdan.
+- Çin — hóng huā ve aspir sarısı: Çin tıbbında hóng huā (kırmızı çiçek) "kanı hareket ettiren" droglardandır; modern Çin hastanelerinde çiçekten elde edilen "aspir sarısı" (safflower yellow) enjeksiyonu diyabetik nefropati, inme ve tromboz önleme için standart tedaviye eklenerek kullanılıyor ve meta-analizleri var.
+
+### Hazırlama
+DSÖ monografı günlük doz olarak 3,0–9,0 g çiçek veriyor, infüzyon ya da dekoksiyon. Gebelikte, kanama hastalıklarında, peptik ülserde ve aşırı adet kanamasında kontrendike. Emzirirken ve çocuklarda ancak hekim önerisiyle.
+
+### Araştırmalar ne gösteriyor
+Aspirde üç ayrı kanıt hattı var ve üçü de monografın çayına ait değil. (1) Tohum yağı: 2022’de Journal of Ethnopharmacology dergisinde yayımlanan plasebo kontrollü çalışma metabolik sendromlu hastalarda aspir yağının bel çevresini, sistolik tansiyonu ve insülin direncini düşürdüğünü, kan yağlarında fark olmadığını buldu — yağın kanıtı, çiçeğin değil. (2) Aspir sarısı enjeksiyonu: 2019 meta-analizi (14 çalışma, 1.072 hasta) erken diyabetik nefropatide standart tedaviye eklenen aspir sarısının albüminüriyi ve kreatinini düşürdüğünü bildiriyor; ama bu bir saflaştırılmış pigmentin damar içi kullanımı, çalışmaların kalitesi düşük ve yalnızca Çin’den. (3) Çiçek çayı için monografın dediği geçerli: klinik veri yok. DSÖ, kataloğun kısım ayrımı ilkesini burada doğrudan uyguluyor. Kanıt düzeyi "sınırlı" — yağ ve pigment için; çiçek için "geleneksel".
+
+### Güvenlik
+Gebelikte kullanılmamalı — DSÖ monografı: geleneksel adet söktürücü kullanımı ve rahmi uyarıcı etkisi var; farelerde sulu özüt embriyo kaybına yol açmış. Kanama hastalıklarında, peptik ülserde ve aşırı adet kanamasında kontrendike — çiçek özütleri trombosit kümelenmesini engelliyor. Adet kanamasını artırabilir; baş dönmesi, deri döküntüsü ve geçici ürtiker bildirilmiş. Mutajenite verileri çelişkili olduğundan emzirirken ve çocuklarda ancak hekim önerisiyle. Tohum yağı gıdadır ve bu uyarıların kapsamında değildir.
+
+### İlaç etkileşimleri
+- Antikoagülanlar ve antiplatelet ilaçlar: DSÖ monografı: bildirilmiş etkileşim yok, ama çiçek özütleri trombosit kümelenmesini engellediği için kan sulandırıcı ve antiplatelet kullananlarda dikkatle kullanılmalı. Kanama kontrendikasyonuyla aynı mantık.
+- Papatyagil alerjisi: Monograf saymıyor ama familyanın ortak uyarısı: ayçiçeği, kasımpatı, pelin alerjisi olanlar dikkat etmeli.
+
+### Doğada
+Nerede yetişir: Arap Yarımadası, Kuzeybatı Hindistan ve İran kökenli; dünyada yaygın. Türkiye’de İç Anadolu ve Trakya’da yağlık ekim.
+Toplama mevsimi: Yazın turuncu-sarı, dikenli bürgülü çiçek başları; çiçekler açıldıkça toplanıp kurutulur, tohum yaz sonunda hasat edilir.
+Yöresel adlar: Aspir, yalancı safran, haspir, boyacı aspiri — yaygın Türkçe adlar.
+Karıştırma riski: ⚠️ Safran (Crocus sativus) yerine satılır: safran bir çiğdemin kırmızı tepeciğidir, aspir ise papatyagil bir çiçeğin ipliksi taçyaprakları; ikisi ne kimya ne kullanım bakımından aynıdır. Boyacı kökü (Rubia) ile de boya geleneği ortaktır ama ayrı bitkidir.
+
+### İlginç bilgi
+Aspir üç ayrı hayat yaşamış bir bitki: önce boya (kumaşlara kırmızı ve sarı veren tinctorius), sonra Çin tıbbında kan hareket ettiren çiçek, bugün Türkiye’de kuraklığa dayanıklı yağ bitkisi. Ve dördüncü bir hayatı var ki istenmeyen bir hayat: kuru çiçekleri safranın onda biri fiyatına "safran" diye satılır. DSÖ monografı çiçeği yazıyor, bilim yağını ve pigmentini çalışıyor, pazar ise onu başka bir bitkinin adıyla satıyor.
