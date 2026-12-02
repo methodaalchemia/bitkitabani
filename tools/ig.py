@@ -452,7 +452,7 @@ def _reel_elde_var(n, pid, yayimlanacak, od):
 
 def ek_postlar(data, day, out_root, days=7):
     """Haftalık ek postlar (Instagram + Threads, öğlen): Pazartesi 'Doğru mu, efsane mi?', Çarşamba 'Bunu karıştırmayın', Perşembe 'Hangisi?' (karşılaştırma), Cuma 'Bu hangi bitki?'."""
-    import ig2
+    import ig2, icerik_kapagi as kapak
     P = {p['id']: p for p in data['p']}
     ok = lambda p: p['img'] and p['guv'] != 'yuksek' and not p['yasal']
     claims = [(pid, c) for pid in sorted(data.get('derin', {})) if pid in P and ok(P[pid]) for c in data['derin'][pid]]
@@ -504,43 +504,52 @@ def ek_postlar(data, day, out_root, days=7):
     def ilac_siniflari(metin):
         return [ad for ad, kal in ILAC_SINIF if re.search(kal, metin, re.I)]
     def uyari_slide(p, siniflar):
-        """İlaç etkileşimi kapağı: üstte uyarı kırmızısı blok, altta kâğıt.
-        Hangi ilaç sınıflarının söz konusu olduğu kapakta sayılır."""
-        KIRMIZI, KREM = C['yuksek'], C['sheet']
-        im = Image.new('RGB', (W, H), KREM); d = ImageDraw.Draw(im)
-        blok = 440
-        d.rectangle([0, 0, W, blok], fill=KIRMIZI)
-        d.text((80, 86), 'BİTKİ TABANI · İLAÇ ETKİLEŞİMİ', font=mono(28), fill=(255, 236, 230))
-        cap, cx = 300, W - 80 - 150   # daire sağda: metin sütunu boş kalsın
-        kol = cx - cap // 2 - 110     # başlığın kullanabileceği genişlik
-        y = 150 + ig2.wrap_block(d, (80, 150), f'{p["tr"]} ve ilaçlar', [serif(84, 800), serif(72, 800), serif(62, 800)],
-                                 kol, 200, (255, 255, 255), gap=1.06)
-        d.text((80, min(y + 26, blok - 76)), up('Sürekli ilaç kullanıyorsanız'), font=sans_b(32), fill=(255, 226, 218))
-        ph = ig2.photo(imgp(p['id']), cap, cap)
+        """İlaç etkileşimi kapağı — onaylı format tools/icerik_kapagi.py'de (Eda, 2 Aralık)."""
+        return kapak.ilac_etkilesimi(p['id'], f'{p["tr"]} ve ilaçlar', siniflar)
+
+    def _uyari_slide_eski(p, siniflar):
+        """Önceki hâli; icerik_kapagi.py devreye girdiği için kullanılmıyor."""
+        KIR, KREM = C['yuksek'], (247, 238, 232)
+        ph = ig2.photo(imgp(p['id']), W, H)
         if ph:
-            mask = Image.new('L', (cap * 4, cap * 4), 0)
-            ImageDraw.Draw(mask).ellipse([0, 0, cap * 4, cap * 4], fill=255)
-            im.paste(ph, (cx - cap // 2, blok - cap // 2), mask.resize((cap, cap), Image.LANCZOS))
-            d.ellipse([cx - cap // 2 - 8, blok - cap // 2 - 8, cx + cap // 2 + 8, blok + cap // 2 + 8], outline=KREM, width=8)
-        ty = blok + cap // 2 + 40
-        t = p['tr']; f = serif(50, 800); w = d.textlength(t, font=f)
-        d.text((min(cx - w / 2, W - 80 - w), ty), t, font=f, fill=C['ink']); ty += 86
+            g = ph.convert('L').point(lambda v: 40 + v * 0.62)   # kontrastı kıs, duotona hazırla
+            im = Image.merge('RGB', (g.point(lambda v: min(255, int(38 + v * 0.74))),
+                                     g.point(lambda v: int(v * 0.30)),
+                                     g.point(lambda v: int(v * 0.26))))
+            im = Image.blend(im, Image.new('RGB', (W, H), KIR), 0.42)
+        else:
+            im = Image.new('RGB', (W, H), KIR)
+        perde = Image.new('L', (1, H))
+        for y in range(H):
+            perde.putpixel((0, y), int(255 * (0.18 + 0.60 * (y / H) ** 1.2)))
+        im.paste(Image.new('RGB', (W, H), (96, 16, 12)), (0, 0), perde.resize((W, H)))
+        d = ImageDraw.Draw(im)
+        d.text((80, 92), 'BİTKİ TABANI · İLAÇ ETKİLEŞİMİ', font=mono(28), fill=(255, 214, 204))
+        # uyarı baklavası, F13 ve R04'teki motif diliyle
+        bx, by, r = 112, 196, 42
+        d.polygon([(bx, by - r), (bx + r, by), (bx, by + r), (bx - r, by)], outline=KREM, width=3)
+        d.text((bx - d.textlength('!', font=serif(44, 800)) / 2, by - 30), '!', font=serif(44, 800), fill=KREM)
+        d.text((176, by - 20), up('Sürekli ilaç kullanıyorsanız'), font=sans_b(32), fill=(255, 226, 218))
+        y = 300 + ig2.wrap_block(d, (80, 300), f'{p["tr"]} ve ilaçlar', [serif(92, 800), serif(80, 800), serif(68, 800)],
+                                 W - 160, 240, (255, 255, 255), gap=1.05)
         sin = siniflar[:5] or ['hekime danışılması gereken durumlar var']
-        blok_h = 54 + len(sin) * 92
-        ty = max(ty, ty + ((H - 170) - ty - blok_h) // 2)   # az maddede alt yarı boş kalmasın
-        d.text((80, ty), up('Dikkat gereken ilaçlar'), font=sans_b(30), fill=KIRMIZI); ty += 54
-        for ad in sin:   # ne söz konusu olduğu kapakta görünsün
-            d.rounded_rectangle([80, ty, W - 80, ty + 76], 16, fill=(250, 236, 232), outline=KIRMIZI, width=2)
-            d.ellipse([110, ty + 28, 130, ty + 48], fill=KIRMIZI)
-            d.text((152, ty + 18), ad, font=sans(40), fill=C['ink'])
-            ty += 92
-        d.line([(80, H - 120), (W - 80, H - 120)], fill=C['rule'], width=2)
-        d.text((80, H - 96), 'Hekiminize ya da eczacınıza söyleyin', font=serif(32), fill=C['ink'])
+        ty = max(y + 50, H - 150 - len(sin) * 88 - 60)
+        d.text((80, ty), up('Dikkat gereken ilaçlar'), font=sans_b(30), fill=(255, 214, 204)); ty += 52
+        for ad in sin:
+            d.line([(80, ty + 42), (116, ty + 42)], fill=KREM, width=3)
+            d.text((136, ty + 14), ad, font=sans(42), fill=(255, 248, 244))
+            ty += 88
+        d.text((80, H - 92), 'Hekiminize ya da eczacınıza söyleyin', font=serif(32), fill=(255, 226, 218))
         u = 'bitkitabani.com'
-        d.text((W - 80 - d.textlength(u, font=mono(28)), H - 90), u, font=mono(28), fill=C['accent'])
+        d.text((W - 80 - d.textlength(u, font=mono(28)), H - 88), u, font=mono(28), fill=(255, 214, 204))
         return im
     def duo_slide(pa, pb, title, sub=None):
-        """İki bitki yan yana, tam taşan fotoğraf; aralarında ince krem çizgi.
+        """Karşılaştırma kapağı — onaylı format tools/icerik_kapagi.py'de (Eda, 2 Aralık)."""
+        return kapak.karsilastirma(pa, pb, P[pa]['tr'], P[pb]['tr'], title, sub or '')
+
+    def _duo_slide_eski(pa, pb, title, sub=None):
+        """Önceki hâli; icerik_kapagi.py devreye girdiği için kullanılmıyor.
+        İki bitki yan yana, tam taşan fotoğraf; aralarında ince krem çizgi.
         Degrade aşağı doğru koyulaşıyor, metnin durduğu alt üçte bir ayrıca
         perdeleniyor — okunabilirlik oradan geliyor, renk bloğundan değil."""
         yari = W // 2
@@ -581,7 +590,10 @@ def ek_postlar(data, day, out_root, days=7):
         if wd == 0 and claims:
             pid, (iddia, k, note) = claims[(wk * 7) % len(claims)]; p = P[pid]; tur = 'efsane'
             verdict = data['kanad'].get(k, k)
-            ims = [photo_slide(pid, f'{p["tr"]} · Doğru mu, efsane mi?', f'“{iddia}”', 'Sizce doğru mu? Kaydırın. 👉'),
+            # Başlık söylemi tekrar etmez: iddia kutuda duruyor, başlık ona işaret eder.
+            ims = [kapak.efsane(pid, f'{p["tr"]}: bu doğru mu?',
+                                iddia, ig2.sentences(note)[0] if note else verdict,
+                                f'Kanıt düzeyi: {verdict.lower()}. Hekiminize ya da eczacınıza danışın.'),
                    paper_slide(p, 'Araştırmalar ne gösteriyor', verdict, f'İddia: “{iddia}”\n\n{note}', 2, 3), cta_slide(p, 3, 3)]
             cap = (f'“{p["tr"]}: {iddia[0].lower() + iddia[1:]}.” Doğru mu, efsane mi? 🤔\n\nBilimin cevabı: {verdict.lower()}. {note}\n\n'
                    f'Kaydedin, bir dahakine elinizin altında olsun. 🔖\n\nKaynaklarıyla birlikte tamamı: bitkitabani.com/{pid} (bağlantı profilde)\n\nBilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez.\n\n#doğrumuefsanemi #şifalıbitkiler #{re.sub(r"[^a-zçğıöşü]", "", p["tr"].lower())} #bilim')
