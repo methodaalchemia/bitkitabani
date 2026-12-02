@@ -1252,6 +1252,18 @@ DESCRIPTION:Tohumlar Haziran–Temmuz’da toplanır. https://bitkitabani
 URL:https://bitkitabani.com/kimyon/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-kisnis@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Kişniş toplama mevsimi
+DESCRIPTION:Yazın pembe-beyaz şemsiye çiçekler\; meyveler yaz sonunda
+  olgunlaşıp kurutulur. Yaprak ilkbahardan itibaren taze toplanır. http
+ s://bitkitabani.com/kisnis/
+URL:https://bitkitabani.com/kisnis/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-kokuluyonca@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260501
