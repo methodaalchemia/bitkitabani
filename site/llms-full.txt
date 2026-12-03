@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 341 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 342 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10840,3 +10840,36 @@ Karıştırma riski: ⚠️ Kartopu adıyla satılan süs çeşidi (V. opulus "R
 
 ### İlginç bilgi
 Aynı çalının iki kıtada iki ayrı hayatı var: Anadolu’da Kayseri’nin fermente meyve suyu ve böbrek taşı inancı, Avrupa’da ve Kuzey Amerika’da "cramp bark" — adet ağrısı için kabuk. Türkiye’den 2014 çalışması halk inancını laboratuvara taşıyıp "sitratı limon kadar" buldu ama klinik çalışma hâlâ yok. Ve TİTCK monografının en önemli satırı tam da Anadolu’nun kullanmadığı kısma ait: kabuk, ilaç enzimlerini güçlü biçimde engelliyor.
+
+## Avokado (Persea americana Mill.)
+
+URL: https://bitkitabani.com/avokado/
+Familya: Lauraceae · Bölge: Kuzey Amerika, Anadolu ve Akdeniz · Kullanılan kısım: Meyvesi; meyvesinden elde edilen sabit yağı
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı meyveyi ve sabit yağı listeliyor; uyarıları: aşırı duyarlılık, lateks alerjisi olanlar dikkatli (muz, kestane ve lateksle çapraz tepki — anafilaksi, anjiyoödem, astım, ürtiker, kusma bildirilmiş); yaprakları zehirlenmeye yol açabilir; üç aydan uzun süre deriye sürülmesi kaşıntı yapabilir; 18 yaş altı, gebelik ve emzirmede önerilmiyor. Tek etkileşim: varfarin. Monografın kaynakları PDR, bir tüketici veritabanı ve 2012 tarihli bir monograf derlemesi. Avokado Türkiye’de Akdeniz kıyısında, özellikle Alanya–Antalya hattında yetiştiriliyor.
+- Orta Amerika — ahuacatl: Avokadonun anavatanı Meksika ve Orta Amerika; Nahuatl adı ahuacatl. Mezoamerika’da binlerce yıldır besin; meyvesi, çekirdeği ve yaprağı halk hekimliğinde kullanılmış. Bu kayıt yerli kullanım iddialarını monograf olmadığı için ayrıntılandırmıyor; TİTCK’nin "yaprak zehirli" uyarısı yaprak çayı geleneğinin karşısına konmalı.
+- Fransa — ASU ve eklem kireçlenmesi: Avokado ve soya yağının sabunlaşmayan kesimi (ASU, "avocado-soybean unsaponifiables") Fransa’da 1990’lardan beri diz ve kalça kireçlenmesinde reçeteli ilaç olarak kullanılıyor. 2019 meta-analizi (aşağıda) etkiyi dizde doğruluyor, kalçada doğrulamıyor. Bu bir avokado meyvesi verisi değil, iki yağın özel bir fraksiyonunun verisi; kataloğumuzdaki soya kaydıyla birlikte okunmalı.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Meyve besin olarak yenir; sabit yağı mutfakta ve deride kullanılır (deriye üç aydan uzun sürekli uygulama kaşıntı yapabilir). ASU ürünleri standardize edilmiş ilaçlardır; mutfak avokadosuyla aynı şey değildir. Yaprak çayı yapılmaz — TİTCK yaprağı zehirli sayıyor. 18 yaş altında, gebelik ve emzirmede önerilmiyor (monograf, "tıbbi" kullanım için; besin olarak avokado ayrı konu).
+
+### Araştırmalar ne gösteriyor
+Avokadonun kanıtı iki ayrı dosyada duruyor ve karıştırılmamalı. Meyve: 2024’te Journal of the Academy of Nutrition and Dietetics dergisinde yayımlanan sistematik derleme ve meta-analiz (9 randomize çalışma, 503 kişi + 55.407 kişilik bir kohort), avokado tüketiminin toplam kolesterolü küçük ölçüde düşürdüğünü, LDL düşüşünün yalnızca kolesterolü yüksek olanlarda göründüğünü ve kilo almaya yol açmadığını buldu — ama kanıt kesinliğini "düşük–çok düşük" olarak derecelendirdi. ASU: 2019 meta-analizi (International Journal of Rheumatic Diseases) avokado-soya sabunlaşmayan fraksiyonunun diz kireçlenmesinde ağrıyı ve Lequesne indeksini anlamlı düşürdüğünü, kalçada düşürmediğini, yan etkilerin plaseboyla aynı olduğunu buldu. ASU verisi randomize ve tutarlı olduğu için kanıt düzeyini "sınırlı" yazdık; "klinik" yazmadık çünkü ASU bir ilaç fraksiyonudur, bitkinin kendisi değildir, ve meyve verisi düşük kesinliktedir.
+
+### Güvenlik
+Lateks alerjisi olanlar dikkatli olmalı — TİTCK monografı muz, kestane ve lateksle çapraz tepkiyi, anafilaksi dahil bildiriyor ("lateks-meyve sendromu"). Yaprakları zehirlenmeye yol açabilir — yaprak çayı yapılmamalı; aynı yaprak evcil hayvanlar ve kuşlar için de tehlikelidir. Sabit yağın deriye üç aydan uzun sürekli uygulanması kaşıntı yapabilir. Varfarin kullananlar düzenli tüketimi hekime söylemeli. 18 yaş altı, gebelik ve emzirmede "tıbbi" kullanım önerilmiyor; besin olarak avokado yaygın ve güvenlidir. Güvenlik düzeyi "orta" — besin için yüksek, monograf uyarıları için orta.
+
+### İlaç etkileşimleri
+- Varfarin: TİTCK monografının tek etkileşimi. Olgu bildirimlerinde yüksek avokado tüketiminin varfarinin etkisini azalttığı (INR düşüşü) aktarılmış; mekanizma belirsiz. Varfarin kullanan kişi avokado tüketimini sabit tutmalı ve hekimine söylemeli.
+- Lateks ve çapraz alerjenler (muz, kestane, kivi): TİTCK monografı "potasyum içeren ürünler" diye yazıyor ama kastedilen çapraz alerjidir: lateks alerjisi olan kişinin avokadoya da tepki verme olasılığı yüksektir.
+
+### Doğada
+Nerede yetişir: Meksika ve Orta Amerika kökenli; tropik ve subtropik kuşakta ekiliyor. Türkiye’de Akdeniz kıyısı (Alanya, Antalya, Mersin).
+Toplama mevsimi: Türkiye’de meyve Kasım–Mart arasında hasat edilir; ağaç olgun meyveyi dalda tutar, koparınca yumuşar.
+Yöresel adlar: Avokado, avakado — ikisi de TİTCK listesinde.
+Karıştırma riski: Meyvesi karıştırılmaz; sorun yaprak ve çekirdek: yaprak çayı ve çekirdek tozu "doğal" diye satılıyor ama monograf yaprağı zehirli sayıyor, çekirdek için veri yok.
+
+### İlginç bilgi
+Avokado üzerine en sağlam kanıt, avokadonun kendisine değil yağının "sabunlaşmayan" kalıntısına ait: Fransa’da otuz yıldır reçeteyle verilen ASU, dizde işe yarıyor, kalçada yaramıyor. Meyve için ise elimizde 500 kişilik randomize veri ve bir "düşük kesinlik" damgası var. En çok aranan bitkilerden birinin kanıt dosyası böyle: bir ilaç fraksiyonu, bir besin, ve ikisini birbirine karıştıran bir piyasa.

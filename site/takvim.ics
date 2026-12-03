@@ -433,6 +433,18 @@ DESCRIPTION:İlkbaharda önce sporlu\, kahverengi sürgünler çıkar\; y
 URL:https://bitkitabani.com/atkuyrugu/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-avokado@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Avokado toplama mevsimi
+DESCRIPTION:Türkiye’de meyve Kasım–Mart arasında hasat edilir\; a
+ ğaç olgun meyveyi dalda tutar\, koparınca yumuşar. https://bitkitaban
+ i.com/avokado/
+URL:https://bitkitabani.com/avokado/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-aycicegi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260301
