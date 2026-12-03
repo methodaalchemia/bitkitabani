@@ -294,7 +294,7 @@ def threads_plan(data, day, days=4):
         if yor:
             q = yor[(k * 13) % len(yor)]
             adlar = ', '.join(_adl(q)[:5])
-            out[dd.isoformat()]['ad'] = dict(text=f"Sizin yörenizde buna ne denir? 🌿\n\n{q['tr']} ({q['la']}) Anadolu’da farklı adlarla anılıyor: {adlar}.\n\nSizin yörenizde hangi adla bilinir? Yazın, sözlüğümüze ekleyelim. 👇"[:495], image=img(q['id']), bitki=q['id'])
+            out[dd.isoformat()]['ad'] = dict(text=f"Sizin yörenizde buna ne denir? 🌿\n\n{q['tr']} ({q['la']}) Anadolu’da farklı adlarla anılıyor: {adlar}.\n\nAynı bitki, altı yörede altı ad. Hepsi kayıtta: bitkitabani.com/{q['id']}/"[:495], image=img(q['id']), bitki=q['id'])
         try:   # 21:30: kaynaklı halk hekimliği kaydı (eski tek satırlık "…sever misiniz?" soruları etkileşim getirmediği için kaldırıldı)
             from halk import HALK, post_metni, _SLUG
             _H = [x for x in HALK if x.get('post')]
@@ -345,7 +345,7 @@ def aylik(data, day, out_root):
     names = ', '.join(p['tr'] for p in ps)
     cap = (f'{AYDA[m-1]} doğada neler var? 🌿\n\nAnadolu’da bu ay toplama mevsimi olan şifalı bitkiler: {names}.\n\n'
            'Toplarken yalnızca kesin tanıdığınız bitkileri, yol kenarından ve ilaçlanmış alanlardan uzakta toplayın; bitkinin tamamını değil, bir kısmını alın ki yeniden büyüyebilsin.\n\n'
-           'Bu ay siz hangisini topluyorsunuz? Yorumlarda buluşalım. 👇\n\nAy ay bütün takvim: bitkitabani.com/toplama-takvimi (bağlantı profilde)\n\n'
+           'Kaydedin, ay boyunca lazım olur. 🔖\n\nAy ay bütün takvim: bitkitabani.com/toplama-takvimi (bağlantı profilde)\n\n'
            '#şifalıbitkiler #toplamatakvimi #doğa #etnobotanik #bitkiçayı')
     th = f'{AYDA[m-1]} doğada neler var? 🌿\n\nAnadolu’da bu ay toplama mevsimi olan şifalı bitkiler: {names}.\n\nAy ay bütün takvim: bitkitabani.com/toplama-takvimi/'
     json.dump({'ay': key, 'image': f'{BASE}/ig/aylik/{key}.jpg', 'caption': cap, 'threads': th[:495],
@@ -451,8 +451,8 @@ def _reel_elde_var(n, pid, yayimlanacak, od):
 
 
 def ek_postlar(data, day, out_root, days=7):
-    """Haftalık ek postlar (Instagram + Threads, öğlen): Pazartesi 'Doğru mu, efsane mi?', Çarşamba 'Bunu karıştırmayın', Cuma 'Bu hangi bitki?'."""
-    import ig2
+    """Haftalık ek postlar (Instagram + Threads, öğlen): Pazartesi 'Doğru mu, efsane mi?', Çarşamba 'Bunu karıştırmayın', Perşembe 'Hangisi?' (karşılaştırma), Cuma 'Bu hangi bitki?'."""
+    import ig2, icerik_kapagi as kapak
     P = {p['id']: p for p in data['p']}
     ok = lambda p: p['img'] and p['guv'] != 'yuksek' and not p['yasal']
     claims = [(pid, c) for pid in sorted(data.get('derin', {})) if pid in P and ok(P[pid]) for c in data['derin'][pid]]
@@ -460,6 +460,27 @@ def ek_postlar(data, day, out_root, days=7):
     pop = {x: i for i, x in enumerate(IG_ORDER)}
     kar.sort(key=lambda x: pop.get(x[0], 999))
     quiz = [p for p in sorted(data['p'], key=lambda p: (pop.get(p['id'], 999), p['no'])) if ok(p)]
+    try:   # perşembe: iki bitkiyi karşılaştıran post. Sayfası olmayan çift kullanılmaz.
+        sys.path.insert(0, ROOT); from karsilastirma import KARS
+        kars = [k for k in KARS if k['a'] in P and k['b'] in P and ok(P[k['a']]) and ok(P[k['b']])]
+        kars.sort(key=lambda k: min(pop.get(k['a'], 999), pop.get(k['b'], 999)))
+    except Exception: kars = []
+    try:   # yöre postu: bir saha çalışmasında kaydedilen bitkiler, yöresel adı ve kullanımıyla
+        sys.path.insert(0, ROOT); import yore as _yore
+        _d = _yore.DETAY
+        yoreler = []
+        for c in _yore.CALISMALAR:
+            kalem = [(pid, _d[c['id'] + ':' + pid]) for _, pid in ((x[0], x[1]) for x in _yore.KAYIT)
+                     if _ == c['id'] and pid in P and ok(P[pid]) and (c['id'] + ':' + pid) in _d]
+            kalem = [(pid, x) for pid, x in kalem if x.get('kul')]
+            if len(kalem) >= 3: yoreler.append((c, kalem[:5]))
+    except Exception: yoreler = []
+    _etk = re.compile(r'etkileş|kan sulandır|varfarin|antikoagül|antidepresan|MAO|ilaçlarla|ilacıyla|tansiyon ilac|şeker ilac|tiroit ilac|doğum kontrol', re.I)
+    # İlaç etkileşimi: GSC'nin baskın "zararları" kalıbı (anahtar-kelime-stratejisi, Bulgu D).
+    # Metin kayıttan aynen alınır; kısaltılıp anlamı değiştirilmez.
+    _yok = re.compile(r'etkileşim(i| verisi)? (bilinmiyor|yok)|bilinen bir .{0,40}etkileşim.{0,20}yok', re.I)
+    etkiler = [p_ for p_ in sorted(data['p'], key=lambda x: (pop.get(x['id'], 999), x['no']))
+               if ok(p_) and _etk.search(p_.get('guvNot') or '') and not _yok.search(p_.get('guvNot') or '')]
     imgp = lambda pid: os.path.join(ROOT, 'img', f'{pid}-960.jpg')
     def photo_slide(pid, eyebrow, title, sub=None):
         im = ig2.photo(imgp(pid), W, H) or Image.new('RGB', (W, H), C['ink'])
@@ -476,6 +497,87 @@ def ek_postlar(data, day, out_root, days=7):
         return im
     def cta_slide(p, n, total):
         return paper_slide(p, 'Devamı sitede', f'{p["tr"]} hakkında bilmeniz gerekenler', f'Bilimin söyledikleri, kimlerin dikkat etmesi gerektiği, ilaç etkileşimleri ve kaynaklar: bitkitabani.com/{p["id"]}\n\nKaydedin, lazım olunca bulun. 🔖', n, total)
+    ILAC_SINIF = [('kan sulandırıcı', r'kan sulandır|varfarin|antikoagül'), ('antidepresan', r'antidepresan|MAO inhibitör|MAO'),
+                  ('tansiyon ilacı', r'tansiyon ilac'), ('şeker ilacı', r'şeker ilac|diyabet ilac'), ('tiroit ilacı', r'tiroit ilac'),
+                  ('doğum kontrol hapı', r'doğum kontrol'), ('sakinleştirici', r'uyku ilac|sakinleştirici|yatıştırıcı ilac'),
+                  ('kalp ilacı', r'kalp ilac'), ('organ nakli ilacı', r'organ nakli')]
+    def ilac_siniflari(metin):
+        return [ad for ad, kal in ILAC_SINIF if re.search(kal, metin, re.I)]
+    def uyari_slide(p, siniflar):
+        """İlaç etkileşimi kapağı — onaylı format tools/icerik_kapagi.py'de (Eda, 2 Aralık)."""
+        return kapak.ilac_etkilesimi(p['id'], f'{p["tr"]} ve ilaçlar', siniflar)
+
+    def _uyari_slide_eski(p, siniflar):
+        """Önceki hâli; icerik_kapagi.py devreye girdiği için kullanılmıyor."""
+        KIR, KREM = C['yuksek'], (247, 238, 232)
+        ph = ig2.photo(imgp(p['id']), W, H)
+        if ph:
+            g = ph.convert('L').point(lambda v: 40 + v * 0.62)   # kontrastı kıs, duotona hazırla
+            im = Image.merge('RGB', (g.point(lambda v: min(255, int(38 + v * 0.74))),
+                                     g.point(lambda v: int(v * 0.30)),
+                                     g.point(lambda v: int(v * 0.26))))
+            im = Image.blend(im, Image.new('RGB', (W, H), KIR), 0.42)
+        else:
+            im = Image.new('RGB', (W, H), KIR)
+        perde = Image.new('L', (1, H))
+        for y in range(H):
+            perde.putpixel((0, y), int(255 * (0.18 + 0.60 * (y / H) ** 1.2)))
+        im.paste(Image.new('RGB', (W, H), (96, 16, 12)), (0, 0), perde.resize((W, H)))
+        d = ImageDraw.Draw(im)
+        d.text((80, 92), 'BİTKİ TABANI · İLAÇ ETKİLEŞİMİ', font=mono(28), fill=(255, 214, 204))
+        # uyarı baklavası, F13 ve R04'teki motif diliyle
+        bx, by, r = 112, 196, 42
+        d.polygon([(bx, by - r), (bx + r, by), (bx, by + r), (bx - r, by)], outline=KREM, width=3)
+        d.text((bx - d.textlength('!', font=serif(44, 800)) / 2, by - 30), '!', font=serif(44, 800), fill=KREM)
+        d.text((176, by - 20), up('Sürekli ilaç kullanıyorsanız'), font=sans_b(32), fill=(255, 226, 218))
+        y = 300 + ig2.wrap_block(d, (80, 300), f'{p["tr"]} ve ilaçlar', [serif(92, 800), serif(80, 800), serif(68, 800)],
+                                 W - 160, 240, (255, 255, 255), gap=1.05)
+        sin = siniflar[:5] or ['hekime danışılması gereken durumlar var']
+        ty = max(y + 50, H - 150 - len(sin) * 88 - 60)
+        d.text((80, ty), up('Dikkat gereken ilaçlar'), font=sans_b(30), fill=(255, 214, 204)); ty += 52
+        for ad in sin:
+            d.line([(80, ty + 42), (116, ty + 42)], fill=KREM, width=3)
+            d.text((136, ty + 14), ad, font=sans(42), fill=(255, 248, 244))
+            ty += 88
+        d.text((80, H - 92), 'Hekiminize ya da eczacınıza söyleyin', font=serif(32), fill=(255, 226, 218))
+        u = 'bitkitabani.com'
+        d.text((W - 80 - d.textlength(u, font=mono(28)), H - 88), u, font=mono(28), fill=(255, 214, 204))
+        return im
+    def duo_slide(pa, pb, title, sub=None):
+        """Karşılaştırma kapağı — onaylı format tools/icerik_kapagi.py'de (Eda, 2 Aralık)."""
+        return kapak.karsilastirma(pa, pb, P[pa]['tr'], P[pb]['tr'], title, sub or '')
+
+    def _duo_slide_eski(pa, pb, title, sub=None):
+        """Önceki hâli; icerik_kapagi.py devreye girdiği için kullanılmıyor.
+        İki bitki yan yana, tam taşan fotoğraf; aralarında ince krem çizgi.
+        Degrade aşağı doğru koyulaşıyor, metnin durduğu alt üçte bir ayrıca
+        perdeleniyor — okunabilirlik oradan geliyor, renk bloğundan değil."""
+        yari = W // 2
+        im = Image.new('RGB', (W, H), C['ink'])
+        for k, pid in enumerate((pa, pb)):
+            ph = ig2.photo(imgp(pid), yari, H)
+            if ph: im.paste(ph, (k * yari, 0))
+        im = ig2.shade(im, 0.10, 0.62)
+        # alt üçte bir: metnin oturduğu yer, ayrıca koyultuluyor
+        perde = Image.new('L', (1, H))
+        for y in range(H):
+            t = max(0.0, (y - H * 0.34) / (H * 0.66))
+            perde.putpixel((0, y), int(255 * 0.88 * t ** 1.05))
+        im.paste(Image.new('RGB', (W, H), (10, 14, 12)), (0, 0), perde.resize((W, H)))
+        d = ImageDraw.Draw(im)
+        d.line([(yari, 0), (yari, H)], fill=(236, 230, 218, 90), width=2)
+        for k, pid in enumerate((pa, pb)):   # adlar çizginin iki yanında, aynı hizada
+            t = up(P[pid]['tr']); f = sans_b(38)
+            w = d.textlength(t, font=f)
+            cx = yari // 2 + k * yari
+            d.text((min(max(cx - w / 2, 40 + k * yari), (k + 1) * yari - w - 40), int(H * 0.645)), t,
+                   font=f, fill=(240, 226, 196))
+        yb = int(H * 0.70)
+        y = yb + ig2.wrap_block(d, (80, yb), title, [serif(84, 800), serif(74, 800), serif(64, 800)],
+                                W - 160, 280, (255, 255, 255), gap=1.06)
+        if sub: ig2.wrap_block(d, (80, min(y + 16, H - 190)), sub, [sans(40), sans(36)], W - 160, 110, (232, 226, 214))
+        d.text((80, H - 92), 'bitkitabani', font=serif(34, 700), fill=(236, 230, 218))
+        return im
     try:
         sys.path.insert(0, ROOT); import halk as _halk
         _H = {h['slug']: h for h in _halk.hikayeler() if (h.get('gorsel') or h.get('bitki')) and os.path.exists(imgp(h.get('gorsel') or h.get('bitki')))}
@@ -488,23 +590,44 @@ def ek_postlar(data, day, out_root, days=7):
         if wd == 0 and claims:
             pid, (iddia, k, note) = claims[(wk * 7) % len(claims)]; p = P[pid]; tur = 'efsane'
             verdict = data['kanad'].get(k, k)
-            ims = [photo_slide(pid, f'{p["tr"]} · Doğru mu, efsane mi?', f'“{iddia}”', 'Sizce doğru mu? Kaydırın. 👉'),
+            # Başlık söylemi tekrar etmez: iddia kutuda duruyor, başlık ona işaret eder.
+            ims = [kapak.efsane(pid, f'{p["tr"]}: bu doğru mu?',
+                                iddia, ig2.sentences(note)[0] if note else verdict,
+                                f'Kanıt düzeyi: {verdict.lower()}. Hekiminize ya da eczacınıza danışın.'),
                    paper_slide(p, 'Araştırmalar ne gösteriyor', verdict, f'İddia: “{iddia}”\n\n{note}', 2, 3), cta_slide(p, 3, 3)]
             cap = (f'“{p["tr"]}: {iddia[0].lower() + iddia[1:]}.” Doğru mu, efsane mi? 🤔\n\nBilimin cevabı: {verdict.lower()}. {note}\n\n'
-                   f'Bu iddiayı daha önce duymuş muydunuz? Yorumlarda buluşalım. 👇\n\nKaynaklarıyla birlikte tamamı: bitkitabani.com/{pid} (bağlantı profilde)\n\nBilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez.\n\n#doğrumuefsanemi #şifalıbitkiler #{re.sub(r"[^a-zçğıöşü]", "", p["tr"].lower())} #bilim')
+                   f'Kaydedin, bir dahakine elinizin altında olsun. 🔖\n\nKaynaklarıyla birlikte tamamı: bitkitabani.com/{pid} (bağlantı profilde)\n\nBilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez.\n\n#doğrumuefsanemi #şifalıbitkiler #{re.sub(r"[^a-zçğıöşü]", "", p["tr"].lower())} #bilim')
         elif wd == 2 and kar:
             pid, t = kar[wk % min(len(kar), 40)]; p = P[pid]; tur = 'karisma'
             ims = [photo_slide(pid, 'Bunu karıştırmayın', p['tr'], f'{p["la"]} · Nasıl ayırt edilir? Kaydırın. 👉'),
                    paper_slide(p, 'Karıştırma riski', f'{p["tr"]} nasıl tanınır?', t, 2, 3), cta_slide(p, 3, 3)]
             cap = (f'{p["tr"]}: bunu karıştırmayın! ⚠️\n\n{t}\n\nToplarken ya da satın alırken Latince adına ({p["la"]}) bakmak en güvenli yoldur.\n\n'
-                   f'Siz hiç karıştırdınız mı? Yorumlarda buluşalım. 👇\n\nTamamı: bitkitabani.com/{pid} (bağlantı profilde)\n\n#karıştırmayın #şifalıbitkiler #{re.sub(r"[^a-zçğıöşü]", "", p["tr"].lower())} #doğa')
-        elif wd == 4 and quiz:
-            p = quiz[(wk * 3) % min(len(quiz), 60)]; pid = p['id']; tur = 'bilmece'
-            hint = f'İpucu: {p["fam"]} familyasından; kullanılan kısmı {p.get("kisim", "").lower() or "bilinmiyor"}.' if p.get('kisim') else f'İpucu: {p["fam"]} familyasından.'
-            ims = [photo_slide(pid, 'Bu hangi bitki?', 'Bu hangi bitki?', hint + ' Tahmininizi yorumlara yazın, sonra kaydırın. 👉'),
-                   paper_slide(p, 'Cevap', p['tr'], f'{p["la"]}\n\n{p["ilginc"]}', 2, 3), cta_slide(p, 3, 3)]
-            cap = (f'Bu hangi bitki? 🌿\n\n{hint}\n\nÖnce tahmininizi yorumlara yazın, cevap ikinci slaytta. 👇\n\n'
-                   f'Her gün yeni bir bilmece: bitkitabani.com/oyun (bağlantı profilde)\n\n#buhangibitki #bilmece #şifalıbitkiler #doğa')
+                   f'Toplamaya ya da almaya giderken kaydedip yanınızda götürün. 🔖\n\nTamamı: bitkitabani.com/{pid} (bağlantı profilde)\n\n#karıştırmayın #şifalıbitkiler #{re.sub(r"[^a-zçğıöşü]", "", p["tr"].lower())} #doğa')
+        elif wd == 3 and etkiler:
+            p = etkiler[(wk * 3) % len(etkiler)]; pid = p['id']; tur = 'etkilesim'
+            not_ = re.sub(r'\s+', ' ', p['guvNot']).strip()
+            _sinif = ilac_siniflari(not_)
+            ims = [uyari_slide(p, _sinif),
+                   paper_slide(p, 'Güvenlik notu', p['tr'], not_, 2, 3),
+                   paper_slide(p, 'Ne yapmalı', 'İlaç kullanıyorsanız sorun', 'Bitkisel ürün kullanmadan önce hekiminize ya da eczacınıza söyleyin — özellikle sürekli ilaç kullanıyorsanız.\n\nKaynaklarıyla: bitkitabani.com/' + pid + '\n\nKaydedin, eczaneye giderken bakın. 🔖', 3, 3)]
+            cap = (f'{p["tr"]} ve ilaçlar: dikkat gereken yer 💊\n\n{not_}\n\n'
+                   f'Bitkisel ürün kullanmadan önce hekiminize ya da eczacınıza söyleyin.\n\n'
+                   f'Kaynaklarıyla tamamı: bitkitabani.com/{pid} (bağlantı profilde)\n\n'
+                   f'Bilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez.\n\n'
+                   f'#ilaçetkileşimi #bitkiçayı #{re.sub(r"[^a-zçğıöşü]", "", p["tr"].lower())} #güvenlik')
+        elif wd == 4 and kars:
+            k = kars[(wk * 5) % len(kars)]; pa, pb = P[k['a']], P[k['b']]; p = pa; tur = 'karsilastirma'
+            pid = k['a'] + '-ve-' + k['b']
+            farklar = '\n\n'.join('• ' + x for x in k['fark'][:3])
+            yol = 'bitkitabani.com/karsilastirma/' + pid
+            ims = [duo_slide(k['a'], k['b'], k['baslik'], 'Farkları ve hangisi ne zaman işe yarar. Kaydırın. 👉'),
+                   paper_slide(pa, 'Farkları', k['baslik'], farklar, 2, 3),
+                   paper_slide(pa, 'Kısaca', 'Hangisi, ne zaman?', k['sonuc'] + '\n\nTamamı ve kaynaklar: ' + yol + '\n\nKaydedin, lazım olunca bulun. 🔖', 3, 3)]
+            cap = (f'{k["baslik"]} 🌿\n\n{k["sonuc"]}\n\n{farklar}\n\n'
+                   f'Kaydedin, aktara giderken bakın. 🔖\n\n'
+                   f'Karşılaştırmanın tamamı: {yol} (bağlantı profilde)\n\n'
+                   f'Bilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez.\n\n'
+                   f'#karşılaştırma #şifalıbitkiler #{re.sub(r"[^a-zçğıöşü]", "", pa["tr"].lower())} #{re.sub(r"[^a-zçğıöşü]", "", pb["tr"].lower())}')
         elif wd == 5:
             try:
                 from motifler import MOTIFLER
@@ -516,7 +639,7 @@ def ek_postlar(data, day, out_root, days=7):
             anlam = re.sub(r'\s*\[\d+\]', '', mo['anlam'])
             bag = ('\n\nBağlantılı bitki: ' + P[bt[0]]['tr'] + '. ' + dict(mo['bitkiler'])[bt[0]]) if bt else ''
             ims = [motif_image(mo), motif_slide(p, mo, anlam, bag)]
-            cap = (f'Bir sembol: {mo["ad"]} · {mo["bolge"]}\n\n{anlam}{bag}\n\nSizin evinizde, kiliminizde bu motif var mı? Yorumlarda buluşalım. 👇\n\n'
+            cap = (f'Bir sembol: {mo["ad"]} · {mo["bolge"]}\n\n{anlam}{bag}\n\n'
                    f'Kaynaklarıyla: bitkitabani.com/semboller/{mo["slug"]} (bağlantı profilde)\n\n#semboller #kilimmotifleri #etnobotanik #kültür')
         elif wd in (1, 6) and hik:
             h = hik[((wk - (45 + 2026 * 53)) * 2 + (wd == 6)) % len(hik)]; tur = 'hikaye'; pid = h['slug']
@@ -524,7 +647,7 @@ def ek_postlar(data, day, out_root, days=7):
             ims = [photo_slide(gid, 'Halk hekimliğinden' + (' · ' + h['yore'] if h.get('yore') else ''), h['baslik'], 'Kaydırın. 👉'),
                    paper_slide(p, h.get('yore') or 'Bir hikâye', h['baslik'], h['post'], 2, 3),
                    paper_slide(p, 'Kaynağıyla', 'Hikâyenin tamamı sitede', f'Kaynak: {h["kisa"]}\n\nbitkitabani.com → Hikâyeler\n\nKaydedin, sonra okuyun. 🔖', 3, 3)]
-            cap = (f'{h["baslik"]} 🌿\n\n{h["post"]}\n\nKaynak: {h["kisa"]}\n\nSiz bunu duymuş muydunuz? Yorumlarda buluşalım. 👇\n\n'
+            cap = (f'{h["baslik"]} 🌿\n\n{h["post"]}\n\nKaynak: {h["kisa"]}\n\n'
                    f'Tamamı: bitkitabani.com/hikaye/{h["slug"]} (bağlantı profilde)\n\nBir halk kaydıdır; tedavi önerisi değildir.\n\n#halkhekimliği #etnobotanik #şifalıbitkiler #kültür')
         else:
             continue
@@ -533,7 +656,9 @@ def ek_postlar(data, day, out_root, days=7):
         for i, im in enumerate(ims, 1):
             im.convert('RGB').save(os.path.join(od, f'{i}.jpg'), 'JPEG', quality=84, optimize=True); urls.append(f'{BASE}/ig/ek/{key}/{i}.jpg')
         th = _threads_fit(cap.split('\n\n#')[0].replace(' (bağlantı profilde)', '/'))
-        out[key] = {'tur': tur, 'id': pid, 'images': urls, 'caption': cap, 'threads': th[:495], 'alts': ([f'{mo["ad"]} motifinin el çizimi.', ''] if tur == 'sembol' else [f'{p["tr"]} ({p["la"]}) fotoğrafı.', '', ''])}
+        out[key] = {'tur': tur, 'id': pid, 'images': urls, 'caption': cap, 'threads': th[:495], 'alts': ([f'{mo["ad"]} motifinin el çizimi.', ''] if tur == 'sembol'
+                           else [f'Üstte {pa["tr"]}, altta {pb["tr"]} fotoğrafı.', '', ''] if tur == 'karsilastirma'
+                           else [f'{p["tr"]} ({p["la"]}) fotoğrafı.', '', ''])}
     json.dump(out, open(os.path.join(out_root, 'ek.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 
 def bulten(data, day, out_root):
