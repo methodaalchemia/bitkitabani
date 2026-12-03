@@ -111,6 +111,14 @@ Q = [
               'radiata*) kaydında — listelidir.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'Restrictions written for related species do not apply to this one, and the sources used contain no separate drug-interaction assessment for it.'],
+        ],
         guvNot='Söz konusu olan derişik bir uçucu yağdır. Yağın '
                'bileşimine ilişkin elimizdeki tek ölçüm The Scientific '
                'World Journal’da 2014’te yayımlanan Aguiar '
@@ -456,6 +464,14 @@ Q = [
               'iddiayı doğrulamaz.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'Restrictions written for related species do not apply to this one, and the sources used contain no separate drug-interaction assessment for it.'],
+        ],
         guvNot='Söz konusu olan derişik bir uçucu yağdır ve bu tür için '
                'yapılmış bir güvenlilik değerlendirmesi yoktur. '
                '**Okaliptüs yağı için yazılmış kısıtlamalar bu türe '
@@ -714,6 +730,14 @@ Q = [
               'değildir.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'Restrictions written for related species do not apply to this one, and the sources used contain no separate drug-interaction assessment for it.'],
+        ],
         guvNot='Söz konusu olan derişik bir uçucu yağdır ve bu tür için '
                'yapılmış bir insan güvenliliği değerlendirmesi yoktur. '
                '**Çay ağacı yağı için yazılmış monograf ve '
@@ -1015,6 +1039,14 @@ Q = [
               'başka bir parti yağa taşımayı güçleştirir.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'Restrictions written for related species do not apply to this one, and the sources used contain no separate drug-interaction assessment for it.'],
+        ],
         guvNot='Söz konusu olan derişik bir uçucu yağdır. Bit '
                'çalışmasında ürünle deri tahrişi ve duyarlılaşma '
                'sınamaları yapılmış, ama ikisi aynı yaş grubunda '
@@ -1320,6 +1352,14 @@ Q = [
               'zararlı olduğunun da göstergesidir.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'Restrictions written for related species do not apply to this one, and the sources used contain no separate drug-interaction assessment for it.'],
+        ],
         guvNot='Yaprağın baharat ve çay olarak kullanımı olağandır. '
                'Derişik uçucu yağ ayrı bir konudur ve burada ölçülmüş '
                'bir sakınca vardır: Food and Chemical Toxicology’de '
@@ -1613,6 +1653,14 @@ Q = [
               'sağlık etkisi göstermez.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'Restrictions written for related species do not apply to this one, and the sources used contain no separate drug-interaction assessment for it.'],
+        ],
         guvNot='Yaprağın baharat ve çay olarak kullanımı olağandır ve '
                'zebra balığı taramasında limon mersiniyle benzer '
                'düzeyde bulunmuştur (96 saatlik LC50 284 mg/L). Buna '
@@ -1908,6 +1956,14 @@ Q = [
               'anar; derlemedir, kendi başına bir ölçüm değildir.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'Restrictions written for related species do not apply to this one, and the sources used contain no separate drug-interaction assessment for it.'],
+        ],
         guvNot='Yaprağın ve meyvenin baharat ölçüsünde kullanımı '
                'olağandır. Bununla birlikte türün ana bileşeni '
                'poligodialdır: keskin ve yakıcı bir sesquiterpen '

@@ -9423,6 +9423,10 @@ Elimizdeki kaynaklarda insanda yapılmış kontrollü bir çalışma yoktur. Der
 ### Güvenlik
 Bu tür için monograf olmadığından resmî bir kontrendikasyon listesi de yoktur; aşağıdakiler kaynaklardan çıkan uyarılardır. Bileşimi toplandığı yere ve bitkinin hangi kısmının kullanıldığına göre belirgin biçimde değişiyor, bu yüzden "ne kadarı güvenli" sorusunun ölçülmüş bir yanıtı yok. Papatyagiller familyasına duyarlılığı olanlar dikkatli olmalıdır. Gebelik, emzirme, çocuklar ve ilaç etkileşimleri için veri bulunmuyor. Şeker hastalığında geleneksel kullanımı yaygın olduğu için özellikle önemli: kan şekerini etkileyen bir bitkiyi şeker ilacıyla birlikte almak ölçülmemiş bir risktir; böyle bir kullanım hekime söylenmelidir. Pelin için yazılan tuyon kısıtlamaları *Artemisia absinthium*’a aittir; bu türe aynen uygulanamaz, ama uçucu yağın gıda gibi tüketilmemesi gerektiği her iki tür için de geçerlidir.
 
+### İlaç etkileşimleri
+- Şeker ilaçları: Kan şekerini düşürdüğüne dair hayvan verisi vardır; şeker ilacıyla birlikte kullanımı ölçülmemiştir. Böyle bir kullanım hekime söylenmelidir.
+- Diğer ilaçlar: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
+
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı Fas, Cezayir, Tunus, İspanya ve Kanarya Adaları’dır. Yarı çöl bozkırlarında, kurak ve tuzlu topraklarda yetişen bodur, gümüşi tüylü bir çalıdır.
 Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi yoktur; bitki Türkiye’de yetişmez.
@@ -9478,6 +9482,9 @@ Elimizdeki kaynaklarda bu bitkinin bir hastalıkta kullanımını sınayan insan
 
 ### Güvenlik
 Tane güvenlidir ve dünyanın büyük bölümünde temel besindir. Asıl uyarı bitkinin yeşil aksamıyla ilgilidir: Sorghum bicolor siyanojeniktir. Yapraklarında durrin bulunur ve bu bileşik parçalandığında hidrojen siyanür açığa çıkar. Genç sürgünlerde, kuraklık ya da don sonrası yeniden süren bitkide miktar yükselir; hayvanlarda ölümcül zehirlenmeler bu yüzden olur. Yaprak ve genç sürgünden çay ya da suyu yapılmaz. Tanenin işlenmesi ve pişirilmesi bu sorunu ortadan kaldırır. Monograf olmadığı için resmî bir kontrendikasyon listesi yoktur; gebelik, emzirme ve ilaç etkileşimleri için de ayrı bir değerlendirme bulunmuyor — gıda olarak tüketimi bu uyarıların konusu değildir.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
 
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre yayılışı 243 bölgeyi kapsar — Afrika kökenlidir, bugün dünyanın her sıcak bölgesinde ekilir. Kuraklığa ve tuzlu toprağa dayanıklılığı, başka tahılların yetişmediği yerlerde yetişmesini sağlar.
@@ -9562,6 +9569,9 @@ Elimizdeki kaynaklarda bitkinin tek başına sınandığı insan çalışması y
 
 ### Güvenlik
 Pişirilerek yenen sebze güvenlidir. Asıl tehlike acı meyvenin suyundadır. Hindistan Tıbbi Araştırma Konseyi’nin 2012 tarihli görev gücü raporu, çok acı su kabağı suyu içtikten sonra üç ölüm ve 26 hastaneye yatış bildirmiştir. Hastaneye yatanlarda karın ağrısı, kusma, ishal ve kan kusma görülmüş; endoskopide mide, yemek borusu ve onikiparmak bağırsağında yaygın ülser ve kanama saptanmış; yarısından fazlasında tansiyon düşmüştür. Ölen üç kişi de 59 yaş üstünde ve uzun süredir şeker hastasıydı ve üçü de suyu aşırı acı bulduklarını söylemişti. Sorumlu bileşikler kabakgillerin acılığını veren kukurbitasinlerdir ve bilinen bir panzehiri yoktur. Raporun önerisi açıktır: acı tadan su kabağı suyu içilmemeli, içildikten sonra rahatsızlık, bulantı, kusma ya da ishal olursa vakit kaybetmeden hastaneye gidilmelidir. Monograf olmadığı için başka resmî kontrendikasyon yoktur; gebelik, emzirme ve ilaç etkileşimleri için veri bulunmuyor.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
 
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre yayılışı 119 bölgeyi kapsar; tropik ve ılıman kuşakta her yerde yetiştirilir. Sarılıcı, hızlı büyüyen tek yıllık bir bitkidir.
@@ -10162,6 +10172,9 @@ Elimizdeki kaynaklarda bu türün yağıyla insanda yapılmış bir kovuculuk de
 ### Güvenlik
 Söz konusu olan derişik bir uçucu yağdır. Yağın bileşimine ilişkin elimizdeki tek ölçüm The Scientific World Journal’da 2014’te yayımlanan Aguiar çalışmasıdır: gaz kromatografisiyle ölçülen örnekte baskın bileşen sitronellaldır (%61,78), yanında belirgin miktarda geraniol, β-sitronellol ve izopulegol bulunur; limon kokusunu sitronellal verir. Kokulu aldehitler deriyi hassaslaştırabildiği için yağın seyreltilmeden deriye uygulanması uygun değildir. Aynı çalışma bu türün yağı için bildirilen bileşimlerin birbirinden farklı olduğunu da yazar; yani tek örneğe ait bu ölçüm her parti yağ için geçerli sayılamaz. Ölçülen bileşimde 1,8-sineol baskın değildir, bu yüzden sineol taşıyan okaliptüs yağları için yazılmış bebek kontrendikasyonu — Avrupa İlaç Ajansı monografı 24 aydan küçük çocuklarda kullanımı laringospazm riski nedeniyle kontrendike sayar — doğrudan bu türe ait değildir; yine de bileşim parti parti değiştiği için yağın bebeklerde ve küçük çocuklarda kullanılmaması uygun olur. Dayanak alınan kaynaklarda gebelik, emzirme, çocuklar ve ilaç etkileşimleri için ayrı bir değerlendirme yoktur; veri bulunmadığı için bu gruplarda yağın kullanılmaması uygun olur. Kovucu olarak ruhsatlı bir ürün kullanılacaksa kurallar ürünün etiketinde yazılıdır ve bu kayıt onun yerini tutmaz. Okaliptüs (*Eucalyptus globulus*, *E. camaldulensis*) için yazılmış monograf ve kısıtlamalar bu türe ait değildir. Avrupa İlaç Ajansı’nın okaliptüs yağı monografı *E. globulus*, *E. polybractea* ve *E. smithii*’yi kapsar; bu tür o monografın dışındadır.
 
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.
+
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı Avustralya’nın kuzeydoğusudur; tür otuz iki bölgede kayıtlıdır ve bunların çoğu sonradan dikildiği yerlerdir (Assam, Bangladeş, Burkina Faso, Kaliforniya, Kanarya Adaları, Çin’in güneyi, Komorlar, Küba, Dominik Cumhuriyeti ve diğerleri). Sıcak ve kuraklığa dayanıklı, düz gövdeli büyük bir ağaçtır.
 Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi yoktur; bitki Türkiye’de doğal olarak yetişmez.
@@ -10190,6 +10203,9 @@ Elimizdeki kaynaklarda bu tür için insanda yapılmış hiçbir çalışma yokt
 ### Güvenlik
 Söz konusu olan derişik bir uçucu yağdır ve bu tür için yapılmış bir güvenlilik değerlendirmesi yoktur. Okaliptüs yağı için yazılmış kısıtlamalar bu türe ait değildir: Avrupa İlaç Ajansı’nın okaliptüs yağı monografı *Eucalyptus globulus*, *E. polybractea* ve *E. smithii*’yi kapsar, yaprak monografı ise yalnız *E. globulus*’u; her ikisi de bu türü içermez. Buna karşın o monografların 1,8-sineol taşıyan okaliptüs yağları için koyduğu kuralı olduğu gibi aktarmakta yarar var, çünkü kural bir uyarı değil kontrendikasyondur. Avrupa İlaç Ajansı monografının (EMA/HMPC/320292/2023, bölüm 4.3) kontrendikasyonları şunlardır: okaliptüs yağına ya da 1,8-sineole aşırı duyarlılık; nöbet öyküsü olan çocuklar (ateşli ya da ateşsiz); ve 24 ayın altındaki çocuklar, çünkü 1,8-sineol içeren hazırlıklar, diğer uçucu yağlar gibi, laringospazma yol açabilir. TİTCK’nin *Eucalyptus globulus* monografı aynı kuralı daha da ileri götürür: "Uçucu yağı laringospazma neden olabileceğinden 30 ayın altındaki bebeklerde kesinlikle kullanılmamalıdır"; aynı monograf haricen kullanımda bebek ve çocukların yüzlerine, özellikle burun çevresine uygulanmamasını da yazar. Her iki belge de *E. globulus* için (EMA ayrıca *E. polybractea* ve *E. smithii* için) yazılmıştır ve bu türü kapsamaz. Ne var ki bu türün yağı aromaterapi ticaretinde 1,8-sineol taşıyan bir yağ olarak satılır ve dayanak alınan kaynaklarda bileşimi ölçülmemiştir; kaynağın hangi türler için yazıldığını bilmek uyarının ağırlığını azaltmaz. Bu yüzden burada da en katı kuralın gözetilmesi, yani yağın bebeklerde ve küçük çocuklarda kullanılmaması ve nöbet öyküsü olan çocuklarda hiç kullanılmaması uygun olur. Dayanak alınan kaynaklarda gebelik, emzirme ve ilaç etkileşimleri için ayrı bir değerlendirme yoktur.
 
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.
+
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı yalnız üç bölgedir: Yeni Güney Galler, Tazmanya ve Victoria. Avustralya’nın güneydoğusuna özgü, nemli orman kuşağında yetişen bir ağaçtır.
 Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi yoktur; bitki Türkiye’de doğal olarak yetişmez.
@@ -10217,6 +10233,9 @@ Elimizdeki kaynaklarda bu tür için insanda yapılmış hiçbir çalışma yokt
 
 ### Güvenlik
 Söz konusu olan derişik bir uçucu yağdır ve bu tür için yapılmış bir insan güvenliliği değerlendirmesi yoktur. Çay ağacı yağı için yazılmış monograf ve kısıtlamalar bu türe ait değildir, ama gerekçesi dikkatle yazılmalıdır: Avrupa İlaç Ajansı’nın *Melaleucae aetheroleum* monografı (EMA/HMPC/320930/2012) adında yalnız *Melaleuca alternifolia*’yı değil, *M. linariifolia*, *M. dissitiflora* "ve/veya diğer *Melaleuca* türlerini" de sayar. Monografın kapsadığı madde yine de çay ağacı yağıdır: monograf hammaddenin Avrupa Farmakopesi’nin çay ağacı yağı monografına (01/2008: 1837) uymasını şart koşar ve dozları, endikasyonları çay ağacı yağı için yazılmıştır. Niaouli yağı o farmakope standardına uyan bir yağ değildir ve monografta *Melaleuca quinquenervia* adı hiç geçmez; bu yüzden monografın dozları ve kuralları bu türün yağına taşınamaz. Aynı cinsten olan kajuput (*Melaleuca cajuputi*) da ayrı bir türdür. Türün meyvesinden ayrılan bileşiklerin hücre hatlarında sitotoksik bulunduğu göz önünde tutulmalıdır; meyvesi ya da meyve ekstresi gıda değil, araştırma malzemesidir. Dayanak alınan kaynaklarda gebelik, emzirme, çocuklar ve ilaç etkileşimleri için ayrı bir değerlendirme yoktur; veri bulunmadığı için bu gruplarda kullanılmaması uygun olur.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.
 
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre on dokuz bölgede kayıtlıdır; bunların önemli bir bölümü sonradan yayıldığı yerlerdir (Bahamalar, Karolin Adaları, Kosta Rika, Florida, Fransız Guyanası, Hawaii, Honduras, Jamaika, Louisiana, Mariana Adaları ve diğerleri). Doğal yayılışı Avustralya’nın doğu kıyısı, Yeni Gine ve Yeni Kaledonya’dır; kâğıt gibi soyulan kabuğuyla tanınır ve ıslak, bataklık topraklara dayanır.
@@ -10247,6 +10266,9 @@ Resmî bir monografta kabul edilmiş doz yoktur. Dayanak alınan kaynaklarda ev 
 ### Güvenlik
 Söz konusu olan derişik bir uçucu yağdır. Bit çalışmasında ürünle deri tahrişi ve duyarlılaşma sınamaları yapılmış, ama ikisi aynı yaş grubunda yapılmamıştır: Australasian Journal of Dermatology’deki 2018 künyesi erişkinlerde tahriş ve duyarlılaşma, çocuklarda ise yalnız tahriş bildirmediğini yazar — yani çocuklarda duyarlılaşma sınanmamıştır. Görülen yan etkiler geçici kaşınma, yanma ve batmadır. Bu, belirli bir ürünün belirli bir derişimine ait bir bulgudur ve seyreltilmemiş yağa genellenemez. Yağın bileşimine ilişkin elimizdeki tek ölçüm Frontiers in Microbiology’de 2020’de yayımlanan Caputo çalışmasıdır ve "B çeşidi" kemotipinde ölçülen baskın bileşenler geranil asetat, γ-terpinen, geraniol, terpinolen, α-pinen, p-simen ve linaloldür; geraniol kokulu bir bileşiktir ve deriyi hassaslaştırabilir. Dayanak alınan kaynaklarda bu türün yağında sitral ölçülmemiştir — sitral aynı partideki limon mersini (*Backhousia citriodora*) kaydının konusudur, bu kaydın değil — bu yüzden burada sitrale dayanan bir uyarı yazılmamıştır. Yağın birkaç kemotipi olduğu aynı çalışmada doğrulanmıştır; hangi kemotip olduğu söylenmeden bir parti yağın bileşimi bilinmez. Manuka (*Leptospermum scoparium*) için yazılanlar bu türe ait değildir — manuka balı bambaşka bir üründür ve bu tür için bir dayanak oluşturmaz. Dayanak alınan kaynaklarda gebelik, emzirme ve ilaç etkileşimleri için ayrı bir değerlendirme yoktur.
 
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.
+
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre üç bölgede kayıtlıdır: Yeni Güney Galler, Queensland ve Kenya; ilk ikisi doğal yayılışı, Kenya sonradan yayıldığı yerdir. Avustralya’nın doğu kıyısına özgü, yaprağı ezildiğinde limon kokan küçük bir ağaç ya da büyük çalıdır.
 Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi yoktur; bitki Türkiye’de doğal olarak yetişmez.
@@ -10275,6 +10297,9 @@ Resmî bir monografta kabul edilmiş doz yoktur. Yaprak bir gıdadır: Avustraly
 
 ### Güvenlik
 Yaprağın baharat ve çay olarak kullanımı olağandır. Derişik uçucu yağ ayrı bir konudur ve burada ölçülmüş bir sakınca vardır: Food and Chemical Toxicology’de 2002’de yayımlanan çalışma, limon mersini yağının ve ana bileşeni sitralin insan hücre hatlarına (HepG2, deri kaynaklı fibroblast hattı ve birincil deri fibroblast kültürleri) çok toksik olduğunu bildirir; IC50 değerleri dört saatte %0,008–0,014, yirmi dört saatte %0,003–0,012 aralığındadır. Aynı çalışma gözlenebilir etkisiz düzeyi (NOAEL) 0,5 mg/L, referans dozu 0,01 mg/L olarak hesaplar ve %1 yağ içeren bir ürünün düşük toksisiteli bulunduğunu belirtir. 2023 tarihli çalışma da yağın HepG2 hücrelerinde apoptozu başlattığını gösterir. Bunlar tüp içi ölçümlerdir, ama hepsi aynı yöne bakar: yağ seyreltilmeden deriye uygulanmaz ve ağızdan alınmaz. Antioxidants dergisinde 2024’te yayımlanan çalışma zebra balığı larvalarında 96 saatlik LC50 değerini 270 mg/L bulmuştur — bir hayvan modelidir. Sitral kokulu bir aldehittir ve deriyi hassaslaştırabilir. Dayanak alınan kaynaklarda gebelik, emzirme ve ilaç etkileşimleri için ayrı bir değerlendirme yoktur.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.
 
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı tek bir bölgedir: Queensland. Avustralya’nın kuzeydoğusundaki yağmur ormanı kuşağına özgüdür; bugün yaprağı ve yağı için tarımı yapılır.
@@ -10305,6 +10330,9 @@ Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur. Etkinlik v
 ### Güvenlik
 Yaprağın baharat ve çay olarak kullanımı olağandır ve zebra balığı taramasında limon mersiniyle benzer düzeyde bulunmuştur (96 saatlik LC50 284 mg/L). Buna karşın bu tür için insanda yapılmış bir güvenlilik değerlendirmesi yoktur ve yağın baskın bileşeni anetoldür. Anetolün kendisi için bir toksikoloji değerlendirmesi vardır: FAO/WHO Gıda Katkı Maddeleri Ortak Uzman Komitesi (JECFA) 51. toplantısında trans-anetolü yeniden değerlendirmiş (WHO Food Additives Series 42, 1999) ve sıçanlarda karaciğer toksisitesini uç nokta alarak 0–2 mg/kg vücut ağırlığı günlük kabul edilebilir alım (ADI) belirlemiştir; bu değer 90 günlük sıçan çalışmasındaki 300 mg/kg/gün gözlenebilir etkisiz düzeyine 200 kat güvenlik etkeni uygulanarak bulunmuştur. Komite trans-anetolün canlıda genotoksik olmasının beklenmediğini, karaciğer etkilerinden büyük olasılıkla sitotoksik bir ara ürün olan anetol epoksidin sorumlu olduğunu yazar. Bu değerlendirme bileşik için yapılmıştır, bu tür ya da yağı için değil; bu tür için insanda bir değerlendirme yoktur, bu yüzden yağın ağızdan alınması uygun değildir ve baharat ölçüsünün ötesine geçilmemelidir. Karanfil (*Syzygium aromaticum*) için yazılmış monograf ve kısıtlamalar bu türe ait değildir: Avrupa İlaç Ajansı’nın *Caryophylli floris aetheroleum* monografı yalnız karanfili kapsar. Dayanak alınan kaynaklarda gebelik, emzirme, çocuklar ve ilaç etkileşimleri için ayrı bir değerlendirme yoktur; veri bulunmadığı için yoğun ekstrelerin bu gruplarda kullanılmaması uygun olur.
 
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.
+
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı tek bir bölgedir: Yeni Güney Galler. Avustralya’nın kuzeydoğusundaki ılıman yağmur ormanı vadilerine özgü, doğada dar bir alanda bulunan bir ağaçtır; yaprağı için tarımı yapılır.
 Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi yoktur; bitki Türkiye’de doğal olarak yetişmez.
@@ -10333,6 +10361,9 @@ Resmî bir monografta kabul edilmiş doz yoktur. Yaprak ve meyve baharattır ve 
 
 ### Güvenlik
 Yaprağın ve meyvenin baharat ölçüsünde kullanımı olağandır. Bununla birlikte türün ana bileşeni poligodialdır: keskin ve yakıcı bir sesquiterpen dialdehittir, tadın kaynağı odur ve derişik hâlde tahriş edicidir. Yoğun ekstreler baharatla aynı şey değildir ve gıda sayılmaz. Bu tür için insanda yapılmış bir güvenlilik değerlendirmesi yoktur; elimizdeki tek insan çalışması deriye uygulanan bir kozmetik ürüne aittir ve orada ciddi yan etki bildirilmemiştir. Dayanak alınan kaynaklarda gebelik, emzirme, çocuklar ve ilaç etkileşimleri için ayrı bir değerlendirme yoktur; veri bulunmadığı için yoğun ekstrelerin bu gruplarda kullanılmaması uygun olur. Familyası (Winteraceae) Türkiye florasında bulunmadığı için Türkçede bu familyanın yerleşik bir adı yoktur ve kayıtta Latince adıyla verilmiştir.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Akraba türler için yazılmış monograflardaki kısıtlamalar bu türe ait değildir; bu tür için ayrı bir ilaç etkileşimi değerlendirmesi dayanak alınan kaynaklarda yoktur.
 
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı üç bölgedir: Yeni Güney Galler, Tazmanya ve Victoria. Avustralya’nın güneydoğusundaki serin, nemli dağ ormanlarına özgü bir çalı ya da küçük ağaçtır.
@@ -10448,6 +10479,9 @@ Elimizdeki kaynaklarda insanda yapılmış üç çalışma vardır ve hepsi İra
 ### Güvenlik
 ⚠️ Dayanak alınan insan çalışmalarından biri bu tür için bir yan etki sinyali bildirir. Phytotherapy Research’te 2013’te yayımlanan Jalilian denemesi, polikistik overe bağlı anormal rahim kanaması olan 66 kadında türün toprak üstü kısmını (günde üç kez 5 gram, üç ay) medroksiprogesteron asetatla karşılaştırmıştır. Kanama örüntülerindeki düzelme iki kolda benzer bulunmuş, ama yan etki bitki kolunda yüzde 45,5, ilaç kolunda yüzde 24,2 oranında görülmüştür — yani bitki kolunda neredeyse iki katı. Bu oranlar birincil yayının kendi özetinden alınmıştır; aynı özette çalışmanın çok değişkenli çözümlemesinin bu farkı istatistiksel anlamlılığa taşımadığı da yazılıdır (düzeltilmiş olasılık oranı 0,40; yüzde 95 güven aralığı 0,14–1,19; p = 0,099). Çalışmanın kendi sonucu türün bir seçenek olarak kullanılabileceğidir; bu kayıt o sonucu değil, bildirilen yan etki oranını da okurun önüne koyar. Bunun dışında tür için insanda yapılmış ayrı bir güvenlilik değerlendirmesi yoktur. ⚠️ Gebelikte kullanımından kaçınılması önerilmiştir. Phytotherapy Research’te 2021’de yayımlanan Bernstein derlemesi, gebelikte tüketiminden kaçınılması gereken tıbbi bitkileri sıralar ve bu tür o listede yer alır; derlemenin listeye alma ölçütü, kendi özetinin ifadesiyle, klinik öncesi çalışmalarda görülen olası düşük yapıcı ve/veya teratojen etkidir. Bu yöndeki birincil hayvan çalışması açık erişimde okunabilir: EXCLI Journal’da 2012’de yayımlanan Jafarzadeh ve Asgari çalışması, gebe farelere gebeliğin 7–12. günleri arasında karın içine enjeksiyonla 50, 100, 150 ve 200 mg/kg hidroalkolik ekstre vermiş; düşük oranı sırasıyla yüzde 14,7, 25, 45 ve 29,8 bulunmuş, iki kontrol grubunda ise hiç düşük görülmemiştir. Aynı çalışmada serum progesteronu anlamlı düşmüş, canlı fetüslerin boyu ve ağırlığı azalmıştır; yazarların kendi sonucu, olası düşük yapıcı etkisi yüzünden gebelikte dikkatle kullanılması gerektiğidir. Bu bir hayvan çalışmasıdır ve verilme yolu ağızdan değil karın içidir; insanda bir eşdeğer doz göstermez. Derlemenin tablosundaki doz değerlendirmeleri bu kayda yazılmamıştır, çünkü derlemenin tam metni açılamamıştır: yayıncı sayfası (Wiley) erişim vermedi, Unpaywall kaydı açık erişim olmadığını bildiriyor ve PMC’de bir nüshası yok; bu yüzden yalnız özetinden ve birincil çalışmadan doğrulanabilenler aktarılmıştır. Elimizdeki kaynaklarda emzirme, çocuklar ve ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır. Bu, bitkinin güvenli olduğu anlamına gelmez; bilginin yokluğudur. İnsan çalışmalarının üçü de kadın sağlığı ve stres alanındadır, ama gebe kadınlarda yürütülmüş bir çalışma yoktur; yukarıdaki kaçınma önerisi insan verisine değil hayvan verisine dayanır.
 
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
+
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı beş bölgedir: İran, Irak, Transkafkasya, Türkmenistan ve Türkiye.
 Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
@@ -10475,6 +10509,9 @@ Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur. En sağlam
 
 ### Güvenlik
 Dayanak alınan kaynaklarda bu tür için insanda yapılmış bir güvenlilik değerlendirmesi yoktur ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır. Bu, bitkinin güvenli olduğu anlamına gelmez; bilginin yokluğudur. Bitkinin yayılışı çok dar olduğu için (Kew’e göre yalnız Türkiye ve Doğu Ege adaları), yabandan toplamanın koruma açısından sakıncası ayrıca düşünülmelidir; dayanak alınan kaynaklarda türün koruma durumunu veren bir değerlendirme yoktur.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
 
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı iki bölgedir: Türkiye ve Doğu Ege adaları. Bu kadar dar bir yayılış türü neredeyse Türkiye’ye özgü kılar.
@@ -10505,6 +10542,10 @@ Elimizdeki kaynaklarda insanda yapılmış dört çalışma vardır, ama hepsini
 ### Güvenlik
 ⚠️ İnsanda ölçülmüş bir kan basıncı düşmesi vardır ve bu, kaydın en somut güvenlik bilgisidir. Journal of Alternative and Complementary Medicine’da 2013’te yayımlanan Seol çalışması, ürodinamik inceleme yapılan 34 kadın hastaya yüzde 5 (hacim/hacim) seyreltilmiş yağları çift kör olarak 60 dakika koklatmıştır — masaj yoktur: misk adaçayı yağı kolunda sistolik kan basıncı hem kontrol (badem yağı) hem lavanta koluna göre anlamlı düşmüş (p = 0,048 ve p = 0,026), diyastolik kan basıncı lavanta koluna göre anlamlı düşmüş (p = 0,034), solunum hızı da kontrole göre anlamlı azalmıştır (p < 0,001). Bu bulgu düşük tansiyonu olanlar ve tansiyon düşürücü ilaç kullananlar için önemlidir: ilaçla birlikte kullanımı ölçülmemiştir, ama ölçülen etkinin yönü ilacın yönüyle aynıdır. Bunun dışında dayanak alınan kaynaklarda bu tür için insanda yapılmış sistematik bir güvenlilik değerlendirmesi yoktur ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır; bu, bilginin yokluğudur. Katalogdaki adaçayı kayıtlarının güvenlik kuralları bu türe ait değildir: adaçayı için yazılan tuyon kısıtlamaları *Salvia officinalis* yaprağının EMA monografı ile, *S. officinalis* uçucu yağı ve *Salviae trilobae folium* hakkındaki EMA kamu görüşlerine dayanır — son ikisi monograf değildir. Bu türün ne monografı ne kamu görüşü vardır ve elimizdeki kaynaklarda bu tür için tuyon içeriğine dayalı bir sınır verilmemiştir — bu, "bu türde tuyon sorunu yoktur" demek değildir, ölçülmemiş demektir. Uçucu yağ derişik bir üründür; dayanak alınan insan çalışmalarında seyreltilerek ve deri ya da koku yoluyla kullanılmıştır, ağızdan alınmamıştır.
 
+### İlaç etkileşimleri
+- Tansiyon düşürücü ilaçlar: Koklatma yoluyla kan basıncını düşürdüğü insanda ölçülmüştür. İlaçla birlikte kullanımı ölçülmemiştir, ama ölçülen etkinin yönü ilacın yönüyle aynıdır; düşük tansiyonu olanlar için de geçerlidir.
+- Diğer ilaçlar: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
+
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre yayılışı 52 bölgeyi kapsar; Türkiye de bunların arasındadır.
 Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
@@ -10532,6 +10573,9 @@ Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur; dört kün
 
 ### Güvenlik
 Dayanak alınan kaynaklarda bu tür için insanda yapılmış bir güvenlilik değerlendirmesi yoktur ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır. Bu, bitkinin güvenli olduğu anlamına gelmez; bilginin yokluğudur — ve bu türde yokluk ötekilerden daha geniştir, çünkü insanda hiçbir çalışma yoktur. Katalogdaki adaçayı kayıtlarının tuyon kısıtlamaları bu türe ait değildir; bu tür için tuyon içeriğine dayalı bir sınır elimizdeki kaynaklarda verilmemiştir.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
 
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı altı bölgedir: İran, Irak, Lübnan-Suriye, Filistin, Sina ve Türkiye.
@@ -10562,6 +10606,9 @@ Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur. Food and C
 ### Güvenlik
 Dayanak alınan kaynaklarda bu tür için insanda yapılmış bir güvenlilik değerlendirmesi yoktur ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır; bu, bilginin yokluğudur. Alt türler arasındaki fark burada önemsiz değildir: elimizdeki en ayrıntılı çalışma *subsp. chia* alt türüne aittir ve o alt tür için bildirilenler türün bütününe ait değildir.
 
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
+
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre yayılışı 45 bölgeyi kapsar; Türkiye de bunların arasındadır.
 Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
@@ -10589,6 +10636,9 @@ Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur. Antioxidan
 
 ### Güvenlik
 ⚠️ Bu türün uçucu yağı pulegon bakımından çok zengindir ve bu, kaydın en önemli güvenlik bilgisidir. Antioxidants dergisinde 2026’da yayımlanan Özsayın çalışması türün uçucu yağını GC-MS ile çözümlemiş ve ana bileşeni pulegon olarak, yüzde 79,6 oranında belirlemiştir; aynı çalışmanın hayvan kolu iki ayrı madde ile yürütülmüştür: uçucu yağ (ağızdan, günde 200 ve 400 mg/kg) ve izole pulegon (ağızdan, günde 50 ve 100 mg/kg). Bu oran, katalogdaki [[tasnanesi]] kaydında ölçülen oranlardan (yüzde 42,81 ve yüzde 58,5) daha yüksektir. EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organları karaciğer ve böbrektir — kaydın tek hayvan çalışmasının ölçtüğü hasar da böbrektedir; Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır ve EMA bitkisel ilaçlarda pulegon ile mentofuran toplamı için kabul edilebilir sınırı günde 0,75 mg/kg vücut ağırlığı olarak önerir — 50 kg’lık bir yetişkin için günde 37,5 mg, çocuklarda vücut ağırlığına göre daha az. Uçucu yağ içilmemelidir; pulegon oranı yüksek yarpuz yağından yaklaşık 10 ml içilmesi orta-ağır zehirlenmeye, 15 ml’den fazlası ölüme yol açmıştır. Gebelikte, emzirirken ve çocuklarda bitkinin tıbbi amaçla kullanımından kaçınılmalıdır; karaciğer hastalığı olanlar yoğun çay ve ekstrelerden uzak durmalıdır. Uçucu yağ yutulduysa 114 (Ulusal Zehir Danışma Merkezi) ya da 112 aranmalıdır. Bu kısıtlama bileşen temellidir, cins temelli değildir: pulegon sınırı bitkinin hangi cinsten olduğuna değil, yağında ne kadar pulegon bulunduğuna bağlıdır. Bunun dışında, tür için insanda yapılmış bir güvenlilik değerlendirmesi ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir çalışma dayanak alınan kaynaklarda yoktur. Nane için yazılanlar da bu türe ait değildir: katalogdaki [[nane]] kaydının dayandığı EMA monografı *Mentha × piperita* içindir ve bu tür ayrı bir cinstendir. Buna karşılık pulegon nanede de bulunur: aynı EMA kamu görüşüne göre *M. × piperita* yağının farklı varyetelerinde pulegon yüzde 0,5–4,6, mentofuran ise yüzde 1–9 aralığındadır ve aynı belge yukarıdaki 0,75 mg/kg sınırını pulegon ile mentofuran taşıyan bitkisel ilaçların hepsi için koyar, nane yağından yapılan ürünleri de bu hesabın içinde örnekler. Fark cinste değil oranda: bu türün yağı pulegon bakımından naneden değil [[yarpuz]]dan yanadır. Türün yayılışı Kew’e göre yalnız Türkiye olduğu için yabandan toplamanın koruma açısından sakıncası ayrıca düşünülmelidir; dayanak alınan kaynaklarda türün koruma durumunu veren bir değerlendirme yoktur.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
 
 ### Doğada
 Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı tek bir bölgedir: Türkiye. Bu kadar dar bir yayılış türü Türkiye’ye özgü kılar.

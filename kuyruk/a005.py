@@ -319,6 +319,18 @@ Q = [
               'bu bir tüp içi ölçümdür ve tedavi anlamına gelmez.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Şeker ilaçları',
+             'Kan şekerini düşürdüğüne dair hayvan verisi vardır; şeker ilacıyla birlikte kullanımı ölçülmemiştir. Böyle bir kullanım hekime söylenmelidir.'],
+            ['Diğer ilaçlar',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['Diabetes medicines',
+             'Animal data suggest it lowers blood sugar; use alongside diabetes medicines has not been studied. Tell your doctor about such use.'],
+            ['Other medicines',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='Bu tür için monograf olmadığından resmî bir '
                 'kontrendikasyon listesi de yoktur; aşağıdakiler '
                 'kaynaklardan çıkan uyarılardır. Bileşimi toplandığı '
@@ -688,6 +700,14 @@ Q = [
               'bu çalışma yabani Sorghum türlerini de taramıştır.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='Tane güvenlidir ve dünyanın büyük bölümünde temel '
                 'besindir. Asıl uyarı bitkinin yeşil aksamıyla '
                 'ilgilidir: **Sorghum bicolor siyanojeniktir.** '
@@ -1183,6 +1203,14 @@ Q = [
               'sayılmaz.',
         kanit='geleneksel',
         guv='yuksek',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='Pişirilerek yenen sebze güvenlidir. **Asıl tehlike acı '
                 'meyvenin suyundadır.** Hindistan Tıbbi Araştırma '
                 'Konseyi’nin 2012 tarihli görev gücü raporu, çok acı su '
