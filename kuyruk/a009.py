@@ -166,6 +166,18 @@ Q = [
               'Bunlar insanda etki göstermez.',
         kanit='sinirli',
         guv='yuksek',
+        etk=[
+            ['Karaciğere yük bindiren ilaçlar',
+             'Bu cinsin furan taşıyan diterpenoitleri karaciğer hasarına ve kolestatik hepatite yol açabilir; bu kaydın kendi güvenlik bölümünde kaynaklarıyla yazılıdır. Karaciğere yük bindiren ilaçlarla birlikte kullanımın riski artırması beklenir, ama bu birliktelik ölçülmemiştir. Zaten bu kayıt bitkinin hiçbir biçimde kullanılmasını önermiyor.'],
+            ['Diğer ilaçlar',
+             'Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['Medicines that burden the liver',
+             'The furan-bearing diterpenoids of this genus can cause liver damage and cholestatic hepatitis; this is documented with sources in the record’s own safety section. Using it alongside drugs that burden the liver would be expected to raise that risk, but the combination has not been measured. This record does not recommend using the plant at all.'],
+            ['Other medicines',
+             'No drug-interaction study has been carried out for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='**Bu cins karaciğer için tehlikelidir ve bu tür de o '
                'cinstendir.** Avicenna Journal of Phytomedicine’daki '
                '2022 derlemesi, *T. polium* dahil Teucrium türlerinin '
@@ -602,6 +614,18 @@ Q = [
               'değildir.**',
         kanit='geleneksel',
         guv='yuksek',
+        etk=[
+            ['Karaciğere yük bindiren ilaçlar',
+             'Bu cinsin furan taşıyan diterpenoitleri karaciğer hasarına ve kolestatik hepatite yol açabilir; bu kaydın kendi güvenlik bölümünde kaynaklarıyla yazılıdır. Karaciğere yük bindiren ilaçlarla birlikte kullanımın riski artırması beklenir, ama bu birliktelik ölçülmemiştir. Zaten bu kayıt bitkinin hiçbir biçimde kullanılmasını önermiyor.'],
+            ['Diğer ilaçlar',
+             'Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['Medicines that burden the liver',
+             'The furan-bearing diterpenoids of this genus can cause liver damage and cholestatic hepatitis; this is documented with sources in the record’s own safety section. Using it alongside drugs that burden the liver would be expected to raise that risk, but the combination has not been measured. This record does not recommend using the plant at all.'],
+            ['Other medicines',
+             'No drug-interaction study has been carried out for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='**Bu bitki iki Avrupa ülkesinde kısıtlanmıştır ve '
                'ölümle sonuçlanan bir vakası vardır.** Biomolecules '
                'dergisindeki 2021 tarihli Piccolella çalışmasının tam '
@@ -628,7 +652,8 @@ Q = [
                'değerlendirme yoktur — kısıtlama zaten herkes '
                'için geçerlidir. Aynı cinsten [[aciyavsan]] '
                '(*T. polium*) için de aynı bileşikler '
-               'bildirilmiştir.',
+               'bildirilmiştir. '
+               '**Zehirlenme ya da karaciğer hasarı şüphesinde 114 (Ulusal Zehir Danışma Merkezi) ya da 112 aranmalıdır;** bildirilen tablo hepatit ve karaciğer sirozudur.',
         ilginc='Vermutun acı tadını veren bitkilerden biri, '
                'otuz yıl sonra bir ilaç güvenliği dersine '
                'dönüştü. Dayanak alınan 2021 tarihli çalışmaya '
@@ -794,7 +819,8 @@ Q = [
                    'here contain no separate assessment — the '
                    'restriction already applies to everyone. The same '
                    'compounds have also been reported for '
-                   '[[aciyavsan]] (*T. polium*) of the same genus.',
+                   '[[aciyavsan]] (*T. polium*) of the same genus. '
+               '**If poisoning or liver damage is suspected, call 114 (the National Poison Information Centre of Türkiye) or 112;** the picture reported is hepatitis and cirrhosis.',
             fact='One of the plants that gave vermouth its bitter taste '
                  'became, thirty years later, a lesson in drug safety. '
                  'According to the 2021 source relied on here the '

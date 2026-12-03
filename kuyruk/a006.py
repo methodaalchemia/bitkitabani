@@ -1030,6 +1030,14 @@ Q = [
               'kayda doğrudan uygulanmaz.',
         kanit='sinirli',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'İnsanda sınanmış tek kullanım biçimi haricî %4’lük jeldir; ağızdan kullanım için güvenlilik verisi yoktur. Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The only form tested in people is a topical 4% gel; there is no safety data for oral use. No drug-interaction study has been carried out for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='İnsanda sınanmış olan tek kullanım biçimi haricî %4’lük '
                'jeldir; iki çalışmada da güvenlik ve tolere edilebilirlik '
                'iyi bulunmuştur. **Ağızdan kullanım aynı şey değildir** ve '

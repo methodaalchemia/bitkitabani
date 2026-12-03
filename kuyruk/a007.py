@@ -129,6 +129,14 @@ Q = [
               'tedavi iddiası taşımaz.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Kaydın güvenlik konusu glikoalkaloit zehirlenmesidir, bir ilaç etkileşimi değil. Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The safety issue in this record is glycoalkaloid poisoning, not a drug interaction. No drug-interaction study has been carried out for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='**Yeşil, filizlenmiş ya da acı tadan patates yenmez.** '
                'Glikoalkaloit zehirlenmesinde bulantı, kusma, ishal '
                'görülür; ağır olgulara uyuşukluk, huzursuzluk, titreme, '
@@ -768,6 +776,14 @@ Q = [
               '"geleneksel".',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Resmî monograflar akraba türe aittir (Cucurbita pepo), bu türe (Cucurbita maxima) değil; oradaki etkileşim bölümü buraya taşınamaz. Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The official monographs cover a related species (Cucurbita pepo), not this one (Cucurbita maxima), so their interaction section does not transfer. No drug-interaction study has been carried out for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='**Acı tadan kabak yenmez** — tek ve en önemli kural bu. '
                'Kukurbitasin zehirlenmesinde ishal, kusma ve karın ağrısı, '
                'bunlara bağlı sıvı kaybı, tansiyon düşmesi, kalp hızı '
@@ -1077,6 +1093,14 @@ Q = [
               'koyuyor. Kanıt düzeyi "geleneksel".',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Resmî monograflar akraba türe aittir (Phaseolus vulgaris), bu türe (Phaseolus lunatus) değil; oradaki etkileşim bölümü buraya taşınamaz. Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The official monographs cover a related species (Phaseolus vulgaris), not this one (Phaseolus lunatus), so their interaction section does not transfer. No drug-interaction study has been carried out for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='**Çiğ tane yenmez; ıslatılır, pişirilir ve suyu '
                'dökülür.** Tane siyanojenik glikozit (linamarin) taşır ve '
                'çiğ halde hidrojen siyanür salar. EFSA insanda akut '
@@ -1439,6 +1463,14 @@ Q = [
               'tedavi iddiası taşımaz.',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Resmî monograflar akraba türe aittir (Capsicum annuum ve C. frutescens), bu türe (Capsicum pubescens) değil; oradaki etkileşim bölümü buraya taşınamaz. O monograf da kendi türü için "etkileşim çalışması yapılmamıştır" der. Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The official monographs cover a related species (Capsicum annuum and C. frutescens), not this one (Capsicum pubescens), so their interaction section does not transfer. That monograph itself states that no interaction studies have been performed for its own species. No drug-interaction study has been carried out for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='Acılık bir güvenlik konusudur ve aşağıdaki veri '
                '**kapsaisin bileşiği ile *Capsicum* cinsi düzeyindedir; '
                'bu türe özgü insan verisi yoktur.** Almanya Federal Risk '
@@ -1754,6 +1786,14 @@ Q = [
               'tarafının merkezindedir. Kanıt düzeyi "geleneksel".',
         kanit='geleneksel',
         guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Kaydın güvenlik konusu fototoksisitedir — deriye sürüp güneşe çıkmak — ve bu bir ilaç etkileşimi değildir. Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The safety issue in this record is phototoxicity — applying it to skin and going out in the sun — which is not a drug interaction. No drug-interaction study has been carried out for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='**Asıl risk fototoksisitedir: deriye sürüp güneşe '
                'çıkmak.** AB Tüketici Güvenliği Bilimsel Komitesi’nin '
                '(SCCS) 2015 görüşü şöyle der: "*Tagetes* türleri '
