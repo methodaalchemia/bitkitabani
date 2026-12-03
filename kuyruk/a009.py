@@ -887,6 +887,14 @@ Q = [
               '**bu da bir hayvan çalışmasıdır** ve bulguları '
               'güvenlik notunda yazılıdır.',
         kanit='geleneksel', guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='⚠️ **Dayanak alınan insan çalışmalarından biri bu '
                'tür için bir yan etki sinyali bildirir.** '
                'Phytotherapy Research’te 2013’te yayımlanan Jalilian '
@@ -1232,6 +1240,14 @@ Q = [
               '**Bu bir tüp içi enzim ölçümüdür; insanda bir '
               'etki ya da bir kullanım göstermez.**',
         kanit='geleneksel', guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='Dayanak alınan kaynaklarda bu tür için **insanda '
                'yapılmış bir güvenlilik değerlendirmesi yoktur** ve '
                'gebelik, emzirme, çocuklar ile ilaç etkileşimleri '
@@ -1482,6 +1498,18 @@ Q = [
               'Geri kalan kaynaklar **tüp içi ve fitokimya** '
               'çalışmalarıdır.',
         kanit='geleneksel', guv='orta',
+        etk=[
+            ['Tansiyon düşürücü ilaçlar',
+             'Koklatma yoluyla kan basıncını düşürdüğü insanda ölçülmüştür. İlaçla birlikte kullanımı ölçülmemiştir, ama ölçülen etkinin yönü ilacın yönüyle aynıdır; düşük tansiyonu olanlar için de geçerlidir.'],
+            ['Diğer ilaçlar',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['Blood pressure medicines',
+             'Inhalation was measured in people to lower blood pressure. Use together with such medicines has not been studied, but the measured effect points the same way as the drug does; the same applies to people with low blood pressure.'],
+            ['Other medicines',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='⚠️ **İnsanda ölçülmüş bir kan basıncı düşmesi vardır '
                've bu, kaydın en somut güvenlik bilgisidir.** '
                'Journal of Alternative and Complementary '
@@ -1820,6 +1848,14 @@ Q = [
               'insanda bir etki değildir;** bu kayıtta '
               'bunlardan bir kullanım çıkarılmamıştır.',
         kanit='geleneksel', guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='Dayanak alınan kaynaklarda bu tür için **insanda '
                'yapılmış bir güvenlilik değerlendirmesi yoktur** ve '
                'gebelik, emzirme, çocuklar ile ilaç etkileşimleri '
@@ -2047,6 +2083,14 @@ Q = [
               'baskılamıştır. **Bu kayıtta insanda bir '
               'hastalıkta etki iddiası yoktur.**',
         kanit='geleneksel', guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='Dayanak alınan kaynaklarda bu tür için **insanda '
                'yapılmış bir güvenlilik değerlendirmesi yoktur** ve '
                'gebelik, emzirme, çocuklar ile ilaç etkileşimleri '
@@ -2293,6 +2337,14 @@ Q = [
               'insanda bir etki değildir;** bu kayıtta '
               'bunlardan bir kullanım çıkarılmamıştır.',
         kanit='geleneksel', guv='orta',
+        etk=[
+            ['Bilinen bir etkileşim kaydı yok',
+             'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'The sources used contain no separate drug-interaction assessment for this species. That means it has not been measured, not that none exists.'],
+        ],
         guvNot='⚠️ **Bu türün uçucu yağı pulegon bakımından çok '
                'zengindir ve bu, kaydın en önemli güvenlik '
                'bilgisidir.** Antioxidants dergisinde 2026’da '
