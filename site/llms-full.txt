@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 332 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 341 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10372,6 +10372,233 @@ Karıştırma riski: Haritaki (kara helile, *Terminalia chebula*) ile aynı cins
 ### İlginç bilgi
 C vitamini içeriği olağandışı yüksektir: Meat Science’taki 2023 tarihli ölçümde meyve tozunun kuru ağırlığının yüzde onundan fazlası (100 gramda 12,05 gram) L-askorbik asittir. Dayanak alınan kaynaklarda bu rakamı başka meyvelerle sıralayan bir ölçüm bulunmadığı için burada bir "en zengin" iddiası yazılmamıştır. Meyve büyük ölçüde yabandan toplandığı için ağaçtan ağaca değişen bu içeriği yerinde ölçmek sorun olmuş; araştırmacılar 2021’de elde taşınan bir kızılötesi cihazla meyveyi toplandığı yerde taramayı denemiş ve cihazın analitik ölçüm için yetmediğini, ama yüksek ile düşük C vitaminli partileri ayırmaya yarayabileceğini bildirmiştir.
 
+## Acı yavşan (Teucrium polium L.)
+
+URL: https://bitkitabani.com/aciyavsan/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçekli dallar ve yaprak
+Bilimsel kanıt: Sınırlı · Güvenlik: Yüksek risk
+
+### Geleneksel kullanım
+- Geleneksel İran tıbbında — karın ağrısı, hazımsızlık, şeker: Avicenna Journal of Phytomedicine’da 2022’de yayımlanan Bahramikia derlemesi, geleneksel İran tıbbında türün karın ağrısı, hazımsızlık ve tip 2 diyabet dahil birçok rahatsızlıkta kullanıldığını yazar. Derlemenin kendi sonucu, 2011–2020 arasındaki yüz kadar çalışmanın çoğunun antioksidan ve şeker düşürücü etkilere odaklandığıdır.
+- Türkiye’de — halk arasında bildirilen kullanımlar: Aynı derleme, Türkiye’den iki saha çalışmasını aktarır: Elazığ’da yüksek kolesterol, soğuk algınlığı ve grip için kullanıldığı; yaprağın şeker hastalığı, böbrek ve karaciğer rahatsızlıkları, mide ve bağırsak ağrısı ile basur için kullanıldığı bildirilmiştir. Edremit Körfezi’nde yapılan bir araştırmanın sonucu ise türün ticari amaçla yaygın biçimde toplandığıdır. Bunlar halk kullanımı kayıtlarıdır, etkinlik kanıtı değildir — ve yukarıda yazılan ad sorunu yüzünden bu kayıtlardaki bitkinin Kew’in kabul ettiği *T. polium* olduğu kesin değildir.
+
+### Hazırlama
+Bu bitki için verilecek bir hazırlama ölçüsü yoktur ve bu kayıt bilerek bir tarif vermiyor: hazırlanması ve kullanılması önerilmez. Nedeni güvenlik notunda yazılıdır: Avicenna Journal of Phytomedicine’daki 2022 derlemesine göre bu cinsin furan taşıyan diterpenoitleri karaciğer hasarına ve yaklaşık bir ay sonra kolestatik hepatite yol açabilir, ve aynı derleme gebelikte bu bitkiden kaçınılması gerektiğini aktarır. Resmî bir monografta kabul edilmiş bir doz da yoktur; iki resmî listede de monografı bulunmadığı için kabul edilmiş bir ölçü, süre ya da üst sınır yoktur. İnsanda yürütülmüş küçük denemelerin kendi tasarımları bir ev ölçüsü değildir ve bu alanda yeniden üretilebilir bir tarif olarak yazılmamıştır. Katalogdaki [[kisamahmutotu]] kaydı da aynı furanlı diterpenoitler yüzünden hiçbir ölçü vermez.
+
+### Araştırmalar ne gösteriyor
+Elimizdeki kaynaklarda insanda yapılmış dört çalışma vardır, hepsi küçük ve hepsi tek merkezli. Complementary Therapies in Clinical Practice’ta 2016’da yayımlanan Abadian çalışması üç kör, randomize bir denemedir: yetmiş öğrenci iki kola ayrılmış, bir kol adetin ilk üç günü altı saatte bir 250 mg *T. polium* tozu, öteki kol 250 mg mefenamik asit almış, adet sancısının şiddeti görsel analog ölçekle ölçülmüştür. Bu denemenin karşılaştırması bir ilaçladır, plasebo değil; sonuç, türün ağrı şiddetini azaltmakta mefenamik asit kadar etkili olduğudur ve iki kolda da yan etki bildirilmemiştir. Denemenin başlığı ağrı şiddetinin yanında "sistemik belirtileri" de anar, özetinde ise yalnız görsel analog ölçek bildirilir; tam metnine erişilemediği için (Elsevier sayfası açılmadı, Unpaywall kaydı açık erişim olmadığını bildiriyor, PMC’de nüshası yok) bu kayıt hangi sistemik belirtilerin ölçüldüğünü yazmaz. Türün plasebo kontrollü tek ağızdan alım denemesi ayrı bir yayındır: Electronic Physician’da 2017’de yayımlanan ve aynı ilk yazarı taşıyan deneme üç kör ve plasebo kontrollüdür; yetmiş öğrenci (35 + 35) adetin ilk üç günü günde dört kez 250 mg toz ya da plasebo almış, iki ardışık siklus boyunca sürdürülmüş ve adet kanamasının süresi ile miktarı Higham çizelgesiyle ölçülmüştür; sonuç, iki siklusta da plaseboya göre anlamlı azalmadır (p ≤ 0,05; deneme kaydı TCTR20160818002). Dayanak alınan 2022 derlemesi bu iki ayrı denemeyi tek künyede birleştirir: kaynakçasında yalnız 2016 denemesi vardır ve ilk yazarın adı soyadı yerine yazılmıştır ("Khadige"), ama metinde aynı künyeyi hem ağrı sonucu hem 2017 denemesinin kanama sonucu için kullanır. Yani künye hatalıdır ama kanama bulgusu gerçektir ve kendi yayınına aittir; bu kayıt iki denemeyi ayrı sayar. International Journal of Lower Extremity Wounds’da yayımlanan (çevrim içi 1 Kasım 2021, basılı 2024) Fallah Huseini çalışması plasebo kontrollüdür: yetmiş diyabetli hastanın bir kolu türden hazırlanan merhemi, öteki kolu plasebo merhemini standart tedaviye ek olarak dört hafta kullanmış; yara yüzeyi tür kolunda anlamlı daha küçük bulunmuştur. BMC Oral Health’te 2020’de yayımlanan Khoramian Tusi çalışması, randomize çapraz geçişli bir denemede ağızdaki *Streptococcus mutans* üzerindeki etkiyi ölçmüştür. Geri kalan literatürün tamamı hayvan ya da tüp içi çalışmadır: şeker düşürücü, kan yağı düşürücü ve kalp-damar etkileri sıçanlarda ölçülmüştür; Obstetrics & Gynecology Science’ta 2023’te yayımlanan Khosrowpour çalışması polikistik over üzerindeki etkiyi letrozolle oluşturulmuş sıçan modelinde ölçmüştür. BioFactors’ta 2021’de yayımlanan Rahmouni derlemesi türün tedavi çalışmalarını ve biyolojik özelliklerini derler; derlemedir. Bunlar insanda etki göstermez.
+
+### Güvenlik
+Bu cins karaciğer için tehlikelidir ve bu tür de o cinstendir. Avicenna Journal of Phytomedicine’daki 2022 derlemesi, *T. polium* dahil Teucrium türlerinin kemirgenlerde orta düzeyde karaciğer hasarı yaptığını yazar; ekstrenin toksik bileşenleri furan taşıyan diterpenoitlerdir ve derlemenin kendi ifadesiyle bunlar yaklaşık bir ay sonra kolestatik hepatite yol açabilir. Derleme ayrıca iki insan bulgusu aktarır: Lin ve arkadaşlarının 2019’da Yunanistan’dan gelen *T. polium*’un karaciğer hasarına yol açtığını bildirmesi, ve türün karaciğer hasarına (çoğu kez kolestatik bir imzayla) yol açabildiğinin bildirilmesi. Toksisite düzeneği, aşırı tepkin epoksitleri karaciğer hücresinde apoptoza yol açan furano neoklerodan diterpenoitler teucrin A ve teuchamaedryn A’ya bağlanmıştır (derlemenin andığı Vilas-Boas 2020). Bunlar, katalogdaki [[kisamahmutotu]] kaydında Fransa’nın 1992’de piyasadan çekilmesine yol açan bileşiklerin aynısıdır. Gebelikte kullanılmamalıdır: aynı derleme, Al-Qahdi ve arkadaşlarının 2019’da kadınların gebelikte bu bitkiyi almaktan kaçınması gerektiğini, çünkü bitkinin embriyonun erken evresinde çok toksik etkileri olabileceğini bildirdiğini aktarır. Doğum sonrası dönem de ayrıca işaretlenmiştir: aynı derleme, Dağ ve arkadaşlarının 2014’te türün karaciğer zehirleyici etkisi olabileceğini belirttiğini ve gebelik ile doğum sonrası dönemdeki fizyolojik değişikliklerin bu zehirliliğin şiddetini artırabileceğini yazdığını aktarır. Zehirlenme ya da karaciğer hasarı şüphesinde 114 (Ulusal Zehir Danışma Merkezi) ya da 112 aranmalıdır; derlemenin bildirdiği tablo çoğu kez kolestatik bir imza taşıyan karaciğer hasarıdır. Emzirme ve çocuklar için dayanak alınan kaynaklarda ayrı bir değerlendirme yoktur; bu bir güvenlik kaydı değil, bilginin yokluğudur.
+
+### Doğada
+Nerede yetişir: Kew’in kayıtlarına göre kabul edilen türün doğal yayılışı altı bölgedir: Cezayir, Korsika, Fransa, Fas, İspanya ve Tunus — yani batı Akdeniz; Çekya-Slovakya listede sonradan gelme olarak işaretlidir. Türkiye bu listede yoktur. Buna karşılık bu adla yürütülen saha çalışmaları Türkiye ve İran’dandır ve kaynakların eş ad saydığı *T. capitatum* Kew’de Türkiye dahil 34 bölgede doğal gösterilir; `diger` alanındaki ad sorununa bakın.
+Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
+Yöresel adlar: acı yavşan, yavşan otu
+Karıştırma riski: Aynı cinsten [[kisamahmutotu]] (*Teucrium chamaedrys*) ile karışır ve karışmanın sonucu önemsiz değildir: o türün çiçekli dalları İtalya’da zehir sayılmış, Fransa’da 1992’de piyasadan çekilmiştir. İki türü karaciğer açısından tehlikeli kılan bileşikler aynıdır. Ayrıca "yavşan" adı Türkçede *Artemisia* türleri (pelin) için de kullanılır; bunlar ayrı bir cinstir ve kısıtlamaları da ayrıdır.
+
+### İlginç bilgi
+Aynı bitkinin hem şeker düşürücü diye içilmesi hem karaciğeri bozması bir çelişki gibi görünür, ama kaynaklar ikisini birlikte veriyor: 2022 derlemesinin kendi tablosunda "hepatotoksisite" başlığı altında sekiz çalışma, "karaciğer koruyucu" sonuçlar arasında ise ayrı çalışmalar sıralanır — bazı ekstrelerin sıçanlarda parasetamol hasarına karşı koruduğu, buna karşılık ekstredeki alkaloit kesiminin karaciğeri bozduğu bildirilmiştir. Yani zarar da yarar da bitkinin bütününde değil, hangi kesimin alındığında aranıyor. Bu, bir bitki çayında kimsenin denetleyemediği bir ayrımdır.
+
+## Kısamahmut otu (Teucrium chamaedrys L.)
+
+URL: https://bitkitabani.com/kisamahmutotu/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Çiçekli dallar ve yaprak — **kullanımı kısıtlanmış bir drogdur**
+Bilimsel kanıt: Geleneksel · Güvenlik: Yüksek risk
+
+### Geleneksel kullanım
+- İçki ve baharat olarak — tarihsel kullanım: Biomolecules dergisinde 2021’de yayımlanan Piccolella çalışması, bitkinin baharat olarak ve vermut ile başka likörlerin yapımında şaraba aromasını vermek için kullanıldığını yazar.
+- Zayıflama kapsülü olarak — ve sonuçları: Aynı çalışma, geçen yüzyılın 1980’lerinin ortasından başlayarak bitkinin bitki çayı poşetleri ve zayıflamaya yönelik kapsüller hâlinde hazırlandığını yazar. Bunun sonucu güvenlik notunda yazılıdır: elli yedi değil, elliden fazla karaciğer zehirlenmesi bildirimi. Bu kayıt bu kullanımı aktarır, önermez.
+- Laboratuvarda — yapraktaki fenolleri zehirden ayırma denemesi: 2021 tarihli çalışmanın kendi amacı bir kullanım önerisi değil, tam tersidir: furan taşıyan neoklerodan bileşenlerinin zehirliliği yüzünden yasaklanmış olan bitkinin yaprağındaki fenollerden yararlanılıp yararlanılamayacağını sınamaktır. Biyoetkinlik güdümlü ayırmayla yedi kısmen saflaştırılmış ekstre elde edilmiştir. Bunlar tüp içi çalışmalardır ve bir kullanım izni değildir. Aynı çalışmanın andığı Antognoni 2012, uyarılmış hücre kültürlerinin bol miktarda teukriosit ürettiğini, ama karaciğeri zehirleyen neoklerodan diterpenoitleri üretmediğini bildirir — yani zehirsiz bir üretim yolu aranıyor.
+
+### Hazırlama
+Bu bitki için verilecek bir hazırlama ölçüsü yoktur ve bu kayıt bir hazırlama tarifi vermez. Resmî bir monografta kabul edilmiş doz bulunmadığı gibi, dayanak alınan kaynağa göre Fransa 1992’de bitkiyi piyasadan çektirmiş, İtalya Sağlık Bakanlığı ise çiçekli dallarını ve ondan elde edilen bütün hazırlıkları (toz, ekstre, tentür vb.) zehir saymıştır. 2021 tarihli kaynağın kendi ifadesiyle Teucrium türlerinin, özellikle *T. chamaedrys*’in kullanılması yasaktır.
+
+### Araştırmalar ne gösteriyor
+Elimizdeki kaynaklarda insanda etkinlik için yapılmış hiçbir çalışma yoktur. İnsana ait veriler etkinlik değil zarar verileridir ve güvenlik notunda yazılıdır. Veterinary Research Forum’da 2020’de yayımlanan Özel çalışması türün ekstresinin endometriyotik odakların gerilemesi üzerindeki etkisini ölçmüştür; bu bir sıçan çalışmasıdır ve insanda etki göstermez. Natural Product Research’te 2018’de yayımlanan Frezza çalışması iridoit glikozitleri ve polifenolik bileşikleri tanımlar; bir fitokimya çalışmasıdır. Biomolecules’deki 2021 çalışmasının ölçümleri tüp içidir. Public Health Nutrition’da 2000’de yayımlanan Stickel derlemesi ile Presse Médicale’de 1994’te yayımlanan Larrey derlemesi, türü bitkisel ürünlerin karaciğer zehirliliği bağlamında ele alır. Natural Product Research’te 2022’de yayımlanan Sadeghi derlemesi ise Teucrium cinsinin fitokimyasını, etnofarmakolojisini ve biyolojik etkinliklerini topluca gözden geçirir; cins düzeyinde bir derlemedir ve bulguları tek tek türlere ait değildir.
+
+### Güvenlik
+Bu bitki iki Avrupa ülkesinde kısıtlanmıştır ve ölümle sonuçlanan bir vakası vardır. Biomolecules dergisindeki 2021 tarihli Piccolella çalışmasının tam metni şunları yazar: bitkiye dayalı takviyelerin ardından elliden fazla karaciğer zehirlenmesi bildirimi kaydedilmiştir — başlıca hepatit ve karaciğer sirozu, aralarında bir ani ölüm vakası da vardır. Bu nedenle Fransız Farmakovijilans Otoriteleri 1992’de bitkinin piyasadan çekilmesini zorunlu kılmıştır; birkaç yıl sonra İtalya Sağlık Bakanlığı bitkinin çiçekli dallarını ve ondan elde edilen bütün hazırlıkları (toz, ekstre, tentür vb.) zehir saymıştır. Sorumlu bileşikler furan taşıyan neoklerodan diterpenoitlerdir: teucrin A ve teuchamaedryn A. Aynı kaynağın ifadesiyle bunlar karaciğer yetmezliğine yol açar ve Teucrium türlerinin, özellikle *T. chamaedrys*’in kullanılması yasaktır. Bu kısıtlama bu kayıtta yumuşatılmamıştır ve yumuşatılmamalıdır: "dikkatli kullanılır" demek kuralı değiştirmek olur. Gebelik, emzirme ve çocuklar için dayanak alınan kaynaklarda ayrı bir değerlendirme yoktur — kısıtlama zaten herkes için geçerlidir. Aynı cinsten [[aciyavsan]] (*T. polium*) için de aynı bileşikler bildirilmiştir.
+
+### Doğada
+Nerede yetişir: Kew’in kayıtlarına göre yayılışı 39 bölgeyi kapsar; Türkiye de bunların arasındadır. 2021 tarihli kaynak bitkiyi Akdeniz bölgesine özgü, yaprak dökmeyen küçük bir çalı olarak tanımlar.
+Toplama mevsimi: Toplanması önerilmez. Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi yoktur ve bitkinin kullanımı kısıtlanmıştır.
+Yöresel adlar: kısamahmut otu, mahmut otu, dalak otu
+Karıştırma riski: Aynı cinsten [[aciyavsan]] (*Teucrium polium*) ile karışır; o türde de aynı furanlı diterpenoitler bildirilmiştir, yani karışmak riski azaltmaz. Adında "mahmut" geçmesi bir bitki ailesi göstermez.
+
+### İlginç bilgi
+Vermutun acı tadını veren bitkilerden biri, otuz yıl sonra bir ilaç güvenliği dersine dönüştü. Dayanak alınan 2021 tarihli çalışmaya göre bitki yüzyıllarca baharat ve likör aroması olarak kullanıldı; zarar, 1980’lerin ortasında zayıflama kapsülü hâline getirilip günlük ve derişik biçimde alınmaya başlandığında göründü. Aynı yaprak, aynı bileşik — değişen şey miktar ve süreydi. Çalışmanın bugünkü amacı da buradan çıkıyor: yapraktaki fenolleri, karaciğeri bozan furanlı diterpenoitlerden ayırabilmek.
+
+## Dağ çayı (tüylü) (Stachys lavandulifolia Vahl)
+
+URL: https://bitkitabani.com/dagcayistachys/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçekli dallar (toprak üstü kısım)
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Geleneksel İran tıbbında — "marmazad": Iranian Red Crescent Medical Journal’da 2015’te yayımlanan Minae çalışması türü geleneksel İran tıbbındaki "marmazad" ile ilişkisi içinde ele alır. Bu, türün katalogdaki akrabalarından ayrı, adı konmuş bir geleneğe ait kendi kullanım hikâyesidir.
+- Kadın sağlığında — İran’da yürütülen denemelerin konusu: Dayanak alınan üç insan çalışmasının ikisi bu alandadır: adet sancısı ve polikistik over. Ayrıntısı ve sınırları `bilim` alanında yazılıdır.
+
+### Hazırlama
+Resmî bir monografta kabul edilmiş doz yoktur; iki resmî listede de monografı bulunmadığı için kabul edilmiş bir ölçü ya da süre yoktur. Dayanak alınan insan çalışmalarının ikisi kendi ölçüsünü bildirir ve bunlar bir öneri değil, çalışmaların tasarımıdır: Jalilian 2013’te toprak üstü kısım günde üç kez 5 gram, üç ay boyunca; Monji 2018’de ise "standardize edilmiş bir formülasyon" (randomize, çift kör, çapraz geçişli, plasebo kontrollü bir pilot çalışma, 29 kişi). Monji formülasyonunun içeriği ve miktarı burada yazılmamıştır, çünkü o çalışmanın tam metni okunmamıştır ve sayı taşıyan bir iddia özetten yazılmaz. Jalilian denemesinde bildirilen yan etki oranı için güvenlik notuna bakın.
+
+### Araştırmalar ne gösteriyor
+Elimizdeki kaynaklarda insanda yapılmış üç çalışma vardır ve hepsi İran’da, küçük gruplarda yürütülmüştür. Journal of Alternative and Complementary Medicine’da 2018’de yayımlanan Monji çalışması türün standardize edilmiş bir formülasyonunun birincil adet sancısındaki etkisini ölçmüştür. Phytotherapy Research’te 2013’te yayımlanan Jalilian çalışması polikistik over sendromunda toprak üstü kısmın rolünü incelemiştir. Explore dergisinde 2023’te yayımlanan Jadidi çalışması acil sağlık teknisyenlerinde mesleki stres üzerindeki etkiyi ölçmüştür. JBRA Assisted Reproduction’da 2023’te yayımlanan Manouchehri sistematik derlemesi türü polikistik over ve bitkisel ürünler bağlamında anar; derlemedir. Basic and Clinical Neuroscience’ta 2022’de yayımlanan Behzadnia çalışması pentilentetrazolle oluşturulmuş nöbetler üzerindeki etkiyi erkek farelerde ölçmüş ve GABA ile opioit düzeneklerinin rolünü incelemiştir; insanda etki göstermez. EXCLI Journal’da 2012’de yayımlanan Jafarzadeh ve Asgari çalışması gebe farelerde ekstrenin gebelik üzerindeki etkisini ölçmüştür; bu da bir hayvan çalışmasıdır ve bulguları güvenlik notunda yazılıdır.
+
+### Güvenlik
+⚠️ Dayanak alınan insan çalışmalarından biri bu tür için bir yan etki sinyali bildirir. Phytotherapy Research’te 2013’te yayımlanan Jalilian denemesi, polikistik overe bağlı anormal rahim kanaması olan 66 kadında türün toprak üstü kısmını (günde üç kez 5 gram, üç ay) medroksiprogesteron asetatla karşılaştırmıştır. Kanama örüntülerindeki düzelme iki kolda benzer bulunmuş, ama yan etki bitki kolunda yüzde 45,5, ilaç kolunda yüzde 24,2 oranında görülmüştür — yani bitki kolunda neredeyse iki katı. Bu oranlar birincil yayının kendi özetinden alınmıştır; aynı özette çalışmanın çok değişkenli çözümlemesinin bu farkı istatistiksel anlamlılığa taşımadığı da yazılıdır (düzeltilmiş olasılık oranı 0,40; yüzde 95 güven aralığı 0,14–1,19; p = 0,099). Çalışmanın kendi sonucu türün bir seçenek olarak kullanılabileceğidir; bu kayıt o sonucu değil, bildirilen yan etki oranını da okurun önüne koyar. Bunun dışında tür için insanda yapılmış ayrı bir güvenlilik değerlendirmesi yoktur. ⚠️ Gebelikte kullanımından kaçınılması önerilmiştir. Phytotherapy Research’te 2021’de yayımlanan Bernstein derlemesi, gebelikte tüketiminden kaçınılması gereken tıbbi bitkileri sıralar ve bu tür o listede yer alır; derlemenin listeye alma ölçütü, kendi özetinin ifadesiyle, klinik öncesi çalışmalarda görülen olası düşük yapıcı ve/veya teratojen etkidir. Bu yöndeki birincil hayvan çalışması açık erişimde okunabilir: EXCLI Journal’da 2012’de yayımlanan Jafarzadeh ve Asgari çalışması, gebe farelere gebeliğin 7–12. günleri arasında karın içine enjeksiyonla 50, 100, 150 ve 200 mg/kg hidroalkolik ekstre vermiş; düşük oranı sırasıyla yüzde 14,7, 25, 45 ve 29,8 bulunmuş, iki kontrol grubunda ise hiç düşük görülmemiştir. Aynı çalışmada serum progesteronu anlamlı düşmüş, canlı fetüslerin boyu ve ağırlığı azalmıştır; yazarların kendi sonucu, olası düşük yapıcı etkisi yüzünden gebelikte dikkatle kullanılması gerektiğidir. Bu bir hayvan çalışmasıdır ve verilme yolu ağızdan değil karın içidir; insanda bir eşdeğer doz göstermez. Derlemenin tablosundaki doz değerlendirmeleri bu kayda yazılmamıştır, çünkü derlemenin tam metni açılamamıştır: yayıncı sayfası (Wiley) erişim vermedi, Unpaywall kaydı açık erişim olmadığını bildiriyor ve PMC’de bir nüshası yok; bu yüzden yalnız özetinden ve birincil çalışmadan doğrulanabilenler aktarılmıştır. Elimizdeki kaynaklarda emzirme, çocuklar ve ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır. Bu, bitkinin güvenli olduğu anlamına gelmez; bilginin yokluğudur. İnsan çalışmalarının üçü de kadın sağlığı ve stres alanındadır, ama gebe kadınlarda yürütülmüş bir çalışma yoktur; yukarıdaki kaçınma önerisi insan verisine değil hayvan verisine dayanır.
+
+### Doğada
+Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı beş bölgedir: İran, Irak, Transkafkasya, Türkmenistan ve Türkiye.
+Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
+Yöresel adlar: dağ çayı; "dağ çayı" adı başka cinsler için de kullanılır
+Karıştırma riski: "Dağ çayı" adı Türkiye’de en çok Sideritis türleri için kullanılır, bu tür ise *Stachys* cinsindendir — ayrı bir cinstir ve üzerine yapılmış çalışmalar birbirine ait değildir. Bu kayıttaki insan çalışmaları yalnız *Stachys lavandulifolia* içindir. Ayrıca [[dagnanesi]] (*Cyclotrichium niveum*) da dağlardan toplanıp çay olarak içilir ve o da ayrı bir cinstir.
+
+### İlginç bilgi
+Türkçede "dağ çayı" denen bitkilerin sayısı, bu adın neyi gösterdiğini tek başına belirsiz kılıyor: aynı ad Sideritis türleri için de, Stachys türleri için de kullanılıyor. Bu kayıttaki tür, üzerine insan çalışması yapılmış olanı — ama çalışmaların hepsi İran’dan geliyor, oysa bitkinin yayılışı Türkiye’yi de kapsıyor.
+
+## Çalba (Phlomis grandiflora H.S.Thomps.)
+
+URL: https://bitkitabani.com/calba/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yaprak
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Halk hekimliğinde — Muğla’dan bir saha kaydı: Journal of Ethnopharmacology’de 2013’te yayımlanan Gürdal çalışması Marmaris (Muğla) yöresinin tıbbi bitkileri üzerine bir etnobotanik araştırmadır ve türü bu derlemede anar. Bu bir halk kullanımı kaydıdır, etkinlik kanıtı değildir; muhbir adı ya da köy adı bu kayda yazılmamıştır.
+- Mide yarası üzerine bir hayvan ölçümü: Journal of Ethnopharmacology’de 2003’te yayımlanan Gürbüz çalışması, Türkiye’de halk ilacı olarak kullanılan bazı bitkilerin mide yarası karşıtı etkinliğini ölçmüş ve türü bu bitkiler arasında ele almıştır. Bu bir hayvan çalışmasıdır ve insanda etki göstermez.
+
+### Hazırlama
+Resmî bir monografta kabul edilmiş doz yoktur; iki resmî listede de monografı bulunmadığı için kabul edilmiş bir ölçü, süre ya da üst sınır yoktur. Dayanak alınan kaynaklarda insanda kullanım için bir ölçü verilmemiştir.
+
+### Araştırmalar ne gösteriyor
+Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur. En sağlam veri 2003 tarihli mide yarası ölçümüdür ve o bir hayvan çalışmasıdır. 2013 tarihli çalışma bir etnobotanik saha çalışmasıdır ve bitkinin ne için kullanıldığını kaydeder, işe yarayıp yaramadığını ölçmez. Chemistry & Biodiversity’de 2022’de yayımlanan Koca-Caliskan çalışması bitkinin (materyalde *P. grandiflora* var. *grandiflora*) metanol ekstresini bakır iyonlarıyla hibrit nanoçiçek sentezinde kullanır ve elde edilen yapıların beş enzim üzerindeki baskılayıcı etkinliğini tüp içinde ölçer: tirozinaz, α-amilaz, α-glukozidaz, asetil ve bütiril kolinesteraz. Çalışmanın kendi sonucu, nanoçiçeklerin α-glukozidaz ile α-amilazı düz bitki ekstrelerinden daha güçlü baskıladığıdır. Bu bir tüp içi enzim ölçümüdür; insanda bir etki ya da bir kullanım göstermez.
+
+### Güvenlik
+Dayanak alınan kaynaklarda bu tür için insanda yapılmış bir güvenlilik değerlendirmesi yoktur ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır. Bu, bitkinin güvenli olduğu anlamına gelmez; bilginin yokluğudur. Bitkinin yayılışı çok dar olduğu için (Kew’e göre yalnız Türkiye ve Doğu Ege adaları), yabandan toplamanın koruma açısından sakıncası ayrıca düşünülmelidir; dayanak alınan kaynaklarda türün koruma durumunu veren bir değerlendirme yoktur.
+
+### Doğada
+Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı iki bölgedir: Türkiye ve Doğu Ege adaları. Bu kadar dar bir yayılış türü neredeyse Türkiye’ye özgü kılar.
+Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
+Yöresel adlar: çalba, şalba, ayı kulağı
+Karıştırma riski: Aynı cinsten başka Phlomis türleri Türkiye’de de bulunur ve benzer adlarla anılır; bir türün üzerine yapılan çalışma akrabasına ait değildir. "Ayı kulağı" adı Türkçede sığırkuyruğu (*Verbascum*) için de kullanılır; o ayrı bir familyadandır.
+
+### İlginç bilgi
+Neredeyse yalnız Türkiye’de yetişen bir bitkinin bilimsel izi, insandaki bir etkiden değil, nanoteknoloji ile tüp içi enzim kimyasının kesiştiği bir çalışmadan geçiyor: 2022’de tür, bakır iyonlarıyla hibrit nanoçiçek sentezinde bitki kaynağı olarak kullanılmış ve elde edilen yapıların enzim baskılayıcı etkinliği ölçülmüş. Bu, dar yayılışlı Anadolu bitkilerinin ne kadar az çalışıldığını gösteriyor — kayıttaki dört künyeden yalnız biri bitkinin halk arasındaki kullanımına bakıyor.
+
+## Misk adaçayı (Salvia sclarea L.)
+
+URL: https://bitkitabani.com/miskadacayi/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçekli dallar; çiçekten damıtılan uçucu yağ
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Parfümeride — kendi ticareti olan bir hammadde: Advances in Biochemical Engineering/Biotechnology’de 2015’te yayımlanan Zerbe derlemesi, ambroksit ile ilgili diterpenoit koku bileşiklerinin sentetik biyolojisinde kullanılan enzimleri ele alır; bu bileşiklerin çıkış maddesi türün verdiği sklareoldür. Frontiers in Pharmacology’de 2022’de yayımlanan Zhou derlemesi sklareolün biyoetkinliklerini derler. Bu, türü katalogdaki öteki adaçaylarından ayıran kendi ürünü ve kendi ticaretidir; ambroksit parfümeride amber yerine kullanılır.
+- Aromaterapide — kokusunun denendiği insan çalışmaları: Türün uçucu yağı dört insan çalışmasında denenmiştir; ayrıntısı ve önemli sınırları `bilim` alanında yazılıdır.
+- Uçucu yağın laboratuvar ölçümleri: International Journal of Molecular Sciences’ta 2023’te yayımlanan Kačániová çalışması uçucu yağın kimyasal bileşimini ve biyolojik etkinliklerini ölçmüştür. Plants dergisinde aynı yıl yayımlanan Ben Akacha çalışması *S. officinalis* ile *S. sclarea* uçucu yağlarını karşılaştırmalı olarak inceler. Phytochemistry’de 1994’te yayımlanan Ulubelen çalışması türün terpenoitlerini tanımlar. Bunlar tüp içi ve fitokimya çalışmalarıdır.
+
+### Hazırlama
+Resmî bir monografta kabul edilmiş doz yoktur; iki resmî listede de monografı bulunmadığı için kabul edilmiş bir ölçü, süre ya da üst sınır yoktur. Uçucu yağ derişik bir üründür ve dayanak alınan insan çalışmalarında seyreltilerek, deriye masajla ya da koklatılarak kullanılmıştır — ağızdan alınmamıştır. Bu çalışmalarda kullanılan karışım oranları burada yazılmamıştır, çünkü çalışmaların tam metinleri okunmamıştır ve sayı taşıyan bir iddia özetten yazılmaz.
+
+### Araştırmalar ne gösteriyor
+Elimizdeki kaynaklarda insanda yapılmış dört çalışma vardır, ama hepsinin ortak ve ağır bir sınırı var: üçünde tür tek başına değil, başka uçucu yağlarla karıştırılarak denenmiştir — bu yüzden görülen etki bu türe atfedilemez. Journal of Alternative and Complementary Medicine’da 2013’te yayımlanan Seol çalışması, ürodinamik inceleme yapılan 34 kadın hastada *Salvia sclarea*, *Lavandula angustifolia* ve badem yağı (kontrol) kollarını ayrı ayrı karşılaştıran çift kör, randomize kontrollü bir denemedir; yağlar yüzde 5 (hacim/hacim) seyreltilerek 60 dakika koklatılmıştır, masaj yoktur. Türü tek başına ele alan tek çalışma budur; ölçtüğü sonuçlar güvenlik notunda yazılıdır. Journal of Alternative and Complementary Medicine’da 2006’da yayımlanan Han çalışması üniversite öğrencilerinde adet sancısında aromaterapiyi plasebo kontrollü olarak denemiştir. Journal of Obstetrics and Gynaecology Research’te 2012’de yayımlanan Ou çalışması adet sancısında aromatik uçucu yağ masajını değerlendirmiştir. Journal of Alternative and Complementary Medicine’da 2017’de yayımlanan Kao çalışmasında 132 çalışan kadın dört kola ayrılmıştır: plasebo (damıtık su), lavanta yağı, 1:1:1 oranında lavanta + misk adaçayı + mercanköşk karışımı ve akupresür masajı; uygulama dört hafta sürmüştür. Türün bulunduğu kol bir aromaterapi kolu, akupresür masajı ise ayrı bir karşılaştırma koludur — yani bu çalışmada tür masajla değil, karışımın içinde denenmiştir. Natural Product Communications’ta 2009’da yayımlanan Setzer derlemesi uçucu yağları ve kaygı giderici aromaterapiyi ele alır; derlemedir. Geri kalan kaynaklar tüp içi ve fitokimya çalışmalarıdır.
+
+### Güvenlik
+⚠️ İnsanda ölçülmüş bir kan basıncı düşmesi vardır ve bu, kaydın en somut güvenlik bilgisidir. Journal of Alternative and Complementary Medicine’da 2013’te yayımlanan Seol çalışması, ürodinamik inceleme yapılan 34 kadın hastaya yüzde 5 (hacim/hacim) seyreltilmiş yağları çift kör olarak 60 dakika koklatmıştır — masaj yoktur: misk adaçayı yağı kolunda sistolik kan basıncı hem kontrol (badem yağı) hem lavanta koluna göre anlamlı düşmüş (p = 0,048 ve p = 0,026), diyastolik kan basıncı lavanta koluna göre anlamlı düşmüş (p = 0,034), solunum hızı da kontrole göre anlamlı azalmıştır (p < 0,001). Bu bulgu düşük tansiyonu olanlar ve tansiyon düşürücü ilaç kullananlar için önemlidir: ilaçla birlikte kullanımı ölçülmemiştir, ama ölçülen etkinin yönü ilacın yönüyle aynıdır. Bunun dışında dayanak alınan kaynaklarda bu tür için insanda yapılmış sistematik bir güvenlilik değerlendirmesi yoktur ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır; bu, bilginin yokluğudur. Katalogdaki adaçayı kayıtlarının güvenlik kuralları bu türe ait değildir: adaçayı için yazılan tuyon kısıtlamaları *Salvia officinalis* yaprağının EMA monografı ile, *S. officinalis* uçucu yağı ve *Salviae trilobae folium* hakkındaki EMA kamu görüşlerine dayanır — son ikisi monograf değildir. Bu türün ne monografı ne kamu görüşü vardır ve elimizdeki kaynaklarda bu tür için tuyon içeriğine dayalı bir sınır verilmemiştir — bu, "bu türde tuyon sorunu yoktur" demek değildir, ölçülmemiş demektir. Uçucu yağ derişik bir üründür; dayanak alınan insan çalışmalarında seyreltilerek ve deri ya da koku yoluyla kullanılmıştır, ağızdan alınmamıştır.
+
+### Doğada
+Nerede yetişir: Kew’in kayıtlarına göre yayılışı 52 bölgeyi kapsar; Türkiye de bunların arasındadır.
+Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
+Yöresel adlar: misk adaçayı, misk otu
+Karıştırma riski: Katalogdaki öteki Salvia kayıtlarıyla karışır ve karışmanın sonucu güvenlik kuralının yanlış türe geçmesidir: [[tibbiadacayi]] (*S. officinalis*), [[adacayi]] (*S. fruticosa*), [[biberiye]] (*S. rosmarinus*), [[akadacayi]] (*S. apiana*), [[chia]] (*S. hispanica*) ve [[salviadivinorum]] (*S. divinorum*) ve aynı partide yazılan [[kurtreyhani]] (*S. multicaulis*). Bir türün monografı ve kısıtlamaları akrabasına ait değildir.
+
+### İlginç bilgi
+Bu türün en sağlam izi tıpta değil parfümeride: verdiği sklareol, amberin yerine kullanılan ambroksitin çıkış maddesi, ve 2015 tarihli derlemenin konusu bu dönüşümü enzimlerle yapabilmek. Yani bitkinin kataloga kendi kaydıyla girmesinin sebebi bir şifa iddiası değil, kendine ait bir sanayi.
+
+## Kürt reyhanı (Salvia multicaulis Vahl)
+
+URL: https://bitkitabani.com/kurtreyhani/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Kök ve toprak üstü kısım
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Kullanım kaydı — elimizdeki kaynaklarda yok: Dayanak alınan dört künyenin hiçbiri bu türün halk arasındaki kullanımını kaydetmez; dördü de laboratuvar çalışmasıdır. Türkçe adı yerleşik olduğu hâlde, bu kayıt için taranan kaynaklarda adı konmuş bir kullanım bulunamamıştır — bu, böyle bir kullanım olmadığı değil, taranan kaynaklarda (Kew kaydı ve aşağıdaki dört künye) belgelenmediği anlamına gelir.
+- Laboratuvarda ayrılmış bileşikler: Türden ayrılan bileşikler üzerine dört çalışma vardır; hepsi tüp içidir ve `bilim` alanında yazılıdır.
+
+### Hazırlama
+Resmî bir monografta kabul edilmiş doz yoktur; iki resmî listede de monografı bulunmadığı için kabul edilmiş bir ölçü, süre ya da üst sınır yoktur. Dayanak alınan kaynaklarda insanda kullanım için hiçbir ölçü verilmemiştir ve bir hazırlama biçimi de kaydedilmemiştir.
+
+### Araştırmalar ne gösteriyor
+Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur; dört künyenin dördü de tüp içi ölçümdür. 3 Biotech’te 2024’te yayımlanan Hamed çalışması türden ayrılan salvimultikanolün lipopolisakkaritle uyarılmış iltihabı RAW264.7 hücre hattında baskıladığını bildirir. Pharmaceuticals dergisinde 2022’de yayımlanan Yigitkan çalışması türden ayrılan 7-asetoksiharminonu HMG-CoA redüktaz baskılayıcısı olarak tüp içinde ölçmüştür. Fitoterapia’da 2018’de yayımlanan Hegazy çalışması abietan diterpenoitlerin çok ilaca dirençli hücre hatlarına karşı sitotoksikliğini ölçmüştür. Natural Product Research’te 2022’de yayımlanan Tavan çalışması yabani popülasyonlar arasındaki fenolik çeşitliliği ölçer. Hücre hattında ölçülen iltihap baskılanması ya da sitotoksiklik, insanda bir etki değildir; bu kayıtta bunlardan bir kullanım çıkarılmamıştır.
+
+### Güvenlik
+Dayanak alınan kaynaklarda bu tür için insanda yapılmış bir güvenlilik değerlendirmesi yoktur ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır. Bu, bitkinin güvenli olduğu anlamına gelmez; bilginin yokluğudur — ve bu türde yokluk ötekilerden daha geniştir, çünkü insanda hiçbir çalışma yoktur. Katalogdaki adaçayı kayıtlarının tuyon kısıtlamaları bu türe ait değildir; bu tür için tuyon içeriğine dayalı bir sınır elimizdeki kaynaklarda verilmemiştir.
+
+### Doğada
+Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı altı bölgedir: İran, Irak, Lübnan-Suriye, Filistin, Sina ve Türkiye.
+Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
+Yöresel adlar: kürt reyhanı
+Karıştırma riski: Adında "reyhan" geçmesine karşın fesleğen (*Ocimum basilicum*) değildir. Katalogdaki öteki Salvia kayıtlarıyla da karışır; bir türün monografı ve kısıtlamaları akrabasına ait değildir — bkz. [[miskadacayi]].
+
+### İlginç bilgi
+Türkçede yerleşik bir adı olan bir bitkinin, taranan kaynaklarda kayıtlı tek bir kullanımı bile bulunmaması bu kataloğun sık rastladığı bir boşluk: ad halkın, literatür ise laboratuvarın. Dört çalışmanın dördü de bitkiden bileşik ayırmakla ilgili — biri kolesterol enzimini, biri iltihabı, biri dirençli hücreleri hedefliyor; hiçbiri bitkinin neden "kürt reyhanı" diye bilindiğini sormuyor.
+
+## Mayasıl otu (Ajuga chamaepitys (L.) Schreb.)
+
+URL: https://bitkitabani.com/mayasilotu/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Toprak üstü kısım
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Halk hekimliğinde — ishal: Food and Chemical Toxicology’de 2020’de yayımlanan Küpeli Akkol çalışması, Türk halk hekimliğinde *A. chamaepitys* subsp. *chia* alt türünün toprak üstü kısımlarının ishal tedavisinde kullanıldığını yazar. Kullanım kaydı alt tür düzeyindedir.
+- Halk hekimliğinde — ağrı kesici, kuvvet verici ve mayasıl: Food Science & Nutrition’da 2025’te yayımlanan Aydın çalışması, *A. chamaepitys* subsp. *chia*’nın Türkiye’de geleneksel olarak ağrı kesici ve kuvvet verici olarak, ayrıca basurun ve yaraların dıştan tedavisinde kullanıldığını yazar. Türkçe "mayasıl otu" adının karşılığı bu son kullanımdır; yani adın işaret ettiği kullanım kaynakta da duruyor. Aynı çalışmanın başlığı türü "bitki çayından bilime" diye çerçeveler, yani çay olarak içildiği çalışmanın kendi çıkış noktasıdır. Bu kayıtların ikisi de alt tür düzeyindedir ve hiçbiri bir etkinlik kanıtı değildir.
+- Alt tür düzeyinde bir hayvan çalışması: Food and Chemical Toxicology’de 2020’de yayımlanan Küpeli Akkol çalışması *A. chamaepitys* subsp. *chia* alt türünün ve ondan ayrılan iridoitlerin yararlı etkilerini bildirir. Bu bulgu alt türe aittir ve bir hayvan/laboratuvar çalışmasıdır; insanda etki göstermez.
+
+### Hazırlama
+Resmî bir monografta kabul edilmiş doz yoktur; iki resmî listede de monografı bulunmadığı için kabul edilmiş bir ölçü, süre ya da üst sınır yoktur. Dayanak alınan kaynaklarda insanda kullanım için bir ölçü verilmemiştir.
+
+### Araştırmalar ne gösteriyor
+Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur. Food and Chemical Toxicology’deki 2020 tarihli Küpeli Akkol çalışması alt tür düzeyinde (*subsp. chia*) ve asetik asitle oluşturulmuş sıçan kolit modelinde ölçüm yapar: metanol ekstresi ile n-bütanol alt ekstresi kaspaz-3, miyeloperoksidaz, TNF-α ve IL-6 düzeylerini ve antioksidan parametreleri düzenlemiş, etkin bulunan alt ekstreden ajugozit, asperulosidik asit ve deasetil-asperulosidik asit ayrılmıştır. Fitoterapia’da 2016’da yayımlanan Venditti çalışması türün fitokimyasını, mikromorfolojisini ve biyoetkinliklerini inceler. Food Science & Nutrition’da 2025’te yayımlanan Aydın çalışması fitokimyasal ve biyolojik bir incelemedir. Chemistry & Biodiversity’de 2022’de yayımlanan Koca-Caliskan çalışması bitkinin (materyalde *A. chamaepitys* subsp. *chia* var. *chia*) metanol ekstresini bakır iyonlarıyla hibrit nanoçiçek sentezinde kullanır ve elde edilen yapıların beş enzim üzerindeki baskılayıcı etkinliğini tüp içinde ölçer (tirozinaz, α-amilaz, α-glukozidaz, asetil ve bütiril kolinesteraz); nanoçiçekler α-glukozidaz ile α-amilazı düz ekstrelerden daha güçlü baskılamıştır. Bu kayıtta insanda bir hastalıkta etki iddiası yoktur.
+
+### Güvenlik
+Dayanak alınan kaynaklarda bu tür için insanda yapılmış bir güvenlilik değerlendirmesi yoktur ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir değerlendirme bulunmamaktadır; bu, bilginin yokluğudur. Alt türler arasındaki fark burada önemsiz değildir: elimizdeki en ayrıntılı çalışma *subsp. chia* alt türüne aittir ve o alt tür için bildirilenler türün bütününe ait değildir.
+
+### Doğada
+Nerede yetişir: Kew’in kayıtlarına göre yayılışı 45 bölgeyi kapsar; Türkiye de bunların arasındadır.
+Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
+Yöresel adlar: mayasıl otu, dalak otu
+Karıştırma riski: "Dalak otu" adı Türkçede [[kisamahmutotu]] (*Teucrium chamaedrys*) için de kullanılır ve bu karışma tehlikelidir: o tür karaciğer zehirliliği yüzünden Fransa’da piyasadan çekilmiş, İtalya’da zehir sayılmıştır. İki bitki aynı familyadandır ama ayrı cinslerdendir. İngilizce adı "ground pine" olmasına karşın çamla akraba değildir.
+
+### İlginç bilgi
+Türkçe ad bir rahatsızlığı anıyor — "mayasıl", yani basur — ve kaynaklar bu kez adı doğruluyor: 2025 tarihli çalışma bitkinin Türkiye’de basurun dıştan tedavisinde kullanıldığını yazıyor. İlginç olan, literatürün bu kullanımı türe değil alt türe (*subsp. chia*) bağlaması: beş künyeden üçünde bitki alt tür adıyla anılıyor, biri (2022 tarihli nanoçiçek çalışması) varyete düzeyine kadar iniyor. Yani halkın tek bir adla andığı bitki, botanikte bir basamak daha aşağıda tanımlanıyor — ve aynı adla toplanan başka bir alt tür için bu bulguların geçerli olup olmadığı bilinmiyor.
+
+## Dağ nanesi (Cyclotrichium niveum (Boiss.) Manden. & Scheng.)
+
+URL: https://bitkitabani.com/dagnanesi/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Toprak üstü kısım (çay olarak yaprak ve çiçek). **Uçucu yağı içilmez** — aşağıdaki pulegon notuna bakın
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Doğu Anadolu — çay, çorba ve baharat olarak (kaynağın verdiği tek kullanım): Antioxidants dergisinde 2026’da yayımlanan Özsayın çalışması giriş bölümünde türün doğu Anadolu’ya özgü olduğunu ve yerel olarak "dağ nanesi" diye bilindiğini yazar; hemen ardından bitkinin geleneksel olarak çorba ve bitki çayı yapımında, ayrıca yemeklerde tat verici olarak kullanıldığını bildirir. Bu, taranan kaynaklardaki tek kullanım bilgisidir ve bir laboratuvar çalışmasının giriş cümlesinden gelir, bir saha çalışmasından değil: türün halk arasındaki kullanımını kendi başına belgeleyen bir etnobotanik saha çalışması taranan kaynaklarda (Kew kaydı, EMA’nın pulegon kamu görüşü ve dört araştırma künyesi) bulunmamıştır. Kullanım kaydı bir etkinlik kanıtı değildir.
+- Laboratuvar ölçümleri: Dört çalışmanın hepsi hayvan ya da tüp içidir ve `bilim` alanında yazılıdır.
+
+### Hazırlama
+Resmî bir monografta kabul edilmiş doz yoktur; iki resmî listede de monografı bulunmadığı için kabul edilmiş bir ölçü, süre ya da üst sınır yoktur. Dayanak alınan kaynaklarda insanda kullanım için bir ölçü verilmemiştir.
+
+### Araştırmalar ne gösteriyor
+Elimizdeki kaynaklarda insanda yapılmış hiçbir çalışma yoktur. Antioxidants dergisinde 2026’da yayımlanan Özsayın çalışması türün gentamisinle oluşturulan böbrek hasarına karşı koruyucu etkisini sıçanlarda ölçmüştür. Food and Chemical Toxicology’de 2017’de yayımlanan Özdemir çalışması tür ekstrelerinin kanser karşıtı etkinliğini tüp içinde ölçmüştür. Cellular and Molecular Biology’de 2019’da yayımlanan Sahin çalışması beyindeki asetilkolinesteraz etkinliğini ve oksidatif stresi kurşun asetata ağız yoluyla maruz bırakılmış erkek sıçanlarda değerlendirmiştir. Chemistry & Biodiversity’de 2023’te yayımlanan Güzel çalışması LC/MS/MS ile ölçülen fenolik içerik ile antioksidan kapasite arasındaki ilişkiyi inceler. Sıçanda ölçülen böbrek koruyuculuğu ya da tüp içinde ölçülen kanser karşıtı etkinlik insanda bir etki değildir; bu kayıtta bunlardan bir kullanım çıkarılmamıştır.
+
+### Güvenlik
+⚠️ Bu türün uçucu yağı pulegon bakımından çok zengindir ve bu, kaydın en önemli güvenlik bilgisidir. Antioxidants dergisinde 2026’da yayımlanan Özsayın çalışması türün uçucu yağını GC-MS ile çözümlemiş ve ana bileşeni pulegon olarak, yüzde 79,6 oranında belirlemiştir; aynı çalışmanın hayvan kolu iki ayrı madde ile yürütülmüştür: uçucu yağ (ağızdan, günde 200 ve 400 mg/kg) ve izole pulegon (ağızdan, günde 50 ve 100 mg/kg). Bu oran, katalogdaki [[tasnanesi]] kaydında ölçülen oranlardan (yüzde 42,81 ve yüzde 58,5) daha yüksektir. EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organları karaciğer ve böbrektir — kaydın tek hayvan çalışmasının ölçtüğü hasar da böbrektedir; Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır ve EMA bitkisel ilaçlarda pulegon ile mentofuran toplamı için kabul edilebilir sınırı günde 0,75 mg/kg vücut ağırlığı olarak önerir — 50 kg’lık bir yetişkin için günde 37,5 mg, çocuklarda vücut ağırlığına göre daha az. Uçucu yağ içilmemelidir; pulegon oranı yüksek yarpuz yağından yaklaşık 10 ml içilmesi orta-ağır zehirlenmeye, 15 ml’den fazlası ölüme yol açmıştır. Gebelikte, emzirirken ve çocuklarda bitkinin tıbbi amaçla kullanımından kaçınılmalıdır; karaciğer hastalığı olanlar yoğun çay ve ekstrelerden uzak durmalıdır. Uçucu yağ yutulduysa 114 (Ulusal Zehir Danışma Merkezi) ya da 112 aranmalıdır. Bu kısıtlama bileşen temellidir, cins temelli değildir: pulegon sınırı bitkinin hangi cinsten olduğuna değil, yağında ne kadar pulegon bulunduğuna bağlıdır. Bunun dışında, tür için insanda yapılmış bir güvenlilik değerlendirmesi ve gebelik, emzirme, çocuklar ile ilaç etkileşimleri için ayrı bir çalışma dayanak alınan kaynaklarda yoktur. Nane için yazılanlar da bu türe ait değildir: katalogdaki [[nane]] kaydının dayandığı EMA monografı *Mentha × piperita* içindir ve bu tür ayrı bir cinstendir. Buna karşılık pulegon nanede de bulunur: aynı EMA kamu görüşüne göre *M. × piperita* yağının farklı varyetelerinde pulegon yüzde 0,5–4,6, mentofuran ise yüzde 1–9 aralığındadır ve aynı belge yukarıdaki 0,75 mg/kg sınırını pulegon ile mentofuran taşıyan bitkisel ilaçların hepsi için koyar, nane yağından yapılan ürünleri de bu hesabın içinde örnekler. Fark cinste değil oranda: bu türün yağı pulegon bakımından naneden değil [[yarpuz]]dan yanadır. Türün yayılışı Kew’e göre yalnız Türkiye olduğu için yabandan toplamanın koruma açısından sakıncası ayrıca düşünülmelidir; dayanak alınan kaynaklarda türün koruma durumunu veren bir değerlendirme yoktur.
+
+### Doğada
+Nerede yetişir: Kew’in kayıtlarına göre doğal yayılışı tek bir bölgedir: Türkiye. Bu kadar dar bir yayılış türü Türkiye’ye özgü kılar.
+Toplama mevsimi: Dayanak alınan kaynaklarda Türkiye için bir toplama takvimi verilmemiştir.
+Yöresel adlar: dağ nanesi
+Karıştırma riski: Adında "nane" geçmesine karşın *Mentha* cinsinden değildir; katalogdaki [[nane]], [[yarpuz]], [[sunanesi]] ve [[japonnanesi]] kayıtları *Mentha* türleridir ve onların monografları, dozları ve kısıtlamaları bu türe ait değildir. "Dağ çayı" adıyla toplanan [[dagcayistachys]] (*Stachys lavandulifolia*) da ayrı bir cinstir. Katalogdaki [[dagreyhani]] (*Ziziphora clinopodioides*) ile de karışır — o da pulegon taşıyan ayrı bir cinstir; "dağ" önekli bu adların hiçbiri bir cins göstermez.
+
+### İlginç bilgi
+Yalnız Türkiye’de yetişen bir bitki, adını yetişmediği bir cinsten alıyor: "dağ nanesi" deniyor, ama *Mentha* değil, *Cyclotrichium*. Ne var ki cinsin ayrı olması bu bitkiyi naneden daha güvenli yapmıyor, tersine: nanenin monografı buraya geçmiyor, ama pulegon nanede de var — EMA’nın pulegon kamu görüşüne göre nane yağının farklı varyetelerinde yüzde 0,5–4,6 arasında. Bu türün yağında ise yüzde 79,6. Yani adın yanlış gösterdiği şey cins ya da bileşen değil ölçek — bu bitki kokusuyla naneyi, pulegon oranıyla [[yarpuz]]u andırıyor.
+
 ## Dişotu (Ammi visnaga (L.) Lam.)
 
 URL: https://bitkitabani.com/disotu/
@@ -10504,3 +10731,36 @@ Karıştırma riski: Taze yaprak (cilantro) ile kuru meyve ayrı ürünlerdir; m
 
 ### İlginç bilgi
 Latince adı bir koku şikâyeti: koriandron, Yunanca koris, "tahtakurusu" — taze yaprağın kokusunu tahtakurusuna benzeten eskilerden. Aynı koku bugün dünyayı ikiye bölüyor: bir genetik varyantı taşıyanlara sabun gibi gelir, ötekilere taze ve limonsu. Anadolu’da "aş otu" diye bilinen bitkinin resmî monografı ise mutfağı değil, güneşi konuşuyor: tohumu alanlar güneşten korunmalı. Bir baharatın tohumu ile yaprağı, mutfağı ile monografı ayrı dünyalar.
+
+## Gilaburu (Viburnum opulus L.)
+
+URL: https://bitkitabani.com/gilaburu/
+Familya: Adoxaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Meyvesi, gövde kabuğu, kökü
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı üç kısmı listeliyor ve uyarılarını sıralıyor: olgunlaşmamış meyve hafif zehirlenme yapar; kök ve gövde kabuğunun yüksek dozda infüzyonu toksik olabilir; meyve pişmiş ve çiğ yenebilir ama kusturucu ve müshil etkisi nedeniyle dikkatle; yüksek dozda meyve özütü hayvanda böbrek, karaciğer ve yağ dokusunda değişiklik yapmış; gebelikte ve emzirirken önerilmiyor. Tek etkileşim: gövde kabuğu güçlü bir CYP1A2 ve CYP2C19 inhibitörü.
+- Kayseri — gilaburu suyu: Gilaburu Kayseri’de bahçelerde yetiştirilir; acı-ekşi kırmızı meyvesi suda bekletilip fermente edilerek içilir ve bu su Kayseri’nin coğrafi işaretli ürünlerindendir. Halk arasında böbrek taşı düşürdüğüne inanılır; 2014’te Archivio Italiano di Urologia dergisinde yayımlanan Türkiye kaynaklı bir çalışma bu inancı kimyasal olarak sınadı: gilaburu suyunun sitrat içeriği limon suyu kadar, potasyumu daha yüksek, sodyum ve kalsiyumu daha düşük bulundu — yani hipositratürik taş hastaları için kuramsal bir aday; yazarlar klinik çalışma istiyor.
+- Avrupa ve Kuzey Amerika — cramp bark: Batı fitoterapisinde gövde kabuğu "cramp bark" adıyla adet ağrısı ve kas krampı için yüzyıllardır kullanılır; Kuzey Amerika’da yerli halklar ve 19. yüzyıl eklektik hekimleri aynı amaçla kullanmış. Anadolu meyveyi, Avrupa kabuğu kullanıyor — aynı bitkinin iki ayrı drogu.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Kayseri geleneğinde olgun meyve suyla kavanozda bekletilip fermente edildikten sonra şerbet gibi içilir; olgunlaşmamış meyve yenmez, kabuk ve kök yüksek dozda kullanılmaz. Gebelikte ve emzirirken önerilmiyor.
+
+### Araştırmalar ne gösteriyor
+Gilaburunun insanda yapılmış bir klinik çalışması yok. Türkiye’den 2014 çalışması meyvenin suyunu kimyasal olarak limon suyuyla karşılaştırıyor (sitrat, potasyum, kalsiyum) ve taş hastalığında kullanılabilirliğini tartışıyor — bir laboratuvar ölçümü, hasta çalışması değil. Öteki yayınlar meyvenin polifenol bileşimi, antioksidan kapasitesi ve gıda işleme (2025’te Molecules dergisinde meyve özütlü waffle) üzerine. TİTCK’nin aktardığı yüksek doz toksisitesi de hayvan çalışmasından. Halk inancının (taş düşürme) kimyasal bir gerekçesi var ama klinik kanıtı yok. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Olgunlaşmamış meyve hafif zehirlenme yapar — TİTCK. Olgun meyve bile kusturucu ve müshil etkili; çok yenmemeli. Kök ve gövde kabuğunun yüksek dozda infüzyonu toksik olabilir. Hayvanda yüksek doz meyve özütü böbrek, karaciğer ve yağ dokusunda ödem ve kanama yapmış. Gebelikte ve emzirirken önerilmiyor. Gövde kabuğu CYP1A2 ve CYP2C19 enzimlerini güçlü biçimde engelliyor — ilaç kullananlar için asıl uyarı bu (aşağıda). Kayseri geleneğindeki fermente meyve suyu ölçülü içildiğinde yaygın ve bilinen bir içecektir.
+
+### İlaç etkileşimleri
+- CYP1A2 ve CYP2C19 ile metabolize olan ilaçlar: TİTCK monografı gövde kabuğunun bu iki enzimi güçlü biçimde inhibe ettiğini yazıyor. CYP1A2 kafeini, teofilini, klozapini ve bazı antidepresanları; CYP2C19 klopidogreli, omeprazolü, diazepamı ve bazı antidepresanları işler. Bu ilaçları kullananlar kabuk preparatlarından uzak durmalı; meyve için veri yok.
+- Antihipertansifler (kuramsal): Meyve suyunun yüksek potasyumu, potasyum tutucu diüretik ya da ACE inhibitörü kullanan böbrek hastalarında dikkat gerektirir; monografta yazmıyor, 2014 çalışmasının bulgusundan çıkan bir nottur.
+
+### Doğada
+Nerede yetişir: Avrupa, Kuzey Afrika ve Orta Asya; nemli çalılıklar ve orman kenarları. Türkiye’de Kayseri başta olmak üzere İç ve Kuzey Anadolu.
+Toplama mevsimi: Mayıs–Haziran arasında kenarları kısır, beyaz "kartopu" çiçek tablaları; sonbaharda parlak kırmızı, acı meyveler. Meyve ilk dondan sonra toplanır.
+Yöresel adlar: Gilaburu, kartopu — ikisi de TİTCK monografında.
+Karıştırma riski: ⚠️ Kartopu adıyla satılan süs çeşidi (V. opulus "Roseum") meyve vermez; Amerikan türü V. trilobum ayrı. Kırmızı meyvesi diğer kırmızı orman meyveleriyle karıştırılmamalı; olgunlaşmamış meyve zehirlidir.
+
+### İlginç bilgi
+Aynı çalının iki kıtada iki ayrı hayatı var: Anadolu’da Kayseri’nin fermente meyve suyu ve böbrek taşı inancı, Avrupa’da ve Kuzey Amerika’da "cramp bark" — adet ağrısı için kabuk. Türkiye’den 2014 çalışması halk inancını laboratuvara taşıyıp "sitratı limon kadar" buldu ama klinik çalışma hâlâ yok. Ve TİTCK monografının en önemli satırı tam da Anadolu’nun kullanmadığı kısma ait: kabuk, ilaç enzimlerini güçlü biçimde engelliyor.

@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 332 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 341 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 
@@ -340,10 +340,19 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Anason mersini (Syzygium anisatum (Vickery) Craven & Biffin)](https://bitkitabani.com/anasonmersini/): Dikkat, kanıt: geleneksel
 - [Dağ biberi (Tasmannia lanceolata (Poir.) A.C.Sm.)](https://bitkitabani.com/dagbiberi/): Dikkat, kanıt: geleneksel
 - [Kakadu eriği (Terminalia ferdinandiana Exell)](https://bitkitabani.com/kakaduerigi/): Genelde güvenli, kanıt: geleneksel
+- [Acı yavşan (Teucrium polium L.)](https://bitkitabani.com/aciyavsan/): Yüksek risk, kanıt: sınırlı
+- [Kısamahmut otu (Teucrium chamaedrys L.)](https://bitkitabani.com/kisamahmutotu/): Yüksek risk, kanıt: geleneksel
+- [Dağ çayı (tüylü) (Stachys lavandulifolia Vahl)](https://bitkitabani.com/dagcayistachys/): Dikkat, kanıt: geleneksel
+- [Çalba (Phlomis grandiflora H.S.Thomps.)](https://bitkitabani.com/calba/): Dikkat, kanıt: geleneksel
+- [Misk adaçayı (Salvia sclarea L.)](https://bitkitabani.com/miskadacayi/): Dikkat, kanıt: geleneksel
+- [Kürt reyhanı (Salvia multicaulis Vahl)](https://bitkitabani.com/kurtreyhani/): Dikkat, kanıt: geleneksel
+- [Mayasıl otu (Ajuga chamaepitys (L.) Schreb.)](https://bitkitabani.com/mayasilotu/): Dikkat, kanıt: geleneksel
+- [Dağ nanesi (Cyclotrichium niveum (Boiss.) Manden. & Scheng.)](https://bitkitabani.com/dagnanesi/): Dikkat, kanıt: geleneksel
 - [Dişotu (Ammi visnaga (L.) Lam.)](https://bitkitabani.com/disotu/): Dikkat, kanıt: geleneksel
 - [Aspir (Carthamus tinctorius L.)](https://bitkitabani.com/aspir/): Dikkat, kanıt: sınırlı
 - [Güzelavrat otu (Atropa belladonna L.)](https://bitkitabani.com/guzelavratotu/): Genelde güvenli, kanıt: klinik
 - [Kişniş (Coriandrum sativum L.)](https://bitkitabani.com/kisnis/): Dikkat, kanıt: geleneksel
+- [Gilaburu (Viburnum opulus L.)](https://bitkitabani.com/gilaburu/): Dikkat, kanıt: geleneksel
 
 ## Kültür köprüleri
 - [Aynı molekül, iki ayrı ritüel](https://bitkitabani.com/kopruler/uzerlik-ayahuasca/): İkisi de harmin ve harmalin taşır. Anadolu’da bu alkaloitler nazar dumanında yanar; Amazon’da tören içeceğinin omurgasını oluşturur.
