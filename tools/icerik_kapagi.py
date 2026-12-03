@@ -216,7 +216,7 @@ def ilac_etkilesimi(pid, baslik, siniflar, alan='bitkitabani.com'):
     for i, ad in enumerate((siniflar or ['hekime danışılması gereken durumlar var'])[:5]):
         d.rectangle([80, 928 + i * 64, 116, 931 + i * 64], fill=AK)
         d.text((136, 908 + i * 64), ad, font=sns(36), fill=(255, 248, 244))
-    dip(d, 'Hekiminize ya da eczacınıza söyleyin', alan, (255, 226, 218), (255, 214, 204))
+    dip(d, 'Hekiminize ya da eczacınıza danışın', alan, (255, 226, 218), (255, 214, 204))
     return im
 
 # ---------- K7 · Doğru mu, efsane mi ----------
