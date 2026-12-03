@@ -287,4 +287,85 @@ Tuhaf ayrıntı: kök boya yiyen hayvanların kemikleri pembeleşir; 18. yüzyı
 
 bitkitabani.com/achiote"""),
 
+# --- Facebook editoryal: haftada iki, 'ogle' yuvası (Facebook 17:30 + Threads 17:24) ---
+# Veri hattı 3 Aralık: geçen hafta 24 Facebook gönderisi 759 izleyici getirdi,
+# parça başına ~26 kişi; editoryal gönderiler 400–1.300 bandındaydı. Hedef artık
+# gönderi sayısı değil, editoryal gönderi sayısı. Otomasyon aynen sürüyor.
+
+dict(yayin='2026-12-09', yuva='ogle', bitki='salep',
+ metin="""Bir bardak salebin arkasında kaç orkide var?
+
+Bir kilogram salep için 1.000 ile 4.000 arasında orkide yumrusu gerekiyor. Yumru demek, bitkinin tamamı demek — toplanınca yerine yenisi gelmiyor.
+
+Salep yalnız bizim kış içeceğimiz değil. 18. yüzyılda Londra sokaklarında "saloop" adıyla sıcak satılıyordu; kahvehaneler yaygınlaşmadan önce sabah içeceği oydu. Maraş dondurmasına o çekilen kıvamı veren de aynı madde: glukomannan denen müsilaj.
+
+Boğazı yumuşattığı söylenir ve müsilaj bunu açıklayabilir, ama tıbbi iddialar için klinik çalışma yok.
+
+Kaynaklarıyla: bitkitabani.com/salep""",
+ threads="""Bir bardak salebin arkasında kaç orkide var?
+
+Bir kilogram salep için 1.000–4.000 orkide yumrusu gerekiyor. Yumru demek bitkinin tamamı demek; toplanınca yerine yenisi gelmiyor.
+
+18. yüzyılda Londra sokaklarında "saloop" adıyla satılıyordu. Maraş dondurmasına kıvamını veren de aynı madde.
+
+Boğazı yumuşattığı söylenir, müsilaj bunu açıklayabilir — ama klinik çalışma yok.
+
+bitkitabani.com/salep"""),
+
+dict(yayin='2026-12-12', yuva='ogle', bitki='kina',
+ metin="""Kına gecesinde ellere yakılan şeyin Amazon'da bir karşılığı var.
+
+Kına rengini lavson adlı maddeden alıyor; cildin üst katmanındaki keratine bağlanıyor ve birkaç hafta kalıyor. Kalıcı değil, ama bir gecede de çıkmıyor — tam olarak bir geçişi işaretlemeye yetecek kadar.
+
+Amazon'da aynı işi huito görüyor. Ham meyvenin suyu bedene sürülüyor, birkaç saat içinde lacivert-siyaha dönüyor, iki hafta kalıyor. Rengi genipin veriyor, deride proteinlerle tepkimeye girerek.
+
+İki kıta, birbirinden habersiz, aynı fikre varmış: töreni bedene geçici olarak yazmak. Anadolu'da geline, askere gidene ve kurbanlık koça; Kuzey Afrika ve Güney Asya'da mehndi adıyla düğünlerde.
+
+Kaynaklarıyla: bitkitabani.com/kina""",
+ threads="""Kına gecesinde ellere yakılan şeyin Amazon'da bir karşılığı var.
+
+Kına rengini lavsondan alır, keratine bağlanır, birkaç hafta kalır. Kalıcı değil ama bir gecede de çıkmıyor — bir geçişi işaretlemeye tam yetecek kadar.
+
+Amazon'da aynı işi huito görüyor: genipin deride proteinlerle tepkimeye girer, lacivert-siyah, iki hafta.
+
+İki kıta birbirinden habersiz aynı fikre varmış.
+
+bitkitabani.com/kina"""),
+
+dict(yayin='2026-12-15', yuva='ogle', bitki='sedef',
+ metin="""Nazara karşı Anadolu'da yetiştirilen bitki, Peru pazarlarında aynı iş için satılıyor.
+
+Sedef otu. Anadolu'da kötü göze karşı evde yetiştirilir ya da dalı taşınır. İspanyollar onu ruda adıyla Amerika'ya götürdü; yerli şifacılar kendi arınma törenlerine kattı. Bugün Peru ve Bolivya pazarlarında limpia törenlerinin temel bitkisi.
+
+Aynı bitki, iki kıta, aynı iş: kötü gözden korumak.
+
+Bir uyarı gerekiyor: sedef otu furanokumarin içeriyor ve bu maddeler deriyi güneşe karşı aşırı duyarlı hâle getiriyor. Bitkiye dokunup güneşe çıkmak ciddi yanık yapabilir. Yüksek riskli sayılıyor, içilecek bir şey değil.
+
+Kaynaklarıyla: bitkitabani.com/sedef""",
+ threads="""Nazara karşı Anadolu'da yetiştirilen bitki, Peru pazarlarında aynı iş için satılıyor.
+
+Sedef otu. İspanyollar onu ruda adıyla Amerika'ya götürdü; yerli şifacılar arınma törenlerine kattı. Bugün limpia'nın temel bitkisi.
+
+Uyarı: furanokumarin içeriyor, deriyi güneşe aşırı duyarlı hâle getiriyor. Dokunup güneşe çıkmak ciddi yanık yapabilir. Yüksek riskli, içilecek bir şey değil.
+
+bitkitabani.com/sedef"""),
+
+dict(yayin='2026-12-16', yuva='ogle', bitki='isirgan',
+ metin="""Ağrıyan dizine ısırganla vurmak Antik Roma'dan beri biliniyor.
+
+Yöntemin adı ürtikasyon. Anadolu'da halk hekimliğinde eklem ağrısına karşı kullanılıyor; And dağlarında ortiga adıyla, limpia sırasında bedene hafifçe vuruluyor. İki gelenek birbirinden habersiz aynı şeyi yapıyor.
+
+Isırgan ayrıca yenen bir bitki: baharda körpe yaprakları çorba, börek ve kavurma oluyor.
+
+Kanıta gelince, ısırgan bu listede sağlam durandan biri: EMA yaprağını eklem ağrısı ve idrar söktürücü olarak, kökünü iyi huylu prostat büyümesine bağlı idrar şikâyetleri için geleneksel kullanımda tanıyor. Kök için yapılan klinik çalışmaların sonuçları orta düzeyde.
+
+Kaynaklarıyla: bitkitabani.com/isirgan""",
+ threads="""Ağrıyan dizine ısırganla vurmak Antik Roma'dan beri biliniyor.
+
+Yöntemin adı ürtikasyon. Anadolu'da eklem ağrısına karşı kullanılıyor; And dağlarında ortiga adıyla limpia sırasında bedene vuruluyor. İki gelenek birbirinden habersiz.
+
+Kanıt tarafı da fena değil: EMA yaprağını eklem ağrısı ve idrar söktürücü, kökünü prostat büyümesine bağlı şikâyetler için geleneksel kullanımda tanıyor.
+
+bitkitabani.com/isirgan"""),
+
 ]
