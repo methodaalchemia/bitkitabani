@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 332 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 333 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10504,3 +10504,36 @@ Karıştırma riski: Taze yaprak (cilantro) ile kuru meyve ayrı ürünlerdir; m
 
 ### İlginç bilgi
 Latince adı bir koku şikâyeti: koriandron, Yunanca koris, "tahtakurusu" — taze yaprağın kokusunu tahtakurusuna benzeten eskilerden. Aynı koku bugün dünyayı ikiye bölüyor: bir genetik varyantı taşıyanlara sabun gibi gelir, ötekilere taze ve limonsu. Anadolu’da "aş otu" diye bilinen bitkinin resmî monografı ise mutfağı değil, güneşi konuşuyor: tohumu alanlar güneşten korunmalı. Bir baharatın tohumu ile yaprağı, mutfağı ile monografı ayrı dünyalar.
+
+## Gilaburu (Viburnum opulus L.)
+
+URL: https://bitkitabani.com/gilaburu/
+Familya: Adoxaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Meyvesi, gövde kabuğu, kökü
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı üç kısmı listeliyor ve uyarılarını sıralıyor: olgunlaşmamış meyve hafif zehirlenme yapar; kök ve gövde kabuğunun yüksek dozda infüzyonu toksik olabilir; meyve pişmiş ve çiğ yenebilir ama kusturucu ve müshil etkisi nedeniyle dikkatle; yüksek dozda meyve özütü hayvanda böbrek, karaciğer ve yağ dokusunda değişiklik yapmış; gebelikte ve emzirirken önerilmiyor. Tek etkileşim: gövde kabuğu güçlü bir CYP1A2 ve CYP2C19 inhibitörü.
+- Kayseri — gilaburu suyu: Gilaburu Kayseri’de bahçelerde yetiştirilir; acı-ekşi kırmızı meyvesi suda bekletilip fermente edilerek içilir ve bu su Kayseri’nin coğrafi işaretli ürünlerindendir. Halk arasında böbrek taşı düşürdüğüne inanılır; 2014’te Archivio Italiano di Urologia dergisinde yayımlanan Türkiye kaynaklı bir çalışma bu inancı kimyasal olarak sınadı: gilaburu suyunun sitrat içeriği limon suyu kadar, potasyumu daha yüksek, sodyum ve kalsiyumu daha düşük bulundu — yani hipositratürik taş hastaları için kuramsal bir aday; yazarlar klinik çalışma istiyor.
+- Avrupa ve Kuzey Amerika — cramp bark: Batı fitoterapisinde gövde kabuğu "cramp bark" adıyla adet ağrısı ve kas krampı için yüzyıllardır kullanılır; Kuzey Amerika’da yerli halklar ve 19. yüzyıl eklektik hekimleri aynı amaçla kullanmış. Anadolu meyveyi, Avrupa kabuğu kullanıyor — aynı bitkinin iki ayrı drogu.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Kayseri geleneğinde olgun meyve suyla kavanozda bekletilip fermente edildikten sonra şerbet gibi içilir; olgunlaşmamış meyve yenmez, kabuk ve kök yüksek dozda kullanılmaz. Gebelikte ve emzirirken önerilmiyor.
+
+### Araştırmalar ne gösteriyor
+Gilaburunun insanda yapılmış bir klinik çalışması yok. Türkiye’den 2014 çalışması meyvenin suyunu kimyasal olarak limon suyuyla karşılaştırıyor (sitrat, potasyum, kalsiyum) ve taş hastalığında kullanılabilirliğini tartışıyor — bir laboratuvar ölçümü, hasta çalışması değil. Öteki yayınlar meyvenin polifenol bileşimi, antioksidan kapasitesi ve gıda işleme (2025’te Molecules dergisinde meyve özütlü waffle) üzerine. TİTCK’nin aktardığı yüksek doz toksisitesi de hayvan çalışmasından. Halk inancının (taş düşürme) kimyasal bir gerekçesi var ama klinik kanıtı yok. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Olgunlaşmamış meyve hafif zehirlenme yapar — TİTCK. Olgun meyve bile kusturucu ve müshil etkili; çok yenmemeli. Kök ve gövde kabuğunun yüksek dozda infüzyonu toksik olabilir. Hayvanda yüksek doz meyve özütü böbrek, karaciğer ve yağ dokusunda ödem ve kanama yapmış. Gebelikte ve emzirirken önerilmiyor. Gövde kabuğu CYP1A2 ve CYP2C19 enzimlerini güçlü biçimde engelliyor — ilaç kullananlar için asıl uyarı bu (aşağıda). Kayseri geleneğindeki fermente meyve suyu ölçülü içildiğinde yaygın ve bilinen bir içecektir.
+
+### İlaç etkileşimleri
+- CYP1A2 ve CYP2C19 ile metabolize olan ilaçlar: TİTCK monografı gövde kabuğunun bu iki enzimi güçlü biçimde inhibe ettiğini yazıyor. CYP1A2 kafeini, teofilini, klozapini ve bazı antidepresanları; CYP2C19 klopidogreli, omeprazolü, diazepamı ve bazı antidepresanları işler. Bu ilaçları kullananlar kabuk preparatlarından uzak durmalı; meyve için veri yok.
+- Antihipertansifler (kuramsal): Meyve suyunun yüksek potasyumu, potasyum tutucu diüretik ya da ACE inhibitörü kullanan böbrek hastalarında dikkat gerektirir; monografta yazmıyor, 2014 çalışmasının bulgusundan çıkan bir nottur.
+
+### Doğada
+Nerede yetişir: Avrupa, Kuzey Afrika ve Orta Asya; nemli çalılıklar ve orman kenarları. Türkiye’de Kayseri başta olmak üzere İç ve Kuzey Anadolu.
+Toplama mevsimi: Mayıs–Haziran arasında kenarları kısır, beyaz "kartopu" çiçek tablaları; sonbaharda parlak kırmızı, acı meyveler. Meyve ilk dondan sonra toplanır.
+Yöresel adlar: Gilaburu, kartopu — ikisi de TİTCK monografında.
+Karıştırma riski: ⚠️ Kartopu adıyla satılan süs çeşidi (V. opulus "Roseum") meyve vermez; Amerikan türü V. trilobum ayrı. Kırmızı meyvesi diğer kırmızı orman meyveleriyle karıştırılmamalı; olgunlaşmamış meyve zehirlidir.
+
+### İlginç bilgi
+Aynı çalının iki kıtada iki ayrı hayatı var: Anadolu’da Kayseri’nin fermente meyve suyu ve böbrek taşı inancı, Avrupa’da ve Kuzey Amerika’da "cramp bark" — adet ağrısı için kabuk. Türkiye’den 2014 çalışması halk inancını laboratuvara taşıyıp "sitratı limon kadar" buldu ama klinik çalışma hâlâ yok. Ve TİTCK monografının en önemli satırı tam da Anadolu’nun kullanmadığı kısma ait: kabuk, ilaç enzimlerini güçlü biçimde engelliyor.

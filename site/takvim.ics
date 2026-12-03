@@ -852,6 +852,18 @@ DESCRIPTION:Haziran–ağustosta çiçek açar\; kitre de yazın alınır
 URL:https://bitkitabani.com/geven/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-gilaburu@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Gilaburu toplama mevsimi
+DESCRIPTION:Mayıs–Haziran arasında kenarları kısır\, beyaz "kartop
+ u" çiçek tablaları\; sonbaharda parlak kırmızı\, acı meyveler. Mey
+ ve ilk dondan sonra toplanır. https://bitkitabani.com/gilaburu/
+URL:https://bitkitabani.com/gilaburu/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-giritkekigi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260601
