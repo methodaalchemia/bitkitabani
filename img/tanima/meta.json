@@ -3725,5 +3725,54 @@
  "dagbiberi:kuru": "yok",
  "kakaduerigi:cizim": "yok",
  "kakaduerigi:cicek": "yok",
- "kakaduerigi:kuru": "yok"
+ "kakaduerigi:kuru": "yok",
+ "aciyavsan:cizim": "yok",
+ "aciyavsan:cicek": {
+  "file": "Tomillo blanco - Teucrium polium capitatum (7061017515).jpg",
+  "artist": "jacilluch",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomillo_blanco_-_Teucrium_polium_capitatum_%287061017515%29.jpg"
+ },
+ "aciyavsan:kuru": "yok",
+ "kisamahmutotu:cizim": "yok",
+ "kisamahmutotu:cicek": {
+  "file": "Teucrium chamaedrys (subsp. chamaedrys) sl38.jpg",
+  "artist": "Stefan.lefnaer",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Teucrium_chamaedrys_%28subsp._chamaedrys%29_sl38.jpg"
+ },
+ "kisamahmutotu:kuru": "yok",
+ "dagcayistachys:cizim": "yok",
+ "dagcayistachys:cicek": {
+  "file": "Stachys lavandulifolia kz03.jpg",
+  "artist": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Stachys_lavandulifolia_kz03.jpg"
+ },
+ "dagcayistachys:kuru": "yok",
+ "calba:cizim": "yok",
+ "calba:cicek": "yok",
+ "calba:kuru": "yok",
+ "miskadacayi:cizim": "yok",
+ "miskadacayi:cicek": {
+  "file": "快樂鼠尾草 Salvia sclarea -香港花展 Hong Kong Flower Show- (32974350844).jpg",
+  "artist": "阿橋 HQ",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BF%AB%E6%A8%82%E9%BC%A0%E5%B0%BE%E8%8D%89_Salvia_sclarea_-%E9%A6%99%E6%B8%AF%E8%8A%B1%E5%B1%95_Hong_Kong_Flower_Show-_%2832974350844%29.jpg"
+ },
+ "miskadacayi:kuru": "yok",
+ "kurtreyhani:cizim": "yok",
+ "kurtreyhani:cicek": "yok",
+ "kurtreyhani:kuru": "yok",
+ "mayasilotu:cizim": "yok",
+ "mayasilotu:cicek": {
+  "file": "Ajuga chamaepitys inflorescence (20).jpg",
+  "artist": "Andrea Moro",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ajuga_chamaepitys_inflorescence_%2820%29.jpg"
+ },
+ "mayasilotu:kuru": "yok",
+ "dagnanesi:cizim": "yok",
+ "dagnanesi:cicek": "yok",
+ "dagnanesi:kuru": "yok"
 }

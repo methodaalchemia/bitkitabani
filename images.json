@@ -3416,6 +3416,19 @@
   "w": 960,
   "w500": 500
  },
+ "mayasilotu": {
+  "artist": "Robert Flogaus-Faust",
+  "auto": true,
+  "b1280": "Ajuga chamaepitys RF.jpg",
+  "file": "Ajuga chamaepitys RF.jpg",
+  "h": 1156,
+  "h500": 602,
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ajuga_chamaepitys_RF.jpg",
+  "w": 960,
+  "w500": 500
+ },
  "mayiselmasi": {
   "artist": "Famartin",
   "auto": false,
@@ -3560,6 +3573,7 @@
  "miskadacayi": {
   "artist": "Steffen Bauer ( www.saatpilot.de )",
   "auto": false,
+  "b1280": "Salvia sclarea 'Vatican White' (clary sage) (SaatPilot).jpg",
   "file": "Salvia sclarea 'Vatican White' (clary sage) (SaatPilot).jpg",
   "h": 1200,
   "h500": 625,
