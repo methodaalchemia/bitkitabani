@@ -137,7 +137,7 @@ Q = [
              'diabetes control in type 2 diabetic subjects treated with '
              'diet”, Diabetes Care 27(2), 2004',
              'https://pubmed.ncbi.nlm.nih.gov/14747225/'],
-            ['C. Hotz ve ark., “Promotion of Orange-Fleshed Sweet Potato '
+            ['Girard AW ve ark., “Promotion of Orange-Fleshed Sweet Potato '
              'Increased Vitamin A Intakes and Reduced the Odds of Low '
              'Retinol-Binding Protein”, Journal of Nutrition 147(3), 2017',
              'https://pubmed.ncbi.nlm.nih.gov/28404834/'],
@@ -838,7 +838,7 @@ Q = [
              'subjects”, Brazilian Journal of Medical and Biological Research '
              '33(9), 2000',
              'https://pubmed.ncbi.nlm.nih.gov/10973133/'],
-            ['A. B. Singh ve ark., “A cross-sectional study on the prevalence '
+            ['Harish Babu BN ve ark., “A cross-sectional study on the prevalence '
              'of food allergy to eggplant (Solanum melongena L.) reveals '
              'female predominance”, Clinical and Experimental Allergy 38(11), '
              '2008',

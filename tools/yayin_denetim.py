@@ -56,7 +56,7 @@ def _binom(s):
     yanlış 'cins düzeyi tuzağı' hatası üretiyordu.
     """
     import re as _re
-    mm = _re.search(r'\\b([A-Z][a-z]{2,})\\s+([a-z][a-z\\-]{2,})', s or '')
+    mm = _re.search(r'\b([A-Z][a-z]{2,})\s+([a-z][a-z\-]{2,})', s or '')
     return f'{mm.group(1)} {mm.group(2)}'.lower() if mm else ''
 
 
@@ -248,8 +248,23 @@ def kaynak_kontrol(p, hata):
             hata.append(f'{p["id"]}: PMID {pmid} ilk yazarı "{yazar}", künyede geçmiyor — {ad[:60]}')
 
 
+_TIRNAK = re.compile(r'["\u201c\u201d\u00ab\u00bb\u2018\u2019][^"\u201c\u201d\u00ab\u00bb\u2018\u2019]{0,200}?["\u201c\u201d\u00ab\u00bb\u2018\u2019]')
+
+
+def _tirnaksiz(s):
+    """Tırnak içindeki alıntıları çıkar.
+
+    Yasak kalıp denetimi kendi ağzımızdan kurulan iddiayı arıyor. Ama site
+    pazarlama iddialarını alıntılayıp çürütüyor: goji kaydı '"kansere iyi
+    gelir" iddiaları kanıtlanmamıştır' diyor. Tırnak içi sayılırsa denetim
+    siteyi tam da yapmak istediği şey için cezalandırıyor — dört canlı kayıtta
+    tam olarak bu oldu.
+    """
+    return _TIRNAK.sub(' ', s or '')
+
+
 def dil_kontrol(p, hata, uyari):
-    metin = ' '.join(str(v) for v in p.values() if isinstance(v, str))
+    metin = _tirnaksiz(' '.join(str(v) for v in p.values() if isinstance(v, str)))
     for kalip, ad in YASAK:
         if re.search(kalip, metin, re.I):
             hata.append(f'{p["id"]}: yasak kalıp — {ad}')
