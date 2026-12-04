@@ -419,12 +419,16 @@ Bugün yerini artemisinine ve sentetik ilaçlara bıraktı, ama bazı durumlarda
 
 İki hafta önce buradan tatlı pelini yazmıştım: sıtma ilacının öteki yarısı o. And dağları bir yanıyla, Asya öbür yanıyla aynı hastalığı çözmüş.
 
+Kinin kendi başına kullanılacak bir madde değil: kulak çınlaması, işitme kaybı ve kalp ritmi bozukluğu yapabilir. Tonik suyundaki miktar çok düşüktür.
+
 Kaynaklarıyla: bitkitabani.com/kinin""",
  threads="""Bir ülkenin armasında ağaç varsa, o ağacın hikâyesi büyüktür.
 
 Peru'nun armasında kınakına ağacı duruyor. Kabuğundaki kinin yüzyıllarca sıtmanın temel ilacıydı; tropik kuşakta yaşamayı mümkün kılan madde oydu.
 
 Bugün yerini artemisinine bıraktı ama bazı durumlarda hâlâ kullanılıyor. And dağları bir yanıyla, Asya öbür yanıyla aynı hastalığı çözmüş.
+
+Kinin kendi başına kullanılacak bir madde değil: kulak çınlaması, işitme kaybı ve kalp ritmi bozukluğu yapabilir.
 
 bitkitabani.com/kinin"""),
 
