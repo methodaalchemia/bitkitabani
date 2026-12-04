@@ -3,6 +3,87 @@
 
 YAZILAR = [
 {
+'slug': 'bir-ad-kac-bitki-halk-adlari-ve-tur-karisikligi',
+'tarih': '2026-12-04',
+'baslik': 'Bir ad, kaç bitki? Halk adları ile türler neden tutmuyor',
+'aciklama': 'Tahiti’de “ava” diye gösterilen bitkilerin yalnız sekizde biri gerçekten kava çıktı. Türkiye’de “kekik” beş ayrı cinsi kapsıyor. '
+            'Bir adın altında kaç tür olduğu bir ayrıntı değil: bir uyarının hangi bitkiye ait olduğunu belirleyen şey o. Kaynaklarıyla.',
+'giris': 'Etnobotanik kayıtta en kolay gözden kaçan hata, adın kendisinde saklıdır. Bir köyde anlatılan kullanım, aktardan alınan bitki ve laboratuvarda '
+         'incelenen örnek aynı halk adını taşıyabilir, ama aynı tür olmayabilir. Bu yazı o boşluğu dört ayrı yerden — Pasifik, Anadolu, Hindistan ve '
+         'Akdeniz — belgelenmiş vakalarla ele alıyor. Hiçbirinde bir kullanım önerilmiyor; mesele kullanımın hangi bitkiye ait olduğunun nasıl '
+         'kaybolduğu.',
+'bolumler': [
+ ('Ava: bir adın altındaki üç bitki',
+  ['Fransız Polinezyası’ndaki Société Adaları’nda 2026’da yayımlanan bir etnobotanik çalışma, Pasifik’in en bilinen ritüel bitkilerinden birinde '
+   'ölçülebilir bir karışıklık belgeledi [1]. Beş adada 28 kişiyle görüşüldü. {kava} (Piper methysticum) Tahiti dilinde “ava” diye anılıyor ve '
+   'toplumsal, tıbbi ve ritüel işlevleri olan geleneksel bir içeceğin hammaddesi.',
+   'Katılımcıların “ava” olarak gösterdiği 40 bitki kaydının yalnızca sekizde biri gerçekten kava çıktı. Yarıdan fazlası akraba bir tür olan '
+   'Piper latifolium’du. Fotoğrafla yapılan tanımada yanlış eşleştirmeler doğru olanlardan fazlaydı.',
+   'Buradaki sorun bir yanlış bilgi değil. Ad yaşamaya devam ederken altındaki bitki değişmiş. Kavanın kendi kayıtlı kullanımları, kısıtlamaları ve '
+   'kanıt durumu *Piper methysticum*’a ait; o bilgi, adı paylaşan akraba türe geçmiyor.']),
+ ('Kekik: tek ad, beş cins',
+  ['Aynı durum Anadolu’da daha büyük ölçekte var. Türkiye’de {kekik} adı tek bir bitkiyi değil, beş ayrı cinsi kapsıyor: Thymus, Origanum, Satureja, '
+   'Thymbra ve Coridothymus [2]. Yalnızca Thymus cinsi Türkiye’de kırk türle temsil ediliyor ve bunların on sekizi endemik.',
+   'Bu, adı kullanan herkesin yanıldığı anlamına gelmez; halk adı yerel ölçekte genellikle tutarlıdır. Sorun ölçek değiştirdiğinde çıkıyor. Bir ilde '
+   '“kekik” denen tür başka bir ilde başka bir cinsin üyesi olabilir, ve bir yayında “kekik” için bildirilen bileşim ya da uyarı hangi türe ait '
+   'olduğu yazılmadığında kullanılamaz hale gelir.',
+   'Sitenin her kayıtta Latince adı ve kullanılan kısmı yazmasının sebebi budur. Halk adı bilginin kapısını açar; bitkinin kimliğini bilimsel ad '
+   'güvenceye alır.']),
+ ('Aynı cinste olmak yetmez',
+  ['Karışıklık her zaman uzak akrabalar arasında olmuyor. Aynı cinsin iki türü de birbirinin yerine geçebiliyor ve bu daha tehlikeli, çünkü benzerlik '
+   'haklı görünüyor.',
+   'Katalogdaki {kutsaldevedikeni} bunun örneğidir: kabul edilen adı *Cnicus benedictus*, ama eşadı *Centaurea benedicta* olduğu için kaynaklarda '
+   'sık sık *Centaurea* cinsiyle birlikte anılır. Aynı cinsin adını taşımak, bir türün monografını, dozunu ya da kontrendikasyonunu akrabasına '
+   'devretmez.',
+   'Bu site bu yüzden mükerrer taramayı metin benzerliğiyle değil Latince adla yapar ve kardeş tür denetimini ayrı bir adım olarak koşar.']),
+ ('Adın kendisi yanıltabilir',
+  ['Bazen karışıklık türler arasında değil, adın söylediği şeyle gerçek arasındadır.',
+   '{demirhindi} bunun açık bir örneği. Ad “temr-i hindî”den, yani “Hint hurması”ndan geliyor [3]. Oysa türün doğal yayılışı Hindistan değil: '
+   'Dünya Bitki Listesi’ne göre doğal olarak yalnız Komorlar ve Madagaskar’da bulunuyor, Hindistan dahil bütün öteki yerlerde sonradan gelme. '
+   'Ad bir ticaret yolunu kaydetmiş, bir kökeni değil.',
+   'İkinci örnek {ejderkani}: “ejder kanı” tek bir bitkinin reçinesi değil, birbirinden uzak birkaç cinsin kırmızı reçinesine verilen ortak ad. '
+   'Bir ürünün adını bilmek, hangi ağaçtan geldiğini bilmek anlamına gelmiyor.',
+   'Üçüncüsü {okaliptus}: Türkiye’ye 1885’te Adana–Mersin demiryolu istasyonlarına dikilmekle girdi ve halk arasında “Sağlık ağacı”, “Sıtma ağacı”, '
+   '“Kızıl ağaç” ve “Bataklık ağacı” adlarını aldı [4]. Adların üçü bitkinin kendisini değil, dikildiği yere yüklenen beklentiyi anlatıyor; asıl '
+   'dikim amacı maden direğiydi.']),
+ ('Ad bir iddia taşıdığında',
+  ['En dikkat gerektiren hal, adın bir kullanım vaadi taşımasıdır. “Taş kıran” adı hem Latincede hem Türkçede hem de Amazon ve And dillerinde '
+   'birbirinden bağımsız biçimde ortaya çıkmış: Saxifraga cinsinin adı *saxum* (kaya) ve *frangere* (kırmak) sözcüklerinden gelir, Peru’da aynı '
+   'anlamı taşıyan “chancapiedra” adı ise bambaşka bir bitkiye, *Phyllanthus niruri*’ye verilir [5].',
+   'Peru’nun kuzeyinde Awajún topluluklarında *P. niruri* böbrek rahatsızlıklarına karşı taze bitki demlemesiyle kullanılıyor [5]. Bu kullanımın '
+   'insanda sınandığı tek çalışma elli altı hastalık, plasebosuz, tek kollu bir denemedir ve ölçülen değişim yalnız belirli alt gruplarda görülmüştür '
+   '[6]. Yani ad bir iddia taşıyor, kanıt onu karşılamıyor.',
+   'Saxifraga tarafında durum daha da zayıf: adın kaya yarıklarında yetişmesinden mi yoksa eski bir idrar taşı kullanımından mı geldiği kaynaklar '
+   'arasında tartışmalı, ve bu taramada Türkiye’de Saxifraga’nın böbrek taşı için halk kullanımına dair bir kayıt bulunamadı.',
+   'Bir adın iki kıtada aynı anlamı taşıması, iki bitkinin aynı işi yaptığını göstermez. Çoğu zaman gösterdiği tek şey, insanların bitkilere '
+   'umduklarının adını vermesidir.']),
+ ('Pratikte ne değişir',
+  ['Bu yazıdaki vakaların ortak sonucu şu: bir uyarı, bir doz ya da bir kontrendikasyon ancak ait olduğu türle birlikte taşınabilir. Halk adıyla '
+   'taşındığında yolda değişir.',
+   'Bu yüzden bu sitedeki her kayıt Latince adı, kullanılan kısmı ve varsa yöresel adları ayrı ayrı yazar; yöresel ad ile tür arasındaki bağ '
+   'kaynağıyla birlikte kaydedilir. Bir türün EMA ya da TİTCK monografı varsa o monografın hangi türe ait olduğu denetlenir ve cins düzeyindeki '
+   'eşleşmeler kullanılmaz, doğrulanır.',
+   'Okur için pratik karşılığı daha sade: aktardan alınan bir bitkinin Latince adını sormak, bir yazıda okunan uyarının hangi türe ait olduğuna '
+   'bakmak. Ad ortaksa bilgi ortak değildir.']),
+],
+'kaynaklar': [
+ ['Wan F, Ho R, Taputuarai R, Chassagne F (2026) “Ava” in the Society Islands: ethnobotany and species confusion. Journal of Ethnobiology and Ethnomedicine',
+  'https://doi.org/10.1186/s13002-026-00983-5'],
+ ['Terler Bulut G, Özek G, Küçük M (2023) Türkiye’de “kekik” adıyla anılan taksonlar. Biological Diversity and Conservation 16(1):38–50',
+  'https://dergipark.org.tr/tr/pub/biodicon'],
+ ['Erdem A ve ark. (2026) Demirhindi: ad kökeni ve kullanım tarihi. Akademik Gıda 24:33–44',
+  'https://doi.org/10.24323/akademik-gida.2003988'],
+ ['Baya A, İvrendi A, Duman A (2023) Okaliptüsün Türkiye’ye girişi ve halk adları. İçel Dergisi 3(1):42–46',
+  'https://dergipark.org.tr/tr/pub/icel'],
+ ['Quispe Silva K, Epiquien Chancahuana M, Sepúlveda-Loyola W (2025) Chancapiedra (Phyllanthus niruri) among Awajún communities, Cajamarca, Peru. Ethnobotany Research and Applications 31:36',
+  'https://ethnobotanyjournal.org/index.php/era/article/view/5996'],
+ ['Pucci ND, Nahas WC ve ark. (2018) Effect of Phyllanthus niruri on metabolic parameters of patients with kidney stone. International Brazilian Journal of Urology 44(4):758–764',
+  'https://pmc.ncbi.nlm.nih.gov/articles/PMC6092661/'],
+],
+'bitkiler': ['kava', 'kekik', 'kutsaldevedikeni', 'demirhindi', 'ejderkani', 'okaliptus'],
+'semboller': [],
+},
+{
 'slug': 'soguk-alginligi-icin-kullanilan-bitkiler-ne-yapar-ne-yapmaz',
 'tarih': '2026-11-25',
 'baslik': 'Soğuk algınlığı için kullanılan bitkiler: ne yaparlar, ne yapmazlar',
