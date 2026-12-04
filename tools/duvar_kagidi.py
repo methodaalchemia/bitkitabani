@@ -46,6 +46,9 @@ P = {p['id']: p for p in D['P']}
 META = json.load(open(os.path.join(HERE, 'img', 'tanima', 'meta.json'),
                      encoding='utf-8'))
 
+def temiz(t):
+    return re.sub(r'\s*\[\d+\]', '', str(t or '')).strip()
+
 def up(t):
     return t.replace('i', 'İ').replace('ı', 'I').upper()
 
@@ -89,32 +92,31 @@ TAKIM = [
      lambda q: set(q.get('kat') or []) & {'tutsu', 'ritual'}),
 ]
 
-def takim(slug, baslik, idler):
-    """Koyu zemin: Eda'nın seçimi. Akışta krem pinlerin arasında ayrışıyor ve
-    levhanın yeşili koyu zeminde daha doygun duruyor. Levha kutusu krem
-    kalıyor — taramanın kendi zemini koyuya boyanınca çizgi kayboluyor."""
+def duvar(pid):
+    """Tek levha, tam kadraj. Duvar kâğıdı pininde değer görselin kendisinde:
+    insan ekranına koymak için kaydeder. On iki levhayı bir ızgaraya koymak
+    bunu öldürüyordu — her levha 300 piksele düşüyor, kimse kullanamıyor.
+
+    Izgara şikâyet pinlerinde doğru, çünkü orada değer listenin kendisinde.
+    """
+    q = P[pid]
     c = Card(KOYU)
-    c.text(M, 54, up('Bitki Tabanı'), MONO, 'Regular', 24, SIS, ls=2)
-    y = c.text(M, 96, baslik, SRF, 'Bold', 66, KREM, maxw=W - 2 * M, lh=74)
-    yi = c.text(M, y + 70, 'Köhler ve Thomé levhaları — kamu malı', SNS,
-                'Regular', 27, SIS, maxw=W - 2 * M, lh=36)
-    sut, AR = 3, 14
-    sat = -(-len(idler) // sut)
-    Y0, Y1 = yi + 46, H - 140
-    gw = (W - 2 * M - (sut - 1) * AR) / float(sut)
-    gh = (Y1 - Y0 - (sat - 1) * AR) / float(sat)
-    for i, pid in enumerate(idler):
-        cx = M + (i % sut) * (gw + AR); cy = Y0 + (i // sut) * (gh + AR)
-        c.rect(cx, cy, gw, gh, fill=KREM, rx=10)
-        c.image(cx + 8, cy + 8, gw - 16, gh - 48, levha(pid, KREM))
-        c.text(cx + gw / 2, cy + gh - 32, P[pid]['tr'], SRF, 'Bold', 25, INK,
-               anchor='middle', maxw=gw - 12)
-    c.rect(M, H - 108, W - 2 * M, 2, fill='#3a463e')
-    c.text(M, H - 84, 'Telefon ve masaüstü için, serbestçe kullanılır.', SNS,
-           'Regular', 25, SIS, maxw=620)
-    c.text(W - M, H - 80, 'bitkitabani.com', MONO, 'Regular', 25, '#c08478',
-           anchor='end')
-    return c.save(slug + '.svg')
+    c.text(W / 2, 86, up('Bitki Tabanı'), MONO, 'Regular', 22, SIS, ls=4,
+           anchor='middle')
+    PM = 54
+    kh = H - 400
+    c.rect(PM, 140, W - 2 * PM, kh, fill=KREM, rx=6)
+    c.image(PM + 28, 168, W - 2 * PM - 56, kh - 56, levha(pid, KREM))
+    c.text(W / 2, H - 232, q['tr'], SRF, 'Bold', 54, KREM, anchor='middle',
+           maxw=W - 2 * PM)
+    c.text(W / 2, H - 168, q['la'], SRF, 'Italic', 30, SIS, anchor='middle',
+           maxw=W - 2 * PM)
+    c.rect(W / 2 - 60, H - 120, 120, 1, fill='#55503f')
+    c.text(W / 2, H - 92, temiz(q.get('fam')), SNS, 'Regular', 24, SIS,
+           anchor='middle')
+    c.text(W / 2, H - 42, up('bitkitabani.com'), MONO, 'Regular', 19, '#c08478',
+           ls=3, anchor='middle')
+    return c.save(pid + '.svg')
 
 def jpg_cevir(sluglar):
     from playwright.sync_api import sync_playwright
@@ -132,14 +134,8 @@ def jpg_cevir(sluglar):
 
 if __name__ == '__main__':
     os.makedirs(SVG_DIZIN, exist_ok=True)
-    yazilan = []
-    for slug, baslik, kosul in TAKIM:
-        idler = sec(kosul, slug)
-        if len(idler) < 6:
-            print('ATLANDI %-10s yalnız %d levha' % (slug, len(idler)))
-            continue
-        takim(slug, baslik, idler)
-        yazilan.append(slug)
-        print('%-10s %2d levha' % (slug, len(idler)))
-    jpg_cevir(yazilan)
-    print('%d takım -> %s' % (len(yazilan), HEDEF))
+    havuz = sorted(i for i in P if kamu(i))
+    for pid in havuz:
+        duvar(pid)
+    jpg_cevir(havuz)
+    print('%d duvar kâğıdı -> %s' % (len(havuz), HEDEF))

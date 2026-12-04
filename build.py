@@ -2593,19 +2593,24 @@ _pfeed('pinterest-motif.xml', 'Bitki Tabanı: kilim motifleri ve semboller',
               f'/img/pin/{mo["slug"]}.png', _d0)
         for mo in MOTIFLER if os.path.exists(os.path.join(HERE, 'img', 'pin', mo['slug'] + '.png'))])
 
-# botanik duvar kâğıdı takımları (Köhler/Thomé levhaları, kamu malı)
-_DUVAR = [('anadolu', 'Anadolu bitkileri: 12 botanik duvar kâğıdı'),
-          ('mutfak', 'Mutfak bitkileri: 12 botanik duvar kâğıdı'),
-          ('amerika', 'And ve Amazon bitkileri: 12 botanik duvar kâğıdı'),
-          ('tutsu', 'Tütsü ve ritüel bitkileri: 12 botanik duvar kâğıdı')]
+# botanik duvar kâğıdı (Köhler/Thomé levhaları, kamu malı; tek levha tek pin)
+# Değer görselin kendisinde: insan ekranına koymak için kaydeder. Izgaraya
+# koymak bunu öldürüyordu — her levha 300 piksele düşüyordu.
+def _duvar_desc(q):
+    v = TANIMA.get(q['id'] + ':cizim') or {}
+    a = duz(v.get('artist') or '').split(',')[0].strip()
+    p = ['%s (%s), %s familyası.' % (q['tr'], short_la(q), q['fam'].split(' ')[0])]
+    if a:
+        p.append('19. yüzyıl botanik levhası: %s. Kamu malı, serbestçe kullanılır.' % a)
+    p.append(_ilk_cumle(q.get('ilginc')))
+    return ' '.join(x for x in p if x)
+
 _pfeed('pinterest-duvar.xml', 'Bitki Tabanı: botanik duvar kâğıtları',
-       'Köhler ve Thomé’nin 19. yüzyıl tıbbi bitki levhalarından duvar kâğıdı takımları. Kamu malı.',
-       [_pimg(bas, '/katalog/',
-              'On iki levha bir arada: telefon ve masaüstü için serbestçe kullanılır. '
-              'Her bitkinin kaynaklı kaydı katalogda.',
-              f'/img/duvar-pin/{slug}.jpg', _d0)
-        for slug, bas in _DUVAR
-        if os.path.exists(os.path.join(HERE, 'img', 'duvar-pin', slug + '.jpg'))])
+       'Köhler ve Thomé’nin 19. yüzyıl tıbbi bitki levhaları, telefon ve masaüstü için. Kamu malı.',
+       [_pimg('%s duvar kâğıdı (%s)' % (q['tr'], short_la(q)), f'/{q["id"]}/',
+              _duvar_desc(q), f'/img/duvar-pin/{q["id"]}.jpg', _d0)
+        for q in P
+        if os.path.exists(os.path.join(HERE, 'img', 'duvar-pin', q['id'] + '.jpg'))])
 
 # şikâyet ızgaraları (bir pinde o derde kayıtlı bitkilerin tamamı; pin
 # /rehber/<slug>/ sayfasına iniyor, ızgara o sayfanın kendi listesinden kuruluyor)
