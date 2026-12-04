@@ -539,7 +539,7 @@ def ek_postlar(data, day, out_root, days=7):
             d.line([(80, ty + 42), (116, ty + 42)], fill=KREM, width=3)
             d.text((136, ty + 14), ad, font=sans(42), fill=(255, 248, 244))
             ty += 88
-        d.text((80, H - 92), 'Hekiminize ya da eczacınıza söyleyin', font=serif(32), fill=(255, 226, 218))
+        d.text((80, H - 92), 'Hekiminize ya da eczacınıza danışın', font=serif(32), fill=(255, 226, 218))
         u = 'bitkitabani.com'
         d.text((W - 80 - d.textlength(u, font=mono(28)), H - 88), u, font=mono(28), fill=(255, 214, 204))
         return im
@@ -609,9 +609,9 @@ def ek_postlar(data, day, out_root, days=7):
             _sinif = ilac_siniflari(not_)
             ims = [uyari_slide(p, _sinif),
                    paper_slide(p, 'Güvenlik notu', p['tr'], not_, 2, 3),
-                   paper_slide(p, 'Ne yapmalı', 'İlaç kullanıyorsanız sorun', 'Bitkisel ürün kullanmadan önce hekiminize ya da eczacınıza söyleyin — özellikle sürekli ilaç kullanıyorsanız.\n\nKaynaklarıyla: bitkitabani.com/' + pid + '\n\nKaydedin, eczaneye giderken bakın. 🔖', 3, 3)]
+                   paper_slide(p, 'Ne yapmalı', 'İlaç kullanıyorsanız sorun', 'Bitkisel ürün kullanmadan önce hekiminize ya da eczacınıza danışın — özellikle sürekli ilaç kullanıyorsanız.\n\nKaynaklarıyla: bitkitabani.com/' + pid + '\n\nKaydedin, eczaneye giderken bakın. 🔖', 3, 3)]
             cap = (f'{p["tr"]} ve ilaçlar: dikkat gereken yer 💊\n\n{not_}\n\n'
-                   f'Bitkisel ürün kullanmadan önce hekiminize ya da eczacınıza söyleyin.\n\n'
+                   f'Bitkisel ürün kullanmadan önce hekiminize ya da eczacınıza danışın.\n\n'
                    f'Kaynaklarıyla tamamı: bitkitabani.com/{pid} (bağlantı profilde)\n\n'
                    f'Bilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez.\n\n'
                    f'#ilaçetkileşimi #bitkiçayı #{re.sub(r"[^a-zçğıöşü]", "", p["tr"].lower())} #güvenlik')
