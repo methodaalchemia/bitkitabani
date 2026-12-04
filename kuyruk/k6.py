@@ -38,7 +38,7 @@ Q = [
              'No interaction has been studied. Some compounds in the resin inhibit platelet aggregation in cell studies, so a theoretical concern exists; anyone on these medicines should ask their doctor first.')],
  'kaynak': [('Al-Okaishi A, “Exploring the historical distribution of Dracaena cinnabari using ethnobotanical knowledge on Socotra Island, Yemen”, J Ethnobiol Ethnomed, 2021 (PMID 33794944)', P + '33794944/'),
             ('Al-Fatimi M, “Ethnobotanical survey of Dracaena cinnabari and investigation of the pharmacognostical properties, antifungal and antioxidant activity of its resin”, Plants, 2018 (PMID 30373099)', P + '30373099/'),
-            ('Gupta D ve ark. derlemesi, “Phytochemistry and pharmacological activities of Dracaena cinnabari resin”, BioMed Research International, 2021 (PMID 34337055)', P + '34337055/'),
+            ('Al-Awthan YS ve ark. derlemesi, “Phytochemistry and pharmacological activities of Dracaena cinnabari resin”, BioMed Research International, 2021 (PMID 34337055)', P + '34337055/'),
             ('Al-Afifi NA ve ark., “Acute and sub-acute oral toxicity of Dracaena cinnabari resin methanol extract in rats”, BMC Complement Altern Med, 2018 (PMID 29402248)', P + '29402248/'),
             ('Sousa Â ve ark., “Flavylium chromophores as species markers for dragon’s blood resins from Dracaena and Daemonorops trees”, J Chromatogr A, 2008 (PMID 18817913)', P + '18817913/'),
             ('Baumer U, Dietemann P, “Identification and differentiation of dragon’s blood in works of art using gas chromatography/mass spectrometry”, Anal Bioanal Chem, 2010 (PMID 20349349)', P + '20349349/'),

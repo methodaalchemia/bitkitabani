@@ -56,7 +56,7 @@ def _binom(s):
     yanlış 'cins düzeyi tuzağı' hatası üretiyordu.
     """
     import re as _re
-    mm = _re.search(r'\\b([A-Z][a-z]{2,})\\s+([a-z][a-z\\-]{2,})', s or '')
+    mm = _re.search(r'\b([A-Z][a-z]{2,})\s+([a-z][a-z\-]{2,})', s or '')
     return f'{mm.group(1)} {mm.group(2)}'.lower() if mm else ''
 
 
@@ -119,7 +119,7 @@ def yeni_idler():
     return sorted(set(out))
 
 
-def ema_kontrol(p, hata):
+def ema_kontrol(p, hata, uyari):
     """"EMA monografı yok" diyorsak EMA'da gerçekten yok mu — TÜR düzeyinde."""
     d = ema_dizin()
     if d is None:
@@ -139,7 +139,13 @@ def ema_kontrol(p, hata):
         hata.append(f'{p["id"]}: "EMA monografı yok" diyor ama EMA bu tür için monograf vermiş '
                     f'({tam[0].get("latin")}) — {tam[0].get("sayfa")}')
     # cins düzeyi tuzağı: EMA'da yalnız akraba tür varsa ve biz "var" diyorsak
-    if p.get('ema') and not tam:
+    _cins_duzeyi = (not _b) or re.search(r'\btürleri\b|\bspp\.|\bsp\.', tur, re.I) or ',' in tur
+    if p.get('ema') and not tam and _cins_duzeyi:
+        # Kayıt kendisi cins ya da çok türlü ("Sideritis türleri", "Salix alba,
+        # S. purpurea") — ortada ihlal edilecek bir tür iddiası yok, monograf da
+        # zaten o düzeyde. Tür düzeyi tuzağı burada tanımsız; uyarı yeter.
+        uyari.append(f'{p["id"]}: kayıt cins/çok tür düzeyinde, EMA eşleşmesi tür düzeyinde doğrulanamadı')
+    elif p.get('ema') and not tam:
         cins = tur.split()[0].lower()
         akraba = [k for k in d.values() if cins in ((k.get('latin') or '') + ' ' + (k.get('tur') or '')).lower()]
         if akraba:
@@ -242,14 +248,32 @@ def kaynak_kontrol(p, hata):
             continue
         yil = (k.get('pubdate') or '')[:4]
         yazar = sade((k.get('authors') or [{}])[0].get('name', '')).split()[0] if k.get('authors') else ''
-        if yil and yil not in ad:
+        _surekli = re.search(r'LiverTox|Lactation Database|LactMed|StatPearls|GeneReviews', ad, re.I)
+        if yil and yil not in ad and not _surekli:
+            # LactMed ve LiverTox sürekli güncellenen veritabanları; PubMed bir yıl
+            # atasa da künyede yıl vermemek doğru, çünkü girdi tarihsiz yaşıyor.
             hata.append(f'{p["id"]}: PMID {pmid} yılı {yil}, künyede yok — {ad[:60]}')
         if yazar and yazar not in sade(ad):
             hata.append(f'{p["id"]}: PMID {pmid} ilk yazarı "{yazar}", künyede geçmiyor — {ad[:60]}')
 
 
+_TIRNAK = re.compile(r'["\u201c\u201d\u00ab\u00bb\u2018\u2019][^"\u201c\u201d\u00ab\u00bb\u2018\u2019]{0,200}?["\u201c\u201d\u00ab\u00bb\u2018\u2019]')
+
+
+def _tirnaksiz(s):
+    """Tırnak içindeki alıntıları çıkar.
+
+    Yasak kalıp denetimi kendi ağzımızdan kurulan iddiayı arıyor. Ama site
+    pazarlama iddialarını alıntılayıp çürütüyor: goji kaydı '"kansere iyi
+    gelir" iddiaları kanıtlanmamıştır' diyor. Tırnak içi sayılırsa denetim
+    siteyi tam da yapmak istediği şey için cezalandırıyor — dört canlı kayıtta
+    tam olarak bu oldu.
+    """
+    return _TIRNAK.sub(' ', s or '')
+
+
 def dil_kontrol(p, hata, uyari):
-    metin = ' '.join(str(v) for v in p.values() if isinstance(v, str))
+    metin = _tirnaksiz(' '.join(str(v) for v in p.values() if isinstance(v, str)))
     for kalip, ad in YASAK:
         if re.search(kalip, metin, re.I):
             hata.append(f'{p["id"]}: yasak kalıp — {ad}')
@@ -275,7 +299,7 @@ def main(idler):
         p = K.get(i)
         if not p:
             hata.append(f'{i}: kayıt bulunamadı'); continue
-        ema_kontrol(p, hata)
+        ema_kontrol(p, hata, uyari)
         titck_kontrol(p, uyari)
         kaynak_kontrol(p, hata)
         dil_kontrol(p, hata, uyari)

@@ -99,22 +99,22 @@ Q = [
             ('Mohammadifard N ve ark., “The effect of tree nut, peanut, and soy nut consumption on blood '
              'pressure” / badem ve kardiyovasküler risk etmenleri üzerine randomize çalışmaların '
              'meta-analizi, Advances in Nutrition, 2019 (PMID 31243439)', P + '31243439/'),
-            ('Eslampour E ve ark., “The effect of almond intake on lipid profile: a systematic review and '
+            ('Asbaghi O ve ark., “The effect of almond intake on lipid profile: a systematic review and '
              'meta-analysis of randomized controlled trials”, Food & Function, 2021 (PMID 33586744)', P + '33586744/'),
             ('Creedon AC ve ark., “The impact of almonds and almond processing on gastrointestinal '
              'physiology, luminal microbiology, and gastrointestinal symptoms”, American Journal of '
              'Clinical Nutrition, 2022 (PMID 36130222)', P + '36130222/'),
-            ('Crosby L ve ark., “Almonds as a preload: postprandial glycaemia in prediabetes”, Clinical '
+            ('Gulati S ve ark., “Almonds as a preload: postprandial glycaemia in prediabetes”, Clinical '
              'Nutrition ESPEN, 2023 (PMID 36963852)', P + '36963852/'),
             ('Sánchez-Pérez R ve ark., “Mutation of a bHLH transcription factor allowed almond '
              'domestication”, Science 364(6445): 1095–1098, 2019 (PMID 31197015)', P + '31197015/'),
-            ('Dubois AEJ ve ark., “Pru du 6 as a marker allergen for almond allergy”, Allergy, 2021 '
+            ('Kabasser S ve ark., “Pru du 6 as a marker allergen for almond allergy”, Allergy, 2021 '
              '(PMID 33020913)', P + '33020913/'),
-            ('Bolarinwa IF ve ark., “Amygdalin: toxicity and determination in plant seeds”, Molecules, '
+            ('Jaszczak-Wilke E ve ark., “Amygdalin: toxicity and determination in plant seeds”, Molecules, '
              '2021 (PMID 33924691)', P + '33924691/'),
-            ('Seghizzi P ve ark., “Cyanide poisoning with severe lactic acidosis after bitter almond '
+            ('Sanchez-Verlaan P ve ark., “Cyanide poisoning with severe lactic acidosis after bitter almond '
              'ingestion”, Intensive Care Medicine, 2011 (PMID 20845029)', P + '20845029/'),
-            ('Geiser F ve ark., “Tree nut allergy: a review”, Postępy Dermatologii i Alergologii, 2021 '
+            ('Kuźmiński A ve ark., “Tree nut allergy: a review”, Postępy Dermatologii i Alergologii, 2021 '
              '(PMID 34658691)', P + '34658691/')],
  'rel': ['mese', 'alic', 'arpa', 'mercimek'],
  'en': {'name': 'Almond',
@@ -248,11 +248,11 @@ Q = [
             ('Sauder KA ve ark., “Effects of pistachios on the lipid/lipoprotein profile, '
              'hemodynamics and heart rate variability in type 2 diabetes”, Journal of the American Heart '
              'Association, 2014 (PMID 24980134)', P + '24980134/'),
-            ('Ghanavati M ve ark., “Pistachios and metabolic syndrome: a systematic review and '
+            ('Baghery F ve ark., “Pistachios and metabolic syndrome: a systematic review and '
              'meta-analysis of randomized controlled trials”, Nutrition Reviews, 2022 (PMID 35689651)', P + '35689651/'),
-            ('Elvan Çağlar Çıtak ve ark. / NUT CRACKER çalışması, “Oral immunotherapy for '
+            ('Elizur A ve ark. / NUT CRACKER çalışması, “Oral immunotherapy for '
              'cashew–pistachio allergy”, Allergy, 2022 (PMID 35000223)', P + '35000223/'),
-            ('Gradman J ve ark., “Clinical cross-reactivity between mango, pistachio and cashew in '
+            ('Azcona OM ve ark., “Clinical cross-reactivity between mango, pistachio and cashew in '
              'children”, Journal of Allergy and Clinical Immunology: In Practice, 2020 (PMID 32531479)', P + '32531479/'),
             ('Noorbakhsh R ve ark., “Pistachio allergy: prevalence and in vitro cross-reactivity with '
              'other tree nuts”, Allergology International, 2011 (PMID 21593580)', P + '21593580/')],
@@ -368,13 +368,13 @@ Q = [
              'Plant Science 12: 628439, 2021 (PMID 33841458)', P + '33841458/'),
             ('Fuller DQ, “Contrasting patterns in crop domestication and domestication rates: recent '
              'archaeobotanical insights from the Old World”, Annals of Botany, 2007 (PMID 17495986)', P + '17495986/'),
-            ('Moravek D ve ark., “Daily lentil consumption and fasting cholesterol, postprandial glucose '
+            ('Chamberlin ML ve ark., “Daily lentil consumption and fasting cholesterol, postprandial glucose '
              'and inflammation”, Nutrients 16(3): 419, 2024 (PMID 38337705)', P + '38337705/'),
-            ('Ramdath DD ve ark., “Lentil consumption slows the progression of insulin resistance without '
+            ('Wilson SMG ve ark., “Lentil consumption slows the progression of insulin resistance without '
              'increasing gastrointestinal symptoms”, Nutrition Research, 2022 (PMID 36122501)', P + '36122501/'),
-            ('Mollard RC ve ark., “Replacing rice or potatoes with lentils lowers postprandial glycemia”, '
+            ('Moravek D ve ark., “Replacing rice or potatoes with lentils lowers postprandial glycemia”, '
              'Journal of Nutrition, 2018 (PMID 29659967)', P + '29659967/'),
-            ('Podder R ve ark., “Iron-fortified lentil and iron status in adolescent girls: a double-blind '
+            ('Yunus FM ve ark., “Iron-fortified lentil and iron status in adolescent girls: a double-blind '
              'cluster-randomized trial”, Journal of Nutrition, 2024 (PMID 38458577)', P + '38458577/')],
  'rel': ['bugday', 'arpa', 'badem'],
  'en': {'name': 'Lentil',
@@ -506,11 +506,11 @@ Q = [
             ('Ho HVT ve ark., “The effect of oat and barley β-glucan on LDL-cholesterol, non-HDL-cholesterol '
              'and apoB: a systematic review and meta-analysis of randomised controlled trials”, '
              'European Journal of Clinical Nutrition, 2016 (PMID 27273067)', P + '27273067/'),
-            ('Talati R ve ark., “The lipid-lowering capacity of barley β-glucan: a meta-analysis of '
+            ('AbuMweis SS ve ark., “The lipid-lowering capacity of barley β-glucan: a meta-analysis of '
              'randomized controlled trials”, European Journal of Clinical Nutrition, 2010 (PMID 20924392)', P + '20924392/'),
             ('Talati R ve ark., “The effects of barley-derived soluble fiber on serum lipids”, '
              'Annals of Family Medicine, 2009 (PMID 19273871)', P + '19273871/'),
-            ('Wang Y ve ark., “Barley β-glucan, faecal bile acid excretion and short-chain fatty acids in '
+            ('Thandapilly SJ ve ark., “Barley β-glucan, faecal bile acid excretion and short-chain fatty acids in '
              'mildly hypercholesterolaemic adults”, Food & Function, 2018 (PMID 29872803)', P + '29872803/'),
             ('Rubio-Tapia A ve ark., “American College of Gastroenterology Guidelines Update: Diagnosis and '
              'Management of Celiac Disease”, American Journal of Gastroenterology, 2023 (PMID 36602836)', P + '36602836/'),
