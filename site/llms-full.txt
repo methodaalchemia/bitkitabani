@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 342 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 343 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10873,3 +10873,51 @@ Karıştırma riski: Meyvesi karıştırılmaz; sorun yaprak ve çekirdek: yapra
 
 ### İlginç bilgi
 Avokado üzerine en sağlam kanıt, avokadonun kendisine değil yağının "sabunlaşmayan" kalıntısına ait: Fransa’da otuz yıldır reçeteyle verilen ASU, dizde işe yarıyor, kalçada yaramıyor. Meyve için ise elimizde 500 kişilik randomize veri ve bir "düşük kesinlik" damgası var. En çok aranan bitkilerden birinin kanıt dosyası böyle: bir ilaç fraksiyonu, bir besin, ve ikisini birbirine karıştıran bir piyasa.
+
+## Peygamber çiçeği (Centaurea cyanus L.)
+
+URL: https://bitkitabani.com/peygambercicegi/
+Familya: Asteraceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Çiçek (*Cyani flos*) — dil şeklindeki kenar çiçekleri.
+Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+
+### Geleneksel kullanım
+- Göz iltihabı: Macar etnobotanik literatürünün 1578–2021 arasını tarayan 2023 tarihli bir derleme, bu türün en sık göz iltihabını iyileştirmek için kullanıldığını yazar. Derleme aynı taramada haşhaş ve hezaren için başka kullanımlar bulmuştur; peygamber çiçeğini ayıran şey göz kullanımının baskınlığıdır. Bu bir geleneksel kayıttır: aynı derleme insanda yapılmış bir denemeye atıf vermez.
+- Süs ve tören: Aynı derleme türün bahçede yetiştirildiğini ya da yabandan buket için toplandığını, hasat şenliklerinin ve dinî törenlerin — özellikle Corpus Christi alaylarının — değişmez parçası olduğunu kaydeder.
+- Yemeklik çiçek: Çiçeği yenebilir çiçek olarak kullanılır. 2019 tarihli bir besin bileşimi çalışması taze çiçekte en çok suyun, sonra toplam diyet lifinin bulunduğunu ölçmüştür; başlıca çoklu doymamış yağ asitleri linoleik ve α-linolenik asittir, başlıca karotenoit lutein, başlıca organik asitler malik, süksinik ve sitrik asittir.
+
+### Hazırlama
+Resmî bir monografta kabul edilmiş doz yoktur; ne EMA’nın ne TİTCK’nin bu tür için monografı bulunuyor. Dayanak alınan kaynaklarda insanda sınanmış bir hazırlama biçimi ya da miktar da verilmemiştir, bu yüzden bu sayfa bir ölçü yazmıyor. Yenebilir çiçek olarak kullanımı mutfak ölçeğindedir.
+
+### Araştırmalar ne gösteriyor
+İnsanda yapılmış tek bir klinik çalışma yoktur. Eldeki bütün ölçümler tüp içi ya da hayvan düzeyindedir ve bu sayfada olduğu gibi yazılmıştır.
+
+2026 tarihli bir çalışma çiçekten altı ayrı özüt hazırlamış ve tüp içinde ölçmüştür: toplam 35 fenolik bileşik saptanmış, yağı alınmış etanol özütü en yüksek fenolik içeriği vermiş (42,18 mg/g kuru ağırlık), baskın bileşenler apigenin türevleridir. Aynı özütün antioksidan kapasitesi DPPH yönteminde 240,34, ABTS’de 170,53, FRAP’ta 189,93 µmol TE/g ölçülmüş; antimikrobiyal etkisi orta bulunmuş, en belirgin olarak *E. coli*’ye karşı (MIC 0,5 mg/mL). Özüt 5 mg/mL’ye kadar L929 ve Hs68 fibroblastlarında hücre öldürücü çıkmamıştır. Bunların hiçbiri insanda bir etki ölçümü değildir.
+
+2024 tarihli bir çalışma suyla hazırlanmış çiçek özütünü fare ve hücre kültüründe, deksametazonun yol açtığı kas kaybına karşı sınamıştır. C2C12 kas hücrelerinde oksidatif stresi azalttığı, kas lifi gelişimini ve ATP üretimini artırdığı bildirilmiştir; farede kavrama gücü ve egzersiz başarımı iyileşmiştir. Çalışma düzeneği kannabinoit reseptörleri üzerinden açıklamakta ve bağırsak mikrobiyotasındaki değişimi de bildirmektedir. Bu bir hayvan çalışmasıdır; insanda karşılığı bilinmiyor.
+
+2022 tarihli bir yapı çalışması taç yapraklardaki salgı dokusunu göstermiş ve uçucu bileşikleri ilk kez ölçmüştür: baskın grup seskiterpenlerdir, en yüksek oranı β-karyofilen (%26,17) ve α-humulen (%9,77) taşır.
+
+2026 tarihli bir sindirim çalışması, yenebilir çiçeklerin antosiyaninlerinin sindirimden büyük ölçüde sağ çıkmadığını ölçmüştür: bağırsak evresinden sonra geri kazanım ağız evresine göre %62,69’a varan oranda düşmüş, sindirilmiş özütlerde hücre tabakasından geçiş %67,53’e varan oranda azalmıştır. Yani çiçeğin rengini veren bileşikler, yendiğinde aynı miktarda kana geçmiyor.
+
+### Güvenlik
+Bu tür için resmî bir güvenlilik değerlendirmesi yoktur — ne EMA’nın ne TİTCK’nin monografı var — ve dayanak alınan kaynaklarda insanda yapılmış bir güvenlilik çalışması bulunamadı. Aşağıdakiler bilinen bilginin sınırlarıdır, bir güvenlik belgesi değil.
+
+Bitki papatyagillerdendir (Asteraceae). Bu familyanın üyelerine karşı aşırı duyarlılık bilinen bir sorundur ve ayrı bir tür için ölçülmemiş olması yokluğunu göstermez; papatya, kasımpatı ya da ambrozyaya tepkisi olanların dikkatli olması gerekir.
+
+Yabandan toplamakla ilgili ayrı bir mesele var. Peygamber çiçeği aynı anda hem yenebilir çiçek hem de tahıl tarlalarının yabani otudur ve bu yüzden herbisitle ilaçlanan bir bitkidir. 2023 tarihli bir çalışma, asetolaktat sentaz baskılayıcı herbisitlere direnç kazanmış biyotiplerin çiçeklerinde antosiyanin dışı polifenol profilinin anlamlı biçimde değiştiğini ölçmüştür. Yani tarladan toplanan çiçeğin bileşimi bahçede yetişenle aynı olmayabilir; ilaçlanmış tarla kenarından toplamak önerilmez.
+
+Gebelik, emzirme ve çocuklar için dayanak alınan kaynaklarda ayrı bir değerlendirme yoktur. Bu bir bilgi yokluğudur, güvenlik kaydı değil.
+
+### İlaç etkileşimleri
+- Bilinen bir etkileşim kaydı yok: Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur ve resmî monografı bulunmadığı için kurumsal bir etkileşim listesi de yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.
+
+### Doğada
+Nerede yetişir: Kew tek yıllık ve ılıman iklim bitkisi olarak kaydeder. Doğal yayılışı Orta ve Doğu Akdeniz’dir; tahıl tarlası, nadas ve yol kenarı gibi işlenmiş ya da bozulmuş açık alanlarda yetişir.
+Toplama mevsimi: Tek yıllık bir bitkidir; tahıl tarlalarında ve kenarlarında ilkbahar sonu ile yaz başı arasında çiçek açar.
+Yöresel adlar: 
+Karıştırma riski: Üç bitki benzer adlarla anılıyor, üçü ayrı türdür. Peygamber çiçeği *Centaurea cyanus*’tur. [[peygambersupurgesi]] ise *Artemisia annua*, bambaşka bir cinstendir. [[kutsaldevedikeni]] (*Cnicus benedictus*, eşadı *Centaurea benedicta*) aynı cinsin eşadını taşır ve kaynaklarda ona da "peygamber" ile başlayan adlar verilir. Bir türün kullanımı, monografı ve kısıtlamaları akrabasına ait değildir; bu sayfadaki hiçbir bilgi o iki kayda taşınamaz.
+
+### İlginç bilgi
+Çiçeğin mavisi bir boyanın rengi değil, bir demir kompleksinin rengidir. 2026 tarihli bir çalışma tüp içinde mavi pigmenti yeniden kurarak maviye dönüşü sağlayan başlıca metal iyonunun Fe³⁺ olduğunu ve siyanidin ile demirin mol oranının belirleyici olduğunu göstermiştir. Aynı çalışma bitkide demir dengesini düzenleyen *CcVIT1a* genini susturduğunda çiçeğin renginin maviden mora kaydığını bildirmiştir.
+
+İkinci bir şey: Kew’in kayıtlarına göre tür 145 bölgede bulunuyor ama bunların yalnız on birinde doğal. Doğal yayılış Arnavutluk, Bulgaristan, Doğu Ege Adaları, Yunanistan, İtalya, Lübnan-Suriye, Balkan Yarımadası’nın kuzeybatısı, Romanya, Sicilya ve Türkiye’dir. Alabama’da, Alaska’da, Alberta’da ve diğer 134 bölgede sonradan gelmedir. Almanya’nın ve Estonya’nın ulusal çiçeği sayılan bitki, Anadolu’da zaten evindedir.

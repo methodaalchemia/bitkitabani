@@ -1527,6 +1527,18 @@ DESCRIPTION:Çiçeklenme döneminde\, Temmuz–Eylül arasında toplanır
 URL:https://bitkitabani.com/pelin/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-peygambercicegi@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Peygamber çiçeği toplama mevsimi
+DESCRIPTION:Tek yıllık bir bitkidir\; tahıl tarlalarında ve kenarlar
+ ında ilkbahar sonu ile yaz başı arasında çiçek açar. https://bitki
+ tabani.com/peygambercicegi/
+URL:https://bitkitabani.com/peygambercicegi/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-peygambersupurgesi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261001
