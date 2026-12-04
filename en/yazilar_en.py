@@ -2,6 +2,70 @@
 # Keys are the Turkish slugs; sources and plant lists come from yazilar.py. Plant links are written {id}.
 
 Y_EN = {
+'bir-ad-kac-bitki-halk-adlari-ve-tur-karisikligi': {
+'slug': 'one-name-how-many-plants-folk-names-and-species-confusion',
+'baslik': 'One name, how many plants? Why folk names and species do not line up',
+'aciklama': 'In Tahiti, only about an eighth of the plants shown as “ava” turned out to be kava. In Türkiye, “kekik” covers five separate genera. '
+            'How many species sit under one name is not a detail: it decides which plant a warning belongs to. With sources.',
+'giris': 'The easiest mistake to miss in an ethnobotanical record is hidden in the name itself. A use described in a village, a plant bought from a '
+         'herbalist and a specimen examined in a laboratory can all carry the same folk name without being the same species. This article takes that '
+         'gap from four documented places — the Pacific, Anatolia, India and the Mediterranean. None of it recommends a use; the question is how the '
+         'link between a use and the plant it belongs to gets lost.',
+'bolumler': [
+ ('Ava: three plants under one name',
+  ['An ethnobotanical study published in 2026 in the Society Islands of French Polynesia documented a measurable confusion in one of the best known '
+   'ritual plants of the Pacific [1]. Twenty-eight people were interviewed across five islands. {kava} (Piper methysticum) is called “ava” in Tahitian '
+   'and is the raw material of a traditional drink with social, medical and ritual functions.',
+   'Of the 40 plant records that participants pointed to as “ava”, only about an eighth were actually kava. More than half were a related species, '
+   'Piper latifolium. In identification from photographs, wrong matches outnumbered right ones.',
+   'The problem here is not misinformation. The name went on living while the plant under it changed. Kava’s own recorded uses, restrictions and '
+   'evidence belong to *Piper methysticum*; none of that transfers to a relative that shares the name.']),
+ ('Kekik: one name, five genera',
+  ['The same thing exists in Anatolia on a larger scale. In Türkiye the name {kekik} covers not one plant but five separate genera: Thymus, Origanum, '
+   'Satureja, Thymbra and Coridothymus [2]. Thymus alone is represented by forty species in Türkiye, eighteen of them endemic.',
+   'This does not mean everyone using the name is wrong; a folk name is usually consistent locally. The trouble appears when the scale changes. What '
+   'is called “kekik” in one province may belong to a different genus in another, and a composition or a warning reported for “kekik” becomes unusable '
+   'when the species is not written down.',
+   'That is why every record on this site states the Latin name and the part used. A folk name opens the door to the knowledge; the scientific name is '
+   'what secures the identity of the plant.']),
+ ('Sharing a genus is not enough',
+  ['Confusion does not always happen between distant relatives. Two species of the same genus can stand in for each other, and that is more dangerous, '
+   'because the resemblance looks like a good reason.',
+   '{kutsaldevedikeni} in the catalogue is the example: its accepted name is *Cnicus benedictus*, but because its synonym is *Centaurea benedicta* it is '
+   'often cited alongside the genus *Centaurea*. Carrying the name of a genus does not hand one species’ monograph, dose or contraindication to its '
+   'relative.',
+   'This is why this site screens for duplicates by Latin name rather than text similarity, and runs a sibling-species check as a separate step.']),
+ ('The name itself can mislead',
+  ['Sometimes the confusion is not between species but between what a name says and what is true.',
+   '{demirhindi} is a clear case. The name comes from “temr-i hindî”, Arabic for “Indian date” [3]. Yet the species is not native to India: according to '
+   'the World Checklist of Vascular Plants it is native only to the Comoros and Madagascar, and introduced everywhere else, India included. The name '
+   'recorded a trade route, not an origin.',
+   'A second case is {ejderkani}: “dragon’s blood” is not the resin of one plant but a shared name for the red resin of several unrelated genera. '
+   'Knowing the name of a product does not mean knowing which tree it came from.',
+   'A third is {okaliptus}: it entered Türkiye in 1885, planted at the stations of the Adana–Mersin railway, and acquired the folk names “health tree”, '
+   '“malaria tree”, “red tree” and “marsh tree” [4]. Three of those names describe not the plant but what was expected of the place it was planted in; '
+   'the actual purpose of the planting was pit props for mines.']),
+ ('When a name carries a claim',
+  ['The case that calls for most care is when a name carries a promise of use. “Stone breaker” has appeared independently in Latin, in Turkish and in '
+   'Amazonian and Andean languages: the genus name Saxifraga comes from *saxum* (rock) and *frangere* (to break), while in Peru the name '
+   '“chancapiedra”, carrying the same meaning, belongs to an entirely different plant, *Phyllanthus niruri* [5].',
+   'In northern Peru, Awajún communities use *P. niruri* for kidney complaints as an infusion of the fresh plant [5]. The only study testing that use in '
+   'people had fifty-six patients, no placebo and a single arm, and the change measured appeared only in particular subgroups [6]. The name carries a '
+   'claim the evidence does not meet.',
+   'On the Saxifraga side the position is weaker still: sources disagree on whether the name comes from growing in rock crevices or from an old use for '
+   'urinary stones, and this search found no record of Saxifraga being used for kidney stones in Turkish folk medicine.',
+   'That a name carries the same meaning on two continents does not show that two plants do the same thing. Most of the time all it shows is that people '
+   'name plants after what they hope for.']),
+ ('What changes in practice',
+  ['The common conclusion of these cases is this: a warning, a dose or a contraindication can only travel together with the species it belongs to. '
+   'Carried by a folk name, it changes on the way.',
+   'That is why every record on this site writes the Latin name, the part used and, where there are any, the local names separately, and records the '
+   'link between a local name and a species together with its source. Where a species has an EMA or Turkish monograph, which species that monograph '
+   'covers is checked, and genus-level matches are not used but verified.',
+   'For a reader the practical form is simpler: ask for the Latin name of a plant bought from a herbalist, and check which species a warning you read '
+   'about actually belongs to. A shared name does not make shared knowledge.']),
+],
+},
 'soguk-alginligi-icin-kullanilan-bitkiler-ne-yapar-ne-yapmaz': {
 'slug': 'plants-used-for-the-common-cold-what-they-do-and-do-not-do',
 'baslik': 'Plants used for the common cold: what they do and what they do not',

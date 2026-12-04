@@ -21,7 +21,7 @@ Q = [
             ['Göz iltihabı',
              'Macar etnobotanik literatürünün 1578–2021 arasını tarayan 2022 tarihli bir '
              'derleme, bu türün **en sık göz iltihabını iyileştirmek için** kullanıldığını '
-             'yazar. Derleme aynı taramada haşhaş ve hezaren için başka kullanımlar '
+             'yazar. Derleme aynı taramada gelincik ve hezaren için başka kullanımlar '
              'bulmuştur; peygamber çiçeğini ayıran şey göz kullanımının baskınlığıdır. '
              'Bu bir geleneksel kayıttır: aynı derleme insanda yapılmış bir denemeye '
              'atıf vermez.'],
@@ -40,8 +40,12 @@ Q = [
             'tür için monografı bulunuyor. Dayanak alınan kaynaklarda insanda sınanmış '
             'bir hazırlama biçimi ya da miktar da verilmemiştir, bu yüzden bu sayfa bir '
             'ölçü yazmıyor. Yenebilir çiçek olarak kullanımı mutfak ölçeğindedir.',
-        bilim='**İnsanda yapılmış tek bir klinik çalışma yoktur.** Eldeki bütün ölçümler '
-              'tüp içi ya da hayvan düzeyindedir ve bu sayfada olduğu gibi yazılmıştır.\n\n'
+        bilim='**İnsanda yapılmış, erişilebilir bir klinik çalışma yoktur.** Tek istisna '
+              '1978 tarihli, Ermenistan\u2019da Rusça yayımlanmış bir çalışmadır: ulusal tıp '
+              'kütüphanesi onu klinik çalışma olarak dizinlemiştir ama özeti yoktur, tam metni '
+              'bu taramada erişilemedi ve ne bulduğu söylenemiyor. Onun dışındaki bütün '
+              'ölçümler tüp içi ya da hayvan düzeyindedir ve bu sayfada olduğu gibi '
+              'yazılmıştır.\n\n'
               '2026 tarihli bir çalışma çiçekten altı ayrı özüt hazırlamış ve **tüp '
               'içinde** ölçmüştür: toplam 35 fenolik bileşik saptanmış, yağı alınmış etanol '
               'özütü en yüksek fenolik içeriği vermiş (42,18 mg/g kuru ağırlık), baskın '
@@ -55,8 +59,9 @@ Q = [
               'kültüründe**, deksametazonun yol açtığı kas kaybına karşı sınamıştır. '
               'C2C12 kas hücrelerinde oksidatif stresi azalttığı, kas lifi gelişimini ve '
               'ATP üretimini artırdığı bildirilmiştir; farede kavrama gücü ve egzersiz '
-              'başarımı iyileşmiştir. Çalışma düzeneği kannabinoit reseptörleri üzerinden '
-              'açıklamakta ve bağırsak mikrobiyotasındaki değişimi de bildirmektedir. '
+              'başarımı iyileşmiştir. Çalışma, bilgisayarlı yerleştirme çözümlemesine '
+              'dayanarak kannabinoit reseptörlerini **olası** hedef olarak öneriyor — gösterilmiş '
+              'bir düzenek değil — ve bağırsak mikrobiyotasındaki değişimi de bildiriyor. '
               '**Bu bir hayvan çalışmasıdır; insanda karşılığı bilinmiyor.**\n\n'
               '2022 tarihli bir yapı çalışması taç yapraklardaki salgı dokusunu '
               'göstermiş ve uçucu bileşikleri ilk kez ölçmüştür: baskın grup '
@@ -78,14 +83,17 @@ Q = [
                'aşırı duyarlılık bilinen bir sorundur ve ayrı bir tür için ölçülmemiş '
                'olması yokluğunu göstermez; papatya, kasımpatı ya da ambrozyaya tepkisi '
                'olanların dikkatli olması gerekir.\n\n'
-               '**Yabandan toplamakla ilgili ayrı bir mesele var.** Peygamber çiçeği aynı '
-               'anda hem yenebilir çiçek hem de tahıl tarlalarının yabani otudur ve bu '
-               'yüzden herbisitle ilaçlanan bir bitkidir. 2023 tarihli bir çalışma, '
-               'asetolaktat sentaz baskılayıcı herbisitlere direnç kazanmış biyotiplerin '
-               'çiçeklerinde antosiyanin dışı polifenol profilinin **anlamlı biçimde '
-               'değiştiğini** ölçmüştür. Yani tarladan toplanan çiçeğin bileşimi bahçede '
-               'yetişenle aynı olmayabilir; ilaçlanmış tarla kenarından toplamak '
-               'önerilmez.\n\n'
+               'Bir ayrıntı kayda değer. Peygamber çiçeği aynı anda hem yenebilir çiçek hem '
+               'de tahıl tarlalarının yabani otudur. 2023 tarihli bir çalışma, asetolaktat '
+               'sentaz baskılayıcı herbisitlere direnç kazanmış biyotiplerin çiçeklerinde '
+               'antosiyanin dışı polifenol profilinin değiştiğini ölçmüş, dirençli '
+               'biyotiplerde toplam fenolik ve flavonoit içeriğini **daha yüksek** '
+               'bulmuştur. Çalışmanın kendi sonucu, direncin tarım için istenmeyen ama '
+               'şifalı bitki açısından olumlu sayılabilecek bir etki doğurduğudur. '
+               '**Bu çalışma herbisit kalıntısı ölçmemiştir ve toplama konusunda bir '
+               'öneri vermez;** buradan güvenlilik hakkında bir sonuç çıkarılamaz. '
+               'Kaydedilmesinin sebebi, aynı türden toplanan çiçeğin bileşiminin '
+               'yetiştiği koşula göre değişebileceğidir.\n\n'
                'Gebelik, emzirme ve çocuklar için dayanak alınan kaynaklarda ayrı bir '
                'değerlendirme yoktur. Bu bir bilgi yokluğudur, güvenlik kaydı değil.',
         etk=[
@@ -93,6 +101,10 @@ Q = [
              'Bu tür için ölçülmüş bir ilaç etkileşimi çalışması yoktur ve resmî monografı '
              'bulunmadığı için kurumsal bir etkileşim listesi de yoktur. Bu, etkileşim '
              'olmadığı değil, ölçülmediği anlamına gelir.'],
+        ],
+        etk_en=[
+            ['No interaction on record',
+             'No drug-interaction study has been carried out for this species, and because it has no official monograph there is no institutional interaction list either. That means it has not been measured, not that none exists.'],
         ],
         ilginc='Çiçeğin mavisi bir boyanın rengi değil, bir **demir kompleksinin** rengidir. '
                '2026 tarihli bir çalışma tüp içinde mavi pigmenti yeniden kurarak maviye '
@@ -103,21 +115,23 @@ Q = [
                'İkinci bir şey: Kew’in kayıtlarına göre tür 145 bölgede bulunuyor ama '
                'bunların yalnız on birinde doğal. Doğal yayılış Arnavutluk, Bulgaristan, '
                'Doğu Ege Adaları, Yunanistan, İtalya, Lübnan-Suriye, Balkan Yarımadası’nın '
-               'kuzeybatısı, Romanya, Sicilya ve **Türkiye**’dir. Alabama’da, Alaska’da, '
-               'Alberta’da ve diğer 134 bölgede sonradan gelmedir. Almanya’nın ve '
-               'Estonya’nın ulusal çiçeği sayılan bitki, Anadolu’da zaten evindedir.',
+               'kuzeybatısı, Romanya, Sicilya, **Türkiye** ve Trakya’dır. Alabama, Alaska ve '
+               'Alberta dahil kalan 134 bölgenin hepsinde sonradan gelmedir. Kuzey Avrupa’nın '
+               'simgesi sayılan bu çiçek, Anadolu’da zaten evindedir.',
         ek=dict(
-            mevsim='Tek yıllık bir bitkidir; tahıl tarlalarında ve kenarlarında ilkbahar '
-                   'sonu ile yaz başı arasında çiçek açar.',
+            mevsim='Kew tek yıllık olarak kaydeder. Dayanak alınan kaynaklarda bu tür için '
+                   'ayrı bir çiçeklenme takvimi verilmemiştir.',
             yoresel='',
-            yetisme='Kew tek yıllık ve ılıman iklim bitkisi olarak kaydeder. Doğal '
-                    'yayılışı Orta ve Doğu Akdeniz’dir; tahıl tarlası, nadas ve yol kenarı '
-                    'gibi işlenmiş ya da bozulmuş açık alanlarda yetişir.',
+            yetisme='Kew tek yıllık ve ılıman iklim bitkisi olarak kaydeder, doğal yayılışını '
+                    'Orta ve Doğu Akdeniz olarak verir. Dayanak alınan derlemede tür bir tahıl '
+                    'tarlası yabani otu olarak ele alınıyor; Kew kaydı ayrıca bir habitat '
+                    'betimlemesi vermiyor.',
             karisma='**Üç bitki benzer adlarla anılıyor, üçü ayrı türdür.** Peygamber '
                     'çiçeği *Centaurea cyanus*’tur. [[peygambersupurgesi]] ise *Artemisia '
                     'annua*, bambaşka bir cinstendir. [[kutsaldevedikeni]] (*Cnicus '
-                    'benedictus*, eşadı *Centaurea benedicta*) aynı cinsin eşadını taşır '
-                    've kaynaklarda ona da "peygamber" ile başlayan adlar verilir. Bir '
+                    'benedictus*; Kew\u2019in kabul ettiği ad *Centaurea benedicta*) aynı cinsin '
+                    'adını taşır ama ayrı bir türdür; kataloğumuzda bu türe "peygamber" ile '
+                    'başlayan bir ad kaynaklı değildir. Bir '
                     'türün kullanımı, monografı ve kısıtlamaları akrabasına ait değildir; '
                     'bu sayfadaki hiçbir bilgi o iki kayda taşınamaz.',
         ),
@@ -129,11 +143,11 @@ Q = [
              '(Delphinium consolida) in Hungarian Ethnobotanical and Cultural Heritage. '
              'Plants (Basel) 12(1):84',
              'https://pubmed.ncbi.nlm.nih.gov/36616213/'],
-            ['Kalinowska-Lis U, Czerwonka D ve ark. (2026) The Phenolic Composition of '
+            ['Kalinowska-Lis U, Czerwonka L ve ark. (2026) The Phenolic Composition of '
              'Centaurea cyanus L. Flower Extracts: Antioxidant, Antimicrobial, and Fibroblast '
              'Biocompatibility of a Phenolic-Rich Ethanolic Extract. Int J Mol Sci 27',
              'https://pubmed.ncbi.nlm.nih.gov/42794531/'],
-            ['Nguyen TTH, Le TT ve ark. (2024) Cornflower Extract and Its Active Components '
+            ['Nguyen NB, Le TT ve ark. (2024) Cornflower Extract and Its Active Components '
              'Alleviate Dexamethasone-Induced Muscle Wasting by Targeting Cannabinoid Receptors '
              'and Modulating Gut Microbiota. Nutrients 16',
              'https://pubmed.ncbi.nlm.nih.gov/38674820/'],
@@ -145,7 +159,7 @@ Q = [
              'officinalis L. and Centaurea cyanus L. during flower development. '
              'Food Res Int 123:771–778',
              'https://pubmed.ncbi.nlm.nih.gov/31285027/'],
-            ['Teixeira F, Tao Y ve ark. (2026) Anthocyanin-rich edible flowers — Impact of food '
+            ['Teixeira M, Tao W ve ark. (2026) Anthocyanin-rich edible flowers — Impact of food '
              'matrix on anthocyanin stability, digestion and absorption: the case of wild pansy, '
              'cosmos and cornflower. Food Chem 508:148137',
              'https://pubmed.ncbi.nlm.nih.gov/41713338/'],
@@ -153,7 +167,7 @@ Q = [
              'impacts the profile of non-anthocyanin polyphenolics and some phytomedical '
              'properties of edible cornflower (Centaurea cyanus L.) flowers. Sci Rep 13:11538',
              'https://pubmed.ncbi.nlm.nih.gov/37460793/'],
-            ['Wang Y, Li X ve ark. (2026) Fe3+-Mediated Blue Pigment Formation via Collaborative '
+            ['Wang J, Li Y ve ark. (2026) Fe3+-Mediated Blue Pigment Formation via Collaborative '
              'Regulation of Iron Homeostasis by VIT1 and Ferritin: Insights for Blue Flower '
              'Breeding. Plant Cell Environ 49:4669–4687',
              'https://pubmed.ncbi.nlm.nih.gov/41803011/'],
@@ -187,8 +201,12 @@ Q = [
                  'TİTCK has a monograph for this species. The sources relied on here give no '
                  'preparation or amount tested in people either, so this page does not state '
                  'one. Its use as an edible flower is at culinary scale.',
-            science='**There is not a single clinical study in humans.** Every measurement '
-                    'available is at the in vitro or animal level and is written that way here.\n\n'
+            science='**There is no accessible clinical study in humans.** The one exception is a '
+                    '1978 paper published in Russian in Armenia: the national library of medicine '
+                    'indexes it as a clinical trial, but it has no abstract, its full text could not '
+                    'be reached in this search, and what it found cannot be stated. Every other '
+                    'measurement available is at the in vitro or animal level and is written that '
+                    'way here.\n\n'
                     'A 2026 study prepared six flower extracts and measured them **in vitro**: '
                     '35 phenolic compounds were detected, the defatted ethanolic extract gave '
                     'the highest phenolic content (42.18 mg/g dry weight), dominated by apigenin '
@@ -201,8 +219,9 @@ Q = [
                     'culture** against dexamethasone-induced muscle wasting. In C2C12 muscle '
                     'cells it reduced oxidative stress and increased myofibre growth and ATP '
                     'production; in mice, grip strength and exercise performance improved. The '
-                    'study explains the mechanism through cannabinoid receptors and also reports '
-                    'changes in gut microbiota. **This is an animal study; what it means in '
+                    'study proposes cannabinoid receptors as **potential** targets on the basis of a '
+                    'docking analysis — not a demonstrated mechanism — and also reports changes in '
+                    'gut microbiota. **This is an animal study; what it means in '
                     'people is unknown.**\n\n'
                     'A 2022 structural study located the secretory tissue in the petals and '
                     'measured the volatile compounds for the first time: sesquiterpenes dominate, '
@@ -221,13 +240,16 @@ Q = [
                    'of this family is a known problem, and the fact that it has not been measured '
                    'for one particular species does not show its absence; anyone who reacts to '
                    'chamomile, chrysanthemum or ragweed should be careful.\n\n'
-                   '**Gathering from the wild raises a separate issue.** Cornflower is at once an '
-                   'edible flower and an arable weed of cereal fields, which means it is a plant '
-                   'that gets sprayed with herbicide. A 2023 study measured that in biotypes '
-                   'resistant to acetolactate synthase inhibiting herbicides, the non-anthocyanin '
-                   'polyphenol profile of the flowers **changed significantly**. The composition '
-                   'of a flower picked in a field may therefore not match one grown in a garden; '
-                   'gathering from the edge of a sprayed field is not advised.\n\n'
+                   'One detail is worth recording. Cornflower is at once an edible flower and an '
+                   'arable weed of cereal fields. A 2023 study measured that in biotypes resistant '
+                   'to acetolactate synthase inhibiting herbicides the non-anthocyanin polyphenol '
+                   'profile of the flowers changed, finding total phenolic and flavonoid content '
+                   '**higher** in the resistant biotypes. The study\u2019s own conclusion is that '
+                   'resistance, unwelcome in crop production, may have a positive effect for a '
+                   'medicinal plant. **It did not measure herbicide residues and gives no advice '
+                   'about gathering;** no safety conclusion follows from it. It is recorded here '
+                   'because the composition of flowers of the same species can differ with the '
+                   'conditions they grew in.\n\n'
                    'For pregnancy, breastfeeding and children the sources relied on here contain '
                    'no separate assessment. That is an absence of information, not a safety '
                    'record.',
@@ -239,10 +261,10 @@ Q = [
                  'to violet**.\n\n'
                  'A second thing: Kew records the species in 145 regions, but it is native in only '
                  'eleven of them — Albania, Bulgaria, the East Aegean Islands, Greece, Italy, '
-                 'Lebanon-Syria, the north-western Balkan Peninsula, Romania, Sicily and '
-                 '**Türkiye**. In Alabama, Alaska, Alberta and the other 134 regions it is an '
-                 'introduction. The plant taken as the national flower of Germany and Estonia is '
-                 'already at home in Anatolia.',
+                 'Lebanon-Syria, the north-western Balkan Peninsula, Romania, Sicily, '
+                 '**Türkiye** and Turkey-in-Europe. In the remaining 134 regions, Alabama, Alaska '
+                 'and Alberta among them, it is an introduction. A flower taken as a symbol of '
+                 'northern Europe is already at home in Anatolia.',
             season='It is an annual; it flowers between late spring and early summer, in and '
                    'along cereal fields.',
             local='',
@@ -252,9 +274,10 @@ Q = [
             confusion='**Three plants carry similar Turkish names and all three are separate '
                       'species.** Cornflower is *Centaurea cyanus*. [[peygambersupurgesi]] is '
                       '*Artemisia annua*, an entirely different genus. [[kutsaldevedikeni]] '
-                      '(*Cnicus benedictus*, synonym *Centaurea benedicta*) carries a synonym in '
-                      'the same genus and is also given names beginning with "peygamber" in the '
-                      'sources. The uses, monograph and restrictions of one species do not belong '
+                      '(*Cnicus benedictus*; the name Kew accepts is *Centaurea benedicta*) carries '
+                      'the name of the same genus but is a separate species, and no name beginning '
+                      'with "peygamber" is sourced for it in our catalogue. The uses, monograph and '
+                      'restrictions of one species do not belong '
                       'to its relative; nothing on this page transfers to those two records.',
         ),
     ),
