@@ -2484,13 +2484,64 @@ GUIDE_URLS.insert(0, '/rehber/')
 from email.utils import format_datetime as _fdp
 _pin = []
 _d0 = datetime.datetime.fromisoformat(CONTENT_DATE + 'T09:00:00+03:00')
+_KANIT_TR = {'klinik': 'Klinik çalışma var', 'sinirli': 'Kanıt sınırlı',
+             'geleneksel': 'Geleneksel kullanım'}
+
+def _ilk_cumle(t, en_az=40):
+    """İlk cümle; çok kısaysa ikinciyi de al. Kesme yok — yarım kalan
+    Türkçe cümle pin açıklamasında kötü görünüyor."""
+    t = re.sub(r'\s*\[\d+\]', '', duz(t or '')).strip()
+    p = re.split(r'(?<=[.!?])\s+', t)
+    c = p[0] if p else ''
+    if len(c) < en_az and len(p) > 1:
+        c += ' ' + p[1]
+    return c.strip()
+
+def _pdesc(q):
+    """Pinterest pin açıklaması, kayıttan kurulur.
+
+    Eskiden `ilginc` alanı tek başına kullanılıyordu: ortalama 107 karakter
+    ve çoğu zaman aranan kelimeyi hiç içermiyordu ("Tohumlarından elde edilen
+    kırmızı boya..."). Pinterest araması 200-400 karakterlik, ne için
+    kullanıldığını söyleyen açıklamaları öne çıkarıyor.
+
+    Sıra: ne için kullanılıyor (kul) -> hangi kısmı -> kanıt düzeyi ->
+    güvenlik uyarısı -> ilginç not (yer kalırsa). Hepsi kayıttan; iddia
+    üretilmiyor.
+    """
+    par = []
+    # Yüksek riskli kayıtta uyarı başa: beslemede okuyan ilk cümleyi görüyor,
+    # "kansere karşı kullanılmıştır" ile açılan bir zakkum pini kabul edilemez.
+    if q.get('guv') == 'yuksek' and q.get('guvNot'):
+        par.append(_ilk_cumle(q['guvNot']))
+    kul = q.get('kul') or []
+    # Anadolu kaydı varsa önce o: aramanın çoğu Türkçe.
+    sira = sorted(kul, key=lambda x: 0 if 'anadolu' in str(x[0]).lower() else 1)
+    if sira:
+        par.append(_ilk_cumle(sira[0][1]))
+    if q.get('kisim'):
+        par.append('Kullanılan kısım: %s.' % duz(q['kisim']).rstrip('.'))
+    if q.get('kanit') in _KANIT_TR:
+        par.append(_KANIT_TR[q['kanit']] + '.')
+    if q.get('guv') == 'orta' and q.get('guvNot'):
+        par.append(_ilk_cumle(q['guvNot']))
+        par.append('Hekiminize ya da eczacınıza danışın.')
+    elif q.get('guv') == 'yuksek':
+        par.append('Hekiminize ya da eczacınıza danışın.')
+    elif q.get('ilginc'):
+        par.append(_ilk_cumle(q['ilginc']))
+    t = ' '.join(x for x in par if x)
+    if len(t) < 240 and q.get('ilginc') and duz(q['ilginc'])[:30] not in t:
+        t += ' ' + _ilk_cumle(q['ilginc'])
+    return t.strip()
+
 def _pitem(title, url, desc, pid, when):
     f = f'{pid}-1280.jpg' if os.path.exists(os.path.join(HERE, 'img', f'{pid}-1280.jpg')) else f'{pid}-960.jpg'
     return f'<item><title>{e(title)}</title><link>{BASE}{url}</link><guid>{BASE}{url}</guid><pubDate>{_fdp(when)}</pubDate><description>{e(f'<img src="{BASE}/img/{f}" alt="{title}"/><p>{desc}</p>')}</description><enclosure url="{BASE}/img/{f}" type="image/jpeg" length="0"/><media:content url="{BASE}/img/{f}" medium="image" type="image/jpeg"/></item>'
 for i in NEWEST[:20]:
     if i in IMG:
         q = byId[i]; d = YENI[i]
-        _pin.append(_pitem(f'{q["tr"]} ({short_la(q)})', f'/{i}/', q['ilginc'], i, datetime.datetime(d.year, d.month, d.day, 9, 0, tzinfo=datetime.timezone(datetime.timedelta(hours=3)))))
+        _pin.append(_pitem(f'{q["tr"]} ({short_la(q)})', f'/{i}/', _pdesc(q), i, datetime.datetime(d.year, d.month, d.day, 9, 0, tzinfo=datetime.timezone(datetime.timedelta(hours=3)))))
 for t in LIVE_T:
     if t['bitki'] in IMG: _pin.append(_pitem(t['ad'] + ' nasıl yapılır?', f'/tarif/{t["slug"]}/', t['kisa'], t['bitki'], _d0))
 for k in LIVE_K:
@@ -2504,7 +2555,7 @@ def _pimg(title, url, desc, img, when):
     return f'<item><title>{e(title)}</title><link>{BASE}{url}</link><guid>{BASE}{url}#{img.rsplit("/",1)[-1]}</guid><pubDate>{_fdp(when)}</pubDate><description>{e(f'<img src="{BASE}{img}" alt="{title}"/><p>{desc}</p>')}</description><enclosure url="{BASE}{img}" type="{_t}" length="0"/><media:content url="{BASE}{img}" medium="image" type="{_t}"/></item>'
 # katalogun tamamı (her bitki bir pin)
 _pfeed('pinterest-katalog.xml', 'Bitki Tabanı: şifalı bitkiler kataloğu', 'Her şifalı bitki: ne işe yarar, kanıtı ve uyarıları.',
-       [_pitem(f'{q["tr"]} ({short_la(q)}): ne işe yarar, kimler kullanmamalı?', f'/{q["id"]}/', q['ilginc'], q['id'], _d0) for q in P if q['id'] in IMG])
+       [_pitem(f'{q["tr"]} ({short_la(q)}): ne işe yarar, kimler kullanmamalı?', f'/{q["id"]}/', _pdesc(q), q['id'], _d0) for q in P if q['id'] in IMG])
 # botanik çizimler (Köhler/Thomé levhaları)
 _pfeed('pinterest-cizim.xml', 'Bitki Tabanı: botanik çizimler', 'Köhler ve Thomé’nin 19. yüzyıl tıbbi bitki levhaları.',
        [_pimg(f'{byId[k.split(":")[0]]["tr"]} botanik çizimi ({short_la(byId[k.split(":")[0]])})', f'/{k.split(":")[0]}/', (v.get('artist') or '') + '. ' + byId[k.split(":")[0]]['ilginc'], f'/img/tanima/{k.split(":")[0]}-cizim.jpg', _d0)
