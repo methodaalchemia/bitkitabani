@@ -3774,5 +3774,18 @@
  "mayasilotu:kuru": "yok",
  "dagnanesi:cizim": "yok",
  "dagnanesi:cicek": "yok",
- "dagnanesi:kuru": "yok"
+ "dagnanesi:kuru": "yok",
+ "peygambercicegi:cizim": {
+  "file": "Illustration Centaurea cyanus0.jpg",
+  "artist": "Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Illustration_Centaurea_cyanus0.jpg"
+ },
+ "peygambercicegi:cicek": {
+  "file": "Senden, Schölling, Blumen am Feldrand -- 2017 -- 1989.jpg",
+  "artist": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Senden%2C_Sch%C3%B6lling%2C_Blumen_am_Feldrand_--_2017_--_1989.jpg"
+ },
+ "peygambercicegi:kuru": "yok"
 }
