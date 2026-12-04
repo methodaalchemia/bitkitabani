@@ -2542,6 +2542,14 @@ _pfeed('pinterest-motif.xml', 'Bitki Tabanı: kilim motifleri ve semboller',
               f'/img/pin/{mo["slug"]}.png', _d0)
         for mo in MOTIFLER if os.path.exists(os.path.join(HERE, 'img', 'pin', mo['slug'] + '.png'))])
 
+# şikâyet ızgaraları (bir pinde o derde kayıtlı bitkilerin tamamı; pin
+# /rehber/<slug>/ sayfasına iniyor, ızgara o sayfanın kendi listesinden kuruluyor)
+_pfeed('pinterest-sikayet.xml', 'Bitki Tabanı: derde göre bitkiler',
+       'Hangi şikâyette hangi bitki kullanılıyor: kaynaklı kayıtlar, kanıt düzeyi ve uyarılarıyla.',
+       [_pimg(k['baslik'], f'/rehber/{k["slug"]}/', duz(k['ozet']),
+              f'/img/sikayet-pin/{k["slug"]}.jpg', _d0)
+        for k in LIVE_K if os.path.exists(os.path.join(HERE, 'img', 'sikayet-pin', k['slug'] + '.jpg'))])
+
 # kavramlar ve kültür
 _pfeed('pinterest-kultur.xml', 'Bitki Tabanı: şamanizm, ritüel ve kavramlar', 'Bitkilerle ilgili kavramlar, ritüeller ve semboller.',
        [_pitem(f'{k["ad"]} nedir? {k["kisa"]}'[:100], f'/kavram/{k["slug"]}/', k['kisa'], k['bitki'], _d0) for k in KAV if k['bitki'] in IMG] + [_pimg(h['baslik'][:100], f'/hikaye/{h["slug"]}/', h['post'][:300], f'/img/hikaye/{h["slug"]}.jpg', _d0) for h in HIK if os.path.exists(os.path.join(HERE, 'img', 'hikaye', h['slug'] + '.jpg'))])
