@@ -35,6 +35,7 @@ from pin_uret import Card
 W, H, M = 1000, 1500, 48
 INK, ACC, SOLUK = '#1c2140', '#a3271b', '#5d5866'
 KAGIT, TABAKA, CIZGI = '#f1eadd', '#fbf6ec', '#dccfba'
+KOYU, KREM, SIS = '#1f2a24', '#efe6d4', '#a79d8a'
 SRF, SNS, MONO = 'Alegreya', 'Alegreya Sans', 'Courier Prime'
 
 # Eda'nın kalıcı kararı: mapacho hiçbir içerikte geçmez.
@@ -89,11 +90,14 @@ TAKIM = [
 ]
 
 def takim(slug, baslik, idler):
-    c = Card(KAGIT)
-    c.text(M, 54, up('Bitki Tabanı'), MONO, 'Regular', 24, ACC, ls=2)
-    y = c.text(M, 96, baslik, SRF, 'Bold', 66, INK, maxw=W - 2 * M, lh=74)
+    """Koyu zemin: Eda'nın seçimi. Akışta krem pinlerin arasında ayrışıyor ve
+    levhanın yeşili koyu zeminde daha doygun duruyor. Levha kutusu krem
+    kalıyor — taramanın kendi zemini koyuya boyanınca çizgi kayboluyor."""
+    c = Card(KOYU)
+    c.text(M, 54, up('Bitki Tabanı'), MONO, 'Regular', 24, SIS, ls=2)
+    y = c.text(M, 96, baslik, SRF, 'Bold', 66, KREM, maxw=W - 2 * M, lh=74)
     yi = c.text(M, y + 70, 'Köhler ve Thomé levhaları — kamu malı', SNS,
-                'Regular', 27, SOLUK, maxw=W - 2 * M, lh=36)
+                'Regular', 27, SIS, maxw=W - 2 * M, lh=36)
     sut, AR = 3, 14
     sat = -(-len(idler) // sut)
     Y0, Y1 = yi + 46, H - 140
@@ -101,14 +105,14 @@ def takim(slug, baslik, idler):
     gh = (Y1 - Y0 - (sat - 1) * AR) / float(sat)
     for i, pid in enumerate(idler):
         cx = M + (i % sut) * (gw + AR); cy = Y0 + (i // sut) * (gh + AR)
-        c.rect(cx, cy, gw, gh, fill=TABAKA, rx=10)
-        c.image(cx + 8, cy + 8, gw - 16, gh - 48, levha(pid))
+        c.rect(cx, cy, gw, gh, fill=KREM, rx=10)
+        c.image(cx + 8, cy + 8, gw - 16, gh - 48, levha(pid, KREM))
         c.text(cx + gw / 2, cy + gh - 32, P[pid]['tr'], SRF, 'Bold', 25, INK,
                anchor='middle', maxw=gw - 12)
-    c.rect(M, H - 108, W - 2 * M, 2, fill=CIZGI)
+    c.rect(M, H - 108, W - 2 * M, 2, fill='#3a463e')
     c.text(M, H - 84, 'Telefon ve masaüstü için, serbestçe kullanılır.', SNS,
-           'Regular', 25, SOLUK, maxw=620)
-    c.text(W - M, H - 80, 'bitkitabani.com', MONO, 'Regular', 25, ACC,
+           'Regular', 25, SIS, maxw=620)
+    c.text(W - M, H - 80, 'bitkitabani.com', MONO, 'Regular', 25, '#c08478',
            anchor='end')
     return c.save(slug + '.svg')
 
