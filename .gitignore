@@ -9,3 +9,5 @@ veri/onbellek/
 # uzun video çıktıları (render ürünü, depoda tutulmaz)
 kopru-video/
 tools/.sikayet-svg/
+tools/.duvar-svg/
+tools/.levha-kagit/

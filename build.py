@@ -2593,6 +2593,20 @@ _pfeed('pinterest-motif.xml', 'Bitki Tabanı: kilim motifleri ve semboller',
               f'/img/pin/{mo["slug"]}.png', _d0)
         for mo in MOTIFLER if os.path.exists(os.path.join(HERE, 'img', 'pin', mo['slug'] + '.png'))])
 
+# botanik duvar kâğıdı takımları (Köhler/Thomé levhaları, kamu malı)
+_DUVAR = [('anadolu', 'Anadolu bitkileri: 12 botanik duvar kâğıdı'),
+          ('mutfak', 'Mutfak bitkileri: 12 botanik duvar kâğıdı'),
+          ('amerika', 'And ve Amazon bitkileri: 12 botanik duvar kâğıdı'),
+          ('tutsu', 'Tütsü ve ritüel bitkileri: 12 botanik duvar kâğıdı')]
+_pfeed('pinterest-duvar.xml', 'Bitki Tabanı: botanik duvar kâğıtları',
+       'Köhler ve Thomé’nin 19. yüzyıl tıbbi bitki levhalarından duvar kâğıdı takımları. Kamu malı.',
+       [_pimg(bas, '/katalog/',
+              'On iki levha bir arada: telefon ve masaüstü için serbestçe kullanılır. '
+              'Her bitkinin kaynaklı kaydı katalogda.',
+              f'/img/duvar-pin/{slug}.jpg', _d0)
+        for slug, bas in _DUVAR
+        if os.path.exists(os.path.join(HERE, 'img', 'duvar-pin', slug + '.jpg'))])
+
 # şikâyet ızgaraları (bir pinde o derde kayıtlı bitkilerin tamamı; pin
 # /rehber/<slug>/ sayfasına iniyor, ızgara o sayfanın kendi listesinden kuruluyor)
 _pfeed('pinterest-sikayet.xml', 'Bitki Tabanı: derde göre bitkiler',
