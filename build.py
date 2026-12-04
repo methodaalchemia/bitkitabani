@@ -2,6 +2,13 @@ import json, os, shutil, html, re, urllib.parse, datetime
 from kunye_ld import cite_ld
 HERE = os.path.dirname(os.path.abspath(__file__))
 from refs import WIKI, POWO, NCCIH, EMA, OTHER, FILES, BAYTOP
+from monograflar import MONOGRAF as _MONOGRAF
+# Tür düzeyinde eşleşen TİTCK monografları EMA listesine katılıyor; etiketi
+# ref_items() içinde 'TİTCK monografı' olarak basılıyor.
+for _mid, (_mla, _murl) in _MONOGRAF.items():
+    if not any('titck.gov.tr' in _u for _, _u in EMA.get(_mid, [])):
+        EMA.setdefault(_mid, []).append((_mla, _murl))
+SON_DOGRULAMA = {}
 from metinler import UI
 from kunye_elle import ELLE as APA_ELLE, BAYTOP_APA, ema_apa, nccih_apa, powo_apa, powo_adres
 from kunye_elle import METIN as APA_METIN
@@ -140,6 +147,7 @@ for _q in _K.Q:
     if _q.get('etk_en'): ETK_EN_NEW[_id] = _q['etk_en']
     if _q.get('etk'): ETK[_id] = _q['etk']
     if _q.get('ema'): EMA[_id] = _q['ema']
+    if _q.get('son_dogrulama'): SON_DOGRULAMA[_id] = _q['son_dogrulama']
     if _q.get('nccih'): NCCIH[_id] = _q['nccih']
     if _q.get('kaynak'): OTHER.setdefault(_id, []).extend(_q['kaynak'])
     if _q.get('koruma'): KORUMA[_id] = _q['koruma']
@@ -672,6 +680,7 @@ def ref_items(p):
     pid = p['id']; items = []
     for label, url in EMA.get(pid, []):
         if 'ema.europa.eu' in url: items.append(('EMA monografisi', _apa(url, ema_apa(label, url)), url))
+        elif 'titck.gov.tr' in url: items.append(('TİTCK monografı', _apa(url, label), url))
         else: items.append(('Araştırma', _apa(url, label), url))
     if pid in NCCIH:
         _u = f'https://www.nccih.nih.gov/health/{NCCIH[pid]}'

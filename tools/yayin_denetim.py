@@ -47,6 +47,19 @@ def ema_dizin():
                         'sayfa': v.get('sayfa') or v.get('adres') or ''}
                     for k, v in d.items()}
     return None
+def _binom(s):
+    """Latince addan yalnız cins+tür ikilisini al.
+
+    Yetki kısaltmaları kaynaktan kaynağa değişiyor (Ach. / Acharius) ve EMA
+    monografları botanik ad yerine farmasötik ad taşıyor (Lichen islandicus =
+    Cetraria islandica). Tam dizge karşılaştırması bu yüzden on canlı kayıtta
+    yanlış 'cins düzeyi tuzağı' hatası üretiyordu.
+    """
+    import re as _re
+    mm = _re.search(r'\\b([A-Z][a-z]{2,})\\s+([a-z][a-z\\-]{2,})', s or '')
+    return f'{mm.group(1)} {mm.group(2)}'.lower() if mm else ''
+
+
 UA = 'BitkiTabani/1.0 (https://bitkitabani.com)'
 
 # Kendi ağzımızdan iddia kurulmaz; özne kaynaktır.
@@ -117,8 +130,10 @@ def ema_kontrol(p, hata):
     iddia_yok = re.search(r'(EMA|Avrupa İlaç Ajansı)[^.]{0,60}(monograf[ıi]? yok|monografı bulunm)', metin)
     tur = (p.get('taxon') or p.get('la') or '').strip()
     if not tur: return
+    _b = _binom(tur)
     tam = [k for k in d.values()
-           if tur.lower() in ((k.get('tur') or '') + ' ' + (k.get('latin') or '')).lower()
+           if _b and (_b == _binom(k.get('tur') or '') or _b == _binom(k.get('latin') or '')
+                      or _b in ((k.get('tur') or '') + ' ' + (k.get('latin') or '')).lower())
            and 'monograph' in (k.get('sonuc') or '').lower()]
     if iddia_yok and tam:
         hata.append(f'{p["id"]}: "EMA monografı yok" diyor ama EMA bu tür için monograf vermiş '
