@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 343 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 344 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10921,3 +10921,36 @@ Karıştırma riski: Üç bitki benzer adlarla anılıyor, üçü ayrı türdür
 Çiçeğin mavisi bir boyanın rengi değil, bir demir kompleksinin rengidir. 2026 tarihli bir çalışma tüp içinde mavi pigmenti yeniden kurarak maviye dönüşü sağlayan başlıca metal iyonunun Fe³⁺ olduğunu ve siyanidin ile demirin mol oranının belirleyici olduğunu göstermiştir. Aynı çalışma bitkide demir dengesini düzenleyen *CcVIT1a* genini susturduğunda çiçeğin renginin maviden mora kaydığını bildirmiştir.
 
 İkinci bir şey: Kew’in kayıtlarına göre tür 145 bölgede bulunuyor ama bunların yalnız on birinde doğal. Doğal yayılış Arnavutluk, Bulgaristan, Doğu Ege Adaları, Yunanistan, İtalya, Lübnan-Suriye, Balkan Yarımadası’nın kuzeybatısı, Romanya, Sicilya, Türkiye ve Trakya’dır. Alabama, Alaska ve Alberta dahil kalan 134 bölgenin hepsinde sonradan gelmedir. Kuzey Avrupa’nın simgesi sayılan bu çiçek, Anadolu’da zaten evindedir.
+
+## Demirhindi (Tamarindus indica L.)
+
+URL: https://bitkitabani.com/demirhindi/
+Familya: Fabaceae · Bölge: Afrika, Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Meyve pulpası; kurutulmuş tohumları
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve şerbet: TİTCK monografı pulpayı ve tohumu listeliyor; uyarıları: kan şekerini düşürdüğü için diyabet hastalarında kullanılmamalı, cerrahiden iki hafta önce kesilmeli, gebelik ve emzirmede önerilmiyor. Etkileşimler: aspirin, ibuprofen ve hipoglisemik ilaçlar. Kaynakları PDR ve bir tüketici veritabanı. Türkiye’de demirhindi şerbeti Osmanlı saray mutfağından gelir; Ramazan sofralarında ve İstanbul’un eski şerbetçilerinde hâlâ satılır — ekşi, hafif müshil, serinletici sayılır.
+- Afrika — anavatan: Demirhindi Afrika kökenlidir (adındaki "Hint" yanıltıcı); Sahel’den Doğu Afrika’ya kadar meyvesi içecek, sos ve halk hekimliğinde ateş düşürücü ve müshil olarak kullanılır. 2025’te Food & Function dergisinde yayımlanan Uganda çalışması (aşağıda) tam bu geleneğin içinden: günlük demirhindi suyunun kan yağlarına etkisini sınıyor.
+- Hindistan ve Güneydoğu Asya: Hint mutfağının ekşi tadı (sambar, chutney, pad thai) demirhindiden; Ayurveda’da pulpa hafif müshil, iştah açıcı ve ateş düşürücü. Tohumun polisakkariti (tamarind seed polysaccharide) bugün göz damlalarında ve gıda kıvamlaştırıcı olarak kullanılıyor — monografın "tohum" kaydının modern karşılığı.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Şerbet geleneğinde pulpa suda bekletilip süzülür, şekerle tatlandırılır. Pulpa hafif müshildir; çok içilmemeli. Diyabet ilacı kullananlar kullanmamalı; cerrahiden iki hafta önce kesilmeli. Gebelik ve emzirmede önerilmiyor.
+
+### Araştırmalar ne gösteriyor
+Demirhindinin insan çalışmaları az ve küçük. 2025’te Food & Function dergisinde yayımlanan Uganda–KU Leuven çalışması, trigliseridi yüksek 50 HIV hastasına dört hafta günde 600 ml demirhindi suyu (yüzde 10 ya da 30 pulpa) verdi: yüzde 30’luk su trigliseridi yüzde 17 düşürdü, yüzde 10’luk su sistolik kan basıncını düşürdü, kolesterol değişmedi — yazarlar çalışmanın kesin sonuç için güçsüz olduğunu açıkça yazıyor. Öteki randomize çalışmalar ya karışım (2019’da demirhindi tohumu + zerdeçal özütü diz işlevi — karışımı ölçüyor) ya başka uç noktalar. TİTCK’nin "kan şekerini düşürür" uyarısı hayvan verisine dayanıyor. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Kan şekerini düşürebilir — TİTCK monografı diyabet hastalarında kullanılmamasını yazıyor; diyabet ilacıyla birlikte hipoglisemi riski. Cerrahiden iki hafta önce kesilmeli. Pulpa müshildir; fazlası ishal yapar. Asitli olduğundan diş minesi için sık tüketimde dikkat. Gebelik ve emzirmede önerilmiyor. Besin ve şerbet dozunda güvenli bir meyvedir; güvenlik düzeyi "orta" monograf uyarıları için.
+
+### İlaç etkileşimleri
+- Hipoglisemik ilaçlar: TİTCK listesinde; monografın diyabet uyarısıyla aynı gerekçe.
+- Aspirin ve ibuprofen: TİTCK listesinde. Literatürde demirhindi pulpasının aspirin ve ibuprofenin emilimini artırdığı bildirilmiş; monograf ayrıntı vermiyor. Düzenli NSAİİ kullananlar hekime söylemeli.
+
+### Doğada
+Nerede yetişir: Tropik Afrika kökenli; Hindistan, Güneydoğu Asya ve Orta Amerika’da yaygın ekiliyor. Türkiye’de yetişmez; ithal.
+Toplama mevsimi: Meyve kuru mevsimde olgunlaşır; pulpa yıl boyu kurutulmuş ve preslenmiş blok olarak satılır.
+Yöresel adlar: Demir hindi, Hint hurması, demirhindi — TİTCK listesinde.
+Karıştırma riski: Pulpa bloğu bazen "hurma ezmesi" diye satılır; ayrı bitkilerdir. Tohum çiğ yenmez, kavrulur.
+
+### İlginç bilgi
+Adı "Hint hurması" ama ne Hintli ne hurma: Afrika’nın bir baklagili, Arap tüccarların adıyla dünyaya yayılmış. Osmanlı şerbetçisi, Hint aşçısı ve Sahel şifacısı aynı pulpayı üç ayrı adla kullanıyor; bilim ise 2025’te Uganda’da 50 kişiyle kapıdan içeri yeni giriyor. Monografın en sert satırı — "diyabette kullanılmamalı" — bir şerbet için ağır bir uyarı; kaynağı hayvan çalışması.
