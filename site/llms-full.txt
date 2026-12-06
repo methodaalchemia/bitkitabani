@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 344 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 345 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10954,3 +10954,36 @@ Karıştırma riski: Pulpa bloğu bazen "hurma ezmesi" diye satılır; ayrı bit
 
 ### İlginç bilgi
 Adı "Hint hurması" ama ne Hintli ne hurma: Afrika’nın bir baklagili, Arap tüccarların adıyla dünyaya yayılmış. Osmanlı şerbetçisi, Hint aşçısı ve Sahel şifacısı aynı pulpayı üç ayrı adla kullanıyor; bilim ise 2025’te Uganda’da 50 kişiyle kapıdan içeri yeni giriyor. Monografın en sert satırı — "diyabette kullanılmamalı" — bir şerbet için ağır bir uyarı; kaynağı hayvan çalışması.
+
+## Haritaki (kara helile) (Terminalia chebula Retz.)
+
+URL: https://bitkitabani.com/haritaki/
+Familya: Combretaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Kurutulmuş meyvesi
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Hindistan — Ayurveda’nın "ilaçların kralı": Haritaki Ayurveda’da triphala’nın (üç meyve: haritaki, bibhitaki, amla) baş bileşeni; "abhaya" (korkusuz) ve "ilaçların kralı" diye anılır. DSÖ monografı geleneksel kullanımlarını sıralıyor: solucan düşürücü, büzücü, kalp tonik, diş tozu, idrar söktürücü, müshil; diş eti kanaması, şeker hastalığı, sindirim bozuklukları, ülser ve idrar yolu şikâyetleri.
+- Çin ve Tibet — hezi: Çin farmakopesinde hezi; DSÖ monografı "farmakope ve yerleşik belgelerde" kullanımını boğaz ağrılı öksürük ve ishal olarak veriyor (ağızdan). Tibet tıbbında "ilaçların kralı" Buda’nın elinde tasvir edilir — Şifa Buda’sı (Bhaişajyaguru) ikonografisinde tuttuğu meyve haritakidir. Bitki Hindiçin, Çin, Malezya, Myanmar, Filipinler ve Tayland’a yerli.
+- Osmanlı ve İslam tıbbı — helile: Arapça ihlilaj, Farsça halileh adıyla İslam tıbbının temel müshillerinden; Osmanlı eczacılığında "helile-i kâbilî", "helile-i siyah" (kara helile) ve "helile-i zerd" (sarı helile) olarak üç çeşidi ayrılırdı — DSÖ’nün adlar listesindeki halela kabuli, halileh siyâh, halileh zard tam bu üçlü. Bugün Türkiye’de aktarlarda nadiren bulunur; aranmasının nedeni Ayurveda ve triphala ilgisi.
+
+### Hazırlama
+DSÖ monografı günlük 3–9 g kuru meyveyi bölünmüş dozlarda dekoksiyon olarak veriyor; ağzı kapalı kapta, kuru yerde saklanır. 12 yaş altında, gebelikte ve emzirirken veri yokluğu nedeniyle önerilmiyor.
+
+### Araştırmalar ne gösteriyor
+DSÖ monografı (2009) "klinik verilerle desteklenen kullanım: yok" diyor; farmakope kullanımı (öksürük, ishal) gelenek ve farmakopeye dayanıyor. Monograftan sonra yapılmış randomize çalışmalar var ama küçük ve tek merkezli: 2020’de Phytotherapy Research dergisinde yayımlanan Hindistan çalışması, 60 tip 2 diyabet hastasında 12 hafta günde iki kez 250 ya da 500 mg sulu özütün endotel işlevini ve bazı kardiyovasküler risk göstergelerini plaseboya göre iyileştirdiğini buldu. 2017’de standardize özütün fazla kilolu sağlıklı kişilerde eklem konforuna, 2014’te ağız sağlığına, 2022’de şizofreni belirtilerine dair tek çalışmalar var — hiçbiri tekrarlanmamış. Monografın güvenlik bölümü de boş: "bilgi bulunamadı". Kanıt düzeyi "geleneksel"; tanen yükü ve çalışma azlığı nedeniyle güvenlik "orta".
+
+### Güvenlik
+DSÖ monografı tek kontrendikasyon veriyor: bitkiye aşırı duyarlılık; yan etki, uyarı ve etkileşim başlıklarında "bilgi bulunamadı" yazıyor — bu güvenli olduğu anlamına değil, çalışılmadığı anlamına geliyor. Meyve yüksek oranda hidrolize olabilen tanen (çebulagik, çebulinik asit) içerir: uzun süreli yüksek doz mide tahrişi ve demir emiliminde azalma kuramsal risk. Müshil etkili; ishalde çelişkili (gelenek hem ishal hem kabızlık için kullanır — doz ve hazırlamaya bağlı). 12 yaş altında, gebelikte ve emzirirken önerilmiyor. 2020 diyabet çalışması kan şekerini de etkilemiş olabilir; diyabet ilacı kullananlar hekime söylemeli.
+
+### İlaç etkileşimleri
+- Antidiyabetikler (kuramsal): DSÖ monografı etkileşim vermiyor. 2020 randomize çalışması diyabet hastalarında kardiyovasküler göstergeleri iyileştirdi; kan şekeri etkisi için diyabet ilacı kullananlar hekime söylemeli.
+- Demir preparatları (kuramsal): Yüksek tanen içeriği demirin emilimini azaltabilir; tanenli bitkilerin genel kuralı, monografta yazmıyor.
+
+### Doğada
+Nerede yetişir: Kamboçya, Çin, Hindistan, Laos, Malezya, Myanmar, Filipinler, Tayland ve Vietnam’a yerli; başka yerlerde ekiliyor (DSÖ). Türkiye’de yetişmez.
+Toplama mevsimi: Meyve sonbahar–kış arasında olgunlaşıp toplanır ve kurutulur.
+Yöresel adlar: Helile, kara helile, kâbilî helile — Osmanlı tıbbı; haritaki, harad — Hint adları (DSÖ listesinde).
+Karıştırma riski: ⚠️ Üç "helile" (haritaki/T. chebula, bibhitaki/T. bellirica, amla/Phyllanthus emblica) triphala’da birlikte satılır ve karıştırılır; DSÖ monografı yalnızca T. chebula içindir. "Myrobalan" adı Avrupa’da erik türlerine de verilir (Prunus cerasifera) — ilgisiz.
+
+### İlginç bilgi
+Şifa Buda’sının elindeki meyve bu: Tibet ve Çin ikonografisinde Bhaişajyaguru sağ elinde bir haritaki dalı tutar. Osmanlı eczacısı ona "helile" derdi ve üç rengini ayırırdı; DSÖ’nün 2009 monografı yüz küsur adını sayıyor ama klinik kanıt hanesine "yok" yazıyor. Türkiye’de yılda yirmi bin kez aranmasının nedeni Ayurveda modası; aktarlarda bulunması ise nadir. Kataloğumuzdaki sarı helile (bibhitaki) ve amla ile birlikte triphala’nın üçlüsü tamamlanmış değil — ikisi henüz kuyrukta.
