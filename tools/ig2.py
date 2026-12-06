@@ -6,14 +6,71 @@ import ig as base
 from ig_metin import M
 
 KAN = {'klinik': 'Kanıtı güçlü', 'sinirli': 'Kanıtı sınırlı', 'geleneksel': 'Yalnızca geleneksel bilgiye dayanıyor'}
-def sentences(t): return [x.strip() for x in re.split(r'(?<=[.!?])\s+', t.strip()) if x.strip()]
+def sentences(t):
+    """Cümle bölücü. "MS 4.", "XI.", "1.000" gibi yerlerde kesmiyor: kesince
+    başlıkta yarım cümle çıkıyordu ("…artemisinin’i bulurken MS 4.")."""
+    t = t.strip()
+    kor = re.sub(r"(\b(?:MS|MÖ|yy|Dr|vb|bkz)\.)|(\b[IVXLC]+\.)|(\b\d+\.)",
+                 lambda m: m.group(0).replace(".", "\x00"), t)
+    return [x.replace("\x00", ".").strip()
+            for x in re.split(r"(?<=[.!?])\s+", kor) if x.strip()]
+
+_BOLGE = {"anadolu": "Anadolu", "and": "And dağları", "amazon": "Amazon",
+          "asya": "Asya", "avrupa": "Avrupa", "kamerika": "Kuzey Amerika",
+          "afrika": "Afrika"}
+
+def _ciplak(x):
+    return re.sub(r"\s*\[\d+\]", "", str(x or ""))
+
+def _k_adlar(p):
+    """Halk adları. Pinterest ölçümünde ayın en çok iş gören tek gönderisi
+    bu kalıptı: "Fadime Ana, Meryem Ana, Havva Ana"."""
+    d = []
+    for x in re.split(r"[,;]", _ciplak(p.get("diger"))):
+        x = re.sub(r"\([^)]*\)", "", x).strip()
+        if not x or len(x.split()) > 3:
+            continue
+        if " " in x and re.search(r"\b\w+['’]d[ae]\b", x):
+            continue                      # "Orta Asya’da adıraspan" gibi açıklama
+        d.append(x)
+    if len(d) >= 2:
+        return "%s, %s, %s: aynı bitki" % (d[0], d[1], p["tr"].lower())
+
+def _k_yore(p):
+    b = _BOLGE.get(str(p["kul"][0][0]).lower())
+    if b:
+        ek = "nda" if b.endswith("ı") else "da"
+        return "%s'%s %s ne için kullanılıyor?" % (b, ek, p["tr"].lower())
+
+def _k_olgu(p):
+    c = sentences(_ciplak(p.get("ilginc")))
+    if c and 30 < len(c[0]) <= 86:
+        return c[0]
+
+def kapak_basligi(p):
+    """Kapak başlığı kayıttan kuruluyor.
+
+    Eskiden iki sabit cümle vardı ve elle metni olmayan 88 bitkinin hepsi bu
+    ikisinden birini taşıyordu; akışta maca ile mahlep aynı kapakla çıkıyordu.
+    Kalıp bitkinin kimliğine göre dönüyor ki art arda aynı biçim gelmesin.
+    """
+    k = [_k_adlar, _k_yore, _k_olgu]
+    i = sum(ord(c) for c in p["id"])
+    for f in (k[i % 3], k[(i + 1) % 3], k[(i + 2) % 3]):
+        b = f(p)
+        if b:
+            return b
+    return ("Neye iyi gelir, kimler dikkat etmeli?" if p["guv"] == "dusuk"
+            else "Şifa mı, risk mi?")
 def auto(p):
     """Elle yazılmış metni olmayan bitki için katalog verisinden düzgün cümlelerle bir metin.
     Haftalık görev, sıraya yaklaşan her bitki için ig_metin.py'ye elle metin ekler; bu yalnızca yedektir."""
     k = p['kul'][0]; g = sentences(p['guvNot'])
-    kap = 'Neye iyi gelir, kimler dikkat etmeli?' if p['guv'] == 'dusuk' else 'Şifa mı, risk mi?'
+    kap = kapak_basligi(p)
+    ilk = (kap + ' 🌿') if ':' in kap else (
+        p['tr'] + ': ' + kap[0].lower() + kap[1:] + ' 🌿')
     return dict(
-        ilk=f'{p["tr"]}: {kap[0].lower() + kap[1:]} 🌿', kapak=kap,
+        ilk=ilk, kapak=kap,
         aciklama=' '.join(sentences(p['ilginc'])[:1] + sentences(p['bilim'])[:1]),
         kisaca=[('Kökeni', ', '.join(x[0] for x in p['kul'][:2])), ('Geleneksel kullanımı', sentences(k[1])[0][:90]), ('Bilimsel kanıt', KAN.get(p['kanit'], ''))],
         hikaye=('Az bilinen bir gerçek', p['ilginc']),
