@@ -4777,7 +4777,7 @@ Familya: Apocynaceae · Bölge: And Dağları · Kullanılan kısım: Tohum (rit
 Bilimsel kanıt: Geleneksel · Güvenlik: Yüksek risk
 
 ### Geleneksel kullanım
-- Kuzey Peru (curanderismo): Kuzey Peru şifacılığında kurutulmuş tohumlar şaraba, tercihen kilise şarabına yatırılır; “mal aire” (kötü hava), sara, “sinir” ve büyüyle gelen hastalık (daño) için kullanılır. Yaprak ve sap banyosu kötü hava, romatizma ve uğursuzluk büyüsüne karşı yapılır; kaynak bunun için açıkça “içilmez” uyarısı verir [1].
+- Kuzey Peru (curanderismo): Kuzey Peru şifacılığında tohum “mal aire” (kötü hava), sara, “sinir” ve büyüyle gelen hastalık (daño) için kullanılır. Hazırlanması ve miktarı bu sayfada bilerek yazılmamıştır: tek bir meyvenin tohum içi bir çocuğu öldürebiliyor. Yaprak ve sap banyosu kötü hava, romatizma ve uğursuzluk büyüsüne karşı yapılır; kaynak bunun için açıkça “içilmez” uyarısı verir [1][4].
 - Tarih: Maichil, San Pedro ve ishpingo ile birlikte kökü Moche kültürüne (MS 100–800) uzanan üç bitkiden biridir; tohumları Moche seramiklerinde bacağa takılan çıngıraklar olarak resmedilmiştir [1][2].
 - Iquitos: Amazon’daki melez şifacılar arasında camalonga tohumuyla çalışanlara “camalonguero” denir [3].
 
@@ -4800,7 +4800,7 @@ Yöresel adlar: Camalonga, maichil, mailchin, cabalonga
 Karıştırma riski: Sarı, boru biçimli çiçekleri ve dar yapraklarıyla zakkuma benzer; ikisi de aynı familyadandır ve ikisi de çok zehirlidir.
 
 ### İlginç bilgi
-Kuzey Peru’da bir tohum bir şişe şaraba konup sekiz gün bekletildikten sonra yirmi gün boyunca günde küçük bir kadeh içildiği kaydedilmiştir; bu, kaynakların da vurguladığı gibi son derece tehlikeli bir uygulamadır [1].
+Türkiye’de “sarı zakkum” adıyla Akdeniz kıyısında süs bitkisi olarak satılan bitki, Kuzey Peru’da ritüel bitkisidir. Kaynaklar ağızdan alındığını da kaydeder; hazırlanması, miktarı ve süresi bu sayfada bilerek yazılmamıştır [1][4].
 
 ## Huayruro (Ormosia spp.)
 
