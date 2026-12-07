@@ -376,3 +376,41 @@ def takvim(pid, ay_no, soru, baslik, bitkiler, alan='bitkitabani.com/toplama-tak
     yaz(d, (W - 80, H - 90), alan, mono(28), ACC, anchor='rt')
     return im
 
+
+
+# ---------- K9 · Nedir — Türkiye'de tanınmayan bitki için ----------
+def nedir(pid, ad, latince, familya, nerede, kullanim, alan='bitkitabani.com'):
+    """Tanınmayan bitkiyi tanıtan sayfa; K4 (gebelik) ile aynı bej form.
+
+    Neden: guayusa, mate, graviola gibi kayıtlar Türkiye'de bilinmiyor.
+    Karşılaştırma gönderisi "hangisi ne zaman" diye başlarsa okuyan ikisini de
+    tanımıyor demektir. Önce ne olduğu söyleniyor.
+
+    Metin kayıttan aynen alınır; kısaltılıp anlamı değiştirilmez.
+    """
+    im, d = yeni_tuval(KAGIT)
+    foto(im, pid, 0, 0, W, 760)
+    perde(im, 0, 760, 0.10, 0.62)
+    d = ImageDraw.Draw(im)
+    serit(im, d, 'Bitki Tabanı · Nedir?')
+    yaz(d, (80, 600), up(ad), sns_b(38), BEJ, ls=4)
+    sigan(d, (80, 656), '%s nedir?' % ad, lambda v: srf(v, 700), 72, AK, 920,
+          maxh=160, lh_k=1.14)
+    DIP = 1170                       # bu çizginin altına hiçbir blok giremez
+    y = 830
+    # Latince ad ile familya tek satırda: dördü ayrı satır olunca son blok
+    # dip çizgisini aşıp uyarı yazısının üstüne biniyordu.
+    kimlik = ' · '.join(x for x in (latince, familya) if x)
+    for etiket, deger in (('Latince adı ve familya', kimlik),
+                          ('Nerede yetişir', nerede),
+                          ('Ne için kullanılıyor', kullanim)):
+        if not deger or y >= DIP - 60:
+            continue
+        yaz(d, (80, y), up(etiket), sns_b(26), ACC, ls=4); y += 40
+        y = sigan(d, (80, y), deger, lambda v: srf(v, 400), 40, INK, 920,
+                  maxh=DIP - y, lh_k=1.22) + 24
+    d.rectangle([80, 1190, W - 80, 1192], fill=CIZGI)
+    blok(d, (80, 1206), 'Kaynaklı kayıttır; tedavi önerisi değildir.',
+         srf_i(30, 400), SOLUK, 920, 40)
+    yaz(d, (W - 80, 1272), alan, mono(28), ACC, anchor='rt')
+    return im

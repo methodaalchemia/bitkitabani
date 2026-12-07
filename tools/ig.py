@@ -543,6 +543,38 @@ def ek_postlar(data, day, out_root, days=7):
         u = 'bitkitabani.com'
         d.text((W - 80 - d.textlength(u, font=mono(28)), H - 88), u, font=mono(28), fill=(255, 214, 204))
         return im
+    _BOL_AD = {'and': 'And dağları, Güney Amerika', 'amazon': 'Amazon havzası',
+               'asya': 'Asya', 'anadolu': 'Anadolu', 'avrupa': 'Avrupa',
+               'kamerika': 'Kuzey Amerika', 'afrika': 'Afrika'}
+
+    def _taninmiyor(q):
+        """Türkiye'de tanınmayan bitki: kayıtta Anadolu kullanımı yok.
+
+        Ölçü olarak `bolge` denendi ve yanlış çıktı: zencefil, tarçın ve
+        zerdeçal Anadolu'da yetişmiyor ama her mutfakta var. Bitkinin nerede
+        yetiştiği tanınıp tanınmadığını söylemiyor; Anadolu'da kayıtlı bir
+        kullanımının olması söylüyor.
+
+        Bu ölçüyle guayusa, maca, ginseng, ashwagandha, ayahuasca tanıtım
+        sayfası alıyor; zencefil, tarçın, zerdeçal almıyor.
+        """
+        return not any(str(x[0]).lower() == 'anadolu' for x in (q.get('kul') or []))
+
+    def nedir_slide(pid):
+        """Tanınmayan bitki için 'nedir' sayfası.
+
+        Karşılaştırma gönderisi "hangisi ne zaman işe yarar" diye başlıyordu;
+        okuyan ikisini de tanımıyorsa o soru boşa gidiyor. Önce ne olduğu
+        söyleniyor. Metin kayıttan aynen alınır.
+        """
+        q = P[pid]
+        tmz = lambda x: re.sub(r'\s*\[\d+\]', '', str(x or '')).strip()
+        nerede = ', '.join(_BOL_AD.get(b, b) for b in (q.get('bolge') or [])) or ''
+        kul = q['kul'][0][1] if q.get('kul') else ''
+        ilk = re.split(r'(?<=[.!?])\s+', tmz(kul))[0] if kul else ''
+        return kapak.nedir(pid, q['tr'], q['la'], tmz(q.get('fam')).split(' ')[0],
+                           nerede, ilk)
+
     def duo_slide(pa, pb, title, sub=None):
         """Karşılaştırma kapağı — onaylı format tools/icerik_kapagi.py'de (Eda, 2 Aralık)."""
         return kapak.karsilastirma(pa, pb, P[pa]['tr'], P[pb]['tr'], title, sub or '')
@@ -620,9 +652,13 @@ def ek_postlar(data, day, out_root, days=7):
             pid = k['a'] + '-ve-' + k['b']
             farklar = '\n\n'.join('• ' + x for x in k['fark'][:3])
             yol = 'bitkitabani.com/karsilastirma/' + pid
-            ims = [duo_slide(k['a'], k['b'], k['baslik'], 'Farkları ve hangisi ne zaman işe yarar. Kaydırın. 👉'),
-                   paper_slide(pa, 'Farkları', k['baslik'], farklar, 2, 3),
-                   paper_slide(pa, 'Kısaca', 'Hangisi, ne zaman?', k['sonuc'] + '\n\nTamamı ve kaynaklar: ' + yol + '\n\nKaydedin, lazım olunca bulun. 🔖', 3, 3)]
+            # Türkiye'de tanınmayan bitki varsa önce 'nedir' sayfası gelir.
+            tanitim = [nedir_slide(x) for x in (k['a'], k['b']) if _taninmiyor(P[x])]
+            T = 3 + len(tanitim)
+            ims = ([duo_slide(k['a'], k['b'], k['baslik'], 'Farkları ve hangisi ne zaman işe yarar. Kaydırın. 👉')]
+                   + tanitim
+                   + [paper_slide(pa, 'Farkları', k['baslik'], farklar, T - 1, T),
+                      paper_slide(pa, 'Kısaca', 'Hangisi, ne zaman?', k['sonuc'] + '\n\nTamamı ve kaynaklar: ' + yol + '\n\nKaydedin, lazım olunca bulun. 🔖', T, T)])
             cap = (f'{k["baslik"]} 🌿\n\n{k["sonuc"]}\n\n{farklar}\n\n'
                    f'Kaydedin, aktara giderken bakın. 🔖\n\n'
                    f'Karşılaştırmanın tamamı: {yol} (bağlantı profilde)\n\n'
