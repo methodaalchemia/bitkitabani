@@ -95,6 +95,30 @@ def blok(d, xy, t, font, fill, maxw, lh=None, ls=0):
         yaz(d, (x, y), ln, font, fill, ls); y += lh
     return y - lh
 
+DIP_UST = H - 150        # dip yazısının bandı; hiçbir blok buraya giremez
+
+def sigan(d, xy, t, yapici, boy, fill, maxw, maxh, lh_k=1.25, en_az=None, ls=0):
+    """Metni kutuya sığdırana kadar puntoyu küçülterek yazar; altını döndürür.
+
+    Sabit koordinata yazıp sığdığını varsaymak uzun başlıkta alttaki yazının
+    üstüne biniyordu: 4 Aralık'ta guayusa/mate kapağında alt başlık, dip yazısı
+    ve alan adı üst üste bindi. Artık satır sayısı ölçülüyor ve sığmıyorsa
+    punto iniyor.
+    """
+    boy = int(boy)
+    en_az = en_az or max(20, int(boy * 0.55))
+    while boy > en_az:
+        f = yapici(boy)
+        n = len(sar(d, t, f, maxw))
+        if (n - 1) * int(boy * lh_k) + int(boy * 1.25) <= maxh:
+            break
+        boy -= 2
+    f = yapici(boy); lh = int(boy * lh_k)
+    x, y = xy
+    for ln in sar(d, t, f, maxw):
+        yaz(d, (x, y), ln, f, fill, ls); y += lh
+    return y - lh + int(boy * 1.25)
+
 def elmas(d, cx, cy, s, fill=None, stroke=None, sw=2):
     r = s * 0.7071
     pts = [(cx, cy - r), (cx + r, cy), (cx, cy + r), (cx - r, cy)]
@@ -141,8 +165,16 @@ def serit(im, d, kunye=None, renk=BEJ):
     return True
 
 def dip(d, sol, sag='bitkitabani.com', renk=KREM, acc=BEJ):
-    d.text((80, H - 96), sol, font=srf(32, 700), fill=renk)
-    yaz(d, (W - 80, H - 90), sag, mono(28), acc, anchor='rt')
+    """Sağdaki alan adı önce ölçülüyor, sol yazı kalan genişliğe sığdırılıyor.
+    İkisi sabit koordinattaydı ve uzun sol yazıda yan yana biniyorlardı."""
+    sf = mono(28)
+    sagw = d.textlength(sag, font=sf) + 1.7 * max(0, len(sag) - 1)
+    yaz(d, (W - 80, H - 90), sag, sf, acc, anchor='rt')
+    kalan = W - 160 - sagw - 36
+    boy = 32
+    while boy > 20 and d.textlength(sol, font=srf(boy, 700)) > kalan:
+        boy -= 2
+    d.text((80, H - 96), sol, font=srf(boy, 700), fill=renk)
 
 def yeni_tuval(zemin=INK):
     im = Image.new('RGB', (W, H), zemin)
@@ -164,8 +196,10 @@ def karsilastirma(pa, pb, ad_a, ad_b, soru, aciklama, alan='bitkitabani.com'):
     serit(im, d)                                   # fotoğraf tepesi parlak olabilir
     yaz(d, (80, 790), up(ad_a), sns_b(38), AK, ls=4)
     yaz(d, (620, 790), up(ad_b), sns_b(38), AK, ls=4)
-    y = blok(d, (80, 930), soru, srf(84, 700), AK, 920, 92)
-    blok(d, (80, y + 126), aciklama, sns(38), (255, 232, 226), 920, 50)
+    y = sigan(d, (80, 928), soru, lambda v: srf(v, 700), 84, AK, 920,
+              maxh=252, lh_k=1.10)
+    sigan(d, (80, y + 26), aciklama, sns, 38, (255, 232, 226), 920,
+          maxh=DIP_UST - (y + 26), lh_k=1.32)
     dip(d, 'Hangisi, ne zaman?', alan, AK, (255, 214, 204))
     return im
 
@@ -179,8 +213,10 @@ def karistirmayin(pid, guvenli, zehirli, baslik, altbaslik, dipnot, alan='bitkit
     perde(im, 0, H, 0.10, 0.88)
     d = ImageDraw.Draw(im)
     serit(im, d, 'Bitki Tabanı · Karıştırmayın')
-    blok(d, (80, 150), baslik, srf(92, 700), AK, 920, 100)
-    blok(d, (80, 300), altbaslik, sns(38), KREM, 920, 50)
+    y = sigan(d, (80, 150), baslik, lambda v: srf(v, 700), 92, AK, 920,
+              maxh=150, lh_k=1.09)
+    sigan(d, (80, y + 16), altbaslik, sns, 38, KREM, 920,
+          maxh=max(60, 560 - y), lh_k=1.32)
     # üst kart — satırlar 50'şer px (Eda'nın ölçüsü)
     kutu_a(im, 80, 700, 920, 176, (255, 255, 255, 31), KREM, 2, 12)
     yaz(d, (112, 720), up(guvenli[0]), sns_b(40), AK)          # harf aralığı 0
@@ -211,12 +247,13 @@ def ilac_etkilesimi(pid, baslik, siniflar, alan='bitkitabani.com'):
     elmas(d, 122, 210, 84, stroke=AK, sw=3)
     yaz(d, (122, 186), '!', srf(46, 700), AK, anchor='mt')
     yaz(d, (196, 192), up('Sürekli ilaç kullanıyorsanız'), sns_b(32), (255, 226, 218), ls=4)
-    blok(d, (80, 300), baslik, srf(92, 700), AK, 920, 100)
+    sigan(d, (80, 300), baslik, lambda v: srf(v, 700), 92, AK, 920,
+          maxh=260, lh_k=1.09)
     yaz(d, (80, 840), up('Dikkat gereken ilaçlar'), sns_b(30), (255, 214, 204), ls=5)
     for i, ad in enumerate((siniflar or ['hekime danışılması gereken durumlar var'])[:5]):
         d.rectangle([80, 928 + i * 64, 116, 931 + i * 64], fill=AK)
         d.text((136, 908 + i * 64), ad, font=sns(36), fill=(255, 248, 244))
-    dip(d, 'Hekiminize ya da eczacınıza danışın', alan, (255, 226, 218), (255, 214, 204))
+    dip(d, 'Hekiminize ya da eczacınıza söyleyin', alan, (255, 226, 218), (255, 214, 204))
     return im
 
 # ---------- K7 · Doğru mu, efsane mi ----------
@@ -228,7 +265,8 @@ def efsane(pid, soru, soylem, kanit, dipnot, alan='bitkitabani.com'):
     perde(im, 0, H, 0.20, 0.88)
     d = ImageDraw.Draw(im)
     serit(im, d, 'Bitki Tabanı · Doğru mu, efsane mi')
-    blok(d, (80, 170), soru, srf(82, 700), AK, 920, 92)
+    sigan(d, (80, 170), soru, lambda v: srf(v, 700), 82, AK, 920,
+          maxh=620, lh_k=1.12)
     kutu_a(im, 80, 850, 920, 118, (255, 255, 255, 34), KREM, 2, 10)
     yaz(d, (112, 872), up('Yaygın söylem'), sns_b(26), AK, ls=6)
     blok(d, (112, 906), soylem, srf(36, 700), AK, 860)
@@ -249,7 +287,8 @@ def yoresel_adlar(pid, baslik, adlar, dipnot, alan='bitkitabani.com'):
     perde(im, 0, H, 0.12, 0.86)
     d = ImageDraw.Draw(im)
     serit(im, d, 'Bitki Tabanı · Yöresel adlar')
-    blok(d, (80, 150), baslik, srf(92, 700), AK, 920, 100)
+    sigan(d, (80, 150), baslik, lambda v: srf(v, 700), 92, AK, 920,
+          maxh=300, lh_k=1.09)
     for i, (a, b) in enumerate(adlar[:4]):
         y = 620 + i * 140
         kutu(d, 80, y, 920, 116, fill=TABAKA, rx=10)
@@ -279,7 +318,8 @@ def gebelik(pid, ad, baslik, monograf, alan='bitkitabani.com'):
     d = ImageDraw.Draw(im)
     serit(im, d, 'Bitki Tabanı · Gebelik ve emzirme')
     yaz(d, (80, 600), up(ad), sns_b(38), BEJ, ls=4)
-    blok(d, (80, 656), baslik, srf(72, 700), AK, 920)
+    sigan(d, (80, 656), baslik, lambda v: srf(v, 700), 72, AK, 920,
+          maxh=160, lh_k=1.14)
     yaz(d, (80, 830), up('Monograf ne diyor?'), sns_b(30), ACC, ls=5)
     blok(d, (80, 890), monograf, srf(46, 400), INK, 920, 64)
     d.rectangle([80, 1190, W - 80, 1192], fill=CIZGI)
@@ -298,7 +338,8 @@ def yore(pid, soru, satirlar, dipnot, alan='bitkitabani.com/yore'):
     perde(im, 0, H, 0.42, 0.80)
     d = ImageDraw.Draw(im)
     serit(im, d, 'Bitki Tabanı · Saha kaydı')
-    blok(d, (80, 150), soru, srf(76, 700), AK, 920, 86)
+    sigan(d, (80, 150), soru, lambda v: srf(v, 700), 76, AK, 920,
+          maxh=260, lh_k=1.13)
     kutu(d, 80, 430, 920, 640, fill=TABAKA, stroke=INK, sw=3, rx=0)
     for i, (et, dg) in enumerate(satirlar[:5]):
         y = 470 + i * 122
@@ -320,7 +361,8 @@ def takvim(pid, ay_no, soru, baslik, bitkiler, alan='bitkitabani.com/toplama-tak
     perde(im, 0, 540, 0.12, 0.70)
     d = ImageDraw.Draw(im)
     serit(im, d, 'Bitki Tabanı · Bu ay doğada')
-    blok(d, (80, 350), soru, srf(76, 700), AK, 920, 86)
+    sigan(d, (80, 350), soru, lambda v: srf(v, 700), 76, AK, 920,
+          maxh=260, lh_k=1.13)
     for i, a in enumerate(AYLAR):
         cx, cy = 80 + (i % 6) * 157, 600 + (i // 6) * 104
         bu = (i == ay_no - 1)
