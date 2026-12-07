@@ -19,33 +19,95 @@ _BOLGE = {"anadolu": "Anadolu", "and": "And dağları", "amazon": "Amazon",
           "asya": "Asya", "avrupa": "Avrupa", "kamerika": "Kuzey Amerika",
           "afrika": "Afrika"}
 
-def _ciplak(x):
-    return re.sub(r"\s*\[\d+\]", "", str(x or ""))
+def _kucuk(s):
+    """Türkçe küçültme. "İncir".lower() birleşik noktalı "i̇ncir" veriyor ve
+    bu kapakta görünüyordu."""
+    return str(s or "").replace("İ", "i").replace("I", "ı").lower()
 
-def _k_adlar(p):
-    """Halk adları. Pinterest ölçümünde ayın en çok iş gören tek gönderisi
-    bu kalıptı: "Fadime Ana, Meryem Ana, Havva Ana"."""
-    d = []
-    for x in re.split(r"[,;]", _ciplak(p.get("diger"))):
-        x = re.sub(r"\([^)]*\)", "", x).strip()
-        if not x or len(x.split()) > 3:
-            continue
-        if " " in x and re.search(r"\b\w+['’]d[ae]\b", x):
-            continue                      # "Orta Asya’da adıraspan" gibi açıklama
-        d.append(x)
-    if len(d) >= 2:
-        return "%s, %s, %s: aynı bitki" % (d[0], d[1], p["tr"].lower())
+
+_ORTAK = None
+
+
+def _ortak_cumleler():
+    """Katalogda birden fazla kayitta gecen cumleler.
+
+    Kalip metinler ("Elimizdeki kaynaklarda insanda yapilmis bir calisma
+    yoktur.", "Bunlar geleneksel kullanimlardir.") kayitlarin cogunda ayni
+    cumleyle duruyor; kapak basligina girerse akista sekiz bitki ayni
+    kapakla cikiyor. Kelime listesiyle degil, katalogdan sayarak ayikliyoruz.
+    """
+    global _ORTAK
+    if _ORTAK is not None:
+        return _ORTAK
+    import collections
+    say = collections.Counter()
+    try:
+        import kuyruk
+        for q in kuyruk.Q:
+            gor = set()
+            for alan in ("ilginc", "bilim", "kul"):
+                ham = q.get(alan)
+                if alan == "kul" and isinstance(ham, list) and ham:
+                    ham = ham[0][1] if isinstance(ham[0], (list, tuple)) else ham[0]
+                for c in sentences(_ciplak(ham)):
+                    gor.add(c.strip())
+            say.update(gor)
+    except Exception:
+        pass
+    _ORTAK = {c for c, n in say.items() if n > 1}
+    return _ORTAK
+
+
+def _ciplak(x):
+    """Künye işaretlerini ve markdown vurgusunu temizler.
+
+    Kapak metni düz yazıdır; "**artemisinin**" ya da "*Sideritis*" olduğu gibi
+    basılıyordu ve beş kapakta yıldızlar görünüyordu."""
+    s = re.sub(r"\s*\[\d+\]", "", str(x or ""))
+    s = re.sub(r"\*\*(.+?)\*\*", r"\1", s)
+    s = re.sub(r"(?<!\w)\*(.+?)\*(?!\w)", r"\1", s)
+    return s.replace("**", "").replace("*", "")
 
 def _k_yore(p):
     b = _BOLGE.get(str(p["kul"][0][0]).lower())
     if b:
         ek = "nda" if b.endswith("ı") else "da"
-        return "%s'%s %s ne için kullanılıyor?" % (b, ek, p["tr"].lower())
+        return "%s'%s %s ne için kullanılıyor?" % (b, ek, _kucuk(p["tr"]))
+
+def _saglam(c):
+    """Cümlenin bütün olup olmadığı.
+
+    sentences() kısaltılmış Latince adın noktasında kırılıyor ve kapağa
+    yarım cümle çıkıyordu: "meyvesini yediğimiz tür (P." — dört kapakta
+    görünüyordu. Parantez/tırnak dengesi dördünü de yakalıyor; kısaltma
+    listesi parantezsiz kırılmayı da kapatıyor."""
+    if c[:1] and c[:1] != c[:1].upper() and not c.startswith(("pH", "mg", "ml")):
+        return False                  # küçük harfle başlıyor: kırılmanın öbür yarısı
+    if c.count("(") != c.count(")"):
+        return False
+    if c.count('"') % 2 or c.count("“") != c.count("”"):
+        return False
+    if re.search(r"(?:\b[A-Z]|\bsubsp|\bvar|\bssp|\bsp|\bcf|\bsyn)\.$", c):
+        return False
+    return True
+
 
 def _k_olgu(p):
-    c = sentences(_ciplak(p.get("ilginc")))
-    if c and 30 < len(c[0]) <= 86:
-        return c[0]
+    """Kaydın kendi cümlesi. Bir iddia KURMUYOR, kayıttakini aktarıyor —
+    halk adlarından "aynı bitki" çıkarmanın tersine, burada yanlış bir şey
+    söyleme riski yok."""
+    for alan in ("ilginc", "bilim", "kul"):
+        ham = p.get(alan)
+        if alan == "kul" and isinstance(ham, list) and ham:
+            ham = ham[0][1] if isinstance(ham[0], (list, tuple)) else ham[0]
+        for c in sentences(_ciplak(ham)):
+            c = c.strip()
+            if c in _ortak_cumleler():
+                continue              # kalıp metin, kayda özgü değil
+            if not _saglam(c):
+                continue              # yarım cümle
+            if 30 < len(c) <= 96 and not c.lower().startswith(("bu ", "ayrıca", "ancak")):
+                return c
 
 def kapak_basligi(p):
     """Kapak başlığı kayıttan kuruluyor.
@@ -53,10 +115,17 @@ def kapak_basligi(p):
     Eskiden iki sabit cümle vardı ve elle metni olmayan 88 bitkinin hepsi bu
     ikisinden birini taşıyordu; akışta maca ile mahlep aynı kapakla çıkıyordu.
     Kalıp bitkinin kimliğine göre dönüyor ki art arda aynı biçim gelmesin.
+
+    Halk adlarından "X, Y, Z: aynı bitki" kuran üçüncü bir kalıp vardı ve
+    kaldırıldı: adları `diger` alanından çıkarıyordu, o alan serbest metin.
+    Süzgeci sıkılaştırmak işe yaramadı — her turda başka bir tür yanlış ad
+    geçti (bitki parçası "yaprak", hazırlama biçimi "şurup", yer adı
+    "Kafkasya") ve kayıtta olmayan bir kimlik iddiası kuruyordu. Bedeli üç
+    başlık; karşılığı yanlış iddia üretmeyen bir hat.
     """
-    k = [_k_adlar, _k_yore, _k_olgu]
+    k = [_k_yore, _k_olgu]
     i = sum(ord(c) for c in p["id"])
-    for f in (k[i % 3], k[(i + 1) % 3], k[(i + 2) % 3]):
+    for f in (k[i % 2], k[(i + 1) % 2]):
         b = f(p)
         if b:
             return b
