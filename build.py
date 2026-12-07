@@ -2493,13 +2493,85 @@ GUIDE_URLS.insert(0, '/rehber/')
 from email.utils import format_datetime as _fdp
 _pin = []
 _d0 = datetime.datetime.fromisoformat(CONTENT_DATE + 'T09:00:00+03:00')
+_KANIT_TR = {'klinik': 'Klinik çalışma var', 'sinirli': 'Kanıt sınırlı',
+             'geleneksel': 'Geleneksel kullanım'}
+
+def _ilk_cumle(t, en_az=40):
+    """İlk cümle; çok kısaysa ikinciyi de al. Kesme yok — yarım kalan
+    Türkçe cümle pin açıklamasında kötü görünüyor."""
+    t = re.sub(r'\s*\[\d+\]', '', duz(t or '')).strip()
+    p = re.split(r'(?<=[.!?])\s+', t)
+    c = p[0] if p else ''
+    if len(c) < en_az and len(p) > 1:
+        c += ' ' + p[1]
+    return c.strip()
+
+_TARIF_IZI = re.compile(
+    r"kaynat|demle|haşla|infüz|közde|yakıl|duman|çiğne|ezilip|dövül|macun|"
+    r"lapa|merhem|tentür|bekletil|içildi|içilir|kadeh|kaşık|bardak|damla|"
+    r"\bgram\b|\bmg\b|günde\s+\w+", re.I)
+
+
+def _pdesc(q):
+    """Pinterest pin açıklaması, kayıttan kurulur.
+
+    Eskiden `ilginc` alanı tek başına kullanılıyordu: ortalama 107 karakter
+    ve çoğu zaman aranan kelimeyi hiç içermiyordu ("Tohumlarından elde edilen
+    kırmızı boya..."). Pinterest araması 200-400 karakterlik, ne için
+    kullanıldığını söyleyen açıklamaları öne çıkarıyor.
+
+    Sıra: ne için kullanılıyor (kul) -> hangi kısmı -> kanıt düzeyi ->
+    güvenlik uyarısı -> ilginç not (yer kalırsa). Hepsi kayıttan; iddia
+    üretilmiyor.
+    """
+    par = []
+    # Yüksek riskli kayıtta uyarı başa: beslemede okuyan ilk cümleyi görüyor,
+    # "kansere karşı kullanılmıştır" ile açılan bir zakkum pini kabul edilemez.
+    if q.get('guv') == 'yuksek' and q.get('guvNot'):
+        par.append(_ilk_cumle(q['guvNot']))
+    # guv=yuksek kayıtta kullanım anlatısı pine GİRMEZ. veri/ARSIV_YONERGE.md:
+    # zehirli bitkilerde hazırlama ve doz anlatılmaz. `kul` serbest metin ve
+    # 44 yüksek riskli kaydın 5'inde yöntem taşıyor: zakkum "yaprakları
+    # kaynatılarak", yarpuz "demlenir", banotu "tohumu közde yakılıp dumanı
+    # ağza çekilirdi", ökse otu "dalları demlenir", karakafesotu "lapası".
+    # Sayfada dururlar (kayıt hattının kararı); Pinterest beslemesinde
+    # durmazlar — orada insan kaydedip denemek için bakıyor.
+    if q.get('guv') != 'yuksek':
+        kul = q.get('kul') or []
+        # Anadolu kaydı varsa önce o: aramanın çoğu Türkçe.
+        sira = sorted(kul, key=lambda x: 0 if 'anadolu' in str(x[0]).lower() else 1)
+        if sira:
+            par.append(_ilk_cumle(sira[0][1]))
+    if q.get('kisim'):
+        par.append('Kullanılan kısım: %s.' % duz(q['kisim']).rstrip('.'))
+    if q.get('kanit') in _KANIT_TR:
+        par.append(_KANIT_TR[q['kanit']] + '.')
+    if q.get('guv') == 'orta' and q.get('guvNot'):
+        par.append(_ilk_cumle(q['guvNot']))
+        par.append('Hekiminize ya da eczacınıza danışın.')
+    elif q.get('guv') == 'yuksek':
+        par.append('Hekiminize ya da eczacınıza danışın.')
+    elif q.get('ilginc'):
+        par.append(_ilk_cumle(q['ilginc']))
+    t = ' '.join(x for x in par if x)
+    if len(t) < 240 and q.get('ilginc') and duz(q['ilginc'])[:30] not in t:
+        son = _ilk_cumle(q['ilginc'])
+        # Yüksek riskli kayıtta `ilginc` de tarif taşıyabiliyor: camalonga
+        # (sarı zakkum) kaydında "şaraba konup sekiz gün bekletildikten sonra
+        # yirmi gün boyunca günde küçük bir kadeh içildiği" yazıyor — yöntem,
+        # doz ve süre birlikte. Uyarıyla çevrelenmiş olması pinde işe yaramaz.
+        # Şüpheliyse atılır: bir cümle kaybetmek, tarif yaymaktan iyidir.
+        if not (q.get('guv') == 'yuksek' and _TARIF_IZI.search(son)):
+            t += ' ' + son
+    return t.strip()
+
 def _pitem(title, url, desc, pid, when):
     f = f'{pid}-1280.jpg' if os.path.exists(os.path.join(HERE, 'img', f'{pid}-1280.jpg')) else f'{pid}-960.jpg'
     return f'<item><title>{e(title)}</title><link>{BASE}{url}</link><guid>{BASE}{url}</guid><pubDate>{_fdp(when)}</pubDate><description>{e(f'<img src="{BASE}/img/{f}" alt="{title}"/><p>{desc}</p>')}</description><enclosure url="{BASE}/img/{f}" type="image/jpeg" length="0"/><media:content url="{BASE}/img/{f}" medium="image" type="image/jpeg"/></item>'
 for i in NEWEST[:20]:
     if i in IMG:
         q = byId[i]; d = YENI[i]
-        _pin.append(_pitem(f'{q["tr"]} ({short_la(q)})', f'/{i}/', q['ilginc'], i, datetime.datetime(d.year, d.month, d.day, 9, 0, tzinfo=datetime.timezone(datetime.timedelta(hours=3)))))
+        _pin.append(_pitem(f'{q["tr"]} ({short_la(q)})', f'/{i}/', _pdesc(q), i, datetime.datetime(d.year, d.month, d.day, 9, 0, tzinfo=datetime.timezone(datetime.timedelta(hours=3)))))
 for t in LIVE_T:
     if t['bitki'] in IMG: _pin.append(_pitem(t['ad'] + ' nasıl yapılır?', f'/tarif/{t["slug"]}/', t['kisa'], t['bitki'], _d0))
 for k in LIVE_K:
@@ -2513,7 +2585,7 @@ def _pimg(title, url, desc, img, when):
     return f'<item><title>{e(title)}</title><link>{BASE}{url}</link><guid>{BASE}{url}#{img.rsplit("/",1)[-1]}</guid><pubDate>{_fdp(when)}</pubDate><description>{e(f'<img src="{BASE}{img}" alt="{title}"/><p>{desc}</p>')}</description><enclosure url="{BASE}{img}" type="{_t}" length="0"/><media:content url="{BASE}{img}" medium="image" type="{_t}"/></item>'
 # katalogun tamamı (her bitki bir pin)
 _pfeed('pinterest-katalog.xml', 'Bitki Tabanı: şifalı bitkiler kataloğu', 'Her şifalı bitki: ne işe yarar, kanıtı ve uyarıları.',
-       [_pitem(f'{q["tr"]} ({short_la(q)}): ne işe yarar, kimler kullanmamalı?', f'/{q["id"]}/', q['ilginc'], q['id'], _d0) for q in P if q['id'] in IMG])
+       [_pitem(f'{q["tr"]} ({short_la(q)}): ne işe yarar, kimler kullanmamalı?', f'/{q["id"]}/', _pdesc(q), q['id'], _d0) for q in P if q['id'] in IMG])
 # botanik çizimler (Köhler/Thomé levhaları)
 _pfeed('pinterest-cizim.xml', 'Bitki Tabanı: botanik çizimler', 'Köhler ve Thomé’nin 19. yüzyıl tıbbi bitki levhaları.',
        [_pimg(f'{byId[k.split(":")[0]]["tr"]} botanik çizimi ({short_la(byId[k.split(":")[0]])})', f'/{k.split(":")[0]}/', (v.get('artist') or '') + '. ' + byId[k.split(":")[0]]['ilginc'], f'/img/tanima/{k.split(":")[0]}-cizim.jpg', _d0)
@@ -2550,6 +2622,33 @@ _pfeed('pinterest-motif.xml', 'Bitki Tabanı: kilim motifleri ve semboller',
               re.sub(r'\s*\[\d+\]', '', duz(mo['kisa'])).strip(),
               f'/img/pin/{mo["slug"]}.png', _d0)
         for mo in MOTIFLER if os.path.exists(os.path.join(HERE, 'img', 'pin', mo['slug'] + '.png'))])
+
+# botanik duvar kâğıdı (Köhler/Thomé levhaları, kamu malı; tek levha tek pin)
+# Değer görselin kendisinde: insan ekranına koymak için kaydeder. Izgaraya
+# koymak bunu öldürüyordu — her levha 300 piksele düşüyordu.
+def _duvar_desc(q):
+    v = TANIMA.get(q['id'] + ':cizim') or {}
+    a = duz(v.get('artist') or '').split(',')[0].strip()
+    p = ['%s (%s), %s familyası.' % (q['tr'], short_la(q), q['fam'].split(' ')[0])]
+    if a:
+        p.append('19. yüzyıl botanik levhası: %s. Kamu malı, serbestçe kullanılır.' % a)
+    p.append(_ilk_cumle(q.get('ilginc')))
+    return ' '.join(x for x in p if x)
+
+_pfeed('pinterest-duvar.xml', 'Bitki Tabanı: botanik duvar kâğıtları',
+       'Köhler ve Thomé’nin 19. yüzyıl tıbbi bitki levhaları, telefon ve masaüstü için. Kamu malı.',
+       [_pimg('%s duvar kâğıdı (%s)' % (q['tr'], short_la(q)), f'/{q["id"]}/',
+              _duvar_desc(q), f'/img/duvar-pin/{q["id"]}.jpg', _d0)
+        for q in P
+        if os.path.exists(os.path.join(HERE, 'img', 'duvar-pin', q['id'] + '.jpg'))])
+
+# şikâyet ızgaraları (bir pinde o derde kayıtlı bitkilerin tamamı; pin
+# /rehber/<slug>/ sayfasına iniyor, ızgara o sayfanın kendi listesinden kuruluyor)
+_pfeed('pinterest-sikayet.xml', 'Bitki Tabanı: derde göre bitkiler',
+       'Hangi şikâyette hangi bitki kullanılıyor: kaynaklı kayıtlar, kanıt düzeyi ve uyarılarıyla.',
+       [_pimg(k['baslik'], f'/rehber/{k["slug"]}/', duz(k['ozet']),
+              f'/img/sikayet-pin/{k["slug"]}.jpg', _d0)
+        for k in LIVE_K if os.path.exists(os.path.join(HERE, 'img', 'sikayet-pin', k['slug'] + '.jpg'))])
 
 # kavramlar ve kültür
 _pfeed('pinterest-kultur.xml', 'Bitki Tabanı: şamanizm, ritüel ve kavramlar', 'Bitkilerle ilgili kavramlar, ritüeller ve semboller.',
