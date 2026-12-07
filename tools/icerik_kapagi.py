@@ -114,8 +114,18 @@ def sigan(d, xy, t, yapici, boy, fill, maxw, maxh, lh_k=1.25, en_az=None, ls=0):
             break
         boy -= 2
     f = yapici(boy); lh = int(boy * lh_k)
+    satirlar = sar(d, t, f, maxw)
+    gerek = (len(satirlar) - 1) * lh + int(boy * 1.25)
+    if gerek > maxh:
+        # En küçük puntoda bile sığmıyor. Eskiden sessizce taşıyordu ve
+        # başlık alt başlığın üstüne biniyordu (4 Aralık guayusa/mate).
+        # Küçültmek okunurluğu kurtarmıyor: 145 karakterlik başlık 46
+        # puntoda dört satır. Metin kısalmalı, punto değil.
+        raise ValueError(
+            "kapak metni %d puntoda bile kutuya sığmıyor (%d satır, %dpx > %dpx): %r"
+            % (boy, len(satirlar), gerek, maxh, t[:60] + ("…" if len(t) > 60 else "")))
     x, y = xy
-    for ln in sar(d, t, f, maxw):
+    for ln in satirlar:
         yaz(d, (x, y), ln, f, fill, ls); y += lh
     return y - lh + int(boy * 1.25)
 
@@ -196,10 +206,16 @@ def karsilastirma(pa, pb, ad_a, ad_b, soru, aciklama, alan='bitkitabani.com'):
     serit(im, d)                                   # fotoğraf tepesi parlak olabilir
     yaz(d, (80, 790), up(ad_a), sns_b(38), AK, ls=4)
     yaz(d, (620, 790), up(ad_b), sns_b(38), AK, ls=4)
+    # Başlık kutusu alt başlığın yerini yemeyecek. 252'ydi: başlık 1180'e
+    # kadar inebiliyordu, alt başlığa -2px kalıyordu ve alt başlık dip
+    # yazısının üstüne biniyordu — 124 kapağın 15'i böyleydi (anason-baldıran
+    # dahil). Tavan, alt başlığın bir satırı ve arasındaki boşluk düşülerek
+    # hesaplanıyor; sabit sayı yazılmıyor ki punto değişince kaymasın.
+    ALT_BOY, ARA = 38, 26
     y = sigan(d, (80, 928), soru, lambda v: srf(v, 700), 84, AK, 920,
-              maxh=252, lh_k=1.10)
-    sigan(d, (80, y + 26), aciklama, sns, 38, (255, 232, 226), 920,
-          maxh=DIP_UST - (y + 26), lh_k=1.32)
+              maxh=DIP_UST - 928 - ARA - int(ALT_BOY * 1.25), lh_k=1.10)
+    sigan(d, (80, y + ARA), aciklama, sns, ALT_BOY, (255, 232, 226), 920,
+          maxh=DIP_UST - (y + ARA), lh_k=1.32)
     dip(d, 'Hangisi, ne zaman?', alan, AK, (255, 214, 204))
     return im
 
