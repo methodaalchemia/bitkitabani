@@ -2497,6 +2497,12 @@ def _ilk_cumle(t, en_az=40):
         c += ' ' + p[1]
     return c.strip()
 
+_TARIF_IZI = re.compile(
+    r"kaynat|demle|haşla|infüz|közde|yakıl|duman|çiğne|ezilip|dövül|macun|"
+    r"lapa|merhem|tentür|bekletil|içildi|içilir|kadeh|kaşık|bardak|damla|"
+    r"\bgram\b|\bmg\b|günde\s+\w+", re.I)
+
+
 def _pdesc(q):
     """Pinterest pin açıklaması, kayıttan kurulur.
 
@@ -2514,11 +2520,19 @@ def _pdesc(q):
     # "kansere karşı kullanılmıştır" ile açılan bir zakkum pini kabul edilemez.
     if q.get('guv') == 'yuksek' and q.get('guvNot'):
         par.append(_ilk_cumle(q['guvNot']))
-    kul = q.get('kul') or []
-    # Anadolu kaydı varsa önce o: aramanın çoğu Türkçe.
-    sira = sorted(kul, key=lambda x: 0 if 'anadolu' in str(x[0]).lower() else 1)
-    if sira:
-        par.append(_ilk_cumle(sira[0][1]))
+    # guv=yuksek kayıtta kullanım anlatısı pine GİRMEZ. veri/ARSIV_YONERGE.md:
+    # zehirli bitkilerde hazırlama ve doz anlatılmaz. `kul` serbest metin ve
+    # 44 yüksek riskli kaydın 5'inde yöntem taşıyor: zakkum "yaprakları
+    # kaynatılarak", yarpuz "demlenir", banotu "tohumu közde yakılıp dumanı
+    # ağza çekilirdi", ökse otu "dalları demlenir", karakafesotu "lapası".
+    # Sayfada dururlar (kayıt hattının kararı); Pinterest beslemesinde
+    # durmazlar — orada insan kaydedip denemek için bakıyor.
+    if q.get('guv') != 'yuksek':
+        kul = q.get('kul') or []
+        # Anadolu kaydı varsa önce o: aramanın çoğu Türkçe.
+        sira = sorted(kul, key=lambda x: 0 if 'anadolu' in str(x[0]).lower() else 1)
+        if sira:
+            par.append(_ilk_cumle(sira[0][1]))
     if q.get('kisim'):
         par.append('Kullanılan kısım: %s.' % duz(q['kisim']).rstrip('.'))
     if q.get('kanit') in _KANIT_TR:
@@ -2532,7 +2546,14 @@ def _pdesc(q):
         par.append(_ilk_cumle(q['ilginc']))
     t = ' '.join(x for x in par if x)
     if len(t) < 240 and q.get('ilginc') and duz(q['ilginc'])[:30] not in t:
-        t += ' ' + _ilk_cumle(q['ilginc'])
+        son = _ilk_cumle(q['ilginc'])
+        # Yüksek riskli kayıtta `ilginc` de tarif taşıyabiliyor: camalonga
+        # (sarı zakkum) kaydında "şaraba konup sekiz gün bekletildikten sonra
+        # yirmi gün boyunca günde küçük bir kadeh içildiği" yazıyor — yöntem,
+        # doz ve süre birlikte. Uyarıyla çevrelenmiş olması pinde işe yaramaz.
+        # Şüpheliyse atılır: bir cümle kaybetmek, tarif yaymaktan iyidir.
+        if not (q.get('guv') == 'yuksek' and _TARIF_IZI.search(son)):
+            t += ' ' + son
     return t.strip()
 
 def _pitem(title, url, desc, pid, when):
