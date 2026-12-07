@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 345 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 346 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -10987,3 +10987,35 @@ Karıştırma riski: ⚠️ Üç "helile" (haritaki/T. chebula, bibhitaki/T. bel
 
 ### İlginç bilgi
 Şifa Buda’sının elindeki meyve bu: Tibet ve Çin ikonografisinde Bhaişajyaguru sağ elinde bir haritaki dalı tutar. Osmanlı eczacısı ona "helile" derdi ve üç rengini ayırırdı; DSÖ’nün 2009 monografı yüz küsur adını sayıyor ama klinik kanıt hanesine "yok" yazıyor. Türkiye’de yılda yirmi bin kez aranmasının nedeni Ayurveda modası; aktarlarda bulunması ise nadir. Kataloğumuzdaki sarı helile (bibhitaki) ve amla ile birlikte triphala’nın üçlüsü tamamlanmış değil — ikisi henüz kuyrukta.
+
+## Zahter (Thymbra spicata L.)
+
+URL: https://bitkitabani.com/zahter/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yaprakları ve çiçekli dalları; uçucu yağı
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Hatay ve Güneydoğu — zahter salatası: Zahter Hatay, Adana, Mersin ve Gaziantep mutfağının bitkisi: taze yaprağı tuzlu suda bekletilip yeşil zeytin, nar ekşisi ve ceviz ile salata yapılır; kurutulmuş yaprağı susam ve sumakla karıştırılıp zeytinyağına batırılan ekmekle yenir (Levant za‘tar karışımının Anadolu biçimi). Halk arasında çayı soğuk algınlığı, öksürük ve hazımsızlık için içilir; kekik türleriyle aynı kullanım alanını paylaşır çünkü ana bileşeni aynıdır: karvakrol.
+- Levant — za‘tar: Suriye, Lübnan ve Filistin’de za‘tar hem bitkinin hem karışım baharatın adı; Thymbra spicata ve Origanum syriacum ikisi de "za‘tar" olarak toplanır. Bitki yabani toplanmayla tükenme baskısı altında; bazı ülkelerde toplanması sınırlanmış. Anadolu’da hâlâ yabani toplanıyor ama Hatay’da tarımı başladı.
+- Modern çalışma — besin olarak: 2024’te Nutrients dergisinde yayımlanan Bari Üniversitesi çalışması zahter yaprağını besin olarak analiz etti: yüzde 12 lif, yağının yüzde 76’sı doymamış; laboratuvar modelinde bağırsak bariyerini bozmadan iyon akışını artırdı ve mikrobiyota fermantasyonunda kısa zincirli yağ asidi üretimini olumlu etkiledi. İnsan çalışması değil, model çalışması.
+
+### Hazırlama
+Çay: 1 tatlı kaşığı kuru yaprak bir fincan kaynar suda 5–10 dakika demlenir (halk ölçüsü; monograf yok). Salata için taze yaprak tuzlu suda bir gece bekletilip acılığı alınır. Uçucu yağ ağızdan alınmaz; kekik yağı gibi çok derişiktir.
+
+### Araştırmalar ne gösteriyor
+Zahterin tek başına insanda sınandığı bir klinik çalışma PubMed’de yok. 2024 Nutrients çalışması besin bileşimi ve bağırsak modeli; 2025’te Antibiotics dergisinde yayımlanan Türkiye kaynaklı çalışma uçucu yağın antimikrobiyal, biyofilm ve sitotoksik etkilerini laboratuvarda ölçtü. Her iki çalışma da ana etken olarak karvakrolü gösteriyor — kekik ve mercanköşkle aynı molekül; kataloğumuzdaki kekik kaydının klinik verisi (EMA monografı) zahtere doğrudan aktarılamaz, çünkü tür farklı ve oran farklı. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Mutfak dozunda güvenli; Hatay’da gündelik besin. Çay olarak ölçülü. Karvakrol yüksek olduğundan uçucu yağ ağızdan alınmamalı, deriye seyreltilmeden sürülmemeli — tahriş eder. Ballıbabagil alerjisi olanlar kaçınmalı. Gebelikte çay dozu dışında kullanılmamalı (uçucu yağ için veri yok). Kekik türleri gibi yüksek dozda kan pıhtılaşmasını etkileyebilir; antikoagülan kullananlar aşırıya kaçmamalı. Güvenlik "orta" monograf yokluğu nedeniyle.
+
+### İlaç etkileşimleri
+- Antikoagülanlar (kuramsal): Karvakrol ve timol içeren kekik türleri için genel uyarı; zahtere özgü veri yok. Yüksek doz çay ve yağdan kaçınmak yeterli.
+
+### Doğada
+Nerede yetişir: Doğu Akdeniz’in taşlık, güneşli tepeleri; Türkiye’de Hatay, Adana, Mersin, Gaziantep, Kahramanmaraş.
+Toplama mevsimi: Mayıs–Temmuz arasında pembe-mor çiçek başakları; yaprak ilkbaharda taze, yazın kurutulmak üzere toplanır.
+Yöresel adlar: Zahter, kara kekik, sater, Hatay kekiği; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Za‘tar adı Origanum syriacum ve karışım baharatı da karşılar; kurutulmuş hâlde kekik türleriyle ayırt etmek güçtür. Kekik (Thymus), mercanköşk (Origanum majorana) ve dağ kekiği (Origanum) ayrı kayıtlardır.
+
+### İlginç bilgi
+Türkiye’de yılda yirmi sekiz bin kez aranan, Hatay sofrasında her gün yenen bir bitkinin tek bir resmî monografı yok: TİTCK listesi kekiği, mercanköşkü ve Girit kekiğini saymış, zahteri saymamış. Aynı karvakrolü taşıyan kekiğin AB monografı varken zahter "baharat" sayılıp dışarıda kalmış. Za‘tar adı ise iki bitkiyi ve bir karışımı birden karşılıyor — aktarda "zahter" alırken ne aldığınızı sorun.
