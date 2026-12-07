@@ -368,8 +368,8 @@ dict(yayin='2026-11-16', id='salviadivinorum', tr='Kâhin adaçayı', la='Salvia
  'taxon': 'Thevetia peruviana',
  'foto': 'Thevetia peruviana1.jpg',
  'kul': [('Kuzey Peru (curanderismo)',
-          'Kuzey Peru şifacılığında kurutulmuş tohumlar şaraba, tercihen kilise şarabına yatırılır; “mal aire” (kötü hava), sara, “sinir” ve büyüyle gelen hastalık (daño) için kullanılır. Yaprak ve '
-          'sap banyosu kötü hava, romatizma ve uğursuzluk büyüsüne karşı yapılır; kaynak bunun için açıkça “içilmez” uyarısı verir [1].'),
+          'Kuzey Peru şifacılığında tohum “mal aire” (kötü hava), sara, “sinir” ve büyüyle gelen hastalık (daño) için kullanılır. Hazırlanması ve miktarı bu sayfada bilerek yazılmamıştır: tek bir '
+          'meyvenin tohum içi bir çocuğu öldürebiliyor. Yaprak ve sap banyosu kötü hava, romatizma ve uğursuzluk büyüsüne karşı yapılır; kaynak bunun için açıkça “içilmez” uyarısı verir [1][4].'),
          ('Tarih',
           'Maichil, San Pedro ve ishpingo ile birlikte kökü Moche kültürüne (MS 100–800) uzanan üç bitkiden biridir; tohumları Moche seramiklerinde bacağa takılan çıngıraklar olarak resmedilmiştir '
           '[1][2].'),
@@ -381,8 +381,8 @@ dict(yayin='2026-11-16', id='salviadivinorum', tr='Kâhin adaçayı', la='Salvia
  'guv': 'yuksek',
  'guvNot': 'Çok zehirlidir. Kusma, nabız yavaşlaması, kalp bloğu ve ölümcül ritim bozukluklarına yol açar. Uluslararası zehir bilgi monografına göre tek bir meyvenin tohum içi bir çocuğu, yaklaşık '
            'on tanesi bir yetişkini öldürebilir [4]. Türkiye’de süs bitkisi olarak yetiştirildiği için çocukların meyveye ulaşmamasına dikkat edilmeli. Zehirlenme şüphesinde 114 ya da 112 aranmalı.',
- 'ilginc': 'Kuzey Peru’da bir tohum bir şişe şaraba konup sekiz gün bekletildikten sonra yirmi gün boyunca günde küçük bir kadeh içildiği kaydedilmiştir; bu, kaynakların da vurguladığı gibi son '
-           'derece tehlikeli bir uygulamadır [1].',
+ 'ilginc': 'Türkiye’de “sarı zakkum” adıyla Akdeniz kıyısında süs bitkisi olarak satılan bitki, Kuzey Peru’da ritüel bitkisidir. Kaynaklar ağızdan alındığını da kaydeder; hazırlanması, '
+           'miktarı ve süresi bu sayfada bilerek yazılmamıştır [1][4].',
  'ek': {'mevsim': 'Çok yıllık bir çalı ya da küçük ağaçtır; tropik iklimde yıl boyu çiçek açar.',
         'yetisme': 'Tropikal Amerika kökenlidir; dünyanın sıcak bölgelerinde, Türkiye’de de Akdeniz kıyısında süs bitkisi olarak yetiştirilir.',
         'yoresel': 'Camalonga, maichil, mailchin, cabalonga',
@@ -401,8 +401,9 @@ dict(yayin='2026-11-16', id='salviadivinorum', tr='Kâhin adaçayı', la='Salvia
         'other': 'Camalonga, maichil, mailchin, cabalonga; yellow oleander, lucky nut',
         'part': 'Seed (in ritual); the whole plant is poisonous',
         'uses': [('Northern Peru (curanderismo)',
-                  'In northern Peruvian healing, dried seeds are steeped in wine, preferably church wine, and used for “mal aire” (bad air), epilepsy, “nerves” and illness caused by sorcery (daño). '
-                  'Leaf and stem baths are given against bad air, rheumatism and bad-luck spells; the source explicitly says they must not be swallowed [1].'),
+                  'In northern Peruvian healing the seed is used for “mal aire” (bad air), epilepsy, “nerves” and illness caused by sorcery (daño). The preparation and the amount are deliberately '
+                  'not given on this page: the kernel of a single fruit can kill a child. Leaf and stem baths are given against bad air, rheumatism and bad-luck spells; the source explicitly says '
+                  'they must not be swallowed [1][4].'),
                  ('History',
                   'Maichil is one of three plants, with San Pedro and ishpingo, whose use goes back to the Moche culture (AD 100–800); its seeds are depicted on Moche ceramics as leg rattles '
                   '[1][2].'),
@@ -413,8 +414,8 @@ dict(yayin='2026-11-16', id='salviadivinorum', tr='Kâhin adaçayı', la='Salvia
         'safety': 'Highly poisonous. It causes vomiting, a slow pulse, heart block and fatal rhythm disorders. According to the international poisons monograph, the kernel of one fruit can kill a '
                   'child and about ten an adult [4]. Because it is grown as an ornamental, keep the fruit away from children. If poisoning is suspected, call a poison centre or emergency number at '
                   'once.',
-        'fact': 'In northern Peru one seed was recorded being placed in a bottle of wine for eight days, after which a small glass was drunk daily for twenty days; the sources stress how dangerous '
-                'this is [1].',
+        'fact': 'In Turkey the plant is sold as an ornamental on the Mediterranean coast under the name “yellow oleander”; in northern Peru it is a ritual plant. The sources also record it being '
+                'taken by mouth; the preparation, the amount and the duration are deliberately not given on this page [1][4].',
         'season': 'A perennial shrub or small tree; in the tropics it flowers all year.',
         'habitat': 'Native to tropical America; grown as an ornamental in warm regions worldwide, including Turkey’s Mediterranean coast.',
         'local': 'Camalonga, maichil, mailchin, cabalonga',
