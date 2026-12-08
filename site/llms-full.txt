@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 343 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 347 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -4777,7 +4777,7 @@ Familya: Apocynaceae · Bölge: And Dağları · Kullanılan kısım: Tohum (rit
 Bilimsel kanıt: Geleneksel · Güvenlik: Yüksek risk
 
 ### Geleneksel kullanım
-- Kuzey Peru (curanderismo): Kuzey Peru şifacılığında kurutulmuş tohumlar şaraba, tercihen kilise şarabına yatırılır; “mal aire” (kötü hava), sara, “sinir” ve büyüyle gelen hastalık (daño) için kullanılır. Yaprak ve sap banyosu kötü hava, romatizma ve uğursuzluk büyüsüne karşı yapılır; kaynak bunun için açıkça “içilmez” uyarısı verir [1].
+- Kuzey Peru (curanderismo): Kuzey Peru şifacılığında tohum “mal aire” (kötü hava), sara, “sinir” ve büyüyle gelen hastalık (daño) için kullanılır. Hazırlanması ve miktarı bu sayfada bilerek yazılmamıştır: tek bir meyvenin tohum içi bir çocuğu öldürebiliyor. Yaprak ve sap banyosu kötü hava, romatizma ve uğursuzluk büyüsüne karşı yapılır; kaynak bunun için açıkça “içilmez” uyarısı verir [1][4].
 - Tarih: Maichil, San Pedro ve ishpingo ile birlikte kökü Moche kültürüne (MS 100–800) uzanan üç bitkiden biridir; tohumları Moche seramiklerinde bacağa takılan çıngıraklar olarak resmedilmiştir [1][2].
 - Iquitos: Amazon’daki melez şifacılar arasında camalonga tohumuyla çalışanlara “camalonguero” denir [3].
 
@@ -4800,7 +4800,7 @@ Yöresel adlar: Camalonga, maichil, mailchin, cabalonga
 Karıştırma riski: Sarı, boru biçimli çiçekleri ve dar yapraklarıyla zakkuma benzer; ikisi de aynı familyadandır ve ikisi de çok zehirlidir.
 
 ### İlginç bilgi
-Kuzey Peru’da bir tohum bir şişe şaraba konup sekiz gün bekletildikten sonra yirmi gün boyunca günde küçük bir kadeh içildiği kaydedilmiştir; bu, kaynakların da vurguladığı gibi son derece tehlikeli bir uygulamadır [1].
+Türkiye’de “sarı zakkum” adıyla Akdeniz kıyısında süs bitkisi olarak satılan bitki, Kuzey Peru’da ritüel bitkisidir. Kaynaklar ağızdan alındığını da kaydeder; hazırlanması, miktarı ve süresi bu sayfada bilerek yazılmamıştır [1][4].
 
 ## Huayruro (Ormosia spp.)
 
@@ -10921,3 +10921,133 @@ Karıştırma riski: Üç bitki benzer adlarla anılıyor, üçü ayrı türdür
 Çiçeğin mavisi bir boyanın rengi değil, bir demir kompleksinin rengidir. 2026 tarihli bir çalışma tüp içinde mavi pigmenti yeniden kurarak maviye dönüşü sağlayan başlıca metal iyonunun Fe³⁺ olduğunu ve siyanidin ile demirin mol oranının belirleyici olduğunu göstermiştir. Aynı çalışma bitkide demir dengesini düzenleyen *CcVIT1a* genini susturduğunda çiçeğin renginin maviden mora kaydığını bildirmiştir.
 
 İkinci bir şey: Kew’in kayıtlarına göre tür 145 bölgede bulunuyor ama bunların yalnız on birinde doğal. Doğal yayılış Arnavutluk, Bulgaristan, Doğu Ege Adaları, Yunanistan, İtalya, Lübnan-Suriye, Balkan Yarımadası’nın kuzeybatısı, Romanya, Sicilya, Türkiye ve Trakya’dır. Alabama, Alaska ve Alberta dahil kalan 134 bölgenin hepsinde sonradan gelmedir. Kuzey Avrupa’nın simgesi sayılan bu çiçek, Anadolu’da zaten evindedir.
+
+## Demirhindi (Tamarindus indica L.)
+
+URL: https://bitkitabani.com/demirhindi/
+Familya: Fabaceae · Bölge: Afrika, Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Meyve pulpası; kurutulmuş tohumları
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve şerbet: TİTCK monografı pulpayı ve tohumu listeliyor; uyarıları: kan şekerini düşürdüğü için diyabet hastalarında kullanılmamalı, cerrahiden iki hafta önce kesilmeli, gebelik ve emzirmede önerilmiyor. Etkileşimler: aspirin, ibuprofen ve hipoglisemik ilaçlar. Kaynakları PDR ve bir tüketici veritabanı. Türkiye’de demirhindi şerbeti Osmanlı saray mutfağından gelir; Ramazan sofralarında ve İstanbul’un eski şerbetçilerinde hâlâ satılır — ekşi, hafif müshil, serinletici sayılır.
+- Afrika — anavatan: Demirhindi Afrika kökenlidir (adındaki "Hint" yanıltıcı); Sahel’den Doğu Afrika’ya kadar meyvesi içecek, sos ve halk hekimliğinde ateş düşürücü ve müshil olarak kullanılır. 2025’te Food & Function dergisinde yayımlanan Uganda çalışması (aşağıda) tam bu geleneğin içinden: günlük demirhindi suyunun kan yağlarına etkisini sınıyor.
+- Hindistan ve Güneydoğu Asya: Hint mutfağının ekşi tadı (sambar, chutney, pad thai) demirhindiden; Ayurveda’da pulpa hafif müshil, iştah açıcı ve ateş düşürücü. Tohumun polisakkariti (tamarind seed polysaccharide) bugün göz damlalarında ve gıda kıvamlaştırıcı olarak kullanılıyor — monografın "tohum" kaydının modern karşılığı.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Şerbet geleneğinde pulpa suda bekletilip süzülür, şekerle tatlandırılır. Pulpa hafif müshildir; çok içilmemeli. Diyabet ilacı kullananlar kullanmamalı; cerrahiden iki hafta önce kesilmeli. Gebelik ve emzirmede önerilmiyor.
+
+### Araştırmalar ne gösteriyor
+Demirhindinin insan çalışmaları az ve küçük. 2025’te Food & Function dergisinde yayımlanan Uganda–KU Leuven çalışması, trigliseridi yüksek 50 HIV hastasına dört hafta günde 600 ml demirhindi suyu (yüzde 10 ya da 30 pulpa) verdi: yüzde 30’luk su trigliseridi yüzde 17 düşürdü, yüzde 10’luk su sistolik kan basıncını düşürdü, kolesterol değişmedi — yazarlar çalışmanın kesin sonuç için güçsüz olduğunu açıkça yazıyor. Öteki randomize çalışmalar ya karışım (2019’da demirhindi tohumu + zerdeçal özütü diz işlevi — karışımı ölçüyor) ya başka uç noktalar. TİTCK’nin "kan şekerini düşürür" uyarısı hayvan verisine dayanıyor. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Kan şekerini düşürebilir — TİTCK monografı diyabet hastalarında kullanılmamasını yazıyor; diyabet ilacıyla birlikte hipoglisemi riski. Cerrahiden iki hafta önce kesilmeli. Pulpa müshildir; fazlası ishal yapar. Asitli olduğundan diş minesi için sık tüketimde dikkat. Gebelik ve emzirmede önerilmiyor. Besin ve şerbet dozunda güvenli bir meyvedir; güvenlik düzeyi "orta" monograf uyarıları için.
+
+### İlaç etkileşimleri
+- Hipoglisemik ilaçlar: TİTCK listesinde; monografın diyabet uyarısıyla aynı gerekçe.
+- Aspirin ve ibuprofen: TİTCK listesinde. Literatürde demirhindi pulpasının aspirin ve ibuprofenin emilimini artırdığı bildirilmiş; monograf ayrıntı vermiyor. Düzenli NSAİİ kullananlar hekime söylemeli.
+
+### Doğada
+Nerede yetişir: Tropik Afrika kökenli; Hindistan, Güneydoğu Asya ve Orta Amerika’da yaygın ekiliyor. Türkiye’de yetişmez; ithal.
+Toplama mevsimi: Meyve kuru mevsimde olgunlaşır; pulpa yıl boyu kurutulmuş ve preslenmiş blok olarak satılır.
+Yöresel adlar: Demir hindi, Hint hurması, demirhindi — TİTCK listesinde.
+Karıştırma riski: Pulpa bloğu bazen "hurma ezmesi" diye satılır; ayrı bitkilerdir. Tohum çiğ yenmez, kavrulur.
+
+### İlginç bilgi
+Adı "Hint hurması" ama ne Hintli ne hurma: Afrika’nın bir baklagili, Arap tüccarların adıyla dünyaya yayılmış. Osmanlı şerbetçisi, Hint aşçısı ve Sahel şifacısı aynı pulpayı üç ayrı adla kullanıyor; bilim ise 2025’te Uganda’da 50 kişiyle kapıdan içeri yeni giriyor. Monografın en sert satırı — "diyabette kullanılmamalı" — bir şerbet için ağır bir uyarı; kaynağı hayvan çalışması.
+
+## Haritaki (kara helile) (Terminalia chebula Retz.)
+
+URL: https://bitkitabani.com/haritaki/
+Familya: Combretaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Kurutulmuş meyvesi
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Hindistan — Ayurveda’nın "ilaçların kralı": Haritaki Ayurveda’da triphala’nın (üç meyve: haritaki, bibhitaki, amla) baş bileşeni; "abhaya" (korkusuz) ve "ilaçların kralı" diye anılır. DSÖ monografı geleneksel kullanımlarını sıralıyor: solucan düşürücü, büzücü, kalp tonik, diş tozu, idrar söktürücü, müshil; diş eti kanaması, şeker hastalığı, sindirim bozuklukları, ülser ve idrar yolu şikâyetleri.
+- Çin ve Tibet — hezi: Çin farmakopesinde hezi; DSÖ monografı "farmakope ve yerleşik belgelerde" kullanımını boğaz ağrılı öksürük ve ishal olarak veriyor (ağızdan). Tibet tıbbında "ilaçların kralı" Buda’nın elinde tasvir edilir — Şifa Buda’sı (Bhaişajyaguru) ikonografisinde tuttuğu meyve haritakidir. Bitki Hindiçin, Çin, Malezya, Myanmar, Filipinler ve Tayland’a yerli.
+- Osmanlı ve İslam tıbbı — helile: Arapça ihlilaj, Farsça halileh adıyla İslam tıbbının temel müshillerinden; Osmanlı eczacılığında "helile-i kâbilî", "helile-i siyah" (kara helile) ve "helile-i zerd" (sarı helile) olarak üç çeşidi ayrılırdı — DSÖ’nün adlar listesindeki halela kabuli, halileh siyâh, halileh zard tam bu üçlü. Bugün Türkiye’de aktarlarda nadiren bulunur; aranmasının nedeni Ayurveda ve triphala ilgisi.
+
+### Hazırlama
+DSÖ monografı günlük 3–9 g kuru meyveyi bölünmüş dozlarda dekoksiyon olarak veriyor; ağzı kapalı kapta, kuru yerde saklanır. 12 yaş altında, gebelikte ve emzirirken veri yokluğu nedeniyle önerilmiyor.
+
+### Araştırmalar ne gösteriyor
+DSÖ monografı (2009) "klinik verilerle desteklenen kullanım: yok" diyor; farmakope kullanımı (öksürük, ishal) gelenek ve farmakopeye dayanıyor. Monograftan sonra yapılmış randomize çalışmalar var ama küçük ve tek merkezli: 2020’de Phytotherapy Research dergisinde yayımlanan Hindistan çalışması, 60 tip 2 diyabet hastasında 12 hafta günde iki kez 250 ya da 500 mg sulu özütün endotel işlevini ve bazı kardiyovasküler risk göstergelerini plaseboya göre iyileştirdiğini buldu. 2017’de standardize özütün fazla kilolu sağlıklı kişilerde eklem konforuna, 2014’te ağız sağlığına, 2022’de şizofreni belirtilerine dair tek çalışmalar var — hiçbiri tekrarlanmamış. Monografın güvenlik bölümü de boş: "bilgi bulunamadı". Kanıt düzeyi "geleneksel"; tanen yükü ve çalışma azlığı nedeniyle güvenlik "orta".
+
+### Güvenlik
+DSÖ monografı tek kontrendikasyon veriyor: bitkiye aşırı duyarlılık; yan etki, uyarı ve etkileşim başlıklarında "bilgi bulunamadı" yazıyor — bu güvenli olduğu anlamına değil, çalışılmadığı anlamına geliyor. Meyve yüksek oranda hidrolize olabilen tanen (çebulagik, çebulinik asit) içerir: uzun süreli yüksek doz mide tahrişi ve demir emiliminde azalma kuramsal risk. Müshil etkili; ishalde çelişkili (gelenek hem ishal hem kabızlık için kullanır — doz ve hazırlamaya bağlı). 12 yaş altında, gebelikte ve emzirirken önerilmiyor. 2020 diyabet çalışması kan şekerini de etkilemiş olabilir; diyabet ilacı kullananlar hekime söylemeli.
+
+### İlaç etkileşimleri
+- Antidiyabetikler (kuramsal): DSÖ monografı etkileşim vermiyor. 2020 randomize çalışması diyabet hastalarında kardiyovasküler göstergeleri iyileştirdi; kan şekeri etkisi için diyabet ilacı kullananlar hekime söylemeli.
+- Demir preparatları (kuramsal): Yüksek tanen içeriği demirin emilimini azaltabilir; tanenli bitkilerin genel kuralı, monografta yazmıyor.
+
+### Doğada
+Nerede yetişir: Kamboçya, Çin, Hindistan, Laos, Malezya, Myanmar, Filipinler, Tayland ve Vietnam’a yerli; başka yerlerde ekiliyor (DSÖ). Türkiye’de yetişmez.
+Toplama mevsimi: Meyve sonbahar–kış arasında olgunlaşıp toplanır ve kurutulur.
+Yöresel adlar: Helile, kara helile, kâbilî helile — Osmanlı tıbbı; haritaki, harad — Hint adları (DSÖ listesinde).
+Karıştırma riski: ⚠️ Üç "helile" (haritaki/T. chebula, bibhitaki/T. bellirica, amla/Phyllanthus emblica) triphala’da birlikte satılır ve karıştırılır; DSÖ monografı yalnızca T. chebula içindir. "Myrobalan" adı Avrupa’da erik türlerine de verilir (Prunus cerasifera) — ilgisiz.
+
+### İlginç bilgi
+Şifa Buda’sının elindeki meyve bu: Tibet ve Çin ikonografisinde Bhaişajyaguru sağ elinde bir haritaki dalı tutar. Osmanlı eczacısı ona "helile" derdi ve üç rengini ayırırdı; DSÖ’nün 2009 monografı yüz küsur adını sayıyor ama klinik kanıt hanesine "yok" yazıyor. Türkiye’de yılda yirmi bin kez aranmasının nedeni Ayurveda modası; aktarlarda bulunması ise nadir. Kataloğumuzdaki sarı helile (bibhitaki) ve amla ile birlikte triphala’nın üçlüsü tamamlanmış değil — ikisi henüz kuyrukta.
+
+## Zahter (Thymbra spicata L.)
+
+URL: https://bitkitabani.com/zahter/
+Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yaprakları ve çiçekli dalları; uçucu yağı
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Hatay ve Güneydoğu — zahter salatası: Zahter Hatay, Adana, Mersin ve Gaziantep mutfağının bitkisi: taze yaprağı tuzlu suda bekletilip yeşil zeytin, nar ekşisi ve ceviz ile salata yapılır; kurutulmuş yaprağı susam ve sumakla karıştırılıp zeytinyağına batırılan ekmekle yenir (Levant za‘tar karışımının Anadolu biçimi). Halk arasında çayı soğuk algınlığı, öksürük ve hazımsızlık için içilir; kekik türleriyle aynı kullanım alanını paylaşır çünkü ana bileşeni aynıdır: karvakrol.
+- Levant — za‘tar: Suriye, Lübnan ve Filistin’de za‘tar hem bitkinin hem karışım baharatın adı; Thymbra spicata ve Origanum syriacum ikisi de "za‘tar" olarak toplanır. Bitki yabani toplanmayla tükenme baskısı altında; bazı ülkelerde toplanması sınırlanmış. Anadolu’da hâlâ yabani toplanıyor ama Hatay’da tarımı başladı.
+- Modern çalışma — besin olarak: 2024’te Nutrients dergisinde yayımlanan Bari Üniversitesi çalışması zahter yaprağını besin olarak analiz etti: yüzde 12 lif, yağının yüzde 76’sı doymamış; laboratuvar modelinde bağırsak bariyerini bozmadan iyon akışını artırdı ve mikrobiyota fermantasyonunda kısa zincirli yağ asidi üretimini olumlu etkiledi. İnsan çalışması değil, model çalışması.
+
+### Hazırlama
+Çay: 1 tatlı kaşığı kuru yaprak bir fincan kaynar suda 5–10 dakika demlenir (halk ölçüsü; monograf yok). Salata için taze yaprak tuzlu suda bir gece bekletilip acılığı alınır. Uçucu yağ ağızdan alınmaz; kekik yağı gibi çok derişiktir.
+
+### Araştırmalar ne gösteriyor
+Zahterin tek başına insanda sınandığı bir klinik çalışma PubMed’de yok. 2024 Nutrients çalışması besin bileşimi ve bağırsak modeli; 2025’te Antibiotics dergisinde yayımlanan Türkiye kaynaklı çalışma uçucu yağın antimikrobiyal, biyofilm ve sitotoksik etkilerini laboratuvarda ölçtü. Her iki çalışma da ana etken olarak karvakrolü gösteriyor — kekik ve mercanköşkle aynı molekül; kataloğumuzdaki kekik kaydının klinik verisi (EMA monografı) zahtere doğrudan aktarılamaz, çünkü tür farklı ve oran farklı. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Mutfak dozunda güvenli; Hatay’da gündelik besin. Çay olarak ölçülü. Karvakrol yüksek olduğundan uçucu yağ ağızdan alınmamalı, deriye seyreltilmeden sürülmemeli — tahriş eder. Ballıbabagil alerjisi olanlar kaçınmalı. Gebelikte çay dozu dışında kullanılmamalı (uçucu yağ için veri yok). Kekik türleri gibi yüksek dozda kan pıhtılaşmasını etkileyebilir; antikoagülan kullananlar aşırıya kaçmamalı. Güvenlik "orta" monograf yokluğu nedeniyle.
+
+### İlaç etkileşimleri
+- Antikoagülanlar (kuramsal): Karvakrol ve timol içeren kekik türleri için genel uyarı; zahtere özgü veri yok. Yüksek doz çay ve yağdan kaçınmak yeterli.
+
+### Doğada
+Nerede yetişir: Doğu Akdeniz’in taşlık, güneşli tepeleri; Türkiye’de Hatay, Adana, Mersin, Gaziantep, Kahramanmaraş.
+Toplama mevsimi: Mayıs–Temmuz arasında pembe-mor çiçek başakları; yaprak ilkbaharda taze, yazın kurutulmak üzere toplanır.
+Yöresel adlar: Zahter, kara kekik, sater, Hatay kekiği; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Za‘tar adı Origanum syriacum ve karışım baharatı da karşılar; kurutulmuş hâlde kekik türleriyle ayırt etmek güçtür. Kekik (Thymus), mercanköşk (Origanum majorana) ve dağ kekiği (Origanum) ayrı kayıtlardır.
+
+### İlginç bilgi
+Türkiye’de yılda yirmi sekiz bin kez aranan, Hatay sofrasında her gün yenen bir bitkinin tek bir resmî monografı yok: TİTCK listesi kekiği, mercanköşkü ve Girit kekiğini saymış, zahteri saymamış. Aynı karvakrolü taşıyan kekiğin AB monografı varken zahter "baharat" sayılıp dışarıda kalmış. Za‘tar adı ise iki bitkiyi ve bir karışımı birden karşılıyor — aktarda "zahter" alırken ne aldığınızı sorun.
+
+## Menengiç (Pistacia terebinthus L.)
+
+URL: https://bitkitabani.com/menengic/
+Familya: Anacardiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Meyveleri (menengiç kahvesi, bıttım sabunu); reçinesi; yaprakları ve mazıları (galleri)
+Bilimsel kanıt: Geleneksel · Güvenlik: Yüksek risk
+
+### Geleneksel kullanım
+- Güneydoğu — menengiç kahvesi ve bıttım sabunu: Olgun meyvesi kavrulup ezilerek "menengiç kahvesi" yapılır — kafeinsiz, sütlü içilen, Gaziantep, Kahramanmaraş ve Siirt’in içeceği; Siirt’te meyvenin yağından bıttım sabunu üretilir ve saç dökülmesi, egzama ve kepek için yüzyıllardır kullanılır. 2022 Food Chemistry çalışması menengiç kahvesinin polifenollerinin süt ve şekerle nasıl değiştiğini ölçmüş; 2025 Foods derlemesi meyve, tohum, reçine, yaprak ve mazının antioksidan ve antimikrobiyal etkisini belgeliyor.
+- Akdeniz — terebentin ve Kıbrıs terementisi: Gövdesinden akan reçine antik çağdan beri "Chios terebentini" / "Kıbrıs terementisi" adıyla ticaret malıydı; yara merhemi ve tütsüde kullanıldı. Yaprağındaki mazılar (böcek galleri) tanen kaynağı olarak deri tabaklamada ve halk hekimliğinde büzücü olarak kullanılmış.
+- Kutsal metinler — terebinth: Tevrat’ta İbrahim’in altında oturduğu "Mamre meşeleri"nin (elah) menengiç olduğu kabul edilir; Anadolu’da da tek başına duran yaşlı menengiçler ziyaret ağacı olur, dallarına bez bağlanır. Bu motif kataloğumuzda sözlü gelenekten kaynaklı ve kaynaksız bırakıldı.
+
+### Hazırlama
+Menengiç kahvesi: kavrulmuş ezilmiş meyve 1–2 tatlı kaşığı bir fincan sütle kaynatılır. Bıttım sabunu dışarıdan kullanılır. Reçine ve mazı evde kullanılmaz. Monograf olmadığı için tıbbi doz yok.
+
+### Araştırmalar ne gösteriyor
+Menengiçin insanda yapılmış bir klinik çalışması yok. 2025’te Foods dergisinde yayımlanan derleme (Bulgaristan Bilimler Akademisi) meyve, tohum, reçine, yaprak ve mazının laboratuvar verisini topluyor: antioksidan, antimikrobiyal, gıda koruyucu potansiyel; sanayi uygulamasının sınırlı kaldığını ve standardizasyon gerektiğini yazıyor. 2015’te sıçanda menengiç kahvesinin karaciğer hasarına karşı koruyucu bulunması hayvan verisi. Bıttım sabununun saç dökülmesine etkisi için çalışma yok. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Menengiç kahvesi ve meyvesi besin olarak güvenli; kafeinsiz olduğundan çocuklara ve gebelere sunulan geleneksel içecek, ama gebelik için özgül veri yok. Sumakgil alerjisi (kaju, mango, Antep fıstığı, zehirli sarmaşık) olanlar dikkatli olmalı — aynı familya. Reçine deriyi tahriş edebilir. Mazılar yüksek tanenlidir, yenmez. Güvenlik düzeyi "yüksek" besin kullanımı için.
+
+### İlaç etkileşimleri
+- Bilinen etkileşim yok: Monograf ve klinik veri yok; menengiç kahvesi kafeinsiz olduğundan kahve etkileşimleri geçerli değil.
+
+### Doğada
+Nerede yetişir: Akdeniz makisi ve kuru meşe ormanları; Türkiye’de Güneydoğu, Akdeniz ve Ege’nin kayalık yamaçları.
+Toplama mevsimi: Nisan–Mayıs’ta kırmızımsı çiçek salkımları; meyve Eylül–Ekim’de önce kırmızı, sonra mavi-yeşil olgunlaşır ve toplanır.
+Yöresel adlar: Menengiç, çitlembik, bıttım, melengiç, çedene — yaygın adlar; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Çitlembik adı Celtis (çitlembik ağacı) için de kullanılır — ayrı bitki. Sakız ağacı (P. lentiscus) ve Antep fıstığı (P. vera) aynı cins, ayrı kayıtlar.
+
+### İlginç bilgi
+Menengiç kahvesi kahve değil, bıttım sabunu da bıttım değil: ikisi aynı ağacın meyvesinden, biri Gaziantep’te biri Siirt’te. Antep fıstığı bu yabani ağacın üstüne aşılanır — fıstık bahçesinin kökü menengiçtir. Ve Tevrat’ın terebinth’i, Anadolu’nun bez bağlanan yaşlı ağacı aynı tür. Bilim ise henüz sıçan ve petri kabında.

@@ -4800,5 +4800,61 @@
   "guvenlik": "Genelde güvenli",
   "turkiyede_yasal_durum": "",
   "url": "https://bitkitabani.com/peygambercicegi/"
+ },
+ {
+  "id": "demirhindi",
+  "turkce_ad": "Demirhindi",
+  "bilimsel_ad": "Tamarindus indica L.",
+  "familya": "Fabaceae",
+  "diger_adlar": "TİTCK monografı Türkçe adları \"demir hindi, Hint hurması\" diye veriyor; sinonimleri Tamarindus occidentalis Gaertn., T. officinalis Hook., T. umbrosa Salisb. İngilizce tamarind; Arapça tamr hindī, \"Hint hurması\" — Türkçe adın kaynağı. Monografın kullanılan kısmı meyve pulpası ve kurutulmuş tohumlar. AB monografı yok. Osmanlı şerbetçiliğinin \"demirhindi şerbeti\" bu meyveden.",
+  "bolgeler": "Afrika; Asya ve Sibirya; Anadolu ve Akdeniz",
+  "kategoriler": "Besin; Şifa",
+  "kullanilan_kisim": "Meyve pulpası; kurutulmuş tohumları",
+  "kanit_duzeyi": "Geleneksel",
+  "guvenlik": "Dikkat",
+  "turkiyede_yasal_durum": "",
+  "url": "https://bitkitabani.com/demirhindi/"
+ },
+ {
+  "id": "haritaki",
+  "turkce_ad": "Haritaki (kara helile)",
+  "bilimsel_ad": "Terminalia chebula Retz.",
+  "familya": "Combretaceae",
+  "diger_adlar": "DSÖ monografı (Fructus Chebulae, Cilt 4) adlar arasında haritaki, harad, black myrobalan, chebulic myrobalan, Arapça–Farsça halileh, halela kabuli, ihlilaj kabuli’yi sayıyor; Osmanlı tıbbı bu meyveyi helile / kara helile / kâbilî helile adıyla biliyordu. Çince hezi. Monografın kullanılan kısmı kurutulmuş meyve. TİTCK ve AB monografı yok.",
+  "bolgeler": "Asya ve Sibirya",
+  "kategoriler": "Şifa",
+  "kullanilan_kisim": "Kurutulmuş meyvesi",
+  "kanit_duzeyi": "Geleneksel",
+  "guvenlik": "Dikkat",
+  "turkiyede_yasal_durum": "",
+  "url": "https://bitkitabani.com/haritaki/"
+ },
+ {
+  "id": "zahter",
+  "turkce_ad": "Zahter",
+  "bilimsel_ad": "Thymbra spicata L.",
+  "familya": "Lamiaceae",
+  "diger_adlar": "Türkçe zahter, kara kekik, sater, Hatay kekiği; Arapça za‘tar (aynı ad Levant’ta Origanum syriacum ve karışım baharat için de kullanılır — bu kayıt yalnızca Thymbra spicata içindir). TİTCK, AB ve DSÖ monografı yok; TİTCK listesinde kekik türleri (Thymus, Origanum) var ama Thymbra yok. Kayıt 2024 Nutrients ve 2025 Antibiotics makalelerine dayanıyor.",
+  "bolgeler": "Anadolu ve Akdeniz",
+  "kategoriler": "Besin; Şifa",
+  "kullanilan_kisim": "Yaprakları ve çiçekli dalları; uçucu yağı",
+  "kanit_duzeyi": "Geleneksel",
+  "guvenlik": "Dikkat",
+  "turkiyede_yasal_durum": "",
+  "url": "https://bitkitabani.com/zahter/"
+ },
+ {
+  "id": "menengic",
+  "turkce_ad": "Menengiç",
+  "bilimsel_ad": "Pistacia terebinthus L.",
+  "familya": "Anacardiaceae",
+  "diger_adlar": "Türkçe menengiç, çitlembik, bıttım (Siirt), melengiç, çedene; İngilizce terebinth, turpentine tree — Kitab-ı Mukaddes’in \"terebinth\" ağacı. TİTCK listesinde yakın akrabası sakız ağacı (P. lentiscus) var, menengiç yok; AB ve DSÖ monografı da yok. Kayıt 2025 Foods derlemesine dayanıyor. Antep fıstığının (P. vera) yabani anacı ve aşı altlığı.",
+  "bolgeler": "Anadolu ve Akdeniz",
+  "kategoriler": "Besin; Şifa",
+  "kullanilan_kisim": "Meyveleri (menengiç kahvesi, bıttım sabunu); reçinesi; yaprakları ve mazıları (galleri)",
+  "kanit_duzeyi": "Geleneksel",
+  "guvenlik": "Yüksek risk",
+  "turkiyede_yasal_durum": "",
+  "url": "https://bitkitabani.com/menengic/"
  }
 ]

@@ -272,6 +272,78 @@ def _tirnaksiz(s):
     return _TIRNAK.sub(' ', s or '')
 
 
+# Hazırlama yöntemi + miktar. veri/ARSIV_YONERGE.md:53 — zehirli
+# (guv: yuksek) ve yasa dışı / psikoaktif bitkilerde hazırlama ve doz
+# ANLATILMAZ.
+_YONTEM = re.compile(r"kaynatıl|demlen|haşlan|infüz|közde|yakılıp|yatırıl|"
+                     r"bekletil|ezilip|dövül", re.I)
+_MIKTAR = re.compile(r"günde|kadeh|kaşık|bardak|\d+\s*(gün|hafta|ay)\b|"
+                     r"\d+\s*(mg|g|ml|damla)", re.I)
+
+# Ölümden söz eden güvenlik notu.
+_OLUM = re.compile(r"ölümcül|öldür(ür|ebilir|üyor)|ölüme yol aç|"
+                   r"ölümle sonuçlan", re.I)
+
+
+def tarif_kontrol(p, hata):
+    """Yüksek riskli kayıtta uygulanabilir tarif.
+
+    7 Aralık: camalonga (sarı zakkum, Thevetia peruviana) kaydının `ilginc`
+    alanında yöntem, miktar ve süre aynı cümledeydi — on tohumun bir
+    yetişkini öldürdüğü bir bitkide, üstelik Pinterest beslemesine de
+    giriyordu. Sonundaki "son derece tehlikelidir" uyarısı tarifi geri
+    almıyor.
+
+    Denetim yöntem ya da miktarı tek başına aramıyor: ikisi birden aynı
+    cümlede olmalı. Yalnız yöntem arayan geniş bir sürüm 30 bulgu verdi ve
+    çoğu gürültüydü ("mg" kelime içinde, "günde bozulduğunu"). Uygulanabilir
+    kılan şey ikisinin birlikteliği.
+
+    `haz` denetlenmez: yönergenin "Hazırlanması ve kullanılması önerilmez"
+    cümlesinin durduğu yer orası.
+    """
+    if p.get('guv') != 'yuksek':
+        return
+    alanlar = [('ilginc', p.get('ilginc'))]
+    for k, u in enumerate(p.get('kul') or []):
+        alanlar.append(('kul[%d]' % k, u[1] if isinstance(u, (list, tuple)) else u))
+    for ad, metin in alanlar:
+        if not metin:
+            continue
+        for c in re.split(r'(?<=[.!?])\s+', _tirnaksiz(str(metin))):
+            yo, mi = _YONTEM.search(c), _MIKTAR.search(c)
+            if yo and mi:
+                hata.append('%s: %s alanında yöntem ("%s") ve miktar ("%s") aynı cümlede '
+                            '— guv=yuksek kayıtta hazırlama ve doz anlatılmaz '
+                            '(ARSIV_YONERGE:53)' % (p['id'], ad, yo.group(0), mi.group(0)))
+                break
+
+
+def tutarlilik_kontrol(p, hata, uyari):
+    """Güvenlik notu ölümden söz ediyorsa seviye `yuksek` olmalı.
+
+    Kaydın kendi içinde çelişki arar, dışarıdan yargı gerektirmez.
+    7 Aralık'ta güzelavratotu (Atropa belladonna) `guv: dusuk` işaretliydi
+    ve aynı kaydın güvenlik notu "Bütün bitki ölümcül zehirlidir" diyordu;
+    hintyağı bitkisi (risin) de `dusuk`tu. İkisi de canlı sayfadaydı.
+
+    `orta` uyarı verir: nane ailesinde ölüm uyarısı çoğu kez uçucu yağa ait,
+    bitkinin kendisine değil — bu kaydın kararı. `dusuk` hata verir.
+    """
+    g = str(p.get('guvNot') or '')
+    if not g or p.get('guv') == 'yuksek':
+        return
+    v = _OLUM.search(g)
+    if not v:
+        return
+    ileti = ('%s: güvenlik notu "%s" diyor ama guv=%s'
+             % (p['id'], v.group(0), p.get('guv')))
+    if p.get('guv') == 'dusuk':
+        hata.append(ileti + ' — ölüm uyarısı taşıyan kayıt düşük riskli olamaz')
+    else:
+        uyari.append(ileti + ' — uyarı bitkinin kendisine mi uçucu yağına mı ait?')
+
+
 def dil_kontrol(p, hata, uyari):
     metin = _tirnaksiz(' '.join(str(v) for v in p.values() if isinstance(v, str)))
     for kalip, ad in YASAK:
@@ -303,6 +375,8 @@ def main(idler):
         titck_kontrol(p, uyari)
         kaynak_kontrol(p, hata)
         dil_kontrol(p, hata, uyari)
+        tarif_kontrol(p, hata)
+        tutarlilik_kontrol(p, hata, uyari)
     for u in uyari: print('UYARI  ', u)
     for h in hata: print('HATA   ', h)
     atlanan = list(dict.fromkeys(ATLANDI))   # kayıt başına yinelenmesin
