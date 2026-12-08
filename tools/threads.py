@@ -13,10 +13,50 @@
 #
 # NOT: Bu dosya otomatik koşmaz, bir iş akışına bağlı değildir. Kurulu otomasyona dokunmaz;
 # elle çağrılan bir araçtır. Yanıt metnini her zaman insan yazar — şablon yanıt spam sayılır.
-import json, os, sys, time, urllib.parse, urllib.request
+import datetime, json, os, sys, time, urllib.parse, urllib.request
 
 KOK = 'https://graph.threads.com/v1.0'
-SINIR = 495  # Threads gönderi/yanıt karakter sınırı
+SINIR = 495          # Threads gönderi/yanıt karakter sınırı
+GUNLUK_SINIR = 8     # günde en çok bu kadar yanıt
+HESAP_SINIR = 1      # aynı hesaba günde en çok bu kadar
+DEFTER = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                      '.cache', 'threads-yanit.json')
+
+
+def _defter():
+    try:
+        return json.load(open(DEFTER, encoding='utf-8'))
+    except Exception:
+        return {'yanitlanan': {}, 'gun': {}}
+
+
+def _defter_yaz(d):
+    os.makedirs(os.path.dirname(DEFTER), exist_ok=True)
+    json.dump(d, open(DEFTER, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+def _bugun():
+    return datetime.date.today().isoformat()
+
+
+def gecer_mi(gonderi, d):
+    """Defteri okuyup bu gönderiye yanıt yazılabilir mi diye bakar."""
+    if gonderi['id'] in d['yanitlanan']:
+        return 'zaten yanıtlandı'
+    bug = d['gun'].get(_bugun(), {})
+    if sum(bug.values()) >= GUNLUK_SINIR:
+        return 'günlük sınır (%d) doldu' % GUNLUK_SINIR
+    if bug.get(gonderi.get('username', ''), 0) >= HESAP_SINIR:
+        return 'bu hesaba bugün yazıldı'
+    return None
+
+
+def defere_isle(gonderi):
+    d = _defter()
+    d['yanitlanan'][gonderi['id']] = {'tarih': _bugun(), 'hesap': gonderi.get('username', '')}
+    d['gun'].setdefault(_bugun(), {})
+    d['gun'][_bugun()][gonderi.get('username', '')] = d['gun'][_bugun()].get(gonderi.get('username', ''), 0) + 1
+    _defter_yaz(d)
 
 
 def _anahtar():
@@ -100,6 +140,24 @@ def olcum():
     return _cagir('/%s/threads_insights' % ben()['id'], {'metric': ol})
 
 
+# --- günlük tur ----------------------------------------------------------
+
+def gunluk():
+    """Soruları bulur, taslak üretir, süzgeçten geçirir. Göndermez."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import yanit_taslagi
+    d = _defter()
+    cikti = []
+    for g in sorular():
+        neden = gecer_mi(g, d)
+        if neden:
+            cikti.append({'gonderi': g, 'durum': 'ATLA', 'sebep': neden}); continue
+        s = yanit_taslagi.uret(g.get('text') or '')
+        cikti.append({'gonderi': g, 'durum': s['durum'],
+                      'sebep': s.get('sebep', ''), 'taslaklar': s['taslaklar']})
+    return cikti
+
+
 # --- komut satırı --------------------------------------------------------
 
 def _yaz(gonderiler):
@@ -128,9 +186,32 @@ if __name__ == '__main__':
     elif komut == 'gonder':
         print(json.dumps(_yayimla(sys.argv[2]), ensure_ascii=False))
     elif komut == 'yanitla':
+        _d = _defter()
+        _g = {'id': sys.argv[2], 'username': (sys.argv[4] if len(sys.argv) > 4 else '')}
+        _n = gecer_mi(_g, _d)
+        if _n and '--zorla' not in sys.argv:
+            sys.exit('Gönderilmedi: %s. Gerekiyorsa --zorla.' % _n)
         print(json.dumps(_yayimla(sys.argv[3], yanit_id=sys.argv[2]), ensure_ascii=False))
+        defere_isle(_g)
+    elif komut == 'gunluk':
+        liste = gunluk()
+        hazir = [k for k in liste if k['durum'] == 'TASLAK']
+        print('%d soru gönderisi · %d taslak · %d elle · %d atlandı\n' % (
+            len(liste), len(hazir),
+            sum(1 for k in liste if k['durum'] == 'ELLE'),
+            sum(1 for k in liste if k['durum'] == 'ATLA')))
+        for k in liste:
+            g = k['gonderi']
+            print('[%s] @%s  %s' % (k['durum'], g.get('username', '?'), g.get('permalink', '')))
+            print('    %s' % ' '.join((g.get('text') or '').split())[:140])
+            if k['durum'] != 'TASLAK':
+                print('    → %s' % k['sebep'])
+            for i, ta in enumerate(k.get('taslaklar') or [], 1):
+                print('    %d) %s — %s' % (i, ta['bitki'], ta['metin']))
+            print('    yanitla %s "<metin>"' % g['id'])
+            print()
     elif komut == 'olcum':
         print(json.dumps(olcum(), ensure_ascii=False, indent=2))
     else:
         print(__doc__ or '', end='')
-        sys.exit('Komut: ben | ara | sorular | gonder | yanitla | olcum')
+        sys.exit('Komut: ben | ara | sorular | gunluk | gonder | yanitla | olcum')
