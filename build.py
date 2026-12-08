@@ -1290,11 +1290,25 @@ _csv_boy = os.path.getsize(os.path.join(OUT, 'veri', 'bitkiler.csv'))
 _json_boy = os.path.getsize(os.path.join(OUT, 'veri', 'bitkiler.json'))
 _kb = lambda n: f'{round(n / 1024)} KB'
 
+# Zenodo sürümü. 10.5281/zenodo.23972634 **concept DOI**'dir: eskimez, her
+# zaman en yeni sürüme götürür. Aşağıdaki iki satır o sürümün numarası ve
+# kendi DOI'si; her Zenodo yayınında ELLE güncellenir.
+# tools/zenodo_denetle.py ikisini Zenodo'ya karşı doğrular.
+VERI_SURUM = '2.0'
+VERI_SURUM_DOI = '10.5281/zenodo.24816942'
+VERI_KONSEPT_DOI = '10.5281/zenodo.23972634'
+
 ld_veri = {"@context": "https://schema.org", "@type": "Dataset",
     "name": "Bitki Tabanı: şifalı ve ritüel bitkiler veri seti",
     "description": f"{REG_LIST}’dan {len(P)} şifalı ve ritüel bitkisi; her kayıtta Türkçe ve bilimsel ad, familya, yöresel adlar, bölge, kullanım kategorisi, kullanılan kısım, bilimsel kanıt düzeyi (klinik / sınırlı / geleneksel), güvenlik düzeyi ve Türkiye’deki yasal durum. Kanıt düzeyleri EMA–HMPC monografları, Cochrane derlemeleri ve NCCIH özetleri esas alınarak verilmiştir.",
     "url": BASE + "/yontem/#veri-seti", "inLanguage": "tr", "isAccessibleForFree": True,
-    "identifier": "https://doi.org/10.5281/zenodo.23972634", "sameAs": "https://doi.org/10.5281/zenodo.23972634",
+    "identifier": "https://doi.org/" + VERI_KONSEPT_DOI,
+    "version": VERI_SURUM,
+    # Konsept DOI ile sürüm DOI'si birbirine bağlanıyor: biri "en yeni",
+    # öbürü "tam olarak bu sürüm" demek. Atıf veren hangisini istediğini
+    # seçebilsin.
+    "sameAs": ["https://doi.org/" + VERI_KONSEPT_DOI,
+               "https://doi.org/" + VERI_SURUM_DOI],
     "license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "creator": AUTHOR,
     "publisher": {"@type": "Organization", "name": "Bitki Tabanı", "url": BASE + "/", "logo": BASE + "/assets/logo-512.png"},
@@ -1308,7 +1322,7 @@ ld_veri = {"@context": "https://schema.org", "@type": "Dataset",
 
 VERI = f'''<section class="sec" id="veri-seti"><h2>Veri setini indir</h2><p>Sitedeki {len(P)} bitki kaydının yapılandırılmış hâli, CSV ve JSON olarak. İzin istemeden, kaynak göstererek kullanabilirsin.</p><p><a class="cta" href="/veri/bitkiler.csv" download>bitkiler.csv ({_kb(_csv_boy)}) →</a></p><p><a class="cta" href="/veri/bitkiler.json" download>bitkiler.json ({_kb(_json_boy)}) →</a></p>
 <p class="muted-s">CSV dosyası UTF-8 BOM ile yazılmıştır; Excel’de Türkçe karakterler bozulmadan açılır.</p>
-<p>Veri setinin kalıcı kimliği (DOI): <a href="https://doi.org/10.5281/zenodo.23972634" rel="noopener">10.5281/zenodo.23972634</a>. Zenodo’daki arşiv kaydı her sürümü saklar; bağlantı her zaman en yeni sürüme götürür.</p></section>
+<p>Veri setinin kalıcı kimliği (DOI): <a href="https://doi.org/{VERI_KONSEPT_DOI}" rel="noopener">{VERI_KONSEPT_DOI}</a>. Zenodo’daki arşiv kaydı her sürümü saklar; bu bağlantı her zaman en yeni sürüme götürür. Tam olarak bir sürüme atıf vermek istersen, yayımdaki sürüm <b>{VERI_SURUM}</b> ve kendi kimliği <a href="https://doi.org/{VERI_SURUM_DOI}" rel="noopener">{VERI_SURUM_DOI}</a>.</p></section>
 <section class="sec"><h2>İçindeki alanlar</h2><ul class="kart-list">
 <li><b>id, turkce_ad, bilimsel_ad, familya</b> — kaydın kimliği ve adlandırması.</li>
 <li><b>diger_adlar</b> — yöresel ve halk arasındaki adlar.</li>
@@ -1322,7 +1336,7 @@ VERI = f'''<section class="sec" id="veri-seti"><h2>Veri setini indir</h2><p>Site
 </ul></section>
 <section class="sec"><h2>Veri setinde olmayanlar</h2><p>Geleneksel kullanım anlatıları, hazırlama tarifleri, bilimsel değerlendirme metinleri, güvenlik notları ve kaynakça her bitkinin kendi sayfasında duruyor; onlar da aynı lisansla kullanılabilir. Fotoğraflar veri setinin dışındadır: çoğu Wikimedia Commons’tan alınmıştır ve her birinin kendi lisansı vardır.</p></section>
 <section class="sec"><h2>Adresler kalıcıdır</h2><p>Her bitki ve her motif için tek ve değişmeyen bir adres tutulur. Bir kaydı kaynak gösterirsen bağlantının kırılmaması için adresi koruyoruz; bir adres değişmek zorunda kalırsa eski adresten yenisine yönlendirme konur.</p></section>
-<section class="sec"><h2>Veri setini kullanırsan</h2><p>Veri setinin künyesi:</p><p class="muted-s">Tınmazlar, E. ({CONTENT_DATE[:4]}). <i>Bitki Tabanı: şifalı ve ritüel bitkiler veri seti</i>. Zenodo. https://doi.org/10.5281/zenodo.23972634. CC BY-SA 4.0.</p>
+<section class="sec"><h2>Veri setini kullanırsan</h2><p>Veri setinin künyesi:</p><p class="muted-s">Tınmazlar, E. ({CONTENT_DATE[:4]}). <i>Bitki Tabanı: şifalı ve ritüel bitkiler veri seti</i> (sürüm {VERI_SURUM}). Zenodo. https://doi.org/{VERI_SURUM_DOI}. CC BY-SA 4.0.</p>
 <p>Veriyi kullanıp bir şey ürettiysen <a href="mailto:iletisim@bitkitabani.com">iletisim@bitkitabani.com</a> adresine yazmanı çok isterim; nerede kullanıldığını bilmek işin en keyifli tarafı.</p></section>'''
 
 write('/katalog/', page(f'Bitki çayı ve şifalı bitkiler: {len(P)} bitkilik katalog | Bitki Tabanı', f'Bitki çayı olarak demlenenler dâhil {len(P)} şifalı ve ritüel bitki: bölgeye, kullanıma, bilimsel kanıta, güvenliğe ve Türkiye’deki yasal duruma göre süz.', '/katalog/', katalog, 'kat', '<script src="/assets/catalog.js" defer></script>', extra=''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld_kat)))
@@ -1472,7 +1486,7 @@ LISANS = '''<section class="sec" id="lisans"><h2>İçerik nasıl kullanılabilir
 </ul><p>Bilimsel olgular telif hakkına tabi değildir: lisans metnin ifade biçimini korur, bilginin kendisini değil.</p></section>
 <section class="sec" id="atif"><h2>Nasıl atıf verilir</h2><p>Kısa kullanım için bağlantı yeterli: <i>Kaynak: Bitki Tabanı (bitkitabani.com), CC BY-SA 4.0.</i></p>
 <p>Akademik atıf için:</p><p class="muted-s">Tınmazlar, E. ''' + f'({CONTENT_DATE[:4]})' + '''. <i>Kantaron (Hypericum perforatum)</i>. Bitki Tabanı. https://bitkitabani.com/kantaron/ (erişim tarihi: GG.AA.YYYY). CC BY-SA 4.0.</p>
-<p>Veri setinin tamamına atıf vermek istersen DOI’siyle kaynak gösterebilirsin: <a href="https://doi.org/10.5281/zenodo.23972634" rel="noopener">10.5281/zenodo.23972634</a>. CSV ve JSON olarak <a href="#veri-seti">aşağıdan</a> indirilebilir.</p></section>
+<p>Veri setinin tamamına atıf vermek istersen DOI’siyle kaynak gösterebilirsin: <a href="https://doi.org/{VERI_KONSEPT_DOI}" rel="noopener">{VERI_KONSEPT_DOI}</a> (en yeni sürüm) ya da <a href="https://doi.org/{VERI_SURUM_DOI}" rel="noopener">{VERI_SURUM_DOI}</a> (sürüm {VERI_SURUM}). CSV ve JSON olarak <a href="#veri-seti">aşağıdan</a> indirilebilir.</p></section>
 <section class="sec"><h2>İzin gerektiren durumlar</h2><p>Metinleri kaynak göstermeden ya da kapalı bir lisansla yeniden yayımlamak lisansa aykırıdır. Bunun dışında bir kullanım biçimi aklındaysa <a href="mailto:iletisim@bitkitabani.com">iletisim@bitkitabani.com</a> adresine yazabilirsin; işbirliğine açığım.</p></section>'''
 
 
