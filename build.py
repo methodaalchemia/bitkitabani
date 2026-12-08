@@ -432,13 +432,23 @@ def head(title, desc, path, extra='', image=None):
 <head>
 <meta charset="utf-8">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BMP0ECQ163"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){{dataLayer.push(arguments);}}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BMP0ECQ163');
+  // Ölçümden çıkarılmış tarayıcıda Analytics HİÇ yüklenmez.
+  // Hatların ve 4004 ekibinin kendi ziyaretleri altı haftadır "okur" diye
+  // sayılıyordu: TR doğrudan trafikte sayfa/ziyaret 1,00, Apple payı %52,
+  // tepeler bizim iş günlerimizde. İşaret /yontem/ sayfasındaki düğmeyle
+  // konuyor. İşaret yoksa her şey bugünkü gibi.
+  (function () {{
+    try {{ if (localStorage.getItem('bt_ic') === '1') return; }} catch (e) {{}}
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () {{ dataLayer.push(arguments); }};
+    gtag('js', new Date());
+    gtag('config', 'G-BMP0ECQ163');
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-BMP0ECQ163';
+    document.head.appendChild(s);
+  }})();
 </script>
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <meta name="p:domain_verify" content="e3e9bfbe0eae8412bc7dead5c2e3540e"/><meta name="yandex-verification" content="47d7313e57781f89"/>
@@ -1337,7 +1347,28 @@ VERI = f'''<section class="sec" id="veri-seti"><h2>Veri setini indir</h2><p>Site
 <section class="sec"><h2>Veri setinde olmayanlar</h2><p>Geleneksel kullanım anlatıları, hazırlama tarifleri, bilimsel değerlendirme metinleri, güvenlik notları ve kaynakça her bitkinin kendi sayfasında duruyor; onlar da aynı lisansla kullanılabilir. Fotoğraflar veri setinin dışındadır: çoğu Wikimedia Commons’tan alınmıştır ve her birinin kendi lisansı vardır.</p></section>
 <section class="sec"><h2>Adresler kalıcıdır</h2><p>Her bitki ve her motif için tek ve değişmeyen bir adres tutulur. Bir kaydı kaynak gösterirsen bağlantının kırılmaması için adresi koruyoruz; bir adres değişmek zorunda kalırsa eski adresten yenisine yönlendirme konur.</p></section>
 <section class="sec"><h2>Veri setini kullanırsan</h2><p>Veri setinin künyesi:</p><p class="muted-s">Tınmazlar, E. ({CONTENT_DATE[:4]}). <i>Bitki Tabanı: şifalı ve ritüel bitkiler veri seti</i> (sürüm {VERI_SURUM}). Zenodo. https://doi.org/{VERI_SURUM_DOI}. CC BY-SA 4.0.</p>
-<p>Veriyi kullanıp bir şey ürettiysen <a href="mailto:iletisim@bitkitabani.com">iletisim@bitkitabani.com</a> adresine yazmanı çok isterim; nerede kullanıldığını bilmek işin en keyifli tarafı.</p></section>'''
+<p>Veriyi kullanıp bir şey ürettiysen <a href="mailto:iletisim@bitkitabani.com">iletisim@bitkitabani.com</a> adresine yazmanı çok isterim; nerede kullanıldığını bilmek işin en keyifli tarafı.</p></section>
+<section class="sec" id="olcum"><h2>Bu tarayıcıyı ölçümden çıkar</h2>
+<p>Sitede çalışanlar için. Basınca bu tarayıcıdan gelen ziyaretler ziyaretçi sayımına girmez; okur rakamı böylece temiz ölçülür. İşaret yalnız bu tarayıcıda durur, hesapla ilgisi yoktur ve istediğinde geri alınır.</p>
+<p><button type="button" class="cta" id="olcumdis" aria-live="polite">Yükleniyor…</button></p>
+<p class="muted-s">Ayar bu tarayıcıda saklanır. Değişikliğin etkili olması için sayfayı yenile.</p></section>
+<script>
+  (function () {{
+    var b = document.getElementById('olcumdis');
+    if (!b) return;
+    function oku() {{ try {{ return localStorage.getItem('bt_ic') === '1'; }} catch (e) {{ return null; }} }}
+    function ciz() {{
+      var d = oku();
+      if (d === null) {{ b.textContent = 'Tarayıcı bu ayarı saklamıyor'; b.disabled = true; return; }}
+      b.textContent = d ? 'Ölçüm dışındasın — geri al' : 'Bu tarayıcıyı ölçümden çıkar';
+    }}
+    b.addEventListener('click', function () {{
+      try {{ oku() ? localStorage.removeItem('bt_ic') : localStorage.setItem('bt_ic', '1'); }} catch (e) {{}}
+      ciz();
+    }});
+    ciz();
+  }})();
+</script>'''
 
 write('/katalog/', page(f'Bitki çayı ve şifalı bitkiler: {len(P)} bitkilik katalog | Bitki Tabanı', f'Bitki çayı olarak demlenenler dâhil {len(P)} şifalı ve ritüel bitki: bölgeye, kullanıma, bilimsel kanıta, güvenliğe ve Türkiye’deki yasal duruma göre süz.', '/katalog/', katalog, 'kat', '<script src="/assets/catalog.js" defer></script>', extra=''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld_kat)))
 
