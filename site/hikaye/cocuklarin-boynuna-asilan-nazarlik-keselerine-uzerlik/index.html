@@ -3,13 +3,23 @@
 <head>
 <meta charset="utf-8">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BMP0ECQ163"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BMP0ECQ163');
+  // Ölçümden çıkarılmış tarayıcıda Analytics HİÇ yüklenmez.
+  // Hatların ve 4004 ekibinin kendi ziyaretleri altı haftadır "okur" diye
+  // sayılıyordu: TR doğrudan trafikte sayfa/ziyaret 1,00, Apple payı %52,
+  // tepeler bizim iş günlerimizde. İşaret /yontem/ sayfasındaki düğmeyle
+  // konuyor. İşaret yoksa her şey bugünkü gibi.
+  (function () {
+    try { if (localStorage.getItem('bt_ic') === '1') return; } catch (e) {}
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-BMP0ECQ163');
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-BMP0ECQ163';
+    document.head.appendChild(s);
+  })();
 </script>
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <meta name="p:domain_verify" content="e3e9bfbe0eae8412bc7dead5c2e3540e"/><meta name="yandex-verification" content="47d7313e57781f89"/>
