@@ -479,7 +479,7 @@ def tabbar(cur):
 def nav(cur):
     a = lambda href, label, key: f'<a href="{href}"{" aria-current=\"page\"" if cur == key else ""}{" rel=\"noopener\"" if href.startswith("http") else ""}>{label}</a>'
     groups = ''.join(f'<div class="mgrp"><b>' + (f'<a href="{MENU_HUB[g]}">{g} →</a>' if g in MENU_HUB else g) + '</b>' + ''.join(a(h, l, k) for h, l, k in items) + '</div>' for g, items in MENU)
-    return f'''<div class="motif" aria-hidden="true"></div><div class="site-nav"><a class="logo" href="/">Bitki <em>Tabanı</em></a><nav class="topnav" aria-label="Ana bölümler">{a("/katalog/", "Bitkiler", "kat")}{a("/rehber/", "Şifa", "rehber")}{a("/kultur/", "Kültür", "kultur")}</nav><div class="navr"><button type="button" class="themebtn" data-l="tr" aria-label="Açık ya da koyu tema">◐</button><details class="menu"><summary aria-label="Menü"><span class="burger" aria-hidden="true"></span><span class="mlab">Menü</span></summary><nav class="menu-panel" aria-label="Site menüsü">{groups}<div class="mgrp lang"><!--LANG--></div></nav></details></div></div>''' + tabbar(cur)
+    return f'''<div class="motif" aria-hidden="true"></div><div class="site-nav"><a class="logo" href="/">Bitki <em>Tabanı</em></a><nav class="topnav" aria-label="Ana bölümler">{a("/katalog/", "Bitkiler", "kat")}{a("/rehber/", "Şifa", "rehber")}{a("/kultur/", "Kültür", "kultur")}<!--LANGNAV--></nav><div class="navr"><button type="button" class="themebtn" data-l="tr" aria-label="Açık ya da koyu tema">◐</button><details class="menu"><summary aria-label="Menü"><span class="burger" aria-hidden="true"></span><span class="mlab">Menü</span></summary><nav class="menu-panel" aria-label="Site menüsü">{groups}<div class="mgrp lang"><!--LANG--></div></nav></details></div></div>''' + tabbar(cur)
 
 FOOT = '''<div class="motif indigo" aria-hidden="true"></div>
 <footer class="site">
@@ -813,7 +813,7 @@ def card(p):
     <div class="latin">{e(p["la"])}</div>
     <div class="fam" lang="la">{e(p["fam"])}</div>
     {tags(p)}
-    <div class="foot"><span class="ev" aria-label="Kanıt düzeyi: {kan_txt(p)}">{pips(p["kanit"])} Kanıt: {kan_txt(p)}</span><span class="sf {p["guv"]}">{GUV[p["guv"]]}</span></div>
+    <div class="foot"><span class="ev" aria-label="Kanıt düzeyi: {kan_txt(p)}">{pips(p["kanit"])} Kanıt: {kan_txt(p)}</span> <span class="sf {p["guv"]}">{GUV[p["guv"]]}</span></div>
   </div>
 </a>'''
 
@@ -1065,7 +1065,7 @@ for i, p in enumerate(P):
       <span class="eyebrow">{acc(p["no"])} · {fam_link(p)}</span>
       <h1>{e(p["tr"])}</h1>
       <span class="latin">{e(p["la"])}</span>
-      <div class="badges"><span class="ev">{pips(p["kanit"])} Kanıt: {kan_txt(p)}</span><span class="sf {p["guv"]}">{GUV[p["guv"]]}</span>{tags(p).replace('<div class="tags">','').replace('</div>','')}</div>
+      <div class="badges"><span class="ev">{pips(p["kanit"])} Kanıt: {kan_txt(p)}</span> <span class="sf {p["guv"]}">{GUV[p["guv"]]}</span>{tags(p).replace('<div class="tags">','').replace('</div>','')}</div>
       <p class="intro">{ev(p["ilginc"])}</p>
       <dl class="meta">
     <div><dt>Diğer adlar</dt><dd>{e(p["diger"])}</dd></div>
@@ -1791,7 +1791,7 @@ def lds(*xs): return ''.join(f'<script type="application/ld+json">{json.dumps(x,
 def rb_item(p, note):
     thumb = f'<img src="/img/{p["id"]}-500.jpg" alt="" width="96" height="128" loading="lazy" decoding="async">' if p['id'] in IMG else '<span class="rb-ph"></span>'
     return f'''<article class="rb-item" id="{p["id"]}"><a class="rb-img" href="/{p["id"]}/" tabindex="-1" aria-hidden="true">{thumb}</a><div class="rb-txt"><h3><a href="/{p["id"]}/">{e(p["tr"])}</a> <i class="latin">{e(short_la(p))}</i></h3>
-<p class="rb-meta"><span class="ev">{pips(p["kanit"])} Kanıt: {kan_txt(p)}</span><span class="sf {p["guv"]}">{GUV[p["guv"]]}</span></p><p>{e(note)}</p><p class="rb-more"><a href="/{p["id"]}/">{e(p["tr"])}: güvenlik notu, etkileşimler ve kaynaklar →</a></p></div></article>'''
+<p class="rb-meta"><span class="ev">{pips(p["kanit"])} Kanıt: {kan_txt(p)}</span> <span class="sf {p["guv"]}">{GUV[p["guv"]]}</span></p><p>{e(note)}</p><p class="rb-more"><a href="/{p["id"]}/">{e(p["tr"])}: güvenlik notu, etkileşimler ve kaynaklar →</a></p></div></article>'''
 def gimage(ids):
     for i in ids:
         if i in IMG: return f'{BASE}/img/{i}-960.jpg'
