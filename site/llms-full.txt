@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 347 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 348 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11051,3 +11051,35 @@ Karıştırma riski: Çitlembik adı Celtis (çitlembik ağacı) için de kullan
 
 ### İlginç bilgi
 Menengiç kahvesi kahve değil, bıttım sabunu da bıttım değil: ikisi aynı ağacın meyvesinden, biri Gaziantep’te biri Siirt’te. Antep fıstığı bu yabani ağacın üstüne aşılanır — fıstık bahçesinin kökü menengiçtir. Ve Tevrat’ın terebinth’i, Anadolu’nun bez bağlanan yaşlı ağacı aynı tür. Bilim ise henüz sıçan ve petri kabında.
+
+## Köpek üzümü (Solanum nigrum L.)
+
+URL: https://bitkitabani.com/kopekuzumu/
+Familya: Solanaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Olgun meyvesi (bazı kültürlerde besin); yaprakları ve toprak üstü kısmı (Çin tıbbı)
+Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+
+### Geleneksel kullanım
+- Anadolu — tarla yabancı otu ve halk ilacı: Köpek üzümü Anadolu’nun her bahçesinde biten bir yabancı ot; siyah meyvesi çocuklar tarafından yenir ve adı ("köpek", "it") küçümseyici — yani "yenmez" demek. Halk hekimliğinde yaprağı lapa olarak çıban, yanık ve egzamaya sürülmüş; iç kullanımı Anadolu’da yaygın değil. 2026 Planta Medica derlemesi S. nigrum’u güzelavrat otu ve yaban yasemini ile birlikte "Avrupa, Kuzey Afrika ve Batı Asya’nın üç zehirli patlıcangili" olarak ele alıyor.
+- Çin — long kui: 2022 Frontiers in Pharmacology derlemesi Çin tıbbındaki geleneksel kullanımları sıralıyor: çeşitli kanserler, akut nefrit, üretrit, boğaz ağrısı, diş ağrısı, dermatit, egzama, çıban. 188 bileşen tanımlanmış; steroidal saponinler, glikoalkaloitler (solanin, solamarjin), fenoller. Derleme antitümör etkiyi laboratuvar ve hayvan düzeyinde belgeliyor; insan çalışmaları küçük ve çoğu karışım.
+- Afrika ve Hindistan — yaprak sebzesi: Doğu Afrika’da (managu) ve Güney Hindistan’da (manathakkali) S. nigrum kompleksinin bazı üyeleri yaprak sebzesi olarak ekilip pişirilerek yenir — pişirme glikoalkaloidi azaltır. Hangi türün yendiği, nerede yetiştiği ve ne kadar olgun olduğu güvenliği belirliyor; Anadolu’nun yabani bitkisine bu veriyi aktarmak doğru olmaz.
+
+### Hazırlama
+Bu kayıt doz vermiyor ve bitkinin evde kullanılması önerilmiyor. Olgunlaşmamış meyve ve yaprak çiğ yenmez. Olgun siyah meyvesi bazı kültürlerde yenir ama tür tanısı belirsizken risk alınmaz. Dış kullanım (lapa) halk geleneği; tıbbi doz yok.
+
+### Araştırmalar ne gösteriyor
+Köpek üzümünün tek başına ve hastalık için sınandığı randomize çalışma yok; 2022 derlemesi "klinik çalışmalar" başlığında küçük Çin çalışmalarını sayıyor ama çoğu çok bitkili karışım ve kontrolsüz. Toksikoloji daha net: 2026 Planta Medica derlemesi olgunlaşmamış meyvenin glikoalkaloit (solanin) yükünü ve zehirlenme tablosunu (mide-bağırsak + sinir sistemi) belgeliyor ve S. nigrum’u güzelavrat otundan daha az tehlikeli ama yine de zehirli olarak sınıflıyor. Antitümör iddiaları hücre ve fare düzeyinde. Kanıt düzeyi "geleneksel"; güvenlik "düşük" tür karışıklığı ve zehirli kısımlar nedeniyle.
+
+### Güvenlik
+Olgunlaşmamış (yeşil) meyve ve yaprak solanin içerir; zehirlidir. Belirtiler bulantı, kusma, karın ağrısı, ishal; ağır olgularda baş dönmesi, genişlemiş göz bebekleri, çarpıntı, nöbet. Çocuklar meyveyi güzelavrat otu meyvesiyle karıştırabilir — ikisi de siyah, ikincisi ölümcül. Olgun meyve bile tür ve yetişme yerine göre değişken alkaloit taşır. Gebelikte ve emzirirken kullanılmaz. Glikoalkaloitler ısıya kısmen dayanıklıdır; pişirmek azaltır, sıfırlamaz. Güvenlik düzeyi "düşük".
+
+### İlaç etkileşimleri
+- Antikolinerjik ve sedatif ilaçlar (kuramsal): Patlıcangil glikoalkaloitleri kolinesterazı inhibe eder; merkezi sinir sistemi ilaçlarıyla etkileşim kuramsal. Monograf yok.
+
+### Doğada
+Nerede yetişir: Bahçeler, tarla kenarları, bozulmuş alanlar; dünyanın ılıman ve tropik kuşağında kozmopolit. Türkiye’nin her yerinde.
+Toplama mevsimi: Yaz boyunca küçük beyaz yıldız çiçekler; meyve yaz sonu–sonbaharda yeşilden parlak siyaha döner.
+Yöresel adlar: Köpek üzümü, it üzümü, tilki üzümü — yaygın adlar; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: ⚠️ Siyah meyvesi güzelavrat otu (ölümcül) ve yaban mersiniyle karıştırılır. Yaban yasemini (S. dulcamara) aynı cins, kırmızı meyveli, zehirli. S. nigrum "kompleksi" içinde birçok benzer tür var; tanı uzman ister.
+
+### İlginç bilgi
+Adı "köpek üzümü" ama Kenya’da sebze, Çin’de kanser ilacı adayı, Anadolu’da yabancı ot. Aynı bitkinin üç kıtada üç ayrı statüsü var ve hepsi doğru olabilir: tür aslında bir "kompleks", yani birbirine benzeyen ve alkaloit düzeyi değişen bir türler ailesi. 2026 derlemesi onu güzelavrat otuyla aynı kapağa koyuyor — Anadolu’nun "it üzümü" demesi boşuna değilmiş.
