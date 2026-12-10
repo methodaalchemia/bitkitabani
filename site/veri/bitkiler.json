@@ -4870,5 +4870,19 @@
   "guvenlik": "Genelde güvenli",
   "turkiyede_yasal_durum": "",
   "url": "https://bitkitabani.com/kopekuzumu/"
+ },
+ {
+  "id": "papaya",
+  "turkce_ad": "Papaya",
+  "bilimsel_ad": "Carica papaya L.",
+  "familya": "Caricaceae",
+  "diger_adlar": "Türkçe papaya, ağaç kavunu (Akdeniz’de); İngilizce papaya, pawpaw; Nahuatl kökenli değil, Karayip Arawak adından. TİTCK, AB ve DSÖ monografı yok. Kayıt, dang humması için yaprak özütünü sınayan 2019 meta-analizine ve 2021 güvenlik derlemesine dayanıyor. Meyvesi besin; yaprağı tıbbi iddiaların konusu; lateksi (papain) sindirim enzimi kaynağı.",
+  "bolgeler": "Kuzey Amerika; Asya ve Sibirya; Anadolu ve Akdeniz",
+  "kategoriler": "Besin; Şifa",
+  "kullanilan_kisim": "Meyvesi (besin); yaprakları (özüt, suyu); olgunlaşmamış meyvenin lateksi (papain)",
+  "kanit_duzeyi": "Sınırlı",
+  "guvenlik": "Dikkat",
+  "turkiyede_yasal_durum": "",
+  "url": "https://bitkitabani.com/papaya/"
  }
 ]

@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 348 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 349 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11083,3 +11083,38 @@ Karıştırma riski: ⚠️ Siyah meyvesi güzelavrat otu (ölümcül) ve yaban 
 
 ### İlginç bilgi
 Adı "köpek üzümü" ama Kenya’da sebze, Çin’de kanser ilacı adayı, Anadolu’da yabancı ot. Aynı bitkinin üç kıtada üç ayrı statüsü var ve hepsi doğru olabilir: tür aslında bir "kompleks", yani birbirine benzeyen ve alkaloit düzeyi değişen bir türler ailesi. 2026 derlemesi onu güzelavrat otuyla aynı kapağa koyuyor — Anadolu’nun "it üzümü" demesi boşuna değilmiş.
+
+## Papaya (Carica papaya L.)
+
+URL: https://bitkitabani.com/papaya/
+Familya: Caricaceae · Bölge: Kuzey Amerika, Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Meyvesi (besin); yaprakları (özüt, suyu); olgunlaşmamış meyvenin lateksi (papain)
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Güney Asya — dang humması ve trombosit: Papaya yaprağının suyu ve standardize özütü Hindistan, Pakistan, Malezya ve Endonezya’da dang hummasında trombosit sayısını yükselttiği inancıyla yaygın kullanılıyor; Malezya ve Sri Lanka’da hastanelerde bile. 2019’da BMC Complementary and Alternative Medicine dergisinde yayımlanan Sri Lanka kaynaklı meta-analiz (9 çalışma) bu kullanımı sınadı — aşağıda.
+- Orta Amerika — anavatan ve papain: Papaya Meksika ve Orta Amerika kökenli; Maya ve Karayip halkları meyvesini yiyip olgunlaşmamış meyvenin sütünü (lateks) et yumuşatmakta ve yara temizliğinde kullanmış. Bu lateksin enzimi papain bugün sindirim enzimi preparatlarında, et yumuşatıcıda ve yara debridman merhemlerinde kullanılıyor — bitkinin modern tıbba en somut katkısı.
+- Türkiye: Papaya Türkiye’de Akdeniz kıyısında (Antalya, Mersin) seralarda yetiştirilmeye başlandı; meyvesi marketlerde. "Papaya yaprağı çayı" ve "papaya enzimi" kapsülleri aktarlarda satılıyor; TİTCK listesinde olmadığı için resmî bir uyarı metni yok. Yılda 16 bin arama çoğunlukla meyve ve "faydaları" için.
+
+### Hazırlama
+Meyve besin olarak yenir. Yaprak özütü için monograf dozu yok; dang çalışmalarında standardize özüt kısa süreli (3–5 gün) kullanılmış. Yaprak suyu çok acıdır ve uzun süreli kullanımı için güvenlik verisi yoktur. Papain preparatları eczane ürünü; ham lateks deriye ve ağza sürülmez — tahriş eder.
+
+### Araştırmalar ne gösteriyor
+Papayanın tek sağlam klinik dosyası dang humması, ve o da belirsiz. 2019 meta-analizi dokuz çalışmada (çoğu Hindistan) yaprak özütünün trombosit sayısını yükselttiğini ve hastanede kalışı yaklaşık iki gün kısalttığını buldu — ama her iki bulguyu da "düşük kaliteli kanıt" diye niteliyor ve asıl sonuçlar (plazma sızıntısı, ağır komplikasyon, ölüm) için veri olmadığını yazıyor: "mevcut kanıt papayanın dangdaki rolü hakkında yorum yapmaya yetmiyor". 2021’de Malezya Sağlık Bakanlığı ekibinin güvenlik derlemesi (41 makale) kısa süreli kullanımı erişkinde iyi tolere edilir buluyor; uzun süreli kullanımda karaciğer ve üreme toksisitesi kaygısı (hayvan verisi) ve metformin, glimepirid, digoksin, siprofloksasin ile etkileşim bildiriyor. Kanıt düzeyi "sınırlı" — randomize veri var ama düşük kaliteli ve klinik anlamı belirsiz.
+
+### Güvenlik
+Meyve besin olarak güvenli; lateks alerjisi olanlar papaya ve papaine tepki verebilir (lateks-meyve sendromu). Yaprak özütü kısa süreli (<5 gün) erişkinde iyi tolere ediliyor; uzun kullanım için hayvan çalışmalarında karaciğer ve üreme toksisitesi kaygısı var. Gebelikte yaprak ve olgunlaşmamış meyve kullanılmaz — lateks rahim kasılması yapabilir (hayvan verisi; geleneksel kullanımda düşük yapıcı sayılır). Karaciğer hastalığı olanlar yaprak özütünden kaçınmalı. Olgun meyve gebelikte sorun değil. Dang hummasında papaya, tıbbi izlemin yerine geçmez.
+
+### İlaç etkileşimleri
+- Metformin ve glimepirid (ağızdan diyabet ilaçları): 2021 güvenlik derlemesi yaprak özütünün kan şekerini düşürücü ilaçlarla olumsuz etkileşimini bildiriyor; birlikte hipoglisemi riski.
+- Digoksin ve P-glikoprotein substratları: Derleme digoksinle etkileşimi ve P-glikoprotein üzerinden genel bir riski kaydediyor; dar aralıklı ilaç kullananlar yaprak özütünden kaçınmalı.
+- Siprofloksasin ve katyon bağlayan antibiyotikler: Derleme siprofloksasin ve artemisininle etkileşim bildiriyor; antibiyotik emilimi azalabilir.
+- Varfarin (papain): Papain preparatlarının kanamaya eğilimi artırabileceği bildirilmiş; antikoagülan kullananlar hekime söylemeli.
+
+### Doğada
+Nerede yetişir: Meksika ve Orta Amerika kökenli; tüm tropik kuşakta ekiliyor. Türkiye’de Akdeniz kıyısında sera tarımı.
+Toplama mevsimi: Tropiklerde yıl boyu meyve; Antalya seralarında yaz sonu–sonbahar.
+Yöresel adlar: Papaya, ağaç kavunu; yöresel ad yok.
+Karıştırma riski: "Pawpaw" adı Kuzey Amerika’da Asimina triloba için de kullanılır — ilgisiz bitki. "Dağ papayası" (Vasconcellea) ayrı cins.
+
+### İlginç bilgi
+Güney Asya’da dang salgınlarında hastaneler papaya yaprağı suyuna yöneliyor; meta-analiz trombositin yükseldiğini doğruluyor ama hastanın daha az öldüğünü doğrulayamıyor — çünkü kimse ölçmemiş. Türkiye’de dang yok; papaya yaprağı yine de aktarda. Bitkinin tıbba en somut armağanı ise yaprağı değil, olgunlaşmamış meyvesinin sütü: et yumuşatan ve yara temizleyen papain.
