@@ -3,25 +3,35 @@
 <head>
 <meta charset="utf-8">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BMP0ECQ163"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BMP0ECQ163');
+  // Ölçümden çıkarılmış tarayıcıda Analytics HİÇ yüklenmez.
+  // Hatların ve 4004 ekibinin kendi ziyaretleri altı haftadır "okur" diye
+  // sayılıyordu: TR doğrudan trafikte sayfa/ziyaret 1,00, Apple payı %52,
+  // tepeler bizim iş günlerimizde. İşaret /yontem/ sayfasındaki düğmeyle
+  // konuyor. İşaret yoksa her şey bugünkü gibi.
+  (function () {
+    try { if (localStorage.getItem('bt_ic') === '1') return; } catch (e) {}
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-BMP0ECQ163');
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-BMP0ECQ163';
+    document.head.appendChild(s);
+  })();
 </script>
 <meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <meta name="p:domain_verify" content="e3e9bfbe0eae8412bc7dead5c2e3540e"/><meta name="yandex-verification" content="47d7313e57781f89"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bitki Tabanı rakamlarla: kapsam, kanıt dağılımı ve arama verisi | Bitki Tabanı</title>
-<meta name="description" content="Bitki Tabanı’nın kendi ölçümleri: 343 kaydın kanıt ve güvenlik dağılımı, kaynak sayıları ve Google Search Console verileri.">
+<meta name="description" content="Bitki Tabanı’nın kendi ölçümleri: 350 kaydın kanıt ve güvenlik dağılımı, kaynak sayıları ve Google Search Console verileri.">
 <link rel="canonical" href="https://bitkitabani.com/istatistik/">
 <link rel="alternate" type="application/rss+xml" title="Bitki Tabanı: günün bitkisi" href="/gunun-bitkisi/rss.xml"><link rel="alternate" type="application/rss+xml" title="Bitki Tabanı: yeni eklenen bitkiler" href="/yeni/rss.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bitki Tabanı">
 <meta property="og:title" content="Bitki Tabanı rakamlarla: kapsam, kanıt dağılımı ve arama verisi | Bitki Tabanı">
-<meta property="og:description" content="Bitki Tabanı’nın kendi ölçümleri: 343 kaydın kanıt ve güvenlik dağılımı, kaynak sayıları ve Google Search Console verileri.">
+<meta property="og:description" content="Bitki Tabanı’nın kendi ölçümleri: 350 kaydın kanıt ve güvenlik dağılımı, kaynak sayıları ve Google Search Console verileri.">
 <meta property="og:url" content="https://bitkitabani.com/istatistik/">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:image" content="https://bitkitabani.com/assets/logo-512.png">
@@ -30,29 +40,29 @@
 <meta name="theme-color" content="#A3271B">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <script>try{var t=localStorage.getItem("bt-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script><link rel="preload" href="/assets/fonts/alegreya-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/alegreya.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"Alegreya";src:url(/assets/fonts/alegreya.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap}@font-face{font-family:"Alegreya";src:url(/assets/fonts/alegreya-italic.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}@font-face{font-family:"Alegreya Sans";src:url(/assets/fonts/alegreya-sans.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Alegreya Sans";src:url(/assets/fonts/alegreya-sans-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}@font-face{font-family:"Alegreya Sans";src:url(/assets/fonts/alegreya-sans-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Courier Prime";src:url(/assets/fonts/courier-prime.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}</style>
-<link rel="stylesheet" href="/assets/style.css?v=98827ed6">
+<link rel="stylesheet" href="/assets/style.css?v=fd4aac94">
 <meta name="robots" content="noindex, nofollow">
 </head>
 <body>
 <div class="wrap narrow">
-<div class="motif" aria-hidden="true"></div><div class="site-nav"><a class="logo" href="/">Bitki <em>Tabanı</em></a><nav class="topnav" aria-label="Ana bölümler"><a href="/katalog/">Bitkiler</a><a href="/rehber/">Şifa</a><a href="/kultur/">Kültür</a></nav><div class="navr"><button type="button" class="themebtn" data-l="tr" aria-label="Açık ya da koyu tema">◐</button><details class="menu"><summary aria-label="Menü"><span class="burger" aria-hidden="true"></span><span class="mlab">Menü</span></summary><nav class="menu-panel" aria-label="Site menüsü"><div class="mgrp"><b><a href="/katalog/">Bitkiler →</a></b><a href="/katalog/">Katalog</a><a href="/familya/">Familyalar</a><a href="/toplama-takvimi/">Doğada bu ay</a><a href="/yoreler/">Yöreler</a><a href="/yeni/">Yeni eklenenler</a></div><div class="mgrp"><b><a href="/rehber/">Şifa →</a></b><a href="/rehber/">Derde göre bitkiler</a><a href="/tarif/">Çay tarifleri</a><a href="/karsilastirma/">Karşılaştırmalar</a><a href="/rehber/ilac-etkilesimi/">İlaç etkileşimi</a><a href="/rehber/zehirli-bitkiler/">Zehirli bitkiler</a></div><div class="mgrp"><b><a href="/kultur/">Kültür →</a></b><a href="/kavram/">Kavramlar</a><a href="/semboller/">Semboller</a><a href="/kopruler/">Kültür köprüleri</a><a href="/blog/">Blog</a><a href="/takvim/">Ritüel takvimi</a></div><div class="mgrp"><b><a href="/hakkinda/">Bitki Tabanı →</a></b><a href="/hakkinda/" aria-current="page">Hakkında</a><a href="/yontem/">Yöntem, kaynaklar ve veri</a><a href="/bulten/">Bülten ve e-posta kursu</a><a href="/kartlar/">Yazdırılabilir kartlar</a><a href="/hesap/">Hesabım</a><a href="/iletisim/">İletişim</a></div><div class="mgrp lang"><!--LANG--></div></nav></details></div></div><nav class="tabbar" aria-label="Ana bölümler"><a href="/#ara"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Ara</span></a><a href="/katalog/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V9"/><path d="M12 13c-4 0-6-3-6-7 4 0 6 3 6 7z"/><path d="M12 11c3 0 5-2 5-5-3 0-5 2-5 5z"/></svg><span>Bitkiler</span></a><a href="/rehber/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span>Şifa</span></a><a href="/kultur/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg><span>Kültür</span></a></nav><nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>/</span><a href="/hakkinda/">Hakkında</a><span>/</span><span>Rakamlar</span></nav><div class="duzen"><div class="duzen-ana">
+<div class="motif" aria-hidden="true"></div><div class="site-nav"><a class="logo" href="/">Bitki <em>Tabanı</em></a><nav class="topnav" aria-label="Ana bölümler"><a href="/katalog/">Bitkiler</a><a href="/rehber/">Şifa</a><a href="/kultur/">Kültür</a><!--LANGNAV--></nav><div class="navr"><button type="button" class="themebtn" data-l="tr" aria-label="Açık ya da koyu tema">◐</button><details class="menu"><summary aria-label="Menü"><span class="burger" aria-hidden="true"></span><span class="mlab">Menü</span></summary><nav class="menu-panel" aria-label="Site menüsü"><div class="mgrp"><b><a href="/katalog/">Bitkiler →</a></b><a href="/katalog/">Katalog</a><a href="/familya/">Familyalar</a><a href="/toplama-takvimi/">Doğada bu ay</a><a href="/yoreler/">Yöreler</a><a href="/yeni/">Yeni eklenenler</a></div><div class="mgrp"><b><a href="/rehber/">Şifa →</a></b><a href="/rehber/">Derde göre bitkiler</a><a href="/tarif/">Çay tarifleri</a><a href="/karsilastirma/">Karşılaştırmalar</a><a href="/rehber/ilac-etkilesimi/">İlaç etkileşimi</a><a href="/rehber/zehirli-bitkiler/">Zehirli bitkiler</a></div><div class="mgrp"><b><a href="/kultur/">Kültür →</a></b><a href="/kavram/">Kavramlar</a><a href="/semboller/">Semboller</a><a href="/kopruler/">Kültür köprüleri</a><a href="/blog/">Blog</a><a href="/takvim/">Ritüel takvimi</a></div><div class="mgrp"><b><a href="/hakkinda/">Bitki Tabanı →</a></b><a href="/hakkinda/" aria-current="page">Hakkında</a><a href="/yontem/">Yöntem, kaynaklar ve veri</a><a href="/bulten/">Bülten ve e-posta kursu</a><a href="/kartlar/">Yazdırılabilir kartlar</a><a href="/hesap/">Hesabım</a><a href="/iletisim/">İletişim</a></div><div class="mgrp lang"><!--LANG--></div></nav></details></div></div><nav class="tabbar" aria-label="Ana bölümler"><a href="/#ara"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Ara</span></a><a href="/katalog/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V9"/><path d="M12 13c-4 0-6-3-6-7 4 0 6 3 6 7z"/><path d="M12 11c3 0 5-2 5-5-3 0-5 2-5 5z"/></svg><span>Bitkiler</span></a><a href="/rehber/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span>Şifa</span></a><a href="/kultur/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg><span>Kültür</span></a></nav><nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>/</span><a href="/hakkinda/">Hakkında</a><span>/</span><span>Rakamlar</span></nav><div class="duzen"><div class="duzen-ana">
 <header class="page-head"><span class="eyebrow">Açık rakamlar · 5 Kasım 2026</span><h1>Bitki Tabanı rakamlarla</h1><p class="lede">Bu sayfa sitenin kendi ölçümlerini olduğu gibi yayımlar: ne kadar kayıt var, kaçı hangi kanıt düzeyinde, arama motorundan kaç kişi geliyor. İyi görünen rakamlar kadar görünmeyenler de burada; bir veri tabanının güvenilirliği kendi sayılarını saklamamasıyla da ölçülür.</p></header>
 
 <section class="sec"><h2 id="kapsam">Kapsam</h2>
 <ul class="ist-kutu">
-<li><b>343</b> bitki kaydı</li>
+<li><b>350</b> bitki kaydı</li>
 <li><b>8</b> bölge</li>
 <li><b>48</b> motif sayfası</li>
 <li><b>89</b> halk hekimliği hikâyesi</li>
 <li><b>20</b> yöre sayfası</li>
 <li><b>15</b> kayıtta Türkiye’deki yasal durum notu</li>
 </ul>
-<p class="muted-s">Bölge dağılımı: Anadolu ve Akdeniz 195, Avrupa 99, Asya ve Sibirya 94, And Dağları 46, Kuzey Amerika 42, Amazon 40, Afrika 20, Okyanusya 9. Bir bitki birden çok bölgede sayılabilir.</p></section>
+<p class="muted-s">Bölge dağılımı: Anadolu ve Akdeniz 200, Avrupa 100, Asya ve Sibirya 99, And Dağları 46, Kuzey Amerika 44, Amazon 40, Afrika 22, Okyanusya 9. Bir bitki birden çok bölgede sayılabilir.</p></section>
 
 <section class="sec"><h2 id="kanit-ve-guvenlik-dagilimi">Kanıt ve güvenlik dağılımı</h2>
 <p>Her kullanım aynı ağırlıkta değil. Kanıt düzeyi, o kullanımın hakemli klinik çalışmaya mı yoksa geleneksel aktarıma mı dayandığını söyler.</p>
-<table class="ist"><caption>Kanıt düzeyi</caption><thead><tr><th scope="col">Düzey</th><th scope="col">Kayıt</th><th scope="col">Pay</th></tr></thead><tbody><tr><th scope="row">Klinik</th><td>32</td><td>%9</td></tr><tr><th scope="row">Sınırlı</th><td>138</td><td>%40</td></tr><tr><th scope="row">Geleneksel</th><td>173</td><td>%50</td></tr></tbody></table>
-<table class="ist"><caption>Güvenlik düzeyi</caption><thead><tr><th scope="col">Düzey</th><th scope="col">Kayıt</th><th scope="col">Pay</th></tr></thead><tbody><tr><th scope="row">Genelde güvenli</th><td>116</td><td>%34</td></tr><tr><th scope="row">Dikkat</th><td>181</td><td>%53</td></tr><tr><th scope="row">Yüksek risk</th><td>46</td><td>%13</td></tr></tbody></table>
+<table class="ist"><caption>Kanıt düzeyi</caption><thead><tr><th scope="col">Düzey</th><th scope="col">Kayıt</th><th scope="col">Pay</th></tr></thead><tbody><tr><th scope="row">Klinik</th><td>32</td><td>%9</td></tr><tr><th scope="row">Sınırlı</th><td>140</td><td>%40</td></tr><tr><th scope="row">Geleneksel</th><td>178</td><td>%51</td></tr></tbody></table>
+<table class="ist"><caption>Güvenlik düzeyi</caption><thead><tr><th scope="col">Düzey</th><th scope="col">Kayıt</th><th scope="col">Pay</th></tr></thead><tbody><tr><th scope="row">Genelde güvenli</th><td>117</td><td>%33</td></tr><tr><th scope="row">Dikkat</th><td>186</td><td>%53</td></tr><tr><th scope="row">Yüksek risk</th><td>47</td><td>%13</td></tr></tbody></table>
 <p class="muted-s">Klinik kanıtlı kayıt sayısının düşük olması bir eksiklik değil, alanın gerçeği: bitkisel kullanımların çoğu kontrollü insan çalışmasıyla sınanmamıştır. Sitenin işi bunu gizlemek değil, etiketlemek.</p></section>
 
 <section class="sec"><h2 id="kaynaklar">Kaynaklar</h2>

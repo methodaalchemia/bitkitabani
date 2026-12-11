@@ -1,0 +1,39 @@
+# Türkiye'de tanınmayan bitkiler — karşılaştırma gönderisinde tanıtım sayfası alır
+#
+# Neden elle yazılı: "bu bitki Türkiye'de tanınır mı?" sorusunun cevabı
+# kayıtta hiçbir alanda yok. Üç ölçü denendi, üçü de yanlış liste verdi:
+#   bolge             -> zencefil, tarçın, zerdeçal "tanınmıyor" çıktı
+#   kul etiketi       -> buğday, dereotu, antep fıstığı "tanınmıyor" (75 bitki)
+#   + metin süzgeci   -> yulaf, yıldız anason, turna yemişi hâlâ içerdeydi
+# Kültürel bilgi bu, veri değil. Dördüncü bir alan denemek dördüncü bir
+# yanlış listeye çıkar.
+#
+# Ölçüt: Instagram'da gezinen biri adı görünce ne olduğunu biliyor mu.
+# TEREDDÜTTE DIŞARIDA BIRAK. Bilinen bir bitkiye tanıtım sayfası koymak,
+# bilinmeyeni atlamaktan daha kötü: okuyana "bunu bilmezsin" demiş oluyoruz.
+#
+# Bilerek DIŞARIDA bırakılanlar ve sebebi:
+#   tarçın, zencefil, zerdeçal, karanfil, kakule, yıldız anason  — her mutfakta
+#   ginseng, ginkgo, goji, ekinezya, hibiskus, pasiflora         — aktarda, rafta
+#   turna yemişi, frenk üzümü, ravent, mate, guaraná             — markette
+#   hamamelis, limon verbena, romen papatyası, mür               — tanıdık ad
+#   eşek otu, selam otu                                          — adı Türkçe duruyor
+#
+# Bir satır bir id. # ile yorum. Sosyal hattın kararı; eklemek çıkarmaktan kolay.
+
+guayusa
+mucura
+sanpedro
+salviadivinorum
+javacayi
+javazerdecali
+gotukola
+tulsi
+cingeveni
+sibiryaginsengi
+mayiselmasi
+fitolakka
+kaliforniyahashasi
+maca
+kinin
+kola

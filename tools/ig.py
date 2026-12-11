@@ -547,18 +547,24 @@ def ek_postlar(data, day, out_root, days=7):
                'asya': 'Asya', 'anadolu': 'Anadolu', 'avrupa': 'Avrupa',
                'kamerika': 'Kuzey Amerika', 'afrika': 'Afrika'}
 
-    def _taninmiyor(q):
-        """Türkiye'de tanınmayan bitki: kayıtta Anadolu kullanımı yok.
+    def _taninmayanlar():
+        """veri/taninmiyor.txt — elle yazılmış id listesi.
 
-        Ölçü olarak `bolge` denendi ve yanlış çıktı: zencefil, tarçın ve
-        zerdeçal Anadolu'da yetişmiyor ama her mutfakta var. Bitkinin nerede
-        yetiştiği tanınıp tanınmadığını söylemiyor; Anadolu'da kayıtlı bir
-        kullanımının olması söylüyor.
+        Önce çıkarımla yapılmaya çalışıldı ve üç ölçü de yanlış liste verdi:
+        `bolge` zencefil ve tarçını "tanınmıyor" saydı; `kul` etiketi buğday,
+        dereotu ve antep fıstığını (75 bitki); metin süzgeci eklenince yulaf
+        ve yıldız anason hâlâ içerdeydi. "Bu bitki Türkiye'de tanınır mı?"
+        sorusunun cevabı kayıtta hiçbir alanda yok — kültürel bilgi bu.
 
-        Bu ölçüyle guayusa, maca, ginseng, ashwagandha, ayahuasca tanıtım
-        sayfası alıyor; zencefil, tarçın, zerdeçal almıyor.
+        Dosyanın başında hangi bitkinin neden dışarıda bırakıldığı yazılı.
         """
-        return not any(str(x[0]).lower() == 'anadolu' for x in (q.get('kul') or []))
+        yol = os.path.join(ROOT, 'veri', 'taninmiyor.txt')
+        if not os.path.exists(yol):
+            return set()
+        return {s.strip() for s in open(yol, encoding='utf-8')
+                if s.strip() and not s.lstrip().startswith('#')}
+
+    _TANINMIYOR = _taninmayanlar()
 
     def nedir_slide(pid):
         """Tanınmayan bitki için 'nedir' sayfası.
@@ -573,7 +579,7 @@ def ek_postlar(data, day, out_root, days=7):
         kul = q['kul'][0][1] if q.get('kul') else ''
         ilk = re.split(r'(?<=[.!?])\s+', tmz(kul))[0] if kul else ''
         return kapak.nedir(pid, q['tr'], q['la'], tmz(q.get('fam')).split(' ')[0],
-                           nerede, ilk)
+                           nerede, ilk, guv=q.get('guv'), yasal=q.get('yasal'))
 
     def duo_slide(pa, pb, title, sub=None):
         """Karşılaştırma kapağı — onaylı format tools/icerik_kapagi.py'de (Eda, 2 Aralık)."""
@@ -653,7 +659,7 @@ def ek_postlar(data, day, out_root, days=7):
             farklar = '\n\n'.join('• ' + x for x in k['fark'][:3])
             yol = 'bitkitabani.com/karsilastirma/' + pid
             # Türkiye'de tanınmayan bitki varsa önce 'nedir' sayfası gelir.
-            tanitim = [nedir_slide(x) for x in (k['a'], k['b']) if _taninmiyor(P[x])]
+            tanitim = [nedir_slide(x) for x in (k['a'], k['b']) if x in _TANINMIYOR]
             T = 3 + len(tanitim)
             ims = ([duo_slide(k['a'], k['b'], k['baslik'], 'Farkları ve hangisi ne zaman işe yarar. Kaydırın. 👉')]
                    + tanitim

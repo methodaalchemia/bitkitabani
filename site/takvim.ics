@@ -1323,6 +1323,18 @@ DESCRIPTION:Kökler ikinci ya da üçüncü yılın sonbaharında sökül
 URL:https://bitkitabani.com/kokboya/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-kopekuzumu@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Köpek üzümü toplama mevsimi
+DESCRIPTION:Yaz boyunca küçük beyaz yıldız çiçekler\; meyve yaz so
+ nu–sonbaharda yeşilden parlak siyaha döner. https://bitkitabani.com/k
+ opekuzumu/
+URL:https://bitkitabani.com/kopekuzumu/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-kudretnari@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260801
@@ -1828,6 +1840,18 @@ DESCRIPTION:Yazın olgunlaşır. Saman olarak kullanılan toprak üstü k
  ısımları çiçeklenmeden önce toplanıyor\; taneler olgunlukta hasat 
  ediliyor. https://bitkitabani.com/yulaf/
 URL:https://bitkitabani.com/yulaf/
+END:VEVENT
+BEGIN:VEVENT
+UID:toplama-zahter@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Zahter toplama mevsimi
+DESCRIPTION:Mayıs–Temmuz arasında pembe-mor çiçek başakları\; yap
+ rak ilkbaharda taze\, yazın kurutulmak üzere toplanır. https://bitkita
+ bani.com/zahter/
+URL:https://bitkitabani.com/zahter/
 END:VEVENT
 BEGIN:VEVENT
 UID:toplama-zufaotu@bitkitabani.com

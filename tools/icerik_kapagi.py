@@ -114,8 +114,18 @@ def sigan(d, xy, t, yapici, boy, fill, maxw, maxh, lh_k=1.25, en_az=None, ls=0):
             break
         boy -= 2
     f = yapici(boy); lh = int(boy * lh_k)
+    satirlar = sar(d, t, f, maxw)
+    gerek = (len(satirlar) - 1) * lh + int(boy * 1.25)
+    if gerek > maxh:
+        # En küçük puntoda bile sığmıyor. Eskiden sessizce taşıyordu ve
+        # başlık alt başlığın üstüne biniyordu (4 Aralık guayusa/mate).
+        # Küçültmek okunurluğu kurtarmıyor: 145 karakterlik başlık 46
+        # puntoda dört satır. Metin kısalmalı, punto değil.
+        raise ValueError(
+            "kapak metni %d puntoda bile kutuya sığmıyor (%d satır, %dpx > %dpx): %r"
+            % (boy, len(satirlar), gerek, maxh, t[:60] + ("…" if len(t) > 60 else "")))
     x, y = xy
-    for ln in sar(d, t, f, maxw):
+    for ln in satirlar:
         yaz(d, (x, y), ln, f, fill, ls); y += lh
     return y - lh + int(boy * 1.25)
 
@@ -196,10 +206,16 @@ def karsilastirma(pa, pb, ad_a, ad_b, soru, aciklama, alan='bitkitabani.com'):
     serit(im, d)                                   # fotoğraf tepesi parlak olabilir
     yaz(d, (80, 790), up(ad_a), sns_b(38), AK, ls=4)
     yaz(d, (620, 790), up(ad_b), sns_b(38), AK, ls=4)
+    # Başlık kutusu alt başlığın yerini yemeyecek. 252'ydi: başlık 1180'e
+    # kadar inebiliyordu, alt başlığa -2px kalıyordu ve alt başlık dip
+    # yazısının üstüne biniyordu — 124 kapağın 15'i böyleydi (anason-baldıran
+    # dahil). Tavan, alt başlığın bir satırı ve arasındaki boşluk düşülerek
+    # hesaplanıyor; sabit sayı yazılmıyor ki punto değişince kaymasın.
+    ALT_BOY, ARA = 38, 26
     y = sigan(d, (80, 928), soru, lambda v: srf(v, 700), 84, AK, 920,
-              maxh=252, lh_k=1.10)
-    sigan(d, (80, y + 26), aciklama, sns, 38, (255, 232, 226), 920,
-          maxh=DIP_UST - (y + 26), lh_k=1.32)
+              maxh=DIP_UST - 928 - ARA - int(ALT_BOY * 1.25), lh_k=1.10)
+    sigan(d, (80, y + ARA), aciklama, sns, ALT_BOY, (255, 232, 226), 920,
+          maxh=DIP_UST - (y + ARA), lh_k=1.32)
     dip(d, 'Hangisi, ne zaman?', alan, AK, (255, 214, 204))
     return im
 
@@ -379,7 +395,8 @@ def takvim(pid, ay_no, soru, baslik, bitkiler, alan='bitkitabani.com/toplama-tak
 
 
 # ---------- K9 · Nedir — Türkiye'de tanınmayan bitki için ----------
-def nedir(pid, ad, latince, familya, nerede, kullanim, alan='bitkitabani.com'):
+def nedir(pid, ad, latince, familya, nerede, kullanim, alan='bitkitabani.com',
+          guv=None, yasal=None):
     """Tanınmayan bitkiyi tanıtan sayfa; K4 (gebelik) ile aynı bej form.
 
     Neden: guayusa, mate, graviola gibi kayıtlar Türkiye'de bilinmiyor.
@@ -389,28 +406,49 @@ def nedir(pid, ad, latince, familya, nerede, kullanim, alan='bitkitabani.com'):
     Metin kayıttan aynen alınır; kısaltılıp anlamı değiştirilmez.
     """
     im, d = yeni_tuval(KAGIT)
-    foto(im, pid, 0, 0, W, 760)
-    perde(im, 0, 760, 0.10, 0.62)
+    # Fotoğraf 760'tan 640'a çekildi, ad ve başlık onunla birlikte yukarı
+    # alındı. Eskiden üç bloğa 340px kalıyordu; etiketler 120px'i yiyince
+    # metne 220px kalıyor ve üçüncü bloğa sıra geldiğinde 24px'e düşüyordu.
+    # 16 kaydın 4'ü oradan taşıyordu. Şimdi 460px var.
+    foto(im, pid, 0, 0, W, 640)
+    perde(im, 0, 640, 0.10, 0.62)
     d = ImageDraw.Draw(im)
     serit(im, d, 'Bitki Tabanı · Nedir?')
-    yaz(d, (80, 600), up(ad), sns_b(38), BEJ, ls=4)
-    sigan(d, (80, 656), '%s nedir?' % ad, lambda v: srf(v, 700), 72, AK, 920,
+    yaz(d, (80, 480), up(ad), sns_b(38), BEJ, ls=4)
+    sigan(d, (80, 536), '%s nedir?' % ad, lambda v: srf(v, 700), 72, AK, 920,
           maxh=160, lh_k=1.14)
     DIP = 1170                       # bu çizginin altına hiçbir blok giremez
-    y = 830
+    y = 710
     # Latince ad ile familya tek satırda: dördü ayrı satır olunca son blok
     # dip çizgisini aşıp uyarı yazısının üstüne biniyordu.
     kimlik = ' · '.join(x for x in (latince, familya) if x)
-    for etiket, deger in (('Latince adı ve familya', kimlik),
-                          ('Nerede yetişir', nerede),
-                          ('Ne için kullanılıyor', kullanim)):
-        if not deger or y >= DIP - 60:
+    bloklar = [(e, v) for e, v in (('Latince adı ve familya', kimlik),
+                                   ('Nerede yetişir', nerede),
+                                   ('Ne için kullanılıyor', kullanim)) if v]
+    # Kalan alan bloklara EŞİT paylaştırılıyor. Açgözlü dağıtımda ilk blok
+    # yerin çoğunu alıyor ve en değerli blok ("ne için kullanılıyor") sona
+    # kalıp sığmıyordu. Kendi payından az yer kaplayan blok artanı
+    # sonrakilere bırakıyor.
+    for sira, (etiket, deger) in enumerate(bloklar):
+        kalan_blok = len(bloklar) - sira
+        pay = (DIP - y) // kalan_blok
+        if pay < 70:                 # etiket + tek satır bile sığmıyor
             continue
         yaz(d, (80, y), up(etiket), sns_b(26), ACC, ls=4); y += 40
         y = sigan(d, (80, y), deger, lambda v: srf(v, 400), 40, INK, 920,
-                  maxh=DIP - y, lh_k=1.22) + 24
+                  maxh=pay - 40, lh_k=1.22) + 24
     d.rectangle([80, 1190, W - 80, 1192], fill=CIZGI)
-    blok(d, (80, 1206), 'Kaynaklı kayıttır; tedavi önerisi değildir.',
-         srf_i(30, 400), SOLUK, 920, 40)
+    # Dipnot bitkiye göre değişir. Bu sayfa tanımayan birine bitkiyi İLK KEZ
+    # gösteriyor; San Pedro, kâhin adaçayı ve fitolakka gibi altı kayıt
+    # guv=yuksek ve San Pedro'nun yasal kısıtlaması var. Hepsini aynı genel
+    # cümleyle tanıtmak, riski tam da en çok gerekli olan kişiden saklamak
+    # olurdu.
+    if yasal:
+        dip, renk = 'Türkiye’de yasal kısıtlaması var. Sayfadaki uyarıyı okuyun.', ACC
+    elif guv == 'yuksek':
+        dip, renk = 'Yüksek riskli bitki. Kaynaklı kayıttır; tedavi önerisi değildir.', ACC
+    else:
+        dip, renk = 'Kaynaklı kayıttır; tedavi önerisi değildir.', SOLUK
+    blok(d, (80, 1206), dip, srf_i(30, 400), renk, 920, 40)
     yaz(d, (W - 80, 1272), alan, mono(28), ACC, anchor='rt')
     return im

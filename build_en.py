@@ -115,7 +115,7 @@ def run(G):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}">
 <link rel="alternate" hreflang="tr" href="{BASE}{tr_path}">
-<link rel="alternate" hreflang="x-default" href="{BASE}{tr_path}">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bitki Tabanı">
 <meta property="og:title" content="{e(title)}">
@@ -140,7 +140,7 @@ def run(G):
     def nav(cur, tr_path):
         a = lambda href, label, key: f'<a href="{href}"{" aria-current=\"page\"" if cur == key else ""}{" rel=\"noopener\"" if href.startswith("http") else ""}>{label}</a>'
         groups = ''.join(f'<div class="mgrp"><b>{g}</b>' + ''.join(a(h, l, k) for h, l, k in items) + '</div>' for g, items in MENU_EN)
-        return f'''<div class="motif" aria-hidden="true"></div><div class="site-nav"><a class="logo" href="/en/">Bitki <em>Tabanı</em></a><nav class="topnav" aria-label="Main sections">{a("/en/catalog/", "Catalog", "kat")}{a("/en/guides/", "Guides", "guides")}{a("/en/recipes/", "Recipes", "recipes")}<a href="{tr_path}" lang="tr" hreflang="tr">Türkçe</a></nav><div class="navr"><button type="button" class="themebtn" data-l="en" aria-label="Light or dark theme">◐</button><details class="menu"><summary aria-label="Menu"><span class="burger" aria-hidden="true"></span><span class="mlab">Menu</span></summary><nav class="menu-panel" aria-label="Site menu">{groups}<div class="mgrp lang"><a href="{tr_path}" lang="tr" hreflang="tr">Türkçe</a></div></nav></details></div></div>'''
+        return f'''<div class="motif" aria-hidden="true"></div><div class="site-nav"><a class="logo" href="/en/">Bitki <em>Tabanı</em></a><nav class="topnav" aria-label="Main sections">{a("/en/catalog/", "Catalog", "kat")}{a("/en/guides/", "Guides", "guides")}{a("/en/recipes/", "Recipes", "recipes")}<a class="langsw" href="{tr_path}" lang="tr" hreflang="tr">Türkçe</a></nav><div class="navr"><button type="button" class="themebtn" data-l="en" aria-label="Light or dark theme">◐</button><details class="menu"><summary aria-label="Menu"><span class="burger" aria-hidden="true"></span><span class="mlab">Menu</span></summary><nav class="menu-panel" aria-label="Site menu">{groups}<div class="mgrp lang"><a href="{tr_path}" lang="tr" hreflang="tr">Türkçe</a></div></nav></details></div></div>'''
     FOOT = '''<div class="motif indigo" aria-hidden="true"></div>
 <footer class="site">
   <!--FOOTNAV-->
@@ -204,7 +204,7 @@ def run(G):
     <div class="latin">{e(p["la"])}</div>
     <div class="fam" lang="la">{e(p["fam"])}</div>
     {tags(p)}
-    <div class="foot"><span class="ev" aria-label="Evidence level: {KANIT_EN[p["kanit"]]}">{pips(p["kanit"])} Evidence: {KANIT_EN[p["kanit"]]}</span><span class="sf {p["guv"]}">{GUV_EN[p["guv"]]}</span></div>
+    <div class="foot"><span class="ev" aria-label="Evidence level: {KANIT_EN[p["kanit"]]}">{pips(p["kanit"])} Evidence: {KANIT_EN[p["kanit"]]}</span> <span class="sf {p["guv"]}">{GUV_EN[p["guv"]]}</span></div>
   </div>
 </a>'''
     def ref_items(p):
@@ -368,7 +368,7 @@ def run(G):
       <span class="eyebrow">{acc(p["no"])} · <span lang="la">{e(p["fam"])}</span></span>
       <h1>{e(x["name"])}</h1>
       <span class="latin">{e(p["la"])}</span>
-      <div class="badges"><span class="ev">{pips(p["kanit"])} Evidence: {KANIT_EN[p["kanit"]]}</span><span class="sf {p["guv"]}">{GUV_EN[p["guv"]]}</span>{tags(p).replace('<div class="tags">','').replace('</div>','')}</div>
+      <div class="badges"><span class="ev">{pips(p["kanit"])} Evidence: {KANIT_EN[p["kanit"]]}</span> <span class="sf {p["guv"]}">{GUV_EN[p["guv"]]}</span>{tags(p).replace('<div class="tags">','').replace('</div>','')}</div>
       <p class="intro">{ev(x["fact"])}</p>
       {meta}
     </div>
@@ -554,7 +554,7 @@ def run(G):
     live = [k for k in KONULAR if k['slug'] in R_EN and sum(1 for x, _ in k['bitkiler'] if x in byId) >= 2]
     def gitem(p, note):
         th = f'<img src="/img/{p["id"]}-500.jpg" alt="" width="96" height="128" loading="lazy" decoding="async">' if p['id'] in IMG else '<span class="rb-ph"></span>'
-        return f'<article class="rb-item" id="{p["id"]}"><a class="rb-img" href="/en/{p["id"]}/" tabindex="-1" aria-hidden="true">{th}</a><div class="rb-txt"><h3><a href="/en/{p["id"]}/">{e(name(p))}</a> <i class="latin">{e(short_la(p))}</i></h3><p class="rb-meta"><span class="ev">{pips(p["kanit"])} Evidence: {KANIT_EN[p["kanit"]]}</span><span class="sf {p["guv"]}">{GUV_EN[p["guv"]]}</span></p><p>{e(note)}</p><p class="rb-more"><a href="/en/{p["id"]}/">{e(name(p))}: safety, interactions and sources →</a></p></div></article>'
+        return f'<article class="rb-item" id="{p["id"]}"><a class="rb-img" href="/en/{p["id"]}/" tabindex="-1" aria-hidden="true">{th}</a><div class="rb-txt"><h3><a href="/en/{p["id"]}/">{e(name(p))}</a> <i class="latin">{e(short_la(p))}</i></h3><p class="rb-meta"><span class="ev">{pips(p["kanit"])} Evidence: {KANIT_EN[p["kanit"]]}</span> <span class="sf {p["guv"]}">{GUV_EN[p["guv"]]}</span></p><p>{e(note)}</p><p class="rb-more"><a href="/en/{p["id"]}/">{e(name(p))}: safety, interactions and sources →</a></p></div></article>'
     for k in live:
         r = R_EN[k['slug']]; path = f'/en/guides/{r["slug"]}/'
         ps = sorted([byId[x] for x, _ in k['bitkiler'] if x in byId and x in r['notes']], key=lambda p: KS[p['kanit']])
@@ -905,9 +905,17 @@ def run(G):
         if not os.path.exists(f): continue
         h = open(f, encoding='utf-8').read()
         if 'hreflang="en"' in h: continue
-        tag = f'<link rel="alternate" hreflang="tr" href="{BASE}{tr_path}">\n<link rel="alternate" hreflang="en" href="{BASE}{en_path}">\n<link rel="alternate" hreflang="x-default" href="{BASE}{tr_path}">\n'
+        # x-default İngilizceye: Türkçe ya da İngilizce dışında bir dille gelen
+        # ziyaretçi için en makul karşılama o. Eskiden Türkçeye gidiyordu.
+        tag = f'<link rel="alternate" hreflang="tr" href="{BASE}{tr_path}">\n<link rel="alternate" hreflang="en" href="{BASE}{en_path}">\n<link rel="alternate" hreflang="x-default" href="{BASE}{en_path}">\n'
         h = h.replace('<link rel="canonical"', tag + '<link rel="canonical"', 1)
         h = h.replace('{a("/hesap/"', '{a("/hesap/"')
         h = h.replace('<!--LANG-->', f'<a href="{en_path}" lang="en" hreflang="en">English</a>', 1)
+        # Üst çubuktaki dil düğmesi. İngilizce sayfalarda "Türkçe" bağlantısı
+        # zaten üst çubukta duruyordu; Türkçe sayfalarda yalnız menünün içinde
+        # gömülüydü, yani geçiş tek yönlü görünüyordu. Yer tutucu yalnız
+        # İngilizce karşılığı OLAN sayfalarda doluyor — hreflang kuralıyla
+        # aynı: karşılık yoksa bağlantı da yok.
+        h = h.replace('<!--LANGNAV-->', f'<a class="langsw" href="{en_path}" lang="en" hreflang="en">English</a>', 1)
         open(f, 'w', encoding='utf-8').write(h)
     return sorted(PAIRS)
