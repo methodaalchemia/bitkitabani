@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 349 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 350 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11118,3 +11118,36 @@ Karıştırma riski: "Pawpaw" adı Kuzey Amerika’da Asimina triloba için de k
 
 ### İlginç bilgi
 Güney Asya’da dang salgınlarında hastaneler papaya yaprağı suyuna yöneliyor; meta-analiz trombositin yükseldiğini doğruluyor ama hastanın daha az öldüğünü doğrulayamıyor — çünkü kimse ölçmemiş. Türkiye’de dang yok; papaya yaprağı yine de aktarda. Bitkinin tıbba en somut armağanı ise yaprağı değil, olgunlaşmamış meyvesinin sütü: et yumuşatan ve yara temizleyen papain.
+
+## Guava (Psidium guajava L.)
+
+URL: https://bitkitabani.com/guava/
+Familya: Myrtaceae · Bölge: Kuzey Amerika, Asya ve Sibirya, Afrika · Kullanılan kısım: Yaprakları (monograf); meyvesi (besin)
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- DSÖ — ishal ve diş eti: DSÖ monografı guava yaprağını "klinik verilerle desteklenen kullanım" başlığında veriyor: akut ishal, diş eti iltihabı (gingivit) ve rotavirüs enteriti (ağızdan). Monografın aktardığı çalışmalar: 70 kişide yaprak dekoksiyonlu gargara diş eti iltihabını plaseboya göre azalttı; 62 çocukta rotavirüs ishalinde dekoksiyon iyileşmeyi hızlandırdı (3 günde yüzde 87’ye karşı 58); 100 erişkinde kersetin standardize özüt karın ağrısı süresini kısalttı; 122 hastada toz yaprak tetrasiklinle benzer sonuç verdi. Geleneksel kullanımlar: karın ağrısı, diş eti kanaması, öksürük, gastrit, yara, solucan.
+- Orta ve Güney Amerika — anavatan: Guava tropik Amerika kökenli; Meksika’dan Peru’ya yaprağı ishal ve mide için çay, meyvesi besin. Portekizliler ve İspanyollar 16. yüzyılda Asya ve Afrika’ya taşıdı; bugün Hindistan dünyanın en büyük üreticisi.
+- Türkiye: Guava Türkiye’de yetişmiyor; meyvesi ithal, yaprağı aktarlarda nadiren. Yılda beş bin arama meyve ve "guava yaprağı çayı" için. Monograf meyve için hiçbir şey söylemiyor — meyveye atfedilen "şeker düşürücü" iddiaların kaynağı monograf değil.
+
+### Hazırlama
+DSÖ monografı: ishal için günde üç-dört kez 500 mg toz yaprak; gargara için günde üç kez 15 ml sulu özüt, en az bir dakika. Önerilen doz ve süre aşılmamalı. 12 yaş altında, gebelikte ve emzirirken veri yokluğu nedeniyle önerilmiyor (monograf; rotavirüs çalışmasının çocuklarda yapılmış olmasına karşın).
+
+### Araştırmalar ne gösteriyor
+Guava yaprağı, kataloğumuzda DSÖ’nün "klinik verilerle desteklenen" dediği az sayıda bitkiden. Monografın dayandığı dört çalışma randomize ve kontrollü ama küçük (62–122 kişi), tek merkezli ve çoğu 1990–2000’lerden; rotavirüs çalışması Çin’den, ishal çalışmaları Meksika’dan. Tetrasiklinle "fark yok" bulgusu etkiyi kanıtlamaz, yalnızca ayırt edemediğini söyler. Sonraki yıllarda meyve ve yaprağın kan şekerine etkisi üzerine küçük çalışmalar yapıldı ama monograf bunu kapsamıyor. Kanıt düzeyini "sınırlı" yazdık: randomize veri var, bağımsız tekrar yok.
+
+### Güvenlik
+DSÖ monografı tek yan etki bildiriyor: yaprak çayının deriye sürülmesinden sonra bir alerjik dermatit olgusu. Kontrendikasyon: bitkiye aşırı duyarlılık. Önerilen doz ve süre aşılmamalı; yaprak tanenlidir, uzun kullanımda kabızlık ve demir emiliminde azalma kuramsal risk. 12 yaş altında, gebelikte ve emzirirken önerilmiyor. İshal kanlıysa, ateşliyse ya da iki günü aşıyorsa guava değil hekim. Meyve besin olarak güvenli.
+
+### İlaç etkileşimleri
+- Antidiyabetikler (kuramsal): DSÖ monografı etkileşim vermiyor. Yaprak özütünün kan şekerini düşürebildiğine dair küçük çalışmalar var; diyabet ilacı kullananlar hekime söylemeli.
+- Demir preparatları (kuramsal): Tanenli yapraklar için genel kural; monografta yazmıyor.
+
+### Doğada
+Nerede yetişir: Tropik Amerika kökenli; tüm tropik ve subtropik kuşakta ekiliyor. Türkiye’de yetişmez.
+Toplama mevsimi: Tropiklerde yıl boyu çiçek ve meyve; yaprak her zaman toplanır, genç yaprak tercih edilir.
+Yöresel adlar: Guava, guyava; yöresel ad yok.
+Karıştırma riski: Çilek guavası (Psidium cattleyanum) ayrı tür; "feijoa" (Acca sellowiana) aynı familya, ayrı cins. Monograf yalnızca P. guajava yaprağı içindir.
+
+### İlginç bilgi
+Meyvesi için aranan bir bitkinin monografı yalnızca yaprağına ait ve meyvesi hakkında tek kelime etmiyor. Yaprak ise DSÖ’nün "klinik veri" dediği nadir bitkilerden: 62 Çinli çocukta rotavirüs ishali bir gün erken kesildi. Türkiye’de ne guava yetişir ne rotavirüs için guava verilir — ama aşı var, ve yaprak çayı aktarda.
