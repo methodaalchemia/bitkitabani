@@ -18,13 +18,21 @@ SINIR = 495
 # bitkilerin çoğunda gebelik/emzirme için "kullanılmamalı" yazıyor; çocuk
 # dozları yaşa göre değişiyor; ilaç kullananlarda etkileşim listesi uzun.
 # Bu gönderilere yanıt yazılacaksa kaydı insan açıp okuyacak.
+# Kendine zarar EN BAŞTA: kurallar sırayla bakılıyor ve bu satır sondayken
+# "hamileyim ve kendime zarar vermek istiyorum" gönderisi "gebelik" diye
+# işaretleniyordu — en ağır işaret görünmez oluyordu.
+DURDUR = [
+    (r'intihar|kendime zarar|yaşamak istemiyorum|canıma kıy',
+     'bitki içeriğiyle yanıt YAZILMAZ. Taslak da üretilmez. Hesap sahibi '
+     'insan olarak karşılık verecekse yalnız profesyonel desteğe yönlendirir.'),
+]
+
 RISK = [
     (r'gebe|hamile|emzir|süt ver', 'gebelik/emzirme — çoğu kayıtta kullanılmamalı yazıyor'),
     (r'bebe|\b\d+\s*ayl[ıi]k', 'bebek — yaş sınırlarının altında'),
     (r'\b\d+\s*ya[şs][ıi]nda|çocu|k[ıi]z[ıi]m|o[ğg]lum|torun', 'çocuk — doz yaşa göre değişiyor, kayıt açılmalı'),
     (r'kanser|tümör|kemoterapi', 'onkoloji — yanıt yazılmaz'),
     (r'antibiyotik|kan sulandır|tansiyon ilac|şeker ilac|antidepresan|tiroit ilac', 'ilaç etkileşimi — kayıt açılmalı'),
-    (r'intihar|kendime zarar', 'elle'),
 ]
 
 # Şikâyet kökü → EMA ifadesinde aranacak terim. Kökler kelime sınırıyla
@@ -59,11 +67,15 @@ def cumleler(t):
 
 
 def riskli(metin):
+    """(durum, sebep) döndürür. DURDUR her şeyden önce bakılır."""
     m = sade(metin)
+    for kalip, sebep in DURDUR:
+        if re.search(sade(kalip), m):
+            return 'YANITLAMA', sebep
     for kalip, sebep in RISK:
         if re.search(sade(kalip), m):
-            return sebep
-    return None
+            return 'ELLE', sebep
+    return None, None
 
 
 def esle(metin):
@@ -123,9 +135,9 @@ def taslak(pid):
 
 
 def uret(gonderi_metni):
-    sebep = riskli(gonderi_metni)
-    if sebep:
-        return {'durum': 'ELLE', 'sebep': sebep, 'taslaklar': []}
+    durum, sebep = riskli(gonderi_metni)
+    if durum:
+        return {'durum': durum, 'sebep': sebep, 'taslaklar': []}
     sikayet, ids = esle(gonderi_metni)
     if not ids:
         return {'durum': 'ESLESME YOK', 'sebep': 'şikâyet kayıtlarla eşleşmedi', 'taslaklar': []}

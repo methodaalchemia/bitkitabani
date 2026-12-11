@@ -196,10 +196,12 @@ if __name__ == '__main__':
     elif komut == 'gunluk':
         liste = gunluk()
         hazir = [k for k in liste if k['durum'] == 'TASLAK']
-        print('%d soru gönderisi · %d taslak · %d elle · %d atlandı\n' % (
+        _dur = sum(1 for k in liste if k['durum'] == 'YANITLAMA')
+        print('%d soru gönderisi · %d taslak · %d elle · %d atlandı%s\n' % (
             len(liste), len(hazir),
             sum(1 for k in liste if k['durum'] == 'ELLE'),
-            sum(1 for k in liste if k['durum'] == 'ATLA')))
+            sum(1 for k in liste if k['durum'] == 'ATLA'),
+            ' · %d YANITLAMA' % _dur if _dur else ''))
         for k in liste:
             g = k['gonderi']
             print('[%s] @%s  %s' % (k['durum'], g.get('username', '?'), g.get('permalink', '')))
@@ -208,7 +210,11 @@ if __name__ == '__main__':
                 print('    → %s' % k['sebep'])
             for i, ta in enumerate(k.get('taslaklar') or [], 1):
                 print('    %d) %s — %s' % (i, ta['bitki'], ta['metin']))
-            print('    yanitla %s "<metin>"' % g['id'])
+            # YANITLAMA maddesinde hazır komut basılmaz: kendine zarar
+            # bildiren bir gönderinin altına kopyalanmaya hazır bir yanıt
+            # komutu koymak, tam da yapılmaması gereken şeyi kolaylaştırır.
+            if k['durum'] != 'YANITLAMA':
+                print('    yanitla %s "<metin>"' % g['id'])
             print()
     elif komut == 'olcum':
         print(json.dumps(olcum(), ensure_ascii=False, indent=2))
