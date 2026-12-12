@@ -1232,6 +1232,8 @@ learn_note = '<p class="hint" id="learnHint"><b>Öğrendiklerim</b> sayacı, bit
 katalog = f'''
 <nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a><span>/</span><span>Katalog</span></nav>
 <header class="page-head"><span class="eyebrow" id="headCount">{len(P)} kayıt</span><h1>Bitki kataloğu</h1><p>Bütün bitkileri bölgeye, kullanıma, kanıt düzeyine, güvenliğe ve yasal duruma göre süz. Seçtiğin filtreler adres çubuğuna yazılır; bağlantıyı paylaşabilirsin.</p></header>
+<section class="sec" id="olcut"><h2>Bu katalogda hangi bitkiler var?</h2>
+<p>Bir bitki, ritüel ya da tıbbi kullanımı <b>en az bir gelenekte kaynaklı olarak belgelenmişse</b> kataloğa giriyor. Kayıtları bir arada tutan şey coğrafya değil, karşılaştırma: Amazon’dan bir bitkinin Anadolu’dan birinin yanında durmasının sebebi bu. Burası bir <b>bölge florası değil</b> — tek bir coğrafyanın bitkilerini eksiksiz listelemek gibi bir iddiası yok. Hangi geleneklerin belgelendiğini her kaydın kendi sayfasında, kaynaklarıyla görebilirsin.</p></section>
 <section style="display:flex;flex-direction:column;gap:18px" aria-label="Katalog">
   <div class="controls">
     <label class="search" for="q">
