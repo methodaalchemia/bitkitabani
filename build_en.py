@@ -411,6 +411,8 @@ def run(G):
     kat = f'''
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span><span>Catalog</span></nav>
 <header class="page-head"><span class="eyebrow">{len(P)} entries</span><h1>Plant catalog</h1><p>Filter every plant by region, use, evidence level, safety and legal status. Your filters are written to the address bar, so you can share the link.</p></header>
+<section class="sec" id="criterion"><h2>Which plants are in this catalogue?</h2>
+<p>A plant enters the catalogue if its ritual or medicinal use is <b>documented in at least one tradition, with a citable source</b>. What holds the records together is comparison rather than geography: that is why a plant from the Amazon sits beside one from Anatolia. This is <b>not a regional flora</b> — it makes no claim to list the plants of any one geography exhaustively. Each record’s own page shows which traditions are documented, with the sources.</p></section>
 <section style="display:flex;flex-direction:column;gap:18px" aria-label="Catalog">
   <div class="controls">
     <label class="search" for="q"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
