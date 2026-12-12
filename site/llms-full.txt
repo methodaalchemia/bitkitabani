@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 350 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 351 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11151,3 +11151,38 @@ Karıştırma riski: Çilek guavası (Psidium cattleyanum) ayrı tür; "feijoa" 
 
 ### İlginç bilgi
 Meyvesi için aranan bir bitkinin monografı yalnızca yaprağına ait ve meyvesi hakkında tek kelime etmiyor. Yaprak ise DSÖ’nün "klinik veri" dediği nadir bitkilerden: 62 Çinli çocukta rotavirüs ishali bir gün erken kesildi. Türkiye’de ne guava yetişir ne rotavirüs için guava verilir — ama aşı var, ve yaprak çayı aktarda.
+
+## Karabiber (Piper nigrum L.)
+
+URL: https://bitkitabani.com/karabiber/
+Familya: Piperaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Olgunlaşmadan toplanıp kurutulmuş meyveleri; uçucu yağı
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı kurutulmuş meyveyi ve uçucu yağı listeliyor; uyarıları: aşırı duyarlılık; uzun süreli ağızdan ya da deriye kullanımda duyarlı kişilerde egzama ve dermatit; 12 yaş altı, gebelik ve emzirmede önerilmiyor. Etkileşim bölümü kataloğumuzun en iyi gerekçelendirilmişlerinden: etken madde piperin, propranolol, teofilin, beta-laktam antibiyotikler ve fenitoinin biyoyararlanımını değiştirebilir — monograf her biri için insan ya da hayvan çalışmasını künye olarak veriyor. Kaynakları arasında 2019 Critical Reviews in Food Science and Nutrition sistematik derlemesi var.
+- Hindistan — Malabar’ın kara altını: Karabiber Hindistan’ın Malabar kıyısına (Kerala) yerli; Roma İmparatorluğu’nun Hindistan’dan aldığı başlıca mal, Orta Çağ’ın "kara altını", Portekiz’in Hint Okyanusu’na açılma nedeni. Ayurveda’da "trikatu"nun (üç acı: karabiber, uzun biber, zencefil) bileşeni; sindirimi uyarıcı ve "ilaçların taşıyıcısı" sayılır — piperinin emilimi artırıcı etkisi bu geleneksel iddianın modern karşılığı.
+- Anadolu ve Osmanlı: Baharat Yolu’nun Anadolu’dan geçişi karabiberi Osmanlı mutfağının ve eczacılığının temel maddesi yaptı; "biber" sözcüğü Türkçeye önce bu bitki için girdi, Amerika’dan gelen Capsicum sonradan aynı adı aldı. Halk hekimliğinde soğuk algınlığında bal ve karabiber, hazımsızlıkta yemeklere fazladan karabiber — mutfak ve ilaç ayrımı belirsiz.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Mutfak dozunda baharat olarak kullanılır. Uçucu yağ ağızdan alınmaz, deriye seyreltilmeden sürülmez. Piperin kapsülleri (çoğu zerdeçal ürünlerinde "emilim artırıcı" olarak) ölçülü ve ilaç etkileşimleri göz önünde tutularak. 12 yaş altı, gebelik ve emzirmede tıbbi doz önerilmiyor; baharat dozu ayrı.
+
+### Araştırmalar ne gösteriyor
+Karabiberin bilimsel dosyası tek bir molekül etrafında dönüyor: piperin. 1991’de European Journal of Clinical Pharmacology dergisinde sağlıklı gönüllülerde piperinin propranolol ve teofilin kan düzeylerini yükselttiği gösterildi; 1998’de Planta Medica’da piperinin kürkümin biyoyararlanımını insanda yaklaşık yirmi kat artırdığı bildirildi — bugün her "zerdeçal + karabiber" ürününün dayandığı çalışma. 2019’da Critical Reviews in Food Science and Nutrition dergisinde yayımlanan sistematik derleme (TİTCK’nin de kaynağı) halk kullanımlarından farmakolojiye kadar literatürü topluyor ve karabiberin kendisine ait randomize klinik sonlanım çalışmasının azlığını teslim ediyor. Yani kanıt, karabiberin bir hastalığı iyileştirdiğine değil, başka ilaçların kan düzeyini değiştirdiğine dair — ve bu kanıt sağlam. Kanıt düzeyi "sınırlı".
+
+### Güvenlik
+Mutfak dozunda güvenli ve evrensel. Piperin ilaçların emilimini ve metabolizmasını değiştirir — monografın saydığı propranolol, teofilin, beta-laktam antibiyotikler ve fenitoin için kan düzeyi yükselebilir; dar güvenlik aralıklı ilaç kullananlar piperin takviyesi almamalı. Uzun süreli ya da yüksek doz kullanımda egzama ve dermatit; uçucu yağ deriyi tahriş eder. Reflü ve mide ülserinde fazlası rahatsız eder. 12 yaş altı, gebelik ve emzirmede tıbbi doz önerilmiyor. Güvenlik "orta" — baharat için yüksek, piperin takviyesi için orta.
+
+### İlaç etkileşimleri
+- Propranolol ve teofilin: TİTCK monografının künye verdiği 1991 insan çalışması: piperin her iki ilacın kan düzeyini ve etkisini artırdı. Beta bloker ya da teofilin kullananlar piperin takviyesinden kaçınmalı.
+- Fenitoin: TİTCK’nin künye verdiği 2001 çalışması: besindeki piperin fenitoinin farmakokinetiğini değiştiriyor. Epilepsi ilacı kullananlar için dikkat.
+- Beta-laktam antibiyotikler: TİTCK’nin künye verdiği 2002 sıçan çalışması: piperin amoksisilin ve sefalosporinlerin kan düzeyini artırdı. İnsan verisi sınırlı.
+- Kürkümin ve diğer takviyeler: Piperin kürkümin emilimini çarpıcı biçimde artırır (1998 insan çalışması); aynı mekanizma — CYP3A4 ve P-glikoprotein inhibisyonu — başka ilaçlar için de geçerlidir. Piperin "emilim artırıcı" olarak satılan her ürün, etkileşim potansiyeli taşır.
+
+### Doğada
+Nerede yetişir: Güney Hindistan (Malabar) kökenli tırmanıcı; Vietnam, Brezilya, Endonezya ve Hindistan başlıca üreticiler. Türkiye’de yetişmez.
+Toplama mevsimi: Tropiklerde yılda iki hasat; meyve salkımları yeşilken toplanıp güneşte kurutulur, kararır. Beyaz biber aynı meyvenin kabuğu soyulmuş hâli, yeşil biber olgunlaşmamış tazesi.
+Yöresel adlar: Karabiber — TİTCK adı. Beyaz biber, yeşil biber aynı bitkinin işlenmiş biçimleri.
+Karıştırma riski: Kırmızı biber ve acı biber (Capsicum, patlıcangiller) ayrı bitki, ayrı kayıt. Pembe biber (Schinus) sumakgil, ilgisiz. Uzun biber (Piper longum) aynı cins, ayrı tür.
+
+### İlginç bilgi
+Roma’nın altınını Hindistan’a akıtan, Vasco da Gama’yı Ümit Burnu’ndan dolaştıran baharat, bugün tıpta kendi etkisiyle değil başkalarının etkisini değiştirmesiyle anılıyor: piperin, kürkümini yirmi kat, propranololü ölçülebilir ölçüde yükseltiyor. TİTCK monografı bu yüzden bir ilaç kitabı gibi yazılmış — on üç künye, dört ilaç. Her sofrada duran, kataloğumuza 275. sırada giren bitki.
