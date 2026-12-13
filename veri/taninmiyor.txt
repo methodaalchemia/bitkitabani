@@ -9,6 +9,15 @@
 # yanlış listeye çıkar.
 #
 # Ölçüt: Instagram'da gezinen biri adı görünce ne olduğunu biliyor mu.
+#
+# BU LİSTE "TÜRKİYE'DE YOK" DEMEZ. Ölçtüğü şey tüketicinin adı tanıyıp
+# tanımadığı; bitkinin Türkiye'de yetişip yetişmediği ya da Türkçe
+# literatürde belgelenip belgelenmediği AYRI bir sorudur ve bu listede
+# ölçülmez. İkisini karıştıran iki kayıt 13 Aralık'ta çıkarıldı:
+#   fitolakka (Phytolacca americana) — Karadeniz'de 211 noktada haritalı,
+#     Türkiye Bitkileri Listesi'nde "şekerciboyası", Ege Tıp'ta zehirlenme vakası
+#   kaliforniyahashasi (Eschscholzia californica) — Türkiye'den istilacı kaydı
+# Bir id eklerken sorulacak soru TANINIRLIK; "burada yetişir mi" değil.
 # TEREDDÜTTE DIŞARIDA BIRAK. Bilinen bir bitkiye tanıtım sayfası koymak,
 # bilinmeyeni atlamaktan daha kötü: okuyana "bunu bilmezsin" demiş oluyoruz.
 #
@@ -32,8 +41,6 @@ tulsi
 cingeveni
 sibiryaginsengi
 mayiselmasi
-fitolakka
-kaliforniyahashasi
 maca
 kinin
 kola
