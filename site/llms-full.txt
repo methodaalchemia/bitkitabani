@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 351 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 352 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11186,3 +11186,37 @@ Karıştırma riski: Kırmızı biber ve acı biber (Capsicum, patlıcangiller) 
 
 ### İlginç bilgi
 Roma’nın altınını Hindistan’a akıtan, Vasco da Gama’yı Ümit Burnu’ndan dolaştıran baharat, bugün tıpta kendi etkisiyle değil başkalarının etkisini değiştirmesiyle anılıyor: piperin, kürkümini yirmi kat, propranololü ölçülebilir ölçüde yükseltiyor. TİTCK monografı bu yüzden bir ilaç kitabı gibi yazılmış — on üç künye, dört ilaç. Her sofrada duran, kataloğumuza 275. sırada giren bitki.
+
+## Tütün (Nicotiana tabacum L.)
+
+URL: https://bitkitabani.com/tutun/
+Familya: Solanaceae · Bölge: Kuzey Amerika, Amazon, And Dağları, Anadolu ve Akdeniz · Kullanılan kısım: Yaprakları (kurutulmuş, fermente)
+Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+
+### Geleneksel kullanım
+- Amerika — kutsal bitki: Tütün Amerika kıtasının kutsal bitkisidir: Kuzey Amerika yerli halklarında pipo ve tütün sunusu barış, dua ve antlaşmanın maddesi; Orta Amerika’da Maya ritüellerinde; Güney Amerika’da şamanın temel aracı — Wilbert’in 1987 tarihli ethnografyası tütünün yüzlerce toplumda içilerek, çiğnenerek, burna çekilerek, lavman ve merhem olarak büyüsel-dinsel kullanımını belgeliyor. Amazon mestizo şamanlığında tütün dumanı hastayı ve bitkileri "temizler" (Luna 1984); orada kullanılan tür çoğunlukla güçlü akraba mapachodur, ama N. tabacum da sunuda ve dumanda yer alır.
+- Avrupa ve Osmanlı — ilaçtan keyfe: 1560’larda Jean Nicot’un Fransız sarayına "her derde deva" diye gönderdiği bitki, Avrupa eczacılığında bir yüzyıl baş ağrısı, yara ve "soğuk hastalıklar" için kullanıldı; 17. yüzyılda Osmanlı’ya girdi, IV. Murad yasakladı ve idamla cezalandırdı, sonra kahvehaneyle birlikte yerleşti. Anadolu tütün tarımı (Samsun, Ege, Güneydoğu) iki yüzyıl ekonominin direği oldu. Halk hekimliğinde tütün yaprağı yara ve böcek ısırığına sarılır, dumanı diş ağrısına çekilirdi — nikotin böcek öldürücü ve lokal anestezik; ama bu kullanımların hiçbiri bugün savunulamaz.
+- Modern tıp — nikotin ve halk sağlığı: Tütünün molekülü nikotin, bırakma tedavisinde bant, sakız ve spreyle ölçülü verilir; yani bitkinin maddesi ilaçtır, bitkinin kendisi hastalıktır. DSÖ bilgi notu (2026) tütünün her yıl 7 milyondan fazla insanı, pasif dumanın ise 1,6 milyondan fazla içmeyeni öldürdüğünü ve dünyada 1,2 milyar tütün kullanıcısı olduğunu yazıyor. Tütün kullanımının hiçbir güvenli düzeyi yoktur.
+
+### Hazırlama
+Bu kayıt tütünün hiçbir biçimde kullanılmasını önermez. Ritüel bağlamdaki sunu (ateşe atılan, toprağa serpilen tütün) içilmeden yapılır. Nikotin yerine koyma ürünleri eczane ilacıdır; dozlarını hekim ve eczacı belirler. Yaprak lapa olarak deriye uygulanmaz — nikotin deriden emilir ve zehirler ("yeşil tütün hastalığı").
+
+### Araştırmalar ne gösteriyor
+Tütün, kataloğumuzda kanıtın bitkinin lehine değil aleyhine olduğu en açık kayıt. Nikotinin farmakolojisi ve nikotin yerine koyma tedavisinin bırakmadaki etkinliği onlarca randomize çalışma ve Cochrane derlemeleriyle yerleşiktir — bu yüzden kanıt düzeyi "klinik": kanıt var, ama kanıt bitkinin molekülünün bırakmaya yardım ettiğine, bitkinin kendisinin öldürdüğüne dair. DSÖ bilgi notu küresel ölüm yükünü veriyor. Ritüel kullanımın antropolojisi (Wilbert 1987; Luna 1984) bitkinin Amerika’daki yerini belgeler; bu etnografya bir tedavi iddiası değil, kültür kaydıdır. Güvenlik düzeyi "düşük" — kataloğumuzun en çok ölüme yol açan bitkisi.
+
+### Güvenlik
+Tütün bağımlılık yapar ve öldürür — DSÖ’ye göre yılda 7 milyondan fazla insan: akciğer kanseri, KOAH, kalp-damar hastalığı, inme, birçok kanser türü. Pasif duman yılda 1,6 milyon içmeyeni öldürür. Nikotin zehirdir: çocukların sigara ya da nikotin sıvısı yutması acil durumdur; taze yaprağı deriyle temas "yeşil tütün hastalığı" (bulantı, baş dönmesi, kusma) yapar — tütün işçilerinin mesleki hastalığı. Gebelikte tütün düşük, erken doğum ve düşük doğum ağırlığına yol açar. Güvenlik düzeyi "düşük"; kataloğumuzda hiçbir kullanım önerisi yok.
+
+### İlaç etkileşimleri
+- CYP1A2 ile metabolize olan ilaçlar: Tütün dumanının polisiklik hidrokarbonları (nikotin değil) CYP1A2’yi uyarır: klozapin, olanzapin, teofilin ve kafein daha hızlı yıkılır. Sigarayı bırakan kişide bu ilaçların kan düzeyi yükselir — klozapin için klinik olarak önemli.
+- Nikotin yerine koyma ve bupropion/vareniklin: Bırakma ilaçları tütünle birlikte değil, tütün yerine kullanılır; doz hekim ve eczacı işidir.
+- Hormonal doğum kontrolü: Sigara ile birlikte östrojenli hap pıhtı ve inme riskini artırır; 35 yaş üstü içicilerde kontrendike.
+
+### Doğada
+Nerede yetişir: And eteklerinde evcilleştirilmiş melez tür (N. sylvestris × N. tomentosiformis), yabani popülasyonu yok. Türkiye’de Samsun, Ege ve Güneydoğu’da tarımı.
+Toplama mevsimi: Yazın pembe boru çiçekler; yaprak Temmuz–Eylül arasında alttan yukarı kademeli toplanır, kurutulur ve fermente edilir.
+Yöresel adlar: Tütün; Osmanlı’da duhan. Yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Mapacho (N. rustica) birkaç kat daha fazla nikotin taşır; Amazon ritüellerinde kullanılan odur. Süs tütünü (N. alata) ayrı tür. Patlıcangillerin öteki zehirli üyeleriyle (banotu, tatula, güzelavrat otu) aile bağı var, alkaloit farklı.
+
+### İlginç bilgi
+Kuzey Amerika’da antlaşma pipolarında, Amazon’da şamanın dumanında, Osmanlı kahvehanesinde ve IV. Murad’ın darağacında aynı bitki. Jean Nicot onu Fransa’ya ilaç diye yolladı; adı nikotine kaldı, iddiası kalmadı. Kataloğumuzdaki 278 bitki arasında en çok aranan ve en çok öldüren bu — ve ritüel kategorisinde durmasının nedeni tam da bu ikilik: kutsal bitki, ticari zehir.

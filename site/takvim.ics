@@ -1724,6 +1724,18 @@ DESCRIPTION:Çiçekler Mart–Nisan’da açar\; meyveler Aralık–Şuba
 URL:https://bitkitabani.com/turunc/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-tutun@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Tütün toplama mevsimi
+DESCRIPTION:Yazın pembe boru çiçekler\; yaprak Temmuz–Eylül arasın
+ da alttan yukarı kademeli toplanır\, kurutulur ve fermente edilir. http
+ s://bitkitabani.com/tutun/
+URL:https://bitkitabani.com/tutun/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-tuyluladen@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260401

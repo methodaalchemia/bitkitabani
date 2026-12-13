@@ -4912,5 +4912,19 @@
   "guvenlik": "Dikkat",
   "turkiyede_yasal_durum": "",
   "url": "https://bitkitabani.com/karabiber/"
+ },
+ {
+  "id": "tutun",
+  "turkce_ad": "Tütün",
+  "bilimsel_ad": "Nicotiana tabacum L.",
+  "familya": "Solanaceae",
+  "diger_adlar": "Türkçe tütün; İngilizce tobacco; Arawak/Taíno tabaco; cins adı Fransız elçi Jean Nicot’tan. Kataloğumuzdaki mapacho (N. rustica) yabani-güçlü akrabasıdır; bu kayıt dünyanın ektiği türe, N. tabacum’a aittir. TİTCK, AB ve DSÖ *tıbbi* monografı yok — DSÖ’nün tütün belgesi bir ilaç monografı değil, halk sağlığı bilgi notudur ve bu kayıt onu kaynak sayar. ⚠️ Bağımlılık yapar ve öldürür; ritüel kayıt olarak burada.",
+  "bolgeler": "Kuzey Amerika; Amazon; And Dağları; Anadolu ve Akdeniz",
+  "kategoriler": "Ritüel ve şamanik; Zehirli; Tütsü ve koruma",
+  "kullanilan_kisim": "Yaprakları (kurutulmuş, fermente)",
+  "kanit_duzeyi": "Klinik",
+  "guvenlik": "Genelde güvenli",
+  "turkiyede_yasal_durum": "",
+  "url": "https://bitkitabani.com/tutun/"
  }
 ]
