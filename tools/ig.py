@@ -557,6 +557,11 @@ def ek_postlar(data, day, out_root, days=7):
         sorusunun cevabı kayıtta hiçbir alanda yok — kültürel bilgi bu.
 
         Dosyanın başında hangi bitkinin neden dışarıda bırakıldığı yazılı.
+
+        Liste TANINIRLIK ölçer, "Türkiye'de bulunur mu" sorusunu DEĞİL. İkisi
+        aynı şey değil: fitolakka ve kaliforniyahaşhaşı Türkiye'de yabani
+        yetişiyor, Türkçe adları ve Türkçe literatürde kayıtları var — ikisi de
+        13 Aralık'ta listeden çıkarıldı.
         """
         yol = os.path.join(ROOT, 'veri', 'taninmiyor.txt')
         if not os.path.exists(yol):
