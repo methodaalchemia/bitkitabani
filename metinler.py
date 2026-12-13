@@ -15,6 +15,7 @@ Son dil turu: D2, 20 Kasım 2026 (claude/d2-dil-turu-onerileri.md).
 
 
 class UI:
+    NEDEN_BURADA = 'Bu bitki neden burada?'
     # --- bitki sayfası bölüm başlıkları ---
     GELENEKSEL = 'Geleneksel kullanım'
     ARASTIRMALAR = 'Araştırmalar ne gösteriyor'        # D2: eski "Bilim ne diyor"
