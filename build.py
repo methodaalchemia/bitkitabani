@@ -996,6 +996,26 @@ for i, p in enumerate(P):
     ld = {"@context":"https://schema.org","@type":"Article","headline":f'{p["tr"]} ({short_la(p)})',"inLanguage":"tr","about":{"@type":"Taxon","name":short_la(p),"alternateName":[p['tr']] + adlar_of(p),"taxonRank":taxon_rank(p),**({"sameAs":_tsa} if (_tsa := taxon_sameas(p)) else {}),"parentTaxon":{"@type":"Taxon","name":p['fam'].split(' ')[0],"taxonRank":"family"}},"citation":cite_ld(ref_items(p)),"description":desc_for(p),"author":AUTHOR,"isPartOf":{"@type":"WebSite","name":"Bitki Tabanı","url":BASE+"/"},"dateModified":(max(CONTENT_DATE, YENI[pid].isoformat()) if pid in YENI else CONTENT_DATE),**({"datePublished":YENI[pid].isoformat()} if pid in YENI else {}),**({"reviewedBy":{"@type":"Person","name":GZ_KISI['ad'],"jobTitle":GZ_KISI.get('unvan','Eczacı')},"lastReviewed":GZ[pid]} if GZ_KISI and pid in GZ else {}),"url":f'{BASE}/{pid}/',"image":(f'{BASE}/img/{pid}-960.jpg' if pid in IMG else None),"publisher":{"@type":"Organization","name":"Bitki Tabanı","url":BASE+"/","logo":BASE+"/assets/logo-512.png","sameAs":["https://www.instagram.com/bitkitabani/","https://www.threads.net/@bitkitabani","https://www.facebook.com/profile.php?id=61595314033889","https://www.pinterest.com/bitkitabani/","https://www.youtube.com/@bitkitabani","https://t.me/bitkitabani"]}}
     crumbs = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Katalog","item":BASE+"/katalog/"},{"@type":"ListItem","position":3,"name":p['tr'],"item":f'{BASE}/{pid}/'}]}
     uses = ''.join(f'<div class="use"><div class="who">{e(w)}</div><p>{ev(t)}</p></div>' for w, t in p['kul'])
+    # Veri makalesi için açılan alanlar (Faz 0). Hepsi isteğe bağlı: boşken
+    # sayfada hiçbir şey değişmiyor. `la` alanına DOKUNULMADI — taşımaya
+    # Eda karar verecek. `otorite` ve `otorite_tarih` kendiliğinden
+    # doldurulmuyor; her adın POWO'da tek tek doğrulanması gerekiyor ve
+    # yapılmamış bir kontrolü yapılmış göstermek makalede savunulamaz.
+    _neden = (p.get('neden') or '').strip()
+    nedenhtml = (f'<section class="sec" id="neden"><h2>{UI.NEDEN_BURADA}</h2>'
+                 f'<p>{ev(_neden)}</p></section>') if _neden else ''
+    _adsat = []
+    if p.get('kabul_ad'):
+        _adsat.append(('Kabul edilen ad', f'<i lang="la">{e(p["kabul_ad"])}</i>'
+                       + (f' {e(p["yazar"])}' if p.get('yazar') else '')))
+    if p.get('sinonim'):
+        _adsat.append(('Kaynakta geçen ad', f'<i lang="la">{e(p["sinonim"])}</i>'))
+    if p.get('otorite'):
+        _adsat.append(('Otorite', e(p['otorite']) + (f' · kontrol {e(p["otorite_tarih"])}'
+                                                     if p.get('otorite_tarih') else '')))
+    adhtml = ('<section class="sec" id="adlandirma"><h2>Adlandırma</h2><dl class="kv">'
+              + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in _adsat)
+              + '</dl></section>') if _adsat else ''
     relhtml = ''
     etkhtml = ''
     derhtml = ''; faqld = None; der_fayda = der_hata = der_sss = ''
@@ -1089,7 +1109,9 @@ for i, p in enumerate(P):
   {sharebar(p['tr'] + ': ne işe yarar, kanıtı ve güvenliği', '/' + pid + '/')}
   {kisahtml}
   <!--TOC-->
+  {nedenhtml}
   <section class="sec"><h2>{UI.GELENEKSEL}</h2><div class="uses">{uses}</div>{halk_kutu(pid, p["tr"])}</section>
+  {adhtml}
   {der_fayda if pid in DERIN else f'<section class="sec"><h2>{UI.ARASTIRMALAR}</h2><p>' + ev(p["bilim"]) + '</p></section>'}
   <section class="sec"><h2>{UI.GUVENLIK}</h2><div class="callout {p["guv"]}"><div class="lvl">{GUV[p["guv"]]}</div><p>{ev(p["guvNot"])}</p></div><div class="safelinks"><a href="{('#etk' if pid in ETK else '/rehber/ilac-etkilesimi/?q=' + urllib.parse.quote(p["tr"]))}">{ico('etk','ico-s')}<span>{'Bu bitkinin ilaç etkileşimleri' if pid in ETK else 'İlaç kullanıyorsan: etkileşim aracı'}</span></a><a href="/rehber/hamilelik-emzirme/">{ico('gebe','ico-s')}<span>Hamilelik ve emzirme</span></a>{('<a href="/rehber/zehirli-bitkiler/">' + ico('etk','ico-s') + '<span>Zehirli bitkiler ve karıştırılanlar</span></a>') if p["guv"] == "yuksek" or pid in BKAR else ""}</div>{(f'<p class="titck">Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) bu bitki için resmî bir monograf yayımladı: kullanım alanları, dozu, kimlerin kullanmaması gerektiği ve etkileşimleri. <a href="{TITCK_B + TITCK[pid][1]}" target="_blank" rel="noopener">TİTCK monografı ({e(TITCK[pid][0])}, {('DOCX' if TITCK[pid][1].endswith('.docx') else 'PDF')}) →</a></p>' if pid in TITCK else '')}</section>
   {etkhtml}

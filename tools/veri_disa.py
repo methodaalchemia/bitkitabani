@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""Katalogun makine okunabilir dışa aktarımı (CSV, UTF-8).
+
+Veri makalesi için: her kayıt bir satır, her alan bir kolon, BOŞ HÜCRELER
+KORUNUR — eksiksizlik oranı ancak boşlar görünürse ölçülebilir.
+
+    python3 tools/veri_disa.py                 # veri/disa/katalog.csv
+    python3 tools/veri_disa.py --cikti /yol/x.csv
+
+Kolon adları ne olduklarını söyler, istendiklerini değil. İki yerde ayrıldı:
+
+- `yayin_tarihi` — "oluşturma tarihi" diye istendi; kayıtta oluşturma
+  tarihi tutulmuyor. Yayın tarihi en yakın karşılığı ve 233 kayıtta var.
+- `son_degisiklik_dosya` — kayıt düzeyinde değil DOSYA düzeyinde. Bir
+  kuyruk dosyası birçok kayıt taşıyor; git o dosyanın son değişikliğini
+  biliyor, tek tek kayıtlarınkini değil. Makalede böyle anılmalı.
+
+`kayit_dili` kolonu istenmişti ama konmadı: kayıtlar dile göre ayrı
+değil, her kaydın TR ve EN sürümü aynı kayıttan üretiliyor. Yerine
+`en_var` konuldu.
+"""
+import argparse
+import csv
+import os
+import re
+import subprocess
+import sys
+
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, KOK)
+
+COK_TUR = re.compile(r'türleri|spp\.|\bsp\.|,| × |ve diğerleri')
+
+BASLIK = ['kayit_no', 'id', 'bilimsel_ad', 'kabul_edilen_ad', 'yazar_kisaltmasi',
+          'sinonim', 'otorite', 'otorite_kontrol_tarihi', 'ad_duzeyi', 'aile',
+          'turkce_ad', 'diger_adlar', 'bolge', 'kullanilan_kisim', 'kullanim_metni',
+          'gelenek_basliklari', 'neden_burada', 'kaynak_sayisi', 'kaynak_listesi',
+          'kanit_etiketi', 'guvenlik', 'yasal_kisit', 'yayin_tarihi',
+          'son_degisiklik_dosya', 'kaynak_dosya', 'en_var', 'durum', 'url_tr', 'url_en']
+
+
+def _dosya_tarihleri(yollar):
+    """Her kaynak dosyanın son commit tarihi (ISO)."""
+    d = {}
+    for yol in yollar:
+        try:
+            t = subprocess.run(['git', 'log', '-1', '--format=%ad', '--date=short', '--', yol],
+                               cwd=KOK, capture_output=True, text=True, timeout=30).stdout.strip()
+        except Exception:
+            t = ''
+        d[yol] = t
+    return d
+
+
+def _kaynaklar():
+    """Kayıtların tanımlı olduğu dosyalar: data.json ve kuyruk/*.py."""
+    y = ['data.json']
+    kd = os.path.join(KOK, 'kuyruk')
+    if os.path.isdir(kd):
+        y += [os.path.join('kuyruk', f) for f in sorted(os.listdir(kd)) if f.endswith('.py')]
+    return [p for p in y if os.path.exists(os.path.join(KOK, p))]
+
+
+def _kayit_dosyasi():
+    """id -> kaydın tanımlı olduğu dosya.
+
+    Kayıtlar iki yerden geliyor: data.json'un P listesi (ana gövde) ve
+    kuyruk/*.py (günlük yayın kuyruğu). Metin araması yerine iki kaynağın
+    kendisi okunuyor — regex kayıt biçimi değişince sessizce boş dönüyordu.
+    """
+    import json
+    d = {}
+    try:
+        for p in json.load(open(os.path.join(KOK, 'data.json'), encoding='utf-8'))['P']:
+            d[p['id']] = 'data.json'
+    except Exception:
+        pass
+    kd = os.path.join(KOK, 'kuyruk')
+    if os.path.isdir(kd):
+        for f in sorted(os.listdir(kd)):
+            if not f.endswith('.py') or f == '__init__.py':
+                continue
+            try:
+                mod = __import__('kuyruk.%s' % f[:-3], fromlist=['Q'])
+            except Exception:
+                continue
+            for q in getattr(mod, 'Q', []) or []:
+                d.setdefault(q['id'], os.path.join('kuyruk', f))
+    return d
+
+
+def _en_kayitlari():
+    """İngilizce karşılığı olan id'ler.
+
+    İki yerden geliyor: data.json kayıtlarının çevirileri en/p1..p8.py
+    içinde ayrı sözlüklerde, kuyruk kayıtlarınınki ise kaydın kendi `en`
+    alanında. Yalnız birine bakmak kataloğun üçte birini "İngilizcesi yok"
+    gösteriyordu.
+    """
+    s = set()
+    sys.path.insert(0, os.path.join(KOK, 'en'))
+    for n in range(1, 9):
+        try:
+            s |= set(__import__('p%d' % n).EN)
+        except Exception:
+            pass
+    try:
+        import kuyruk
+        s |= {q['id'] for q in kuyruk.Q if q.get('en')}
+    except Exception:
+        pass
+    return s
+
+
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument('--cikti', default=os.path.join(KOK, 'veri', 'disa', 'katalog.csv'))
+    ns = a.parse_args()
+
+    import build
+    import kuyruk
+    P = build.P
+    kq = {q['id']: q for q in kuyruk.Q}
+    yollar = _kaynaklar()
+    tarih = _dosya_tarihleri(yollar)
+    dosya = _kayit_dosyasi()
+    eni = _en_kayitlari()
+
+    os.makedirs(os.path.dirname(ns.cikti), exist_ok=True)
+    with open(ns.cikti, 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(BASLIK)
+        for q in sorted(P, key=lambda x: x.get('no') or 0):
+            en = q['id'] in eni
+            kul = q.get('kul') or []
+            # Künyeler: ref_items aynı adresi iki kez verebiliyor, teklenir.
+            try:
+                ham = build.ref_items(q)
+            except Exception:
+                ham = []
+            gor, kaynak = set(), []
+            for _t, _a, u in ham:
+                if u not in gor:
+                    gor.add(u)
+                    kaynak.append(u)
+            src = dosya.get(q['id'], '')
+            w.writerow([
+                q.get('no', ''), q['id'], q.get('la', ''),
+                q.get('kabul_ad', ''), q.get('yazar', ''), q.get('sinonim', ''),
+                q.get('otorite', ''), q.get('otorite_tarih', ''),
+                'çoklu/cins' if COK_TUR.search(str(q.get('la', ''))) else 'tür',
+                q.get('fam', ''), q.get('tr', ''), q.get('diger', ''),
+                ', '.join(q.get('bolge') or []), q.get('kisim', ''),
+                ' | '.join(str(u[1]) for u in kul),
+                ' | '.join(str(u[0]) for u in kul),
+                q.get('neden', ''),
+                len(kaynak), ' '.join(kaynak),
+                q.get('kanit', ''), q.get('guv', ''),
+                'evet' if q.get('yasal') else '',
+                (kq.get(q['id']) or {}).get('yayin', ''),
+                tarih.get(src, ''), src,
+                'evet' if en else 'hayır',
+                'yayında',
+                'https://bitkitabani.com/%s/' % q['id'],
+                'https://bitkitabani.com/en/%s/' % q['id'] if en else '',
+            ])
+    # Satır sayısı ayrıca yazılır: dosyanın satırıyla kataloğun kaydı
+    # bağımsız olarak karşılaştırılabilsin diye (talep 4.1).
+    import datetime
+    ozet = os.path.join(os.path.dirname(ns.cikti), 'katalog-ozet.txt')
+    dolu = {}
+    with open(ns.cikti, encoding='utf-8') as f:
+        r = list(csv.DictReader(f))
+    for k in BASLIK:
+        dolu[k] = sum(1 for x in r if (x.get(k) or '').strip())
+    with open(ozet, 'w', encoding='utf-8') as f:
+        f.write('Bitki Tabanı — katalog dışa aktarımı\n')
+        f.write('üretim tarihi: %s\n' % datetime.date.today().isoformat())
+        f.write('toplam kayıt (katalog): %d\n' % len(P))
+        f.write('toplam satır (dosya)  : %d\n' % len(r))
+        f.write('kolon                 : %d\n\n' % len(BASLIK))
+        f.write('alan doluluk:\n')
+        for k in BASLIK:
+            f.write('  %-26s %4d/%d  %%%.1f\n' % (k, dolu[k], len(r), 100.0 * dolu[k] / len(r)))
+    print('yazıldı: %s · %d satır · %d kolon' % (ns.cikti, len(r), len(BASLIK)))
+    print('özet   : %s' % ozet)
+
+
+if __name__ == '__main__':
+    main()
