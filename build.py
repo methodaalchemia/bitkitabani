@@ -972,8 +972,22 @@ def _komsu_hesapla(n=6):
             aday = [q for q in byId if q != pid and (set(byId[q]['bolge']) & bol)]
         zaten = set(related(pid))
         aday = [q for q in aday if q not in zaten]
-        aday.sort(key=lambda q: (kullanim[q], puan[q], _trkey0(byId[q]['tr'])))
-        sec = aday[:n]
+        # 14 Aralık 2026 (Köse): maca'nın "Aynı bölgeden" bölümü papatya, sarımsak,
+        # keten tohumu ve ebegümeci listeliyordu. Sebep algoritma değil veri:
+        # bu dördü `bolge: ['anadolu','and']` etiketli, maca ise ['and'].
+        # Alan iki anlamda birden kullanılmış — zencefil için köken bölgesi
+        # ('asya'), papatya için kullanım bölgesi. Etiketleri düzeltmek kayıt
+        # hattının işi; burada yapılan, zayıf eşleşmeyle listeyi DOLDURMAYI
+        # bırakmak. Altıya tamamlamak için uzak kayıt eklemek, bölümün
+        # başlığında verilen sözü ("aynı kültür bölgesinden") bozuyordu.
+        def _benzerlik(q):
+            a, b2 = set(byId[q]['bolge']), bol
+            return len(a & b2) / len(a | b2) if (a | b2) else 0
+        aday.sort(key=lambda q: (-_benzerlik(q), kullanim[q], puan[q],
+                                 _trkey0(byId[q]['tr'])))
+        sec = [q for q in aday if _benzerlik(q) >= 0.5][:n]
+        if len(sec) < 2:
+            sec = []   # iki yakın komşu yoksa bölüm hiç çıkmasın
         for q in sec: kullanim[q] += 1
         out[pid] = sec
     return out
@@ -1567,7 +1581,7 @@ LISANS = '''<section class="sec" id="lisans"><h2>İçerik nasıl kullanılabilir
 </ul><p>Bilimsel olgular telif hakkına tabi değildir: lisans metnin ifade biçimini korur, bilginin kendisini değil.</p></section>
 <section class="sec" id="atif"><h2>Nasıl atıf verilir</h2><p>Kısa kullanım için bağlantı yeterli: <i>Kaynak: Bitki Tabanı (bitkitabani.com), CC BY-SA 4.0.</i></p>
 <p>Akademik atıf için:</p><p class="muted-s">Tınmazlar, E. ''' + f'({CONTENT_DATE[:4]})' + '''. <i>Kantaron (Hypericum perforatum)</i>. Bitki Tabanı. https://bitkitabani.com/kantaron/ (erişim tarihi: GG.AA.YYYY). CC BY-SA 4.0.</p>
-<p>Veri setinin tamamına atıf vermek istersen DOI’siyle kaynak gösterebilirsin: <a href="https://doi.org/{VERI_KONSEPT_DOI}" rel="noopener">{VERI_KONSEPT_DOI}</a> (en yeni sürüm) ya da <a href="https://doi.org/{VERI_SURUM_DOI}" rel="noopener">{VERI_SURUM_DOI}</a> (sürüm {VERI_SURUM}). CSV ve JSON olarak <a href="#veri-seti">aşağıdan</a> indirilebilir.</p></section>
+<p>Veri setinin tamamına atıf vermek istersen DOI’siyle kaynak gösterebilirsin: ''' + f'<a href="https://doi.org/{VERI_KONSEPT_DOI}" rel="noopener">{VERI_KONSEPT_DOI}</a> (en yeni sürüm) ya da <a href="https://doi.org/{VERI_SURUM_DOI}" rel="noopener">{VERI_SURUM_DOI}</a> (sürüm {VERI_SURUM})' + '''. CSV ve JSON olarak <a href="#veri-seti">aşağıdan</a> indirilebilir.</p></section>
 <section class="sec"><h2>İzin gerektiren durumlar</h2><p>Metinleri kaynak göstermeden ya da kapalı bir lisansla yeniden yayımlamak lisansa aykırıdır. Bunun dışında bir kullanım biçimi aklındaysa <a href="mailto:iletisim@bitkitabani.com">iletisim@bitkitabani.com</a> adresine yazabilirsin; işbirliğine açığım.</p></section>'''
 
 
