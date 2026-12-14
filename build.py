@@ -721,6 +721,16 @@ def ref_items(p):
         items.append((kind, _apa(url, label), url))
     if pid in BKAR or ('anadolu' in p['bolge'] and any('Anadolu' in w for w, _ in p['kul'])):
         items.append(('Kitap', BAYTOP_APA, ''))
+    # 14 Aralık 2026 — TİTCK monografı kaynakçaya da girsin. Sayfanın güvenlik
+    # bölümünde zaten bağlantılıydı (class="titck"), ama kaynakçada ve dışa
+    # aktarımda yoktu; makale hattı CSV'ye bakıp "maca'nın kontrendikasyonlarının
+    # dayanağı kayıtta yok" sonucuna böyle vardı. Bağlantı sayfada vardı, veride
+    # yoktu. 54 kayıt bu durumdaydı. Yeni iddia eklenmiyor — zaten gösterilen
+    # kaynak, gösterildiği yerin yanında bir de kaynakçaya yazılıyor.
+    if pid in TITCK and not any('titck.gov.tr' in (u or '') for _k, _t, u in items):
+        _tu = TITCK_B + TITCK[pid][1]
+        items.append(('TİTCK monografı',
+                      _apa(_tu, 'TİTCK. %s.' % TITCK[pid][0].rstrip('.')), _tu))
     name = POWO.get(pid, short_la(p))
     if name and not name.startswith(MANTAR):
         k = POWO_KIMLIK.get(name) or {}
