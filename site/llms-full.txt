@@ -107,7 +107,7 @@ Dünyada doğal olarak yalnızca Türkiye’nin güneybatısında ve Rodos’ta 
 
 URL: https://bitkitabani.com/isirgan/
 Familya: Urticaceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Yaprak, kök, tohum
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Baharda körpe yaprakları çorba, börek ve kavurma olarak yenir. Halk hekimliğinde kan yapıcı ve romatizma için kullanılır; ağrıyan eklemlere taze dalla vurulur.
@@ -144,7 +144,7 @@ Isırganla vurma (ürtikasyon) Antik Roma’dan beri bilinen bir tedavi. Aynı y
 
 URL: https://bitkitabani.com/salep/
 Familya: Orchidaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yumru (kurutulup öğütülür)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli · Türkiye’de: Türkiye’de kısıtlı
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın · Türkiye’de: Türkiye’de kısıtlı
 
 ### Geleneksel kullanım
 - Anadolu: Kış içeceği olarak sütle pişirilir; Maraş dondurmasına kıvamını verir. Halk arasında öksürük ve mide için, güç verici olarak bilinir.
@@ -172,7 +172,7 @@ Bir kilogram salep için 1.000 ile 4.000 arasında orkide yumrusu gerekir.
 
 URL: https://bitkitabani.com/kekik/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçekli toprak üstü kısım
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Türkçede kekik tek bir bitki değil, benzer kokulu onlarca türün ortak adıdır. Soğuk algınlığı ve mide için çayı içilir; kekik yağı ve kekik suyu halk ilacıdır. Güneydoğu’da zahter kahvaltının parçasıdır.
@@ -245,7 +245,7 @@ Türkiye’de satılan adaçayının çoğu yabandan toplanır; aşırı toplama
 
 URL: https://bitkitabani.com/ihlamur/
 Familya: Malvaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçek ve yanındaki yaprakçık
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Kış akşamlarının çayıdır. Soğuk algınlığında terletmek ve rahatlamak için içilir. İstanbul’da sokak ağacı olarak yaygındır; çiçekleri Haziran’da toplanır.
@@ -278,7 +278,7 @@ Bir ıhlamur ağacı birkaç yüz yıl yaşayabilir; Avrupa’da köy meydanlar�
 
 URL: https://bitkitabani.com/papatya/
 Familya: Asteraceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Çiçek başı
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Mide ağrısı, gaz ve uykusuzluk için içilir; göz yıkamada ve bebek bakımında kullanılır.
@@ -354,7 +354,7 @@ Türkçede kantaron iki farklı bitkinin adıdır: sarı kantaron (Hypericum) ve
 
 URL: https://bitkitabani.com/ebegumeci/
 Familya: Malvaceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Yaprak, çiçek
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Baharda yaprakları kavrulur, sarması yapılır. Öksürük, boğaz ve mide için çayı içilir; şişliklere lapası konur.
@@ -390,7 +390,7 @@ Romalı şair Horatius, sade yaşamı anlatırken sofrasındaki ebegümecini öv
 
 URL: https://bitkitabani.com/melisa/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Arıcılar kovanları oğul otuyla ovarak arı oğulunu çeker; adı buradan gelir. Çayı sinir yatıştırıcı olarak ve uyku için içilir.
@@ -423,7 +423,7 @@ Karıştırma riski: Yaprakları naneye, kokusu limona benzer. Limon kokulu baş
 
 URL: https://bitkitabani.com/biberiye/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Yaprak, çiçekli dal
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Akdeniz kıyısında çit ve bahçe bitkisidir. Yağı saç dökülmesi ve kas ağrısında ovulur; çayı sindirim için içilir.
@@ -457,7 +457,7 @@ Antik Yunan’da hafızanın simgesiydi; öğrencilerin sınavda saçlarına bib
 
 URL: https://bitkitabani.com/lavanta/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçek
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Isparta’nın Kuyucak köyü lavanta tarlalarıyla bilinir. Kurusu güveye karşı dolaplara konur; yağı baş ağrısı ve uyku için kullanılır.
@@ -491,7 +491,7 @@ Kuyucak’taki tarlalar Temmuz’da çiçeklenir ve her yıl binlerce ziyaretçi
 
 URL: https://bitkitabani.com/corekotu/
 Familya: Ranunculaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Tohum
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Pide, çörek ve peynirlere katılır. İslam geleneğinde “ölümden başka her derde deva” olarak anılan bir hadis nedeniyle yağı yaygın bir ev ilacıdır.
@@ -525,7 +525,7 @@ Tutankamon’un mezarında çörek otu tohumları bulunmuştur.
 
 URL: https://bitkitabani.com/kusburnu/
 Familya: Rosaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Meyve
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Marmelatı, çayı ve pekmezi yapılır. Kışın soğuk algınlığına karşı içilir; Gümüşhane ve Bayburt’un yöresel ürünüdür.
@@ -667,7 +667,7 @@ Maraton kelimesi, Atina yakınlarındaki rezene tarlalarıyla dolu ovadan gelir;
 
 URL: https://bitkitabani.com/defne/
 Familya: Lauraceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yaprak, meyve yağı
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Hatay’da defne meyvesinin yağı zeytinyağıyla karıştırılarak meşhur defne sabunu yapılır. Yaprağı yemeklere, kurusu dolaplara konur; yağı romatizma ağrısına sürülür.
@@ -727,7 +727,7 @@ Avrupa folklorunda mürver ağacında bir peri yaşadığına, izinsiz kesenin b
 
 URL: https://bitkitabani.com/karahindiba/
 Familya: Asteraceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Yaprak, kök
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Baharda yaprakları salata ve kavurma olarak yenir. Halk hekimliğinde idrar söktürücü ve karaciğer temizleyici olarak bilinir.
@@ -795,7 +795,7 @@ Orta Çağ manastırlarında keşişlerin isteği bastırmak için yediğine ina
 
 URL: https://bitkitabani.com/sakiz/
 Familya: Anacardiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Reçine
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Çeşme ve Sakız Adası çevresinde gövde çizilerek damla sakızı toplanır. Muhallebi, lokum ve kahveye katılır; mide için çiğnenir.
@@ -1152,7 +1152,7 @@ Bolivya, yaprak çiğnemeye getirilen yasağa itiraz ederek 2011’de BM sözle�
 
 URL: https://bitkitabani.com/maca/
 Familya: Brassicaceae · Bölge: And Dağları · Kullanılan kısım: Kök (yumru)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - And: Peru’nun Junín platosunda, 4.000 metrenin üzerinde başka ürünlerin zor yetiştiği yerlerde yetiştirilir. Kurutulup kaynatılır, un ya da içecek yapılır. Doğurganlık ve güç için yenir; İnka askerlerine verildiği anlatılır.
@@ -1209,7 +1209,7 @@ Anadolu’daki yarpuz da pulegon içeren bir nane türüdür; iki dağ kültür�
 
 URL: https://bitkitabani.com/palosanto/
 Familya: Burseraceae · Bölge: And Dağları · Kullanılan kısım: Odun, uçucu yağ
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - And: Ekvador ve Peru’nun kuru kıyı ormanlarında yetişir. Odun parçaları yakılarak ev arındırılır, sivrisinek kovulur; şifa törenlerinde ve kilise ayinlerinde kullanılır. Yağı kas ağrısına sürülür.
@@ -1301,7 +1301,7 @@ Adını sarmaşığın dallarındaki kanca biçimli dikenlerden alır; bitki bu 
 
 URL: https://bitkitabani.com/sangre/
 Familya: Euphorbiaceae · Bölge: Amazon · Kullanılan kısım: Kırmızı reçine (lateks)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amazon: Kabuk çizildiğinde kan kırmızısı bir öz akar. Yaraya, böcek sokmasına ve ağız yaralarına sürülür; ishal ve mide için birkaç damla suya katılıp içilir.
@@ -1456,7 +1456,7 @@ Brugmansia türleri doğada neredeyse yok olmuştur; bugün varlıklarını insa
 
 URL: https://bitkitabani.com/guayusa/
 Familya: Aquifoliaceae · Bölge: Amazon · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amazon: Ekvador Amazonu’nda Kichwa aileleri sabahın 3–4’ünde kalkıp ateş başında guayusa içer, gece gördükleri rüyaları birbirine anlatır ve yorumlar. Avcılar uyanık kalmak için içer.
@@ -1483,7 +1483,7 @@ Bolivya’da yaklaşık 1.500 yıllık bir şifacı mezarında guayusa yapraklar
 
 URL: https://bitkitabani.com/achiote/
 Familya: Bixaceae · Bölge: Amazon, And Dağları · Kullanılan kısım: Tohum
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amazon: Tohumların kırmızı kaplaması yüz ve beden boyası olarak kullanılır; güneşten ve böceklerden korur, törenlerde kimliği gösterir. Ekvador’daki Tsáchila erkekleri saçlarını achiote ile kırmızıya boyar.
@@ -1511,7 +1511,7 @@ Karıştırma riski: Gıda boyası (E160b) olarak işlenmiş hâliyle de yaygın
 
 URL: https://bitkitabani.com/kakao/
 Familya: Malvaceae · Bölge: Amazon · Kullanılan kısım: Çekirdek
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amazon: Kakao ilk kez yaklaşık 5.300 yıl önce Ekvador Amazonu’nda Mayo-Chinchipe kültürü tarafından kullanıldı. Amazon halkları meyvenin tatlı etini yer, çekirdekten içecek yapar.
@@ -1601,7 +1601,7 @@ Kırmızı şapkalı, beyaz benekli mantar imgesi masallardan Noel kartlarına k
 
 URL: https://bitkitabani.com/akadacayi/
 Familya: Lamiaceae · Bölge: Kuzey Amerika · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Güney Kaliforniya’daki Kumeyaay, Chumash ve Cahuilla halklarının kutsal bitkisidir. Demet hâlinde yakılarak arınma törenlerinde kullanılır; çayı ve buharı soğuk algınlığına karşıdır.
@@ -1628,7 +1628,7 @@ Anadolu’da ardıç, Orta Asya’da arça, Kaliforniya’da ak adaçayı: üç 
 
 URL: https://bitkitabani.com/nane/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Mide bulantısı, gaz ve hazımsızlık için çayı içilir; yemeklere, ayrana ve cacığa katılır. Kurusu kışın soğuk algınlığında buharla solunur.
@@ -1663,7 +1663,7 @@ Yunan mitolojisinde Minthe adlı peri, kıskanç Persephone tarafından naneye d
 
 URL: https://bitkitabani.com/zeytin/
 Familya: Oleaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yaprak, meyve, yağ
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Yaprakları kaynatılıp tansiyon ve şeker için içilir; zeytinyağı yaraya, yanığa ve kulak ağrısına damlatılır. Zeytin dalı bereket ve barışın simgesidir.
@@ -1697,7 +1697,7 @@ Türkiye’nin bazı köylerinde 1.000 yaşını geçmiş, hâlâ meyve veren ze
 
 URL: https://bitkitabani.com/sumak/
 Familya: Anacardiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Meyve
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Kırmızı meyveleri öğütülüp kebap, salata ve içli köftede ekşi baharat olarak kullanılır. Halk arasında ishal ve ağız yaraları için meyvesi kaynatılır.
@@ -1725,7 +1725,7 @@ Romalılar limon Avrupa’ya yaygınlaşmadan önce yemeklerini sumakla ekşitir
 
 URL: https://bitkitabani.com/nar/
 Familya: Lythraceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Meyve, kabuk, çiçek
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Bereket ve bolluğun simgesidir; yeni eve taşınınca ya da yılbaşında nar kırılır. Kabuğu ishal için kaynatılır; ekşisi yemeklerde kullanılır.
@@ -1852,7 +1852,7 @@ Karıştırma riski: Farklı ağaçlarda yaşayan ökse otlarının içeriği fa
 
 URL: https://bitkitabani.com/kapari/
 Familya: Capparaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Tomurcuk, meyve, kök
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Tomurcukları salamura edilip yemeklerde kullanılır. Halk arasında kökü romatizma ve dalak için kaynatılır.
@@ -1880,7 +1880,7 @@ Türkiye dünyanın en büyük kapari ihracatçıları arasındadır; kaparinin 
 
 URL: https://bitkitabani.com/hatmi/
 Familya: Malvaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Kök, yaprak, çiçek
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Kökü ve çiçeği kuru öksürük, boğaz ve mide tahrişi için soğuk suda bekletilerek içilir.
@@ -1910,7 +1910,7 @@ Karıştırma riski: Gülhatmi (Alcea rosea) de hatmi adıyla satılır ve benze
 
 URL: https://bitkitabani.com/kizilcik/
 Familya: Cornaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Meyve
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Meyvesinden marmelat, şurup, tarhana ve pestil yapılır. Halk arasında ishal ve ateşli hastalıklarda şerbeti içilir.
@@ -1938,7 +1938,7 @@ Kızılcık ağaçları baharda yapraklanmadan önce sarı çiçek açar; dağla
 
 URL: https://bitkitabani.com/sarimsak/
 Familya: Amaryllidaceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Soğan (diş)
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Nazara ve kötü ruhlara karşı kapı ve beşik başına asılır. Soğuk algınlığı ve tansiyon için çiğ yenir.
@@ -2005,7 +2005,7 @@ Karıştırma riski: Tohum tozu, pastırma çemeninin karışımıyla aynı şey
 
 URL: https://bitkitabani.com/kimyon/
 Familya: Apiaceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Tohum (meyve)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Köfte, sucuk ve kuru baklagil yemeklerinin baharatıdır. Gaz ve hazımsızlık için tohumları demlenir.
@@ -2033,7 +2033,7 @@ Türkiye dünyanın önde gelen kimyon üreticilerinden biridir; üretimin önem
 
 URL: https://bitkitabani.com/keten/
 Familya: Linaceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Tohum, lif
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Kabızlık için tohum suda bekletilir; tohum lapası çıbanlara konurdu. Lifinden keten dokunur.
@@ -2131,7 +2131,7 @@ Zakkum dallarını şiş ya da mangal odunu olarak kullanmak bile zehirlenmeye y
 
 URL: https://bitkitabani.com/sigirkuyrugu/
 Familya: Scrophulariaceae · Bölge: Anadolu ve Akdeniz, Kuzey Amerika · Kullanılan kısım: Çiçek, yaprak
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Çiçekleri öksürük ve bronşit için demlenir; zeytinyağında bekletilen çiçek yağı kulak ağrısına damlatılır.
@@ -2420,7 +2420,7 @@ Türkçe “kendir” ve “kenevir” aynı köktendir; kenevir kelimesi Avrupa
 
 URL: https://bitkitabani.com/cay/
 Familya: Theaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Asya: Çin’de binlerce yıldır içilir; Japon çay töreni bir meditasyon pratiği olarak gelişmiştir.
@@ -2521,7 +2521,7 @@ Ucuz zerdeçalın rengini canlandırmak için kurşun kromat boyası katıldığ
 
 URL: https://bitkitabani.com/yabaniigde/
 Familya: Elaeagnaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Meyve, yağ
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Orta Asya ve Sibirya: Moğolistan ve Tibet’te meyvesi kış için saklanır; yağı yanık ve yaralara sürülür.
@@ -2584,7 +2584,7 @@ Adamotu gibi ginseng de insan biçimli kökü nedeniyle kutsal sayılır; iki uz
 
 URL: https://bitkitabani.com/huito/
 Familya: Rubiaceae · Bölge: Amazon · Kullanılan kısım: Ham meyve
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amazon: Ham meyvenin suyu bedene sürülür; birkaç saat içinde lacivert-siyaha döner ve iki hafta kalır. Törenlerde, avda ve korunmak için desenler çizilir.
@@ -2645,7 +2645,7 @@ Sateré-Mawé efsanesine göre ilk guaraná, öldürülen bir çocuğun gözleri
 
 URL: https://bitkitabani.com/camucamu/
 Familya: Myrtaceae · Bölge: Amazon · Kullanılan kısım: Meyve
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amazon: Peru Amazonu’nda nehir kıyısındaki çalılardan kayıkla toplanır; suyu ve dondurması yapılır.
@@ -2673,7 +2673,7 @@ Anadolu’nun kuşburnu ile Amazon’un camu camusu, iki kıtanın C vitamini de
 
 URL: https://bitkitabani.com/acai/
 Familya: Arecaceae · Bölge: Amazon · Kullanılan kısım: Meyve
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amazon: Brezilya’nın Pará eyaletinde açaí lapası balık ve manyok unuyla günlük ana yemektir.
@@ -2764,7 +2764,7 @@ Karıştırma riski: Süs bitkisi olarak satılan diğer Brunfelsia türleri de 
 
 URL: https://bitkitabani.com/kinoa/
 Familya: Amaranthaceae · Bölge: And Dağları · Kullanılan kısım: Tohum
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - And: İnkalar kinoaya “ana tohum” (chisaya mama) derdi; ekim mevsiminin ilk tohumunu imparatorun altın bir kazmayla ektiği anlatılır.
@@ -2792,7 +2792,7 @@ Kinoa, Anadolu’da yabani olarak yetişen sirken otunun (Chenopodium album) yak
 
 URL: https://bitkitabani.com/kantuta/
 Familya: Polemoniaceae · Bölge: And Dağları · Kullanılan kısım: Çiçek, yaprak
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - And: İnkaların kutsal çiçeğidir; törenlerde yollara serilir ve Güneş’e sunulurdu. Bugün Peru’nun ve Bolivya’nın ulusal çiçeğidir.
@@ -2820,7 +2820,7 @@ Bolivya bayrağının üç rengi (kırmızı, sarı, yeşil), kantuta çiçeğin
 
 URL: https://bitkitabani.com/yacon/
 Familya: Asteraceae · Bölge: And Dağları · Kullanılan kısım: Kök yumru
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - And: Tatlı ve sulu yumrusu meyve gibi çiğ yenir; yolculukta susuzluğu giderir. Yaprakları halk arasında şeker için demlenir.
@@ -2942,7 +2942,7 @@ Bir copaiba ağacı yıllarca, ağaca zarar vermeden reçine verebilir; bu yüzd
 
 URL: https://bitkitabani.com/andiroba/
 Familya: Meliaceae · Bölge: Amazon · Kullanılan kısım: Tohum yağı, kabuk
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amazon: Tohumlarından elde edilen acı yağ, böcek ısırıkları, eklem ağrıları ve yaralar için sürülür; sivrisinek kovucu olarak kullanılır.
@@ -3064,7 +3064,7 @@ Kuru mevsimde yapraksız dallarını pembe çiçeklerle kaplayan ağaç, Brezily
 
 URL: https://bitkitabani.com/ekinezya/
 Familya: Asteraceae · Bölge: Kuzey Amerika · Kullanılan kısım: Kök, çiçekli toprak üstü kısım
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Büyük Ovalar halkları kökünü yılan ısırığı, diş ağrısı ve yaralar için çiğner ya da sürerdi.
@@ -3156,7 +3156,7 @@ Kokusu böcekleri uzaklaştırdığı için eski Latince adı Cimicifuga, “tah
 
 URL: https://bitkitabani.com/cucepalmiye/
 Familya: Arecaceae · Bölge: Kuzey Amerika · Kullanılan kısım: Meyve
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Florida’daki Seminole halkı meyvesini besin olarak yerdi.
@@ -3184,7 +3184,7 @@ Karıştırma riski: Yaprak sapları testere gibi dişlidir; adı buradan gelir.
 
 URL: https://bitkitabani.com/zencefil/
 Familya: Zingiberaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Rizom (kök sap)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Güney ve Doğu Asya: Hindistan’da Ayurveda’da “evrensel ilaç” sayılır; Çin’de soğuk algınlığında ve mide bulantısında taze rizomu kaynatılır.
@@ -3212,7 +3212,7 @@ Zencefil yabanda bilinmez; binlerce yıldır yalnızca insan eliyle, rizom parç
 
 URL: https://bitkitabani.com/kediotu/
 Familya: Caprifoliaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Kök ve rizom
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Kökü uykusuzluk ve sinirlilik için demlenir.
@@ -3435,7 +3435,7 @@ Ashwagandha patlıcanın, domatesin ve tatulanın akrabasıdır; meyvesi ince bi
 
 URL: https://bitkitabani.com/keciboynuzu/
 Familya: Fabaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Meyve (bakla), tohum
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Akdeniz kıyılarında meyvesinden pekmez yapılır; öksürükte ve kansızlıkta kaşıkla yenir. İshalli çocuklara keçiboynuzu unu verilirdi.
@@ -3463,7 +3463,7 @@ Kakaonun yerine kullanılabilen keçiboynuzu tozu kafein ve teobromin içermez.
 
 URL: https://bitkitabani.com/hibiskus/
 Familya: Malvaceae · Bölge: Kuzey Amerika · Kullanılan kısım: Çanak yaprakları (kaliks)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Meksika: Agua de jamaica, hibiskus çanaklarından yapılan soğuk içecektir; sokak tezgâhlarının ve aile sofralarının değişmezidir. Halk arasında idrar söktürücü ve tansiyon düşürücü sayılır.
@@ -3524,7 +3524,7 @@ Pek çok “zayıflama çayı”nın etkisi, içindeki sinamekinin müshil etkis
 
 URL: https://bitkitabani.com/mersin/
 Familya: Myrtaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yaprak, meyve
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Ege ve Akdeniz köylerinde yaprağı öksürük, ishal ve şeker için kaynatılır; mor meyvesi yenir. Bazı yörelerde gelin başına mersin dalı takılır, mezarlara dikilir.
@@ -3553,7 +3553,7 @@ Mersin ilinin adının bu bitkiden geldiği yaygın olarak kabul edilir; başka 
 
 URL: https://bitkitabani.com/enginar/
 Familya: Asteraceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Yaprak, çiçek tablası
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Zeytinyağlı enginar Ege ve İstanbul mutfağının baharını müjdeler. Haşlama suyu ve yaprak çayı karaciğer ve safra için içilir.
@@ -3581,7 +3581,7 @@ Enginarın yediğimiz kısmı açmamış bir çiçek başıdır; açarsa mor, de
 
 URL: https://bitkitabani.com/devedikeni/
 Familya: Asteraceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Tohum (meyve)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Halk arasında karaciğer ve sarılık için tohumu öğütülüp yenir; körpe yaprak sapları soyulup yenir.
@@ -3642,7 +3642,7 @@ Yabanda o kadar çok söküldü ki 1997’de CITES listesine alındı; bugün or
 
 URL: https://bitkitabani.com/tatliot/
 Familya: Poaceae · Bölge: Kuzey Amerika · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Anishinaabe ve birçok Ova halkı için dört kutsal bitkiden biridir; örülüp kurutulur, ucu yakılarak duayla birlikte iyi ruhlar çağrılır. Sepet örmede kullanılır.
@@ -3702,7 +3702,7 @@ Kinnikinnick, Algonkin dillerinde “karışım” anlamına gelir; ayı üzüm�
 
 URL: https://bitkitabani.com/kirmizikaraagac/
 Familya: Ulmaceae · Bölge: Kuzey Amerika · Kullanılan kısım: İç kabuk
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Birçok yerli halk iç kabuğu boğaz ağrısı, öksürük, yara ve yanıkta kullanır; kıtlık zamanlarında kabuk lapası besin olurdu.
@@ -3761,7 +3761,7 @@ Erken ilkbaharda açan beyaz çiçeği yalnızca birkaç gün dayanır; tohumlar
 
 URL: https://bitkitabani.com/dagcayi/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçekli toprak üstü kısımlar
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Toroslar’da ve Batı Anadolu yaylalarında yaz sonunda toplanan çiçekli dalları kış çayı olarak demlenir. Soğuk algınlığında, öksürükte ve mide rahatsızlığında içilir; birçok yörede “adaçayı” diye anılır.
@@ -3821,7 +3821,7 @@ At kestanesi Batı Avrupa’ya 1576’da İstanbul’dan götürüldü; Batı di
 
 URL: https://bitkitabani.com/ceviz/
 Familya: Juglandaceae · Bölge: Anadolu ve Akdeniz, Asya ve Sibirya · Kullanılan kısım: Meyve (iç), yaprak, yeşil kabuk
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Yeşil ceviz kabuğu ve yaprakları yün ve halı için kahverengi boya verir; kınayla birlikte saçı koyulaştırmak için de sürülür. Yeşil cevizden reçel yapılır. Yaprak çayı halk arasında kan şekeri ve egzama için içilir.
@@ -3849,7 +3849,7 @@ Ceviz ağacının kökünden ve yapraklarından toprağa geçen juglon başka bi
 
 URL: https://bitkitabani.com/incir/
 Familya: Moraceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Meyve, yaprak, süt (lateks)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Kuru incir kabızlıkta yenir; dal ve yapraktan akan süt halk arasında siğil üzerine sürülür. Aydın’da dişi ağaçlara erkek incir (ilek) dalları asılır; bu “ilekleme” ile küçük bir yaban arısı tozlaşmayı sağlar. Aydın ve İzmir incirleri yüzyıllardır Akdeniz’e satılır.
@@ -3877,7 +3877,7 @@ Karıştırma riski: Süs için yetiştirilen kauçuk ve benjamin gibi Ficus tü
 
 URL: https://bitkitabani.com/feslegen/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, Asya ve Sibirya · Kullanılan kısım: Yaprak, çiçekli dallar
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Pencere önlerinde ve kapı yanlarında saksıda yetiştirilir; kokusunun sineği uzak tuttuğuna inanılır ve türkülerde sevgilinin simgesidir. Doğu Anadolu’da mor reyhandan şerbet ve çay yapılır.
@@ -3905,7 +3905,7 @@ Fesleğenin Batı dillerindeki adı Yunanca “kraliyet otu” anlamındaki basi
 
 URL: https://bitkitabani.com/anason/
 Familya: Apiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Meyve (tohum diye bilinir)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Rakının kokusunu veren baharattır; Göller Bölgesi’nde ve Ege’de tarlada yetiştirilir. Anason çayı halk arasında gaz, hazımsızlık ve öksürük için içilir; emziren annelere sütü artırsın diye verilir.
@@ -3966,7 +3966,7 @@ Avrupa’ya ilk ulaşan turunçgil tatlı portakal değil, Araplarla Endülüs�
 
 URL: https://bitkitabani.com/kakule/
 Familya: Zingiberaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Meyve kapsülü ve tohumları
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Hindistan ve Sri Lanka: Ayurveda’da sindirimi kolaylaştıran “ısıtıcı” baharatlardandır; masala çayına ve tatlılara katılır, ağız kokusuna karşı tanesi çiğnenir.
@@ -4124,7 +4124,7 @@ Hollanda, muskat tekelini korumak için 1667’de Banda Adaları’ndaki küçü
 
 URL: https://bitkitabani.com/gelincik/
 Familya: Papaveraceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Taç yaprakları, genç yapraklar
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Genç yaprakları ilkbaharda yabani ot olarak toplanır, kavurması ve böreği yapılır. Kurutulmuş taç yapraklarından yapılan çay ve şurup halk arasında öksürük ve uykusuzluk için kullanılır. Adının, kırmızı duvaklı gelini andırmasından geldiği anlatılır.
@@ -4185,7 +4185,7 @@ Karıştırma riski: Salkım söğüt tıbbi olarak kullanılmaz. Kavaklarla kar
 
 URL: https://bitkitabani.com/pasiflora/
 Familya: Passifloraceae · Bölge: Kuzey Amerika · Kullanılan kısım: Toprak üstü kısımlar
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Güneydoğu ABD’nin yerli halkları (Cherokee gibi) meyvesini yer, kökünü ve yapraklarını yara ve şişlikte kullanırdı. Bölgede “maypop” diye bilinir.
@@ -4309,7 +4309,7 @@ Tek bir graviola meyvesi birkaç kilograma ulaşabilir; dikenli kabuğunun altı
 
 URL: https://bitkitabani.com/mahlep/
 Familya: Rosaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çekirdek içi (tohum)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Küçük meyvesinin çekirdeğindeki tohum ezilip paskalya çöreğine, simite, poğaçaya ve kandil simidine katılır; Rum ve Ermeni çöreklerinin karakteristik kokusudur.
@@ -4400,7 +4400,7 @@ Kore kozmetiklerindeki “cica” adı gotu kolanın Latince adı Centella’dan
 
 URL: https://bitkitabani.com/tulsi/
 Familya: Lamiaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Hinduizm: Tanrıça Lakşmi’nin bir görünümü ve Vişnu’nun eşi sayılır; pek çok Hindu evinin avlusunda tulsi için yapılmış küçük bir sunak vardır, bitki her gün sulanıp dua edilir. Tulsi dallarından tespih yapılır.
@@ -4428,7 +4428,7 @@ Tulsinin karanfil gibi kokması, karanfildeki aynı molekül olan öjenolden gel
 
 URL: https://bitkitabani.com/lotus/
 Familya: Nelumbonaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Kök (rizom), tohum, yaprak, çiçek
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Hinduizm ve Budizm: Çamurdan çıkıp lekesiz açan çiçeği saflığın ve aydınlanmanın simgesidir; Buda ve Hindu tanrıları çoğu zaman bir lotusun üzerinde tasvir edilir. Hindistan’ın ulusal çiçeğidir.
@@ -4456,7 +4456,7 @@ Karıştırma riski: Türkiye’nin göllerinde yetişen nilüferler (Nymphaea v
 
 URL: https://bitkitabani.com/hamamelis/
 Familya: Hamamelidaceae · Bölge: Kuzey Amerika · Kullanılan kısım: Yaprak, kabuk, dal (damıtılmış su)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Yerli halklar kabuğu ve yaprakları kaynatıp şişlik, morluk ve yara için kompres yapardı. Avrupalı yerleşimciler bu bilgiyi alarak 19. yüzyılda damıtılmış cadı fındığı suyunu ticari bir ürüne dönüştürdü.
@@ -4484,7 +4484,7 @@ Ağaçların çoğu yaprak dökerken açar: sarı, şerit gibi çiçekleri Ekim�
 
 URL: https://bitkitabani.com/turnayemisi/
 Familya: Ericaceae · Bölge: Kuzey Amerika · Kullanılan kısım: Meyve
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Wampanoag gibi yerli halklar meyveyi kurutulmuş et ve yağla karıştırıp pemmikan yapar, kumaş boyar, yara üzerine koyardı. Avrupalı yerleşimciler meyveyi onlardan öğrendi.
@@ -4571,7 +4571,7 @@ Sassafras ağacında aynı dal üzerinde üç farklı yaprak bulunur: tek parça
 
 URL: https://bitkitabani.com/kiwicha/
 Familya: Amaranthaceae · Bölge: And Dağları · Kullanılan kısım: Tohum, yaprak
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - And Dağları: İnkalar döneminden beri tohumu tahıl gibi kullanılır; kavrulup patlatılan taneler balla şekerleme yapılır, unu ekmek ve çorbaya katılır.
@@ -4949,7 +4949,7 @@ Kuzey Peru şifacılarının banyolarında çiçek, parfüm ve kutsal suyla birl
 
 URL: https://bitkitabani.com/gul/
 Familya: Rosaceae · Bölge: Anadolu ve Akdeniz, Asya ve Sibirya · Kullanılan kısım: Taç yaprakları (çiçek)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu: Isparta ve Burdur’da mayıs–haziranda sabah erkenden toplanan çiçeklerden gül yağı ve gül suyu damıtılır. Gül suyu güllaç ve lokum gibi tatlılara katılır; gül reçeli evlerde yapılır.
@@ -4977,7 +4977,7 @@ Bir kilogram gül yağı için tonlarca gül yaprağı gerekir; bu yüzden gül 
 
 URL: https://bitkitabani.com/misir/
 Familya: Poaceae · Bölge: Kuzey Amerika, And Dağları · Kullanılan kısım: Püskül (dişicik telleri), tane
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Mezoamerika ve And Dağları: Mısır yaklaşık 9.000 yıl önce Meksika’da yabani teosinteden evcilleştirildi ve Amerika’nın temel besini oldu. Maya anlatısı Popol Vuh’a göre tanrılar insanı mısır hamurundan yarattı. And’larda mısırdan chicha adlı mayalı içecek yapılır ve Pachamama’ya sunulur.
@@ -5005,7 +5005,7 @@ Bir mısır koçanındaki her tanenin kendi püskül teli vardır; tel tozlanmaz
 
 URL: https://bitkitabani.com/hunnap/
 Familya: Rhamnaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Meyve
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Çin: Kurutulmuş kırmızı hünnap (dazao) Çin mutfağında ve geleneksel tıbbında çok yaygındır; “kanı besleyen” bir meyve sayılır, çorbalara, çaylara ve bitki karışımlarına katılır.
@@ -5065,7 +5065,7 @@ Karıştırma riski: Yalnızca dişi bitkinin kozalakları kullanılır. Yaprakl
 
 URL: https://bitkitabani.com/akgunluk/
 Familya: Burseraceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Reçine (zamk)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Arabistan ve Doğu Akdeniz: Güney Arabistan’ın (bugünkü Umman ve Yemen) akgünlüğü binlerce yıl kervanlarla Akdeniz’e taşındı; Mısır tapınaklarında, Kudüs’te ve Roma’da tütsü olarak yakıldı. İncil’e göre doğu bilgelerinin İsa’ya getirdiği armağanlardan biridir; kiliselerde bugün de buhur olarak yakılır.
@@ -5093,7 +5093,7 @@ Umman’daki tütsü ağaçları, eski liman ve kervan şehirleri “Tütsü Diy
 
 URL: https://bitkitabani.com/hus/
 Familya: Betulaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Yaprak, kabuk, özsu
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Sibirya ve Orta Asya: Altay ve Sibirya halklarında huş kutsal bir ağaçtır. Kam davulunun çerçevesi kayın ya da sedir ağacından yapılır; Altaylı kamların göğe yolculuğu anlatılırken çentikli bir huş direğine tırmandıkları aktarılır.
@@ -5121,7 +5121,7 @@ Türkçede “kayın” sözcüğü Orta Asya’da huş ağacını anlatır; Ana
 
 URL: https://bitkitabani.com/bugday/
 Familya: Poaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Tane, genç filiz (çim)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu ve Mezopotamya: Buğday, “Bereketli Hilal”de, Güneydoğu Anadolu’yu da içine alan bölgede evcilleştirilen ilk tahıllardandır. Ekmek, bulgur, aşure ve keşkek Anadolu sofrasının temelidir. İran’da ve Anadolu’nun bazı yörelerinde Nevruz’dan önce tabaklarda buğday filizlendirilir; yeşeren buğday baharın ve bereketin simgesidir.
@@ -5216,7 +5216,7 @@ Tek bir hastayı 2 g Taxol ile tedavi etmek için dört Pasifik porsuğunun kesi
 
 URL: https://bitkitabani.com/kusuvezi/
 Familya: Rosaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Meyve (pişirilmiş ya da donmuş)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - İskoçya, İrlanda ve Kuzey İngiltere: Cadılara ve kötü ruhlara karşı evlerin yanına dikilir, kapı ve ocak üstüne kırmızı iplikle bağlanmış küçük haçları asılırdı. Kuzey Yorkshire’da halka biçimli kuş üvezi dalları cadılığa karşı muska olarak bahçe kapısına takılırdı; Oxford’daki Pitt Rivers Müzesi’nde bunların örnekleri var. İrlanda’da Mayıs arifesinde kapının üstüne dal konur, mayıs gününde ineklerin kuyruğuna nazara karşı kırmızı kurdele ya da kuş üvezi bağlanırdı. İskoçya’da bu ağacı kesmek yasaktı.
@@ -5245,7 +5245,7 @@ Gıda koruyucusu sorbik asit (E200) adını bu ağaçtan alır: A. W. Hofmann on
 
 URL: https://bitkitabani.com/disbudak/
 Familya: Oleaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - İskandinav mitolojisi: Şiirsel Edda’daki Völuspá’ya göre dünyayı taşıyan ağaç Yggdrasil bir dişbudaktır: Urd kuyusunun başında hep yeşil durur, vadilere düşen çiğ ondan gelir. Bir geyik tepesini kemirir, gövdesi çürür, ejder Nidhogg köklerini kemirir. Odin dokuz gece “rüzgârlı ağaçta” asılı kalarak runları öğrenir; bu ağaç Yggdrasil’dir, adı da “Odin’in atı” anlamına gelir.
@@ -5275,7 +5275,7 @@ Gilbert White 1789’da, fıtık tedavisi için içinden çocuk geçirilen ve ya
 
 URL: https://bitkitabani.com/minecicegi/
 Familya: Verbenaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Toprak üstü kısımlar
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Roma: Plinius’a göre Romalılarda hiçbir bitki “verbenaca” kadar ün kazanmamıştı: düşmanla görüşmeye giden elçiler onu taşır, Jüpiter’in sofrası ve evler onunla arındırılırdı.
@@ -5403,7 +5403,7 @@ Antep fıstığı iki evcikli bir ağaçtır ve kuşlarla bazı memelilerde gör
 
 URL: https://bitkitabani.com/mercimek/
 Familya: Fabaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Tohum
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Göbekli Tepe — yarım tohum: Göbekli Tepe’de 1950 litre toprağın yüzdürülmesinden çıkan tüm mercimek kalıntısı, tek bir tohumun yarısıdır. Reinder Neef bu yarım tohumun çapını ölçmüş: 2,1 milimetre, yani yabani mercimek sınırları içinde. Evcil mercimek değil.
@@ -5872,7 +5872,7 @@ Bitkinin yapısında silis (silisyum dioksit) olağandışı ölçüde bol — k
 
 URL: https://bitkitabani.com/kabakcekirdegi/
 Familya: Cucurbitaceae · Bölge: Anadolu ve Akdeniz, Kuzey Amerika · Kullanılan kısım: Tohum ve sabit yağı
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa — prostat ve mesane: Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu "geleneksel kullanım" başlığına koyuyor: iyi huylu prostat büyümesine ya da aşırı aktif mesaneye bağlı alt idrar yolu belirtilerinin hafifletilmesi — ciddi durumlar hekim tarafından dışlandıktan sonra. Bu koşul monografın kendi cümlesinde yazılı ve bu bitkide özellikle önemli, çünkü aynı belirtiler prostat kanserinin de belirtisi olabiliyor.
@@ -5940,7 +5940,7 @@ Arnika, bir bitkisel ürünün en titiz çalışmasının nasıl okunacağına i
 
 URL: https://bitkitabani.com/yabanmersini/
 Familya: Ericaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Meyve
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa — taze meyve: bacak ve kılcal damarlar: Avrupa İlaç Ajansı’nın iki ayrı monografı var ve ikisi farklı şeyler için. Taze meyve monografı iki endikasyon veriyor, ikisi de "geleneksel kullanım" başlığında: küçük toplardamar dolaşım bozukluklarına bağlı bacaklarda rahatsızlık ve ağırlık hissinin hafifletilmesi, ve deri kılcal damarlarının kırılganlığına bağlı belirtilerin hafifletilmesi.
@@ -6862,7 +6862,7 @@ TİTCK monografı bu bitkide bir ad uyarısını güvenlik bölümüne koymuş: 
 
 URL: https://bitkitabani.com/ayrikotu/
 Familya: Poaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Rizom
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa — idrar yollarının yıkanması: Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu "geleneksel kullanım" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak idrar miktarını artırıp idrar yollarının yıkanmasını sağlamak — bu partideki diğer iki bitkiyle aynı endikasyon.
@@ -7762,7 +7762,7 @@ Kataloğumuzda drogu "kökü ile birlikte bütün bitki" olarak tanımlanan tek 
 
 URL: https://bitkitabani.com/yabanyasemini/
 Familya: Solanaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: İlkbaharda yapraklanmadan önce toplanan 2–3 yıllık gövdeleri
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa — tek endikasyon: Avrupa İlaç Ajansı monografı tek endikasyonu "geleneksel kullanım" başlığına koyuyor: hafif yineleyen egzamanın belirtilerinin hafifletilmesi — yalnızca cilt üstü, infüzyon ya da dekoksiyonun oda sıcaklığında temiz bir sargıyla sürülmesi. 18 yaş altında belirlenmemiş; iki hafta. Ağızdan kullanım monografta yok.
@@ -7795,7 +7795,7 @@ Adı iki kez yanıltıyor. "Yaban yasemini" denir ama yaseminle hiç ilgisi yok;
 
 URL: https://bitkitabani.com/hintyagi/
 Familya: Euphorbiaceae · Bölge: Afrika, Asya ve Sibirya · Kullanılan kısım: Tohumlarından soğuk sıkımla elde edilen sabit yağ
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa — iyi bilinen kullanım: Avrupa İlaç Ajansı monografı hintyağını kataloğumuzda nadir görülen "iyi bilinen kullanım" kategorisine koyuyor: ara sıra görülen kabızlıkta kısa süreli laksatif. Günlük tek doz 2–5 g (2,1–5,3 ml); genellikle haftada 2–3 kez yeter; etki 2–6 saatte başlar. Gebelikte ve emzirirken kontrendike — çünkü doğumu etkileyebilir ve süte geçebilir.
@@ -7861,7 +7861,7 @@ Adı bir dönemin iddiasını taşıyor: "kutsanmış diken", Orta Çağ’da ve
 
 URL: https://bitkitabani.com/kirlangicotu/
 Familya: Papaveraceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Çiçekli toprak üstü kısımları; taze sütü (halk kullanımı)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa — monograf yok, kamu açıklaması var: Avrupa İlaç Ajansı’nın Bitkisel Tıbbi Ürünler Komitesi (HMPC) 13 Eylül 2011’de şu sonuca vardı: "ağızdan kullanımın yarar-zarar değerlendirmesi olumsuzdur" ve "söz konusu endikasyonda daha güvenli bitkisel ürünler mevcuttur." Gerekçe karaciğer: WHO veritabanında 56 olgu bildirimi, 124 karaciğer ve safra yolu istenmeyen etkisi (çoğu Almanya’dan); bazı ülkelerde ruhsatlar karaciğer toksisitesi nedeniyle geri çekilmiş. Komite günlük 2,5 mg alkaloit sınırının güvenli olduğu savını da ikna edici bulmadı.
@@ -7959,7 +7959,7 @@ Kataloğumuzun 250. bitkisi, resmî listelerin dışında bir bitki — ve bu bi
 
 URL: https://bitkitabani.com/geven/
 Familya: Fabaceae · Bölge: Anadolu ve Akdeniz, Asya ve Sibirya · Kullanılan kısım: Gövdesinden sızan zamk (kitre); çiçekli dalları bal ve otlak bitkisi olarak
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu — bozkırın dikenli yastığı: Geven, İç ve Doğu Anadolu bozkırının en tanıdık bitkisi: yere yapışık, dikenli, yastık biçiminde kümeler. Türkiye, *Astragalus* cinsinin dünyadaki çeşitlilik merkezlerinden; ülkede dört yüzden fazla tür var ve önemli bir kısmı başka hiçbir yerde yetişmiyor. Köylerde kök ve dallar yakacak, bitki hayvan otlağı, gövdesinden sızan zamk ise satılacak bir üründür.
@@ -8098,7 +8098,7 @@ Adı meyvesinden geliyor: olgunlaşan baklalar bir noktadan parmaklar gibi açı
 
 URL: https://bitkitabani.com/ballibaba/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Çiçekleri ve çiçekli dalları
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu ve Avrupa — adını baldan alan bitki: Ballıbaba, çit diplerinde ve nemli tarla kenarlarında açan, ısırgana benzeyen ama yakmayan bir bitki. Türkçe adı çiçeğin tabanındaki nektarı anlatıyor; çocukların çiçeği koparıp emmesi Anadolu’da ve Avrupa’da ortak bir alışkanlık. Avrupa halk hekimliğinde çiçeklerinden çay yapılmış; Türkiye’de de ballıbaba adıyla toplanıyor.
@@ -8196,7 +8196,7 @@ Karıştırma riski: ⚠️ Türkiye’de yabani şakayıklar (Paeonia mascula, 
 
 URL: https://bitkitabani.com/yilankoku/
 Familya: Apocynaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Kurutulmuş kökü
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - DSÖ monografı (1999): "Klinik veriyle desteklenen kullanım": hafif esansiyel hipertansiyon — genellikle sıvı tutulumunu önlemek için bir diüretikle birlikte. Farmakopelerde: sinir ve ruh hastalıklarında sakinleştirici. Monografın kontrendikasyon ve uyarı bölümleri bir reçeteli ilacınki kadar uzun: depresyon öyküsü (özellikle intihar eğilimi), MAO inhibitörü tedavisi, aktif peptik ülser, sinüs düğümü bozuklukları, ülseratif kolit, epilepsi, böbrek yetmezliği, elektrokonvülsif tedavi.
@@ -8263,7 +8263,7 @@ Türkçede "geven" bozkırın dikenli yastıklarının adı; Anadolu’da yüzle
 
 URL: https://bitkitabani.com/tavsankulagi/
 Familya: Apiaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Kurutulmuş kökü
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - DSÖ monografı (1999): "Klinik veriyle desteklenen kullanım": yok. Farmakopelerde ve geleneksel sistemlerde: grip ve soğuk algınlığına bağlı ateş, ağrı ve iltihap; göğüs ve böğür ağrısında ağrı kesici; amenore; özütleri kronik hepatit, nefrotik sendrom ve otoimmün hastalıklarda. Günlük 3–9 g. Yüksek dozda sedasyon yapar; araç ve makine kullanımında dikkat. Sık istenmeyen etkiler: halsizlik, uyuşukluk; yüksek dozda iştahsızlık, gaz ve karın şişkinliği.
@@ -8395,7 +8395,7 @@ Türkiye’de dereotu denince yaprak akla gelir; DSÖ monografı yaprağı hiç 
 
 URL: https://bitkitabani.com/sater/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Yaprakları ve çiçekli dalları (toprak üstü kısım); uçucu yağı
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu — baharat, çay ve halk ilacı: Sater Türkiye’nin birçok yerinde, Erzurum dahil, doğal olarak yetişir; buna karşın yaygın biçimde tarımı yapılmaz (Bairamian Danalou ve Özer, 2022). 2003 tarihli bir Journal of Ethnopharmacology makalesi, bitkinin Doğu Anadolu’da çeşitli enfeksiyon hastalıkları ve rahatsızlıklar için halk ilacı olarak kullanıldığını kaydeder. Satureja türleri Türkiye’de bitki çayı ve baharat olarak tüketilir (Satıl ve ark., 2008).
@@ -8424,7 +8424,7 @@ Gürcistan’da saterin yaprağından elde edilen kuru sulu ekstre, “Saturin�
 
 URL: https://bitkitabani.com/dagsateri/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Çiçekli toprak üstü kısımları; uçucu yağı
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Türkiye — kekik yerine baharat ve çay: Planta Medica’da 1998’de yayımlanan çalışma, Satureja cuneifolia’nın Türkiye’de kekik yerine kullanıldığını yazar. 2024 tarihli bir çalışma da bitkinin baharat, çay ve geleneksel ilaç olarak yaygın biçimde kullanıldığını belirtir. 2025 tarihli bir derleme (Records of Natural Products), Satureja cinsinin genel olarak mide-bağırsak şikâyetleri, solunum yolu sorunları ve ağrı için kullanıldığını aktarır; bu kullanım türe özgü olarak sınanmış değildir.
@@ -8454,7 +8454,7 @@ Aynı türün yağı, toplandığı yere göre iki ayrı kimyasal tipte çıkar:
 
 URL: https://bitkitabani.com/izmirkekigi/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Yaprakları ve çiçekli dalları (toprak üstü kısım); uçucu yağı ve sulu distilatı
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Türkiye — en çok ihraç edilen kekik: Mustafa Kemal Üniversitesi Tarım Bilimleri Dergisi’ndeki 2025 tarihli bir makaleye göre İzmir kekiği, Türkiye’de tarımı yapılan ya da doğadan toplanan kekik türleri içinde ihracat hacmi en yüksek olandır. Bitki hem doğadan toplanır hem tarlada yetiştirilir. Chemistry & Biodiversity’deki 2022 tarihli bir çalışma türün mutfak baharatı ve bitki çayı olarak kullanıldığını yazar.
@@ -8483,7 +8483,7 @@ Karıştırma riski: Türkiye’de “kekik” adı Origanum, Thymus, Thymbra ve
 
 URL: https://bitkitabani.com/suriyekekigi/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, Asya ve Sibirya · Kullanılan kısım: Yaprakları ve çiçekli uçları; uçucu yağı
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Levant — za‘tar karışımı ve mana‘işe: Plants dergisindeki 2021 tarihli derlemeye göre za‘tar hem bitkinin hem de ondan yapılan karışımın adıdır: kurutulup öğütülen yaprak ve çiçekler susam, sumak ve tuzla karıştırılır. Karışım kahvaltıda zeytinyağıyla birlikte “man‘ouşe” denen pideye benzer hamurun üzerine sürülür, yemeklerde de çeşni olarak kullanılır. FAO–DSÖ Codex Alimentarius’un 2017 tarihli za‘tar standardına göre “geniş yapraklı ham za‘tar” en az yüzde 75 oranında Origanum syriacum içermelidir.
@@ -8645,7 +8645,7 @@ Nobel Vakfı’nın anlatımına göre Tu Youyou’nun ekibi bu bitkiye ulaşmad
 
 URL: https://bitkitabani.com/karabugday/
 Familya: Polygonaceae · Bölge: Asya ve Sibirya, Avrupa · Kullanılan kısım: Tanesi (un ve yarma olarak); çiçekli toprak üstü kısımları (çay); tane kabuğu (yastık dolgusu)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Çin ve Doğu Asya — köken ve gündelik besin: Karabuğday Çin kökenli bir tarla bitkisidir ve oradan Avrasya’ya yayılmıştır. 2023’te *New Phytologist*’te yayımlanan polen çalışması, Güneybatı Çin’de yaklaşık 4.000 yıl önce karabuğday poleninin belirgin biçimde arttığını ve bunun ekime işaret ettiğini bildiriyor. Japonya, Kore ve Çin’in karabuğday tüketen bölgelerinde gündelik bir besindir; 2021 tarihli bir derleme karabuğday alerjisinin en çok bu ülkelerde izlendiğini yazıyor.
@@ -8675,7 +8675,7 @@ Güneybatı Çin’den alınan yaklaşık 12.800 yıllık polen kaydı, karabuğ
 
 URL: https://bitkitabani.com/ispanak/
 Familya: Amaranthaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Yaprakları (taze ya da pişmiş)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - İran ve Orta Asya — köken: Kew’in Plants of the World Online kaydına göre ıspanağın doğal yayılışı İran’dan Orta Asya üzerinden Batı Pakistan’a uzanır. Tek ya da iki yıllıktır ve esas olarak ılıman kuşakta yetişir. Bugün dünyanın pek çok yerinde yaprak sebzesi olarak ekiliyor.
@@ -8743,7 +8743,7 @@ Baytop’un 1979’da incelediği Sapanca ve Yeniçağa bitkileri mayıs-haziran
 
 URL: https://bitkitabani.com/seftali/
 Familya: Rosaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Meyvesi (besin); çekirdek içi (Çin ve Japon geleneksel tıbbında drog)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Çin — evcilleştirme: Şeftali Çin kökenlidir. 2014’te *PLoS One*’da yayımlanan arkeoloji çalışması, Zhejiang eyaletinde bulunan şeftali çekirdeklerinin kullanımı günümüzden yaklaşık 8.000 yıl öncesine taşıdığını gösterdi. Yazarlar aşağı Yangzi vadisinin erken seçilim ve evcilleştirme bölgesi olduğunu, sürecin en az 7.500 yıl önce başladığını öne sürüyor. Bugünkü kültür biçimlerine en çok benzeyen ilk çekirdekler Liangzhu kültürüne (yaklaşık 5.300–4.300 yıl önce) aittir.
@@ -8772,7 +8772,7 @@ Tür adındaki persica Latince "İran’a ait" demektir. Oysa arkeolojik kanıtl
 
 URL: https://bitkitabani.com/yenidunya/
 Familya: Rosaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Meyvesi (besin); kurutulmuş yaprakları (Çin ve Japon geleneksel tıbbı)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Çin — pipaye, öksürük yaprağı: Yenidünyanın kurutulmuş yaprakları Çin bitkisel tıbbında yaygın kullanılır. 2022 tarihli bir derleme (*Journal of Ethnopharmacology*) geleneksel kullanım alanlarını şöyle sayıyor: akciğer iltihabına bağlı öksürük, astım ve öksürüğe bağlı nefes darlığı, mide rahatsızlığından kaynaklanan bulantı, huzursuzluk ve susuzluk. 2016 tarihli bir derlemeye göre bitkinin farklı organları Çin’de binlerce yıldır halk ilacı olarak kayıtlıdır.
@@ -8801,7 +8801,7 @@ Yenidünyanın tür adı japonica, yani "Japonya’ya ait"; oysa Kew kaydına g�
 
 URL: https://bitkitabani.com/limon/
 Familya: Rutaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Meyvesi ve suyu; meyve kabuğu ve kabuktan elde edilen uçucu yağ
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Güneydoğu Asya — turunçgillerin kökeni: 2018’de *Nature*’da yayımlanan genom çalışması 60 turunçgil örneğini inceleyerek on doğal tür tanımladı ve cinsin geç Miyosen’de Güneydoğu Asya’da hızla çeşitlendiğini öne sürdü. Limon bu doğal türlerden biri değil, onların melezidir. Kew’in Plants of the World Online kaydı ebeveynlerini şadok, ağaç kavunu ve mandalina olarak veriyor.
@@ -8831,7 +8831,7 @@ James Lind iskorbüt denemesini 1747’de yaptı; İngiliz Donanması turunçgil
 
 URL: https://bitkitabani.com/portakal/
 Familya: Rutaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Meyvesi ve suyu; meyve kabuğu ve kabuktan elde edilen uçucu yağ
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Asya — bir melezin kökeni: Portakal doğal bir tür değil, bir melezdir. 2013’te *Nature Genetics*’te yayımlanan taslak genom çalışması, tatlı portakalın şadok ile mandalina arasındaki bir geri melezden kaynaklandığına dair kanıt sundu; çalışma 29.445 protein kodlayan gen öngördü. 2018 tarihli *Nature* çalışması da turunçgil cinsinin Güneydoğu Asya’da çeşitlendiğini ve tatlı portakal ile mandalinalar arasında geniş bir akrabalık ağı bulunduğunu gösterdi.
@@ -8865,7 +8865,7 @@ Portakal bir tür değil, şadok ile mandalinanın geri melezidir (*Nature Genet
 
 URL: https://bitkitabani.com/yabanikekik/
 Familya: Lamiaceae · Bölge: Avrupa, Asya ve Sibirya · Kullanılan kısım: Çiçekli toprak üstü kısımları (taze ya da kurutulmuş); uçucu yağı
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa — öksürük ve soğuk algınlığı otu: Yabani kekiğin çiçekli dalları Avrupa halk hekimliğinde en çok solunum ve sindirim yakınmalarında kullanılmıştır. 2015 tarihli bir derleme (Jarić ve ark.), British Herbal Pharmacopoeia’nın bitki için bronşit, bronş nezlesi, boğaz ağrısı ve özellikle boğmaca endikasyonlarını saydığını aktarır. Aynı derlemeye göre bitki, öksürük kesici hazır karışımların ve soğuk algınlığı damlalarının bileşenidir. Bunlar geleneksel kullanımlardır; kanıtlanmış etki anlamına gelmez.
@@ -8895,7 +8895,7 @@ Tür adı serpyllum, Jarić ve arkadaşlarının derlemesine göre Yunanca “s�
 
 URL: https://bitkitabani.com/sunanesi/
 Familya: Lamiaceae · Bölge: Avrupa, Anadolu ve Akdeniz, Asya ve Sibirya, Afrika · Kullanılan kısım: Toprak üstü kısımları (yaprak ve çiçekli dallar); uçucu yağı
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa ve Akdeniz — soğuk algınlığı ve mide için nane: 2024 tarihli eleştirel bir derleme (Pires ve ark.), su nanesinin halk hekimliğinde uzun süredir, en çok soğuk algınlığı gibi solunum yolu rahatsızlıklarında kullanıldığını yazar. Cezayir kaynaklı 2024 tarihli bir çalışma, bitkinin dünyada sindirim ve akciğer yakınmaları ile sara ve depresyon gibi bazı ruhsal ve sinirsel durumlar için halk ilacı ve işlevsel gıda olarak kullanıldığını aktarır. Bunlar geleneksel kullanımlardır.
@@ -8992,7 +8992,7 @@ Karıştırma riski: Bahçelerde “kedi nanesi” (catmint) adıyla satılan s�
 
 URL: https://bitkitabani.com/yersarmasigi/
 Familya: Lamiaceae · Bölge: Avrupa, Anadolu ve Akdeniz, Asya ve Sibirya · Kullanılan kısım: Çiçekli toprak üstü kısımları
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Avrupa — soğuk algınlığı ve mide için halk otu: Letonya’da yürütülen 2022 tarihli bir çalışma (Sile ve ark.), bitkinin toprak üstü kısımlarının halk hekimliğinde yüzyıllardır soğuk algınlığı, astım, bronşit, mide hastalıkları, şeker hastalığı ve iltihaplı durumlarda kullanıldığını aktarır. Hırvatistan kaynaklı çalışmalar (Šeremet ve ark.) bitkiyi kuşaklardır kullanılan “geleneksel bir bitki” olarak tanımlar. Bunlar geleneksel kullanımlardır; insanlarda sınanmamıştır.
@@ -9021,7 +9021,7 @@ Letonya’da yapılan çalışma bu yabani otun organik tarımda yetiştirilebil
 
 URL: https://bitkitabani.com/gelinotu/
 Familya: Lamiaceae · Bölge: Avrupa, Anadolu ve Akdeniz, Asya ve Sibirya, Kuzey Amerika · Kullanılan kısım: Çin tıbbında kurutulmuş meyveli başak; Avrupa’da çiçekli toprak üstü kısımları
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Çin tıbbı — xiakucao: 2022 tarihli bir derleme (Pan ve ark.), bitkinin ilk kez Doğu Han dönemine (MS 25–220) tarihlenen Shennong materia medica’sında anıldığını ve sıraca, guatr ile baş yaraları için önerildiğini aktarır. Çin Farmakopesi’nin 2020 baskısı drogu göz kızarıklığı ve ağrısı, baş ağrısı ve baş dönmesi, meme apsesi, sıraca ve yüksek tansiyon için sayar. Bunlar geleneksel Çin tıbbının kendi kavramlarına dayanan kullanımlardır.
@@ -9120,7 +9120,7 @@ Kurt ayağının tiroit üzerindeki etkisi 70 yılı aşkın süredir araştır�
 
 URL: https://bitkitabani.com/chia/
 Familya: Lamiaceae · Bölge: Kuzey Amerika · Kullanılan kısım: Tohum (bütün ya da öğütülmüş)
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Mezoamerika — temel besin ve ilaç bitkisi: Economic Botany dergisinde 2003’te yayımlanan etnobotanik derleme, chia’yı Kolomb öncesi Mezoamerika’nın önemli bir temel besini ve ilaç bitkisi olarak tanımlar. Aynı derleme, bitkinin horozibiği (amarant) ve kazayağı türlerine göre çok daha az araştırıldığını belirtir. Yazar, 16. yüzyıl Meksika kodekslerindeki kayıtları sonraki yayınlarla karşılaştırmıştır.
@@ -9184,7 +9184,7 @@ Karıştırma riski: ⚠️ Teucrium türleri (Teucrium canadense ve Teucrium ch
 
 URL: https://bitkitabani.com/ananaspapatyasi/
 Familya: Asteraceae · Bölge: Kuzey Amerika, Avrupa · Kullanılan kısım: Çiçekli toprak üstü kısımları
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika yerlileri — böcek kovucu ve koku: PLoS One’da 2018’de yayımlanan çalışma, bitkinin Karaayak (Blackfoot) halkı ve Kuzey Amerika’nın başka yerli toplulukları tarafından böcek kovucu olarak kullanıldığının belgelendiğini yazar. Aynı çalışmaya göre çeşitli yerli halklar bitkiyi tıbbi amaçla ve güzel koku olarak da kullanmıştır. Native Plant Trust’ın flora sayfası da bitkiyi yerlilerin kullandığı tıbbi ve aromatik bir bitki olarak anar.
@@ -9213,7 +9213,7 @@ Estonya’nın güneydoğusuna ait 1888–1996 arası halkbilim kayıtlarında, 
 
 URL: https://bitkitabani.com/aycicegi/
 Familya: Asteraceae · Bölge: Kuzey Amerika, Anadolu ve Akdeniz · Kullanılan kısım: Tohum (çekirdek) ve tohum yağı; yağı alınmış küspesi hayvan yemi
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Amerika — yerli tarımın evcilleştirdiği bitki: PNAS’ta 2006’da yayımlanan değerlendirme, ayçiçeğini Iva annua (İngilizce marshelder), kazayağı ve kabakla birlikte Amerika Birleşik Devletleri’nin doğusunda bağımsız olarak evcilleştirilen dört bitkiden biri sayar. Aynı yazı bu bölgeyi dünyanın bağımsız evcilleştirme merkezlerinden biri olarak doğrular. Ayçiçeği bugün yağ bitkisi olarak bütün dünyaya yayılmıştır.
@@ -9379,7 +9379,7 @@ Türkçede bu bitkinin adı yok ama cinsinin var: Anadolu’da yetişen yerli Sc
 
 URL: https://bitkitabani.com/yabanihunnap/
 Familya: Rhamnaceae · Bölge: Afrika, Anadolu ve Akdeniz · Kullanılan kısım: Meyve; geleneksel kullanımda ayrıca yaprak, kök ve kök kabuğu
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Kuzey Afrika — meyve ve halk hekimliği: Pharmaceuticals dergisinde 2023’te yayımlanan kapsamlı derleme, Ziziphus lotus’un Akdeniz kuşağında yayılan bir tür olduğunu ve geleneksel olarak şeker hastalığı, sindirim sorunları, idrar yolu şikâyetleri, enfeksiyonlar, kalp-damar rahatsızlıkları, sinir sistemi hastalıkları ve deri sorunlarında kullanıldığını yazar. Derleme bu kullanımları literatür taramasıyla toplamıştır; etkililik iddiası taşımaz.
@@ -9440,7 +9440,7 @@ Kuzey Afrika’nın yarı çöl bozkırlarında kilometrelerce uzanan gümüşi 
 
 URL: https://bitkitabani.com/firavuninciri/
 Familya: Moraceae · Bölge: Afrika, Anadolu ve Akdeniz · Kullanılan kısım: Meyve; geleneksel kullanımda ayrıca yaprak, kabuk ve sütü
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Eski Mısır — tapınaktan tabuta: Aswan Edebiyat Fakültesi Dergisi’nde 2024’te yayımlanan çalışmaya göre firavun inciri eski Mısır’ın en önemli ağaçlarından biriydi. Tanrıça Hathor "fıravun incirinin hanımı" diye anılır. Ağacın odunu tabut yapımında kullanılmış, meyvesi sunu masalarının başlıca öğelerinden olmuş ve kalıntıları Mısır kazı alanlarında bulunmuştur. Aynı çalışma meyvenin olgunlaşması ve böceklerden korunması için çizilmesi gerektiğini de kaydeder.
@@ -9499,7 +9499,7 @@ Yere değen her süpürge aslında bir tahıl bitkisinin çiçek salkımıdır: 
 
 URL: https://bitkitabani.com/yerbademi/
 Familya: Cyperaceae · Bölge: Afrika, Avrupa · Kullanılan kısım: Toprak altı yumruları
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Valensiya — horchata de chufa: İspanya’nın Valensiya bölgesinde yumrular suda ıslatılıp ezilerek "horchata de chufa" adlı sütümsü içecek yapılır. Foods dergisinde 2022’de yayımlanan derleme, yumrudan süt, atıştırmalık, içecek ve glutensiz ekmek üretildiğini kaydeder.
@@ -9527,7 +9527,7 @@ Aynı yumru hem aranan bir besin hem de dünyanın en zor yok edilen tarla yaban
 
 URL: https://bitkitabani.com/karasusam/
 Familya: Pedaliaceae · Bölge: Afrika · Kullanılan kısım: Yaprak (sebze olarak); tohum
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Batı ve Orta Afrika — sümüksü yaprak sebzesi: Economic Botany’de 2018’de yayımlanan derleme, Afrika’da susamgillerin yabani ve kültür türlerinin yapraklarının sebze olarak toplandığını ve bu yaprakların protein, yağ, kalsiyum ve demir içeriğiyle kuru tahıl yemeklerinin yanında tüketildiğini yazar. Aynı derleme yaprakların suda çözünen müsilajını bir lif kaynağı olarak tanımlar ve çok sayıda Afrika yerel adının doğrudan yaprağın sümüksü dokusuna gönderme yaptığını kaydeder. Derleme, bu yaprakların kullanımını keşfedenlerin tahıl yemeğinin yanına yeşillik toplayan kadınlar olduğunu belirtir.
@@ -9651,7 +9651,7 @@ Kuraklığa dayanan bitki, tam kuraklıkta tehlikeli oluyor: konzo salgınları 
 
 URL: https://bitkitabani.com/yerfistigi/
 Familya: Fabaceae · Bölge: Amazon · Kullanılan kısım: Tohum
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Güney Amerika — ekilen fıstığın kökeni: Yer fıstığı Güney Amerika kökenli bir kültür bitkisidir; bugün dünyanın sıcak kuşağında yağ, protein ve çerez için ekilir. Dayanak alınan kaynaklar bitkiyi bir ilaç bitkisi olarak değil, gıda ve alerjen olarak ele alır.
@@ -9775,7 +9775,7 @@ Acılığıyla tanınan bu Amazon ağacının insanda kontrollü çalışmayla s
 
 URL: https://bitkitabani.com/ananas/
 Familya: Bromeliaceae · Bölge: Amazon · Kullanılan kısım: Meyve; eczacılıkta gövde ve meyveden elde edilen enzim karışımı (bromelain)
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Güney Amerika — meyve olarak: Food Research International’daki derleme ananası tropik bir meyve olarak tanıtır, mineral ve vitamin bakımından zengin olduğunu, muz ve turunçgillerin ardından dünyada en çok talep gören üçüncü meyve olduğunu yazar. Aynı derleme meyvenin kokusunu veren çok sayıda uçucu bileşiği ve gıda sanayisinde işlenme biçimlerini ele alır.
@@ -9803,7 +9803,7 @@ Ananasın tıpta en çok çalışılan yanı tadı değil enzimi: bromelain üze
 
 URL: https://bitkitabani.com/carkifelekmeyvesi/
 Familya: Passifloraceae · Bölge: Amazon · Kullanılan kısım: Meyve; çalışmalarda ayrıca kabuk unu ve tohum özütü
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Tropik ve astropik bölgeler — meyve olarak: Frontiers in Pharmacology’deki derleme, bitkinin dünyanın tropik ve astropik bölgelerinde yaygın olarak yetiştiğini ve dengeli besin değeri ile yaygınlaştığını yazar. Derlemeye göre bitkinin farklı kısımlarından 110’dan fazla bileşik tanımlanmıştır; en büyük payı flavonoitler ve triterpenoitler tutar.
@@ -9928,7 +9928,7 @@ Acı patates türleri, yani yüksek glikoalkaloitli olanlar, And’larda atılma
 
 URL: https://bitkitabani.com/domates/
 Familya: Solanaceae · Bölge: And Dağları, Kuzey Amerika · Kullanılan kısım: Olgun meyve
-Bilimsel kanıt: Sınırlı · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - And kıyısı — yabani atası ve ilk seçim: BMC Genomics’te 2015’te yayımlanan çalışma 1.008 domates aksesyonunu inceledi ve meyve ağırlığının, Mezoamerika’da evcilleştirmeden önce Ekvador ile kuzey Peru’nun And bölgesinde yarı-evcil biçim üzerinde güçlü biçimde seçildiğini buldu. Yani bitkinin ilk insan eliyle değiştirilmesi And kıyı kuşağında olmuş.
@@ -10080,7 +10080,7 @@ Huacatay And mutfağının otu ama Türkiye’nin de yabancı bitkisi: Türkiye�
 
 URL: https://bitkitabani.com/cerimoya/
 Familya: Annonaceae · Bölge: And Dağları, Kuzey Amerika · Kullanılan kısım: Olgun meyve eti
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - And’lar ve Mezoamerika — Kolomb öncesi meyve: Tür Kolomb öncesi kültürlerin gıda kaynağı olarak kullandığı bir meyve ağacıdır. 2012’de PLoS ONE’da yayımlanan çeşitlilik haritalaması, allel zenginliğinin ve beklenen heterozigotluğun en yüksek olduğu yeri güney Ekvador ve kuzey Peru olarak verir; Bolivya ve güney Peru’da çeşitlilik anlamlı biçimde düşüktür.
@@ -10140,7 +10140,7 @@ Tür adı eski literatürde *Datura sanguinea* olarak geçer ve bu yalnız bir a
 
 URL: https://bitkitabani.com/buyukhiltan/
 Familya: Apiaceae · Bölge: Anadolu ve Akdeniz, Afrika, Avrupa · Kullanılan kısım: Kurutulmuş olgun meyveleri
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - DSÖ monografı — klinik veriyle desteklenen kullanım: Dünya Sağlık Örgütü monografı (Cilt 3, 2007) bu bitkiyi kataloğumuzda nadir görülen bir yere koyuyor: klinik veriyle desteklenen kullanım: sedef ve vitiligo gibi deri hastalıklarının tedavisi. Nedeni meyvedeki furanokumarinler — başta ksantotoksin (8-metoksipsoralen) — ve bunların UVA ışığıyla birlikte kullanıldığı fotokemoterapi (PUVA). Geleneksel tıpta: adet düzenleyici, idrar söktürücü; cüzzam, böbrek taşı, idrar yolu enfeksiyonu.
@@ -10396,7 +10396,7 @@ Adında "biber" geçer, tadı da biberi andırır, ama biberle akraba değildir:
 
 URL: https://bitkitabani.com/kakaduerigi/
 Familya: Combretaceae · Bölge: Okyanusya · Kullanılan kısım: Meyve (taze, dondurulmuş ya da toz hâlinde)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Besin olarak — C vitamini bakımından zengin bir meyve: Meat Science’ta 2023’te yayımlanan çalışma meyve tozunun bileşimini ölçmüştür: toplam fenol içeriği kuru ağırlıkta 100 gram başına 13,9 gram gallik asit eşdeğeri, C vitamini ise L-askorbik asit olarak 12,05 gram ve dehidroaskorbik asit olarak 0,5 gramdır. Molecules dergisinde aynı yıl yayımlanan çalışma meyve tozunu işlevsel gıda bileşeni olarak değerlendirir ve türün Avustralya’ya özgü olduğunu, yüksek C vitamini ve güçlü antioksidan özellikleriyle ilgi gördüğünü yazar.
@@ -10745,7 +10745,7 @@ Aspir üç ayrı hayat yaşamış bir bitki: önce boya (kumaşlara kırmızı v
 
 URL: https://bitkitabani.com/guzelavratotu/
 Familya: Solanaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Yaprakları ve kökü (ilaç hammaddesi); meyvesi (zehirlenme kaynağı)
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Modern tıp — atropin ve skopolamin: Bitkinin tropan alkaloitleri — atropin, hiyosiyamin, skopolamin — modern farmakolojinin temel ilaçlarıdır: atropin göz muayenesinde göz bebeğini büyütmek, ameliyat öncesi salgıları azaltmak, kalp yavaşlamasını ve organofosfat (böcek ilacı, sinir gazı) zehirlenmesini tedavi etmek için kullanılır ve Dünya Sağlık Örgütü temel ilaç listesindedir; skopolamin yol tutmasına karşı bantta. Bu ilaçlar bugün sentezle de üretilir, ama kaynağı ve adı bu bitkidir.
@@ -10878,7 +10878,7 @@ Avokado üzerine en sağlam kanıt, avokadonun kendisine değil yağının "sabu
 
 URL: https://bitkitabani.com/peygambercicegi/
 Familya: Asteraceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Çiçek (*Cyani flos*) — dil şeklindeki kenar çiçekleri.
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Göz iltihabı: Macar etnobotanik literatürünün 1578–2021 arasını tarayan 2022 tarihli bir derleme, bu türün en sık göz iltihabını iyileştirmek için kullanıldığını yazar. Derleme aynı taramada gelincik ve hezaren için başka kullanımlar bulmuştur; peygamber çiçeğini ayıran şey göz kullanımının baskınlığıdır. Bu bir geleneksel kayıttır: aynı derleme insanda yapılmış bir denemeye atıf vermez.
@@ -11056,7 +11056,7 @@ Menengiç kahvesi kahve değil, bıttım sabunu da bıttım değil: ikisi aynı 
 
 URL: https://bitkitabani.com/kopekuzumu/
 Familya: Solanaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Olgun meyvesi (bazı kültürlerde besin); yaprakları ve toprak üstü kısmı (Çin tıbbı)
-Bilimsel kanıt: Geleneksel · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Anadolu — tarla yabancı otu ve halk ilacı: Köpek üzümü Anadolu’nun her bahçesinde biten bir yabancı ot; siyah meyvesi çocuklar tarafından yenir ve adı ("köpek", "it") küçümseyici — yani "yenmez" demek. Halk hekimliğinde yaprağı lapa olarak çıban, yanık ve egzamaya sürülmüş; iç kullanımı Anadolu’da yaygın değil. 2026 Planta Medica derlemesi S. nigrum’u güzelavrat otu ve yaban yasemini ile birlikte "Avrupa, Kuzey Afrika ve Batı Asya’nın üç zehirli patlıcangili" olarak ele alıyor.
@@ -11191,7 +11191,7 @@ Roma’nın altınını Hindistan’a akıtan, Vasco da Gama’yı Ümit Burnu�
 
 URL: https://bitkitabani.com/tutun/
 Familya: Solanaceae · Bölge: Kuzey Amerika, Amazon, And Dağları, Anadolu ve Akdeniz · Kullanılan kısım: Yaprakları (kurutulmuş, fermente)
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Amerika — kutsal bitki: Tütün Amerika kıtasının kutsal bitkisidir: Kuzey Amerika yerli halklarında pipo ve tütün sunusu barış, dua ve antlaşmanın maddesi; Orta Amerika’da Maya ritüellerinde; Güney Amerika’da şamanın temel aracı — Wilbert’in 1987 tarihli ethnografyası tütünün yüzlerce toplumda içilerek, çiğnenerek, burna çekilerek, lavman ve merhem olarak büyüsel-dinsel kullanımını belgeliyor. Amazon mestizo şamanlığında tütün dumanı hastayı ve bitkileri "temizler" (Luna 1984); orada kullanılan tür çoğunlukla güçlü akraba mapachodur, ama N. tabacum da sunuda ve dumanda yer alır.
@@ -11225,7 +11225,7 @@ Kuzey Amerika’da antlaşma pipolarında, Amazon’da şamanın dumanında, Osm
 
 URL: https://bitkitabani.com/kava/
 Familya: Piperaceae · Bölge: Okyanusya · Kullanılan kısım: Kurutulmuş rizomu (kökgövdesi)
-Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Pasifik — yaqona töreni: Kava Polinezya, Melanezya ve Mikronezya’nın tören içeceğidir: rizom ezilip ya da çiğnenip suyla karıştırılır, hindistancevizi kabuğundan sırayla içilir. Fiji’de yaqona töreni misafir karşılama ve anlaşmanın, Tonga ve Samoa’da şeflik meclisinin, Vanuatu’da akşam "nakamal"ının maddesi. Etkisi alkole benzemez: gevşeme, dil uyuşması, berrak zihin. 3000 yıllık Lapita kültürüne kadar izlenen bir gelenek.

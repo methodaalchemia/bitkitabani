@@ -15,27 +15,27 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Üzerlik (Peganum harmala)](https://bitkitabani.com/uzerlik/): Yüksek risk, kanıt: geleneksel
 - [Sedef otu (Ruta graveolens)](https://bitkitabani.com/sedef/): Yüksek risk, kanıt: geleneksel
 - [Sığla ağacı (Liquidambar orientalis)](https://bitkitabani.com/sigla/): Dikkat, kanıt: sınırlı
-- [Isırgan (Urtica dioica)](https://bitkitabani.com/isirgan/): Genelde güvenli, kanıt: sınırlı
-- [Salep (Orchis)](https://bitkitabani.com/salep/): Genelde güvenli, kanıt: geleneksel
-- [Kekik (Thymus)](https://bitkitabani.com/kekik/): Genelde güvenli, kanıt: sınırlı
+- [Isırgan (Urtica dioica)](https://bitkitabani.com/isirgan/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Salep (Orchis)](https://bitkitabani.com/salep/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Kekik (Thymus)](https://bitkitabani.com/kekik/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Adaçayı (Salvia fruticosa)](https://bitkitabani.com/adacayi/): Dikkat, kanıt: sınırlı
-- [Ihlamur (Tilia tomentosa)](https://bitkitabani.com/ihlamur/): Genelde güvenli, kanıt: geleneksel
-- [Papatya (Matricaria chamomilla)](https://bitkitabani.com/papatya/): Genelde güvenli, kanıt: sınırlı
+- [Ihlamur (Tilia tomentosa)](https://bitkitabani.com/ihlamur/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Papatya (Matricaria chamomilla)](https://bitkitabani.com/papatya/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Sarı kantaron (Hypericum perforatum)](https://bitkitabani.com/kantaron/): Dikkat, kanıt: klinik
-- [Ebegümeci (Malva sylvestris)](https://bitkitabani.com/ebegumeci/): Genelde güvenli, kanıt: geleneksel
-- [Melisa (Melissa officinalis)](https://bitkitabani.com/melisa/): Genelde güvenli, kanıt: sınırlı
-- [Biberiye (Salvia rosmarinus)](https://bitkitabani.com/biberiye/): Genelde güvenli, kanıt: geleneksel
-- [Lavanta (Lavandula angustifolia)](https://bitkitabani.com/lavanta/): Genelde güvenli, kanıt: klinik
-- [Çörek otu (Nigella sativa)](https://bitkitabani.com/corekotu/): Genelde güvenli, kanıt: sınırlı
-- [Kuşburnu (Rosa canina)](https://bitkitabani.com/kusburnu/): Genelde güvenli, kanıt: sınırlı
+- [Ebegümeci (Malva sylvestris)](https://bitkitabani.com/ebegumeci/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Melisa (Melissa officinalis)](https://bitkitabani.com/melisa/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Biberiye (Salvia rosmarinus)](https://bitkitabani.com/biberiye/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Lavanta (Lavandula angustifolia)](https://bitkitabani.com/lavanta/): Güvenlik notuna bakın, kanıt: klinik
+- [Çörek otu (Nigella sativa)](https://bitkitabani.com/corekotu/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Kuşburnu (Rosa canina)](https://bitkitabani.com/kusburnu/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Alıç (Crataegus monogyna)](https://bitkitabani.com/alic/): Dikkat, kanıt: sınırlı
 - [Meyan kökü (Glycyrrhiza glabra)](https://bitkitabani.com/meyan/): Dikkat, kanıt: sınırlı
 - [Rezene (Foeniculum vulgare)](https://bitkitabani.com/rezene/): Dikkat, kanıt: sınırlı
-- [Defne (Laurus nobilis)](https://bitkitabani.com/defne/): Genelde güvenli, kanıt: geleneksel
+- [Defne (Laurus nobilis)](https://bitkitabani.com/defne/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Mürver (Sambucus nigra)](https://bitkitabani.com/murver/): Dikkat, kanıt: sınırlı
-- [Karahindiba (Taraxacum officinale)](https://bitkitabani.com/karahindiba/): Genelde güvenli, kanıt: geleneksel
+- [Karahindiba (Taraxacum officinale)](https://bitkitabani.com/karahindiba/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Hayıt (Vitex agnus-castus)](https://bitkitabani.com/hayit/): Dikkat, kanıt: klinik
-- [Sakız ağacı (Pistacia lentiscus)](https://bitkitabani.com/sakiz/): Genelde güvenli, kanıt: sınırlı
+- [Sakız ağacı (Pistacia lentiscus)](https://bitkitabani.com/sakiz/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Ardıç (Juniperus excelsa)](https://bitkitabani.com/ardic/): Dikkat, kanıt: geleneksel
 - [Pelin (Artemisia absinthium)](https://bitkitabani.com/pelin/): Dikkat, kanıt: sınırlı
 - [Haşhaş (Papaver somniferum)](https://bitkitabani.com/hashas/): Yüksek risk, kanıt: klinik
@@ -46,39 +46,39 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Chacruna (Psychotria viridis)](https://bitkitabani.com/chacruna/): Yüksek risk, kanıt: geleneksel
 - [San Pedro (Echinopsis pachanoi)](https://bitkitabani.com/sanpedro/): Yüksek risk, kanıt: geleneksel
 - [Koka (Erythroxylum coca)](https://bitkitabani.com/koka/): Dikkat, kanıt: geleneksel
-- [Maca (Lepidium meyenii)](https://bitkitabani.com/maca/): Genelde güvenli, kanıt: sınırlı
+- [Maca (Lepidium meyenii)](https://bitkitabani.com/maca/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Muña (Minthostachys mollis)](https://bitkitabani.com/muna/): Dikkat, kanıt: geleneksel
-- [Palo santo (Bursera graveolens)](https://bitkitabani.com/palosanto/): Genelde güvenli, kanıt: geleneksel
+- [Palo santo (Bursera graveolens)](https://bitkitabani.com/palosanto/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Mapacho (Nicotiana rustica)](https://bitkitabani.com/mapacho/): Yüksek risk, kanıt: geleneksel
 - [Kedi tırnağı (Uncaria tomentosa)](https://bitkitabani.com/unadegato/): Dikkat, kanıt: sınırlı
-- [Sangre de grado (Croton lechleri)](https://bitkitabani.com/sangre/): Genelde güvenli, kanıt: sınırlı
+- [Sangre de grado (Croton lechleri)](https://bitkitabani.com/sangre/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Chuchuhuasi (Maytenus macrocarpa)](https://bitkitabani.com/chuchuhuasi/): Dikkat, kanıt: geleneksel
 - [Kınakına (Cinchona officinalis)](https://bitkitabani.com/kinin/): Yüksek risk, kanıt: klinik
 - [Chanca piedra (Phyllanthus niruri)](https://bitkitabani.com/chanca/): Dikkat, kanıt: sınırlı
 - [Toé (Brugmansia suaveolens)](https://bitkitabani.com/toe/): Yüksek risk, kanıt: geleneksel
-- [Guayusa (Ilex guayusa)](https://bitkitabani.com/guayusa/): Genelde güvenli, kanıt: geleneksel
-- [Achiote (Bixa orellana)](https://bitkitabani.com/achiote/): Genelde güvenli, kanıt: geleneksel
-- [Kakao (Theobroma cacao)](https://bitkitabani.com/kakao/): Genelde güvenli, kanıt: sınırlı
+- [Guayusa (Ilex guayusa)](https://bitkitabani.com/guayusa/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Achiote (Bixa orellana)](https://bitkitabani.com/achiote/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Kakao (Theobroma cacao)](https://bitkitabani.com/kakao/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Matico (Piper aduncum)](https://bitkitabani.com/matico/): Dikkat, kanıt: geleneksel
 - [Sinek mantarı (Amanita muscaria)](https://bitkitabani.com/sinekmantari/): Yüksek risk, kanıt: geleneksel
-- [Ak adaçayı (Salvia apiana)](https://bitkitabani.com/akadacayi/): Genelde güvenli, kanıt: geleneksel
-- [Nane (Mentha × piperita)](https://bitkitabani.com/nane/): Genelde güvenli, kanıt: klinik
-- [Zeytin yaprağı (Olea europaea)](https://bitkitabani.com/zeytin/): Genelde güvenli, kanıt: sınırlı
-- [Sumak (Rhus coriaria)](https://bitkitabani.com/sumak/): Genelde güvenli, kanıt: sınırlı
-- [Nar (Punica granatum)](https://bitkitabani.com/nar/): Genelde güvenli, kanıt: sınırlı
+- [Ak adaçayı (Salvia apiana)](https://bitkitabani.com/akadacayi/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Nane (Mentha × piperita)](https://bitkitabani.com/nane/): Güvenlik notuna bakın, kanıt: klinik
+- [Zeytin yaprağı (Olea europaea)](https://bitkitabani.com/zeytin/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Sumak (Rhus coriaria)](https://bitkitabani.com/sumak/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Nar (Punica granatum)](https://bitkitabani.com/nar/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Yarpuz (Mentha pulegium)](https://bitkitabani.com/yarpuz/): Yüksek risk, kanıt: geleneksel
 - [Civanperçemi (Achillea millefolium)](https://bitkitabani.com/civanpercemi/): Dikkat, kanıt: geleneksel
 - [Ökse otu (Viscum album)](https://bitkitabani.com/okseotu/): Yüksek risk, kanıt: sınırlı
-- [Kapari (Capparis spinosa)](https://bitkitabani.com/kapari/): Genelde güvenli, kanıt: geleneksel
-- [Hatmi (Althaea officinalis)](https://bitkitabani.com/hatmi/): Genelde güvenli, kanıt: geleneksel
-- [Kızılcık (Cornus mas)](https://bitkitabani.com/kizilcik/): Genelde güvenli, kanıt: sınırlı
-- [Sarımsak (Allium sativum)](https://bitkitabani.com/sarimsak/): Genelde güvenli, kanıt: klinik
+- [Kapari (Capparis spinosa)](https://bitkitabani.com/kapari/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Hatmi (Althaea officinalis)](https://bitkitabani.com/hatmi/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Kızılcık (Cornus mas)](https://bitkitabani.com/kizilcik/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Sarımsak (Allium sativum)](https://bitkitabani.com/sarimsak/): Güvenlik notuna bakın, kanıt: klinik
 - [Çemen otu (Trigonella foenum-graecum)](https://bitkitabani.com/cemen/): Dikkat, kanıt: sınırlı
-- [Kimyon (Cuminum cyminum)](https://bitkitabani.com/kimyon/): Genelde güvenli, kanıt: sınırlı
-- [Keten tohumu (Linum usitatissimum)](https://bitkitabani.com/keten/): Genelde güvenli, kanıt: klinik
+- [Kimyon (Cuminum cyminum)](https://bitkitabani.com/kimyon/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Keten tohumu (Linum usitatissimum)](https://bitkitabani.com/keten/): Güvenlik notuna bakın, kanıt: klinik
 - [Kudret narı (Momordica charantia)](https://bitkitabani.com/kudretnari/): Dikkat, kanıt: sınırlı
 - [Zakkum (Nerium oleander)](https://bitkitabani.com/zakkum/): Yüksek risk, kanıt: geleneksel
-- [Sığırkuyruğu (Verbascum thapsus ve diğer türler)](https://bitkitabani.com/sigirkuyrugu/): Genelde güvenli, kanıt: geleneksel
+- [Sığırkuyruğu (Verbascum thapsus ve diğer türler)](https://bitkitabani.com/sigirkuyrugu/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Kök boya (Rubia tinctorum)](https://bitkitabani.com/kokboya/): Dikkat, kanıt: geleneksel
 - [Kına (Lawsonia inermis)](https://bitkitabani.com/kina/): Dikkat, kanıt: geleneksel
 - [Güz çiğdemi (Colchicum autumnale ve diğer türler)](https://bitkitabani.com/gucigdemi/): Yüksek risk, kanıt: klinik
@@ -87,78 +87,78 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Altın kök (Rhodiola rosea)](https://bitkitabani.com/altinkok/): Dikkat, kanıt: sınırlı
 - [Efedra (Ephedra sinica)](https://bitkitabani.com/efedra/): Yüksek risk, kanıt: klinik
 - [Kenevir (Cannabis sativa)](https://bitkitabani.com/kenevir/): Dikkat, kanıt: klinik
-- [Çay (Camellia sinensis)](https://bitkitabani.com/cay/): Genelde güvenli, kanıt: sınırlı
+- [Çay (Camellia sinensis)](https://bitkitabani.com/cay/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Işgın (Rheum ribes)](https://bitkitabani.com/isgin/): Dikkat, kanıt: geleneksel
 - [Zerdeçal (Curcuma longa)](https://bitkitabani.com/zerdecal/): Dikkat, kanıt: sınırlı
-- [Yaban iğdesi (Hippophae rhamnoides)](https://bitkitabani.com/yabaniigde/): Genelde güvenli, kanıt: sınırlı
+- [Yaban iğdesi (Hippophae rhamnoides)](https://bitkitabani.com/yabaniigde/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Ginseng (Panax ginseng)](https://bitkitabani.com/ginseng/): Dikkat, kanıt: sınırlı
-- [Huito (Genipa americana)](https://bitkitabani.com/huito/): Genelde güvenli, kanıt: geleneksel
+- [Huito (Genipa americana)](https://bitkitabani.com/huito/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Guaraná (Paullinia cupana)](https://bitkitabani.com/guarana/): Dikkat, kanıt: sınırlı
-- [Camu camu (Myrciaria dubia)](https://bitkitabani.com/camucamu/): Genelde güvenli, kanıt: sınırlı
-- [Açaí (Euterpe oleracea)](https://bitkitabani.com/acai/): Genelde güvenli, kanıt: geleneksel
+- [Camu camu (Myrciaria dubia)](https://bitkitabani.com/camucamu/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Açaí (Euterpe oleracea)](https://bitkitabani.com/acai/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Yopo (Anadenanthera peregrina)](https://bitkitabani.com/yopo/): Yüksek risk, kanıt: geleneksel
 - [Chiric sanango (Brunfelsia grandiflora)](https://bitkitabani.com/chiricsanango/): Yüksek risk, kanıt: geleneksel
-- [Kinoa (Chenopodium quinoa)](https://bitkitabani.com/kinoa/): Genelde güvenli, kanıt: geleneksel
-- [Kantuta (Cantua buxifolia)](https://bitkitabani.com/kantuta/): Genelde güvenli, kanıt: geleneksel
-- [Yacón (Smallanthus sonchifolius)](https://bitkitabani.com/yacon/): Genelde güvenli, kanıt: sınırlı
+- [Kinoa (Chenopodium quinoa)](https://bitkitabani.com/kinoa/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Kantuta (Cantua buxifolia)](https://bitkitabani.com/kantuta/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Yacón (Smallanthus sonchifolius)](https://bitkitabani.com/yacon/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Sacha inchi (Plukenetia volubilis)](https://bitkitabani.com/sachainchi/): Dikkat, kanıt: sınırlı
 - [Molle (Schinus molle)](https://bitkitabani.com/molle/): Dikkat, kanıt: geleneksel
 - [Copaiba (Copaifera officinalis)](https://bitkitabani.com/copaiba/): Dikkat, kanıt: sınırlı
-- [Andiroba (Carapa guianensis)](https://bitkitabani.com/andiroba/): Genelde güvenli, kanıt: geleneksel
+- [Andiroba (Carapa guianensis)](https://bitkitabani.com/andiroba/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Abuta (Cissampelos pareira)](https://bitkitabani.com/abuta/): Dikkat, kanıt: geleneksel
 - [Altın çilek (Physalis peruviana)](https://bitkitabani.com/aguaymanto/): Dikkat, kanıt: geleneksel
 - [Pau d’arco (Handroanthus impetiginosus)](https://bitkitabani.com/pauarco/): Dikkat, kanıt: geleneksel
-- [Ekinezya (Echinacea purpurea)](https://bitkitabani.com/ekinezya/): Genelde güvenli, kanıt: sınırlı
+- [Ekinezya (Echinacea purpurea)](https://bitkitabani.com/ekinezya/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Peyote (Lophophora williamsii)](https://bitkitabani.com/peyote/): Yüksek risk, kanıt: geleneksel
 - [Karayılan otu (Actaea racemosa)](https://bitkitabani.com/karayilan/): Dikkat, kanıt: sınırlı
-- [Cüce palmiye (Serenoa repens)](https://bitkitabani.com/cucepalmiye/): Genelde güvenli, kanıt: sınırlı
-- [Zencefil (Zingiber officinale)](https://bitkitabani.com/zencefil/): Genelde güvenli, kanıt: sınırlı
-- [Kediotu (Valeriana officinalis)](https://bitkitabani.com/kediotu/): Genelde güvenli, kanıt: sınırlı
+- [Cüce palmiye (Serenoa repens)](https://bitkitabani.com/cucepalmiye/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Zencefil (Zingiber officinale)](https://bitkitabani.com/zencefil/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Kediotu (Valeriana officinalis)](https://bitkitabani.com/kediotu/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Ginkgo (Ginkgo biloba)](https://bitkitabani.com/ginkgo/): Dikkat, kanıt: sınırlı
 - [Aloe vera (Aloe vera)](https://bitkitabani.com/aloe/): Dikkat, kanıt: sınırlı
 - [Tarçın (Cinnamomum verum)](https://bitkitabani.com/tarcin/): Dikkat, kanıt: sınırlı
 - [Karanfil (Syzygium aromaticum)](https://bitkitabani.com/karanfil/): Dikkat, kanıt: geleneksel
 - [Okaliptüs (Eucalyptus globulus)](https://bitkitabani.com/okaliptus/): Dikkat, kanıt: sınırlı
 - [Ashwagandha (Withania somnifera)](https://bitkitabani.com/ashwagandha/): Dikkat, kanıt: sınırlı
-- [Keçiboynuzu (Ceratonia siliqua)](https://bitkitabani.com/keciboynuzu/): Genelde güvenli, kanıt: sınırlı
-- [Hibiskus (Hibiscus sabdariffa)](https://bitkitabani.com/hibiskus/): Genelde güvenli, kanıt: sınırlı
+- [Keçiboynuzu (Ceratonia siliqua)](https://bitkitabani.com/keciboynuzu/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Hibiskus (Hibiscus sabdariffa)](https://bitkitabani.com/hibiskus/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Sinameki (Senna alexandrina)](https://bitkitabani.com/sinameki/): Dikkat, kanıt: klinik
-- [Mersin (Myrtus communis)](https://bitkitabani.com/mersin/): Genelde güvenli, kanıt: geleneksel
-- [Enginar (Cynara cardunculus var. scolymus)](https://bitkitabani.com/enginar/): Genelde güvenli, kanıt: sınırlı
-- [Deve dikeni (Silybum marianum)](https://bitkitabani.com/devedikeni/): Genelde güvenli, kanıt: sınırlı
+- [Mersin (Myrtus communis)](https://bitkitabani.com/mersin/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Enginar (Cynara cardunculus var. scolymus)](https://bitkitabani.com/enginar/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Deve dikeni (Silybum marianum)](https://bitkitabani.com/devedikeni/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Altınmühür (Hydrastis canadensis)](https://bitkitabani.com/altinmuhur/): Dikkat, kanıt: geleneksel
-- [Tatlı ot (Hierochloe odorata)](https://bitkitabani.com/tatliot/): Genelde güvenli, kanıt: geleneksel
+- [Tatlı ot (Hierochloe odorata)](https://bitkitabani.com/tatliot/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Ayı üzümü (Arctostaphylos uva-ursi)](https://bitkitabani.com/ayiuzumu/): Dikkat, kanıt: sınırlı
-- [Kırmızı karaağaç (Ulmus rubra)](https://bitkitabani.com/kirmizikaraagac/): Genelde güvenli, kanıt: geleneksel
+- [Kırmızı karaağaç (Ulmus rubra)](https://bitkitabani.com/kirmizikaraagac/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Kan kökü (Sanguinaria canadensis)](https://bitkitabani.com/kankoku/): Yüksek risk, kanıt: geleneksel
-- [Dağ çayı (Sideritis türleri)](https://bitkitabani.com/dagcayi/): Genelde güvenli, kanıt: geleneksel
+- [Dağ çayı (Sideritis türleri)](https://bitkitabani.com/dagcayi/): Güvenlik notuna bakın, kanıt: geleneksel
 - [At kestanesi (Aesculus hippocastanum)](https://bitkitabani.com/atkestanesi/): Dikkat, kanıt: klinik
-- [Ceviz (Juglans regia)](https://bitkitabani.com/ceviz/): Genelde güvenli, kanıt: klinik
-- [İncir (Ficus carica)](https://bitkitabani.com/incir/): Genelde güvenli, kanıt: sınırlı
-- [Fesleğen (Ocimum basilicum)](https://bitkitabani.com/feslegen/): Genelde güvenli, kanıt: geleneksel
-- [Anason (Pimpinella anisum)](https://bitkitabani.com/anason/): Genelde güvenli, kanıt: geleneksel
+- [Ceviz (Juglans regia)](https://bitkitabani.com/ceviz/): Güvenlik notuna bakın, kanıt: klinik
+- [İncir (Ficus carica)](https://bitkitabani.com/incir/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Fesleğen (Ocimum basilicum)](https://bitkitabani.com/feslegen/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Anason (Pimpinella anisum)](https://bitkitabani.com/anason/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Turunç (Citrus × aurantium)](https://bitkitabani.com/turunc/): Dikkat, kanıt: sınırlı
-- [Kakule (Elettaria cardamomum)](https://bitkitabani.com/kakule/): Genelde güvenli, kanıt: sınırlı
+- [Kakule (Elettaria cardamomum)](https://bitkitabani.com/kakule/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Hodan (Borago officinalis)](https://bitkitabani.com/hodan/): Dikkat, kanıt: sınırlı
 - [Goji (Lycium barbarum)](https://bitkitabani.com/goji/): Dikkat, kanıt: sınırlı
 - [Reishi mantarı (Ganoderma lucidum)](https://bitkitabani.com/reishi/): Dikkat, kanıt: sınırlı
 - [Muskat (Myristica fragrans)](https://bitkitabani.com/muskat/): Dikkat, kanıt: geleneksel
-- [Gelincik (Papaver rhoeas)](https://bitkitabani.com/gelincik/): Genelde güvenli, kanıt: geleneksel
+- [Gelincik (Papaver rhoeas)](https://bitkitabani.com/gelincik/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Söğüt (Salix alba)](https://bitkitabani.com/sogut/): Dikkat, kanıt: sınırlı
-- [Çarkıfelek (Passiflora incarnata)](https://bitkitabani.com/pasiflora/): Genelde güvenli, kanıt: sınırlı
+- [Çarkıfelek (Passiflora incarnata)](https://bitkitabani.com/pasiflora/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Karabaş otu (Lavandula stoechas)](https://bitkitabani.com/karabas/): Dikkat, kanıt: geleneksel
 - [Neem (Azadirachta indica)](https://bitkitabani.com/neem/): Dikkat, kanıt: sınırlı
 - [Graviola (Annona muricata)](https://bitkitabani.com/graviola/): Dikkat, kanıt: geleneksel
-- [Mahlep (Prunus mahaleb)](https://bitkitabani.com/mahlep/): Genelde güvenli, kanıt: geleneksel
+- [Mahlep (Prunus mahaleb)](https://bitkitabani.com/mahlep/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Yıldız anason (Illicium verum)](https://bitkitabani.com/yildizanason/): Dikkat, kanıt: geleneksel
 - [Gotu kola (Centella asiatica)](https://bitkitabani.com/gotukola/): Dikkat, kanıt: sınırlı
-- [Tulsi (Ocimum tenuiflorum)](https://bitkitabani.com/tulsi/): Genelde güvenli, kanıt: sınırlı
-- [Lotus (Nelumbo nucifera)](https://bitkitabani.com/lotus/): Genelde güvenli, kanıt: geleneksel
-- [Cadı fındığı (Hamamelis virginiana)](https://bitkitabani.com/hamamelis/): Genelde güvenli, kanıt: geleneksel
-- [Turna yemişi (Vaccinium macrocarpon)](https://bitkitabani.com/turnayemisi/): Genelde güvenli, kanıt: klinik
+- [Tulsi (Ocimum tenuiflorum)](https://bitkitabani.com/tulsi/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Lotus (Nelumbo nucifera)](https://bitkitabani.com/lotus/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Cadı fındığı (Hamamelis virginiana)](https://bitkitabani.com/hamamelis/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Turna yemişi (Vaccinium macrocarpon)](https://bitkitabani.com/turnayemisi/): Güvenlik notuna bakın, kanıt: klinik
 - [Paico (Dysphania ambrosioides)](https://bitkitabani.com/paico/): Yüksek risk, kanıt: geleneksel
 - [Sassafras (Sassafras albidum)](https://bitkitabani.com/sassafras/): Yüksek risk, kanıt: geleneksel
-- [Kiwicha (Amaranthus caudatus)](https://bitkitabani.com/kiwicha/): Genelde güvenli, kanıt: geleneksel
+- [Kiwicha (Amaranthus caudatus)](https://bitkitabani.com/kiwicha/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Fitolakka (Phytolacca americana)](https://bitkitabani.com/fitolakka/): Yüksek risk, kanıt: geleneksel
 - [Mayıs elması (Podophyllum peltatum)](https://bitkitabani.com/mayiselmasi/): Yüksek risk, kanıt: klinik
 - [Kâhin adaçayı (Salvia divinorum)](https://bitkitabani.com/salviadivinorum/): Yüksek risk, kanıt: geleneksel
@@ -171,22 +171,22 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Ajo sacha (orman sarımsağı) (Mansoa alliacea)](https://bitkitabani.com/ajosacha/): Dikkat, kanıt: geleneksel
 - [Bobinsana (Calliandra angustifolia)](https://bitkitabani.com/bobinsana/): Dikkat, kanıt: geleneksel
 - [Mucura (Petiveria alliacea)](https://bitkitabani.com/mucura/): Dikkat, kanıt: geleneksel
-- [Gül (Rosa damascena)](https://bitkitabani.com/gul/): Genelde güvenli, kanıt: sınırlı
-- [Mısır (Zea mays)](https://bitkitabani.com/misir/): Genelde güvenli, kanıt: geleneksel
-- [Hünnap (Ziziphus jujuba)](https://bitkitabani.com/hunnap/): Genelde güvenli, kanıt: sınırlı
+- [Gül (Rosa damascena)](https://bitkitabani.com/gul/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Mısır (Zea mays)](https://bitkitabani.com/misir/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Hünnap (Ziziphus jujuba)](https://bitkitabani.com/hunnap/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Şerbetçiotu (Humulus lupulus)](https://bitkitabani.com/serbetciotu/): Dikkat, kanıt: sınırlı
-- [Akgünlük (Boswellia sacra)](https://bitkitabani.com/akgunluk/): Genelde güvenli, kanıt: sınırlı
-- [Huş ağacı (Betula pendula)](https://bitkitabani.com/hus/): Genelde güvenli, kanıt: klinik
-- [Buğday (Triticum aestivum)](https://bitkitabani.com/bugday/): Genelde güvenli, kanıt: geleneksel
+- [Akgünlük (Boswellia sacra)](https://bitkitabani.com/akgunluk/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Huş ağacı (Betula pendula)](https://bitkitabani.com/hus/): Güvenlik notuna bakın, kanıt: klinik
+- [Buğday (Triticum aestivum)](https://bitkitabani.com/bugday/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Meşe (Quercus robur)](https://bitkitabani.com/mese/): Dikkat, kanıt: geleneksel
 - [Porsuk ağacı (Taxus baccata)](https://bitkitabani.com/porsuk/): Yüksek risk, kanıt: klinik
-- [Kuş üvezi (Sorbus aucuparia)](https://bitkitabani.com/kusuvezi/): Genelde güvenli, kanıt: geleneksel
-- [Dişbudak (Fraxinus excelsior)](https://bitkitabani.com/disbudak/): Genelde güvenli, kanıt: geleneksel
-- [Mine çiçeği (Verbena officinalis)](https://bitkitabani.com/minecicegi/): Genelde güvenli, kanıt: geleneksel
+- [Kuş üvezi (Sorbus aucuparia)](https://bitkitabani.com/kusuvezi/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Dişbudak (Fraxinus excelsior)](https://bitkitabani.com/disbudak/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Mine çiçeği (Verbena officinalis)](https://bitkitabani.com/minecicegi/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Ejder kanı (Dracaena cinnabari Balf.f.)](https://bitkitabani.com/ejderkani/): Dikkat, kanıt: geleneksel
 - [Badem (Prunus dulcis (Mill.) D.A.Webb)](https://bitkitabani.com/badem/): Dikkat, kanıt: klinik
 - [Antep fıstığı (Pistacia vera L.)](https://bitkitabani.com/antepfistigi/): Dikkat, kanıt: klinik
-- [Mercimek (Lens culinaris Medik.)](https://bitkitabani.com/mercimek/): Genelde güvenli, kanıt: klinik
+- [Mercimek (Lens culinaris Medik.)](https://bitkitabani.com/mercimek/): Güvenlik notuna bakın, kanıt: klinik
 - [Arpa (Hordeum vulgare L.)](https://bitkitabani.com/arpa/): Dikkat, kanıt: klinik
 - [Sarmaşık (Hedera helix L.)](https://bitkitabani.com/sarmasik/): Dikkat, kanıt: sınırlı
 - [Karnıyarık otu (Plantago ovata Forssk.)](https://bitkitabani.com/karniyarik/): Dikkat, kanıt: klinik
@@ -200,9 +200,9 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Gümüş düğme (Tanacetum parthenium (L.) Schultz Bip.)](https://bitkitabani.com/gumusdugme/): Dikkat, kanıt: sınırlı
 - [Çay ağacı (Melaleuca alternifolia (Maiden & Betche) Cheel)](https://bitkitabani.com/cayagaci/): Dikkat, kanıt: sınırlı
 - [At kuyruğu (Equisetum arvense L.)](https://bitkitabani.com/atkuyrugu/): Dikkat, kanıt: sınırlı
-- [Kabak çekirdeği (Cucurbita pepo L.)](https://bitkitabani.com/kabakcekirdegi/): Genelde güvenli, kanıt: sınırlı
+- [Kabak çekirdeği (Cucurbita pepo L.)](https://bitkitabani.com/kabakcekirdegi/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Arnika (Arnica montana L.)](https://bitkitabani.com/arnika/): Dikkat, kanıt: geleneksel
-- [Yaban mersini (Vaccinium myrtillus L.)](https://bitkitabani.com/yabanmersini/): Genelde güvenli, kanıt: geleneksel
+- [Yaban mersini (Vaccinium myrtillus L.)](https://bitkitabani.com/yabanmersini/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Aynısefa (Calendula officinalis L.)](https://bitkitabani.com/aynisefa/): Dikkat, kanıt: geleneksel
 - [Kırmızı kantaron (Centaurium erythraea Rafn)](https://bitkitabani.com/kirmizikantaron/): Dikkat, kanıt: geleneksel
 - [Ölmez çiçek (Helichrysum arenarium (L.) Moench)](https://bitkitabani.com/olmezcicek/): Dikkat, kanıt: geleneksel
@@ -229,7 +229,7 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Koyunotu (Agrimonia eupatoria L.)](https://bitkitabani.com/koyunotu/): Dikkat, kanıt: geleneksel
 - [Kasık otu (Herniaria glabra L.)](https://bitkitabani.com/kasikotu/): Dikkat, kanıt: geleneksel
 - [Dulavrat otu (Arctium lappa L.)](https://bitkitabani.com/dulavratotu/): Dikkat, kanıt: geleneksel
-- [Ayrık otu (Elymus repens (L.) Gould)](https://bitkitabani.com/ayrikotu/): Genelde güvenli, kanıt: geleneksel
+- [Ayrık otu (Elymus repens (L.) Gould)](https://bitkitabani.com/ayrikotu/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Kaliforniya haşhaşı (Eschscholzia californica Cham.)](https://bitkitabani.com/kaliforniyahashasi/): Dikkat, kanıt: geleneksel
 - [Kokulu yonca (Melilotus officinalis (L.) Lam.)](https://bitkitabani.com/kokuluyonca/): Dikkat, kanıt: geleneksel
 - [Acı yonca (Menyanthes trifoliata L.)](https://bitkitabani.com/aciyonca/): Dikkat, kanıt: geleneksel
@@ -256,82 +256,82 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Hercai menekşe (Viola tricolor L.; V. arvensis Murray; V. vulgaris Koch)](https://bitkitabani.com/hercaimenekse/): Dikkat, kanıt: geleneksel
 - [Java çayı (Orthosiphon aristatus (Blume) Miq. var. aristatus (syn. O. stamineus Benth.))](https://bitkitabani.com/javacayi/): Yüksek risk, kanıt: sınırlı
 - [Tüylü şahinotu (Hieracium pilosella L. (syn. Pilosella officinarum Vaill.))](https://bitkitabani.com/tuylusahinotu/): Dikkat, kanıt: geleneksel
-- [Yaban yasemini (Solanum dulcamara L.)](https://bitkitabani.com/yabanyasemini/): Genelde güvenli, kanıt: geleneksel
-- [Hintyağı bitkisi (Ricinus communis L.)](https://bitkitabani.com/hintyagi/): Genelde güvenli, kanıt: klinik
+- [Yaban yasemini (Solanum dulcamara L.)](https://bitkitabani.com/yabanyasemini/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Hintyağı bitkisi (Ricinus communis L.)](https://bitkitabani.com/hintyagi/): Güvenlik notuna bakın, kanıt: klinik
 - [Kutsal devedikeni (Cnicus benedictus L. (syn. Centaurea benedicta (L.) L.))](https://bitkitabani.com/kutsaldevedikeni/): Yüksek risk, kanıt: geleneksel
-- [Kırlangıçotu (Chelidonium majus L.)](https://bitkitabani.com/kirlangicotu/): Genelde güvenli, kanıt: geleneksel
+- [Kırlangıçotu (Chelidonium majus L.)](https://bitkitabani.com/kirlangicotu/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Demirdikeni (Tribulus terrestris L.)](https://bitkitabani.com/demirdikeni/): Dikkat, kanıt: sınırlı
 - [Andrographis (Andrographis paniculata (Burm.f.) Nees)](https://bitkitabani.com/andrographis/): Dikkat, kanıt: sınırlı
-- [Geven (Astragalus gummifer Labill.; A. longifolius Lam.; A. muschianus Kotschy & Boiss. ex Boiss.)](https://bitkitabani.com/geven/): Genelde güvenli, kanıt: geleneksel
+- [Geven (Astragalus gummifer Labill.; A. longifolius Lam.; A. muschianus Kotschy & Boiss. ex Boiss.)](https://bitkitabani.com/geven/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Üçgül (Trifolium pratense L.)](https://bitkitabani.com/ucgul/): Dikkat, kanıt: sınırlı
 - [Kağıtçiçeği (Xeranthemum annuum L.)](https://bitkitabani.com/kagitcicegi/): Dikkat, kanıt: geleneksel
 - [Gazalboynuzu (Lotus corniculatus L.)](https://bitkitabani.com/gazalboynuzu/): Dikkat, kanıt: geleneksel
-- [Ak ballıbaba (Lamium album L.)](https://bitkitabani.com/ballibaba/): Genelde güvenli, kanıt: geleneksel
+- [Ak ballıbaba (Lamium album L.)](https://bitkitabani.com/ballibaba/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Soğan (Allium cepa L.)](https://bitkitabani.com/sogan/): Yüksek risk, kanıt: sınırlı
 - [Şakayık (Paeonia lactiflora Pall.)](https://bitkitabani.com/sakayik/): Dikkat, kanıt: sınırlı
-- [Yılankökü (Rauvolfia serpentina (L.) Benth. ex Kurz)](https://bitkitabani.com/yilankoku/): Genelde güvenli, kanıt: klinik
+- [Yılankökü (Rauvolfia serpentina (L.) Benth. ex Kurz)](https://bitkitabani.com/yilankoku/): Güvenlik notuna bakın, kanıt: klinik
 - [Çin geveni (Astragalus membranaceus (Fisch.) Bunge; A. mongholicus Bunge)](https://bitkitabani.com/cingeveni/): Dikkat, kanıt: sınırlı
-- [Tavşankulağı (Bupleurum falcatum L.; B. chinense DC.)](https://bitkitabani.com/tavsankulagi/): Genelde güvenli, kanıt: geleneksel
+- [Tavşankulağı (Bupleurum falcatum L.; B. chinense DC.)](https://bitkitabani.com/tavsankulagi/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Balon çiçeği (Platycodon grandiflorus (Jacq.) A. DC.)](https://bitkitabani.com/baloncicegi/): Dikkat, kanıt: sınırlı
 - [Karamuk (Berberis vulgaris L.)](https://bitkitabani.com/karamuk/): Dikkat, kanıt: sınırlı
 - [Dereotu (Anethum graveolens L.)](https://bitkitabani.com/dereotu/): Dikkat, kanıt: sınırlı
-- [Sater (Satureja hortensis L.)](https://bitkitabani.com/sater/): Genelde güvenli, kanıt: sınırlı
-- [Dağ sateri (Satureja cuneifolia Ten.)](https://bitkitabani.com/dagsateri/): Genelde güvenli, kanıt: sınırlı
-- [İzmir kekiği (Origanum onites L.)](https://bitkitabani.com/izmirkekigi/): Genelde güvenli, kanıt: sınırlı
-- [Suriye kekiği (Origanum syriacum L.)](https://bitkitabani.com/suriyekekigi/): Genelde güvenli, kanıt: sınırlı
+- [Sater (Satureja hortensis L.)](https://bitkitabani.com/sater/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Dağ sateri (Satureja cuneifolia Ten.)](https://bitkitabani.com/dagsateri/): Güvenlik notuna bakın, kanıt: sınırlı
+- [İzmir kekiği (Origanum onites L.)](https://bitkitabani.com/izmirkekigi/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Suriye kekiği (Origanum syriacum L.)](https://bitkitabani.com/suriyekekigi/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Taş nanesi (Clinopodium serpyllifolium (M.Bieb.) Kuntze)](https://bitkitabani.com/tasnanesi/): Dikkat, kanıt: sınırlı
 - [Dağ reyhanı (Ziziphora clinopodioides Lam.)](https://bitkitabani.com/dagreyhani/): Dikkat, kanıt: sınırlı
 - [Nane ruhu (Ziziphora tenuior L.)](https://bitkitabani.com/filiskin/): Dikkat, kanıt: sınırlı
 - [Peygamber süpürgesi (Artemisia annua L.)](https://bitkitabani.com/peygambersupurgesi/): Dikkat, kanıt: sınırlı
-- [Karabuğday (Fagopyrum esculentum Moench)](https://bitkitabani.com/karabugday/): Genelde güvenli, kanıt: sınırlı
-- [Ispanak (Spinacia oleracea L.)](https://bitkitabani.com/ispanak/): Genelde güvenli, kanıt: sınırlı
+- [Karabuğday (Fagopyrum esculentum Moench)](https://bitkitabani.com/karabugday/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Ispanak (Spinacia oleracea L.)](https://bitkitabani.com/ispanak/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Eğir kökü (Acorus calamus L.)](https://bitkitabani.com/egirkoku/): Yüksek risk, kanıt: geleneksel
-- [Şeftali (Prunus persica (L.) Batsch)](https://bitkitabani.com/seftali/): Genelde güvenli, kanıt: geleneksel
-- [Yenidünya (Eriobotrya japonica (Thunb.) Lindl.)](https://bitkitabani.com/yenidunya/): Genelde güvenli, kanıt: geleneksel
-- [Limon (Citrus × limon (L.) Osbeck)](https://bitkitabani.com/limon/): Genelde güvenli, kanıt: sınırlı
-- [Portakal (Citrus × sinensis (L.) Osbeck)](https://bitkitabani.com/portakal/): Genelde güvenli, kanıt: sınırlı
-- [Yabani kekik (Thymus serpyllum L.)](https://bitkitabani.com/yabanikekik/): Genelde güvenli, kanıt: sınırlı
-- [Su nanesi (Mentha aquatica L.)](https://bitkitabani.com/sunanesi/): Genelde güvenli, kanıt: sınırlı
+- [Şeftali (Prunus persica (L.) Batsch)](https://bitkitabani.com/seftali/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Yenidünya (Eriobotrya japonica (Thunb.) Lindl.)](https://bitkitabani.com/yenidunya/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Limon (Citrus × limon (L.) Osbeck)](https://bitkitabani.com/limon/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Portakal (Citrus × sinensis (L.) Osbeck)](https://bitkitabani.com/portakal/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Yabani kekik (Thymus serpyllum L.)](https://bitkitabani.com/yabanikekik/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Su nanesi (Mentha aquatica L.)](https://bitkitabani.com/sunanesi/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Zufa otu (Dracocephalum officinale (L.) Y.P.Chen & B.T.Drew)](https://bitkitabani.com/zufaotu/): Dikkat, kanıt: sınırlı
 - [Kedi nanesi (Nepeta cataria L.)](https://bitkitabani.com/kedinanesi/): Dikkat, kanıt: sınırlı
-- [Yer sarmaşığı (Glechoma hederacea L.)](https://bitkitabani.com/yersarmasigi/): Genelde güvenli, kanıt: sınırlı
-- [Gelin otu (Prunella vulgaris L.)](https://bitkitabani.com/gelinotu/): Genelde güvenli, kanıt: sınırlı
+- [Yer sarmaşığı (Glechoma hederacea L.)](https://bitkitabani.com/yersarmasigi/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Gelin otu (Prunella vulgaris L.)](https://bitkitabani.com/gelinotu/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Kara yer pırasası (Ballota nigra L.)](https://bitkitabani.com/karayerpirasasi/): Dikkat, kanıt: sınırlı
 - [Kurt ayağı (Lycopus europaeus L.)](https://bitkitabani.com/kurtayagi/): Dikkat, kanıt: sınırlı
-- [Chia (Salvia hispanica L.)](https://bitkitabani.com/chia/): Genelde güvenli, kanıt: sınırlı
+- [Chia (Salvia hispanica L.)](https://bitkitabani.com/chia/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Amerikan kasidesi (Scutellaria lateriflora L.)](https://bitkitabani.com/amerikankasidesi/): Dikkat, kanıt: sınırlı
-- [Ananas papatyası (Matricaria discoidea DC.)](https://bitkitabani.com/ananaspapatyasi/): Genelde güvenli, kanıt: sınırlı
-- [Ayçiçeği (Helianthus annuus L.)](https://bitkitabani.com/aycicegi/): Genelde güvenli, kanıt: sınırlı
+- [Ananas papatyası (Matricaria discoidea DC.)](https://bitkitabani.com/ananaspapatyasi/): Güvenlik notuna bakın, kanıt: sınırlı
+- [Ayçiçeği (Helianthus annuus L.)](https://bitkitabani.com/aycicegi/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Mahonya (Berberis aquifolium Pursh)](https://bitkitabani.com/mahonya/): Dikkat, kanıt: sınırlı
 - [Yalancı akasya (Robinia pseudoacacia L.)](https://bitkitabani.com/yalanciakasya/): Yüksek risk, kanıt: geleneksel
 - [Greyfurt (Citrus × paradisi Macfad.)](https://bitkitabani.com/greyfurt/): Dikkat, kanıt: sınırlı
 - [Baykal takke otu (Scutellaria baicalensis Georgi)](https://bitkitabani.com/baykaltakkesi/): Dikkat, kanıt: geleneksel
-- [Yabani hünnap (Ziziphus lotus (L.) Lam.)](https://bitkitabani.com/yabanihunnap/): Genelde güvenli, kanıt: geleneksel
+- [Yabani hünnap (Ziziphus lotus (L.) Lam.)](https://bitkitabani.com/yabanihunnap/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Beyaz pelin (Artemisia herba-alba Asso)](https://bitkitabani.com/beyazpelin/): Dikkat, kanıt: geleneksel
-- [Firavun inciri (Ficus sycomorus L.)](https://bitkitabani.com/firavuninciri/): Genelde güvenli, kanıt: geleneksel
+- [Firavun inciri (Ficus sycomorus L.)](https://bitkitabani.com/firavuninciri/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Süpürge darısı (Sorghum bicolor (L.) Moench)](https://bitkitabani.com/supurgedarisi/): Dikkat, kanıt: geleneksel
-- [Yer bademi (Cyperus esculentus L.)](https://bitkitabani.com/yerbademi/): Genelde güvenli, kanıt: geleneksel
-- [Kara susam (Sesamum radiatum Thonn. ex Hornem.)](https://bitkitabani.com/karasusam/): Genelde güvenli, kanıt: geleneksel
+- [Yer bademi (Cyperus esculentus L.)](https://bitkitabani.com/yerbademi/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Kara susam (Sesamum radiatum Thonn. ex Hornem.)](https://bitkitabani.com/karasusam/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Su kabağı (Lagenaria siceraria (Molina) Standl.)](https://bitkitabani.com/sukabagi/): Yüksek risk, kanıt: geleneksel
 - [Beş tat meyvesi (Schisandra chinensis (Turcz.) Baill.)](https://bitkitabani.com/bestatmeyvesi/): Dikkat, kanıt: sınırlı
 - [Manyok (Manihot esculenta Crantz)](https://bitkitabani.com/manyok/): Dikkat, kanıt: geleneksel
-- [Yer fıstığı (Arachis hypogaea L.)](https://bitkitabani.com/yerfistigi/): Genelde güvenli, kanıt: klinik
+- [Yer fıstığı (Arachis hypogaea L.)](https://bitkitabani.com/yerfistigi/): Güvenlik notuna bakın, kanıt: klinik
 - [Habanero (Capsicum chinense Jacq.)](https://bitkitabani.com/habanero/): Dikkat, kanıt: geleneksel
 - [Pronto alivio (Lippia alba (Mill.) N.E.Br. ex Britton & P.Wilson)](https://bitkitabani.com/prontoalivio/): Dikkat, kanıt: sınırlı
 - [Kuasya (Quassia amara L.)](https://bitkitabani.com/kuasya/): Dikkat, kanıt: sınırlı
-- [Ananas (Ananas comosus (L.) Merr.)](https://bitkitabani.com/ananas/): Genelde güvenli, kanıt: klinik
-- [Çarkıfelek meyvesi (Passiflora edulis Sims)](https://bitkitabani.com/carkifelekmeyvesi/): Genelde güvenli, kanıt: sınırlı
+- [Ananas (Ananas comosus (L.) Merr.)](https://bitkitabani.com/ananas/): Güvenlik notuna bakın, kanıt: klinik
+- [Çarkıfelek meyvesi (Passiflora edulis Sims)](https://bitkitabani.com/carkifelekmeyvesi/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Chaliponga (Diplopterys cabrerana (Cuatrec.) B.Gates)](https://bitkitabani.com/chaliponga/): Yüksek risk, kanıt: geleneksel
 - [Çin yüksükotu (Rehmannia glutinosa Libosch.)](https://bitkitabani.com/cinyuksukotu/): Dikkat, kanıt: geleneksel
 - [Patates (Solanum tuberosum L.)](https://bitkitabani.com/patates/): Dikkat, kanıt: geleneksel
-- [Domates (Solanum lycopersicum L.)](https://bitkitabani.com/domates/): Genelde güvenli, kanıt: sınırlı
+- [Domates (Solanum lycopersicum L.)](https://bitkitabani.com/domates/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Bal kabağı (Cucurbita maxima Duchesne)](https://bitkitabani.com/balkabagi/): Dikkat, kanıt: geleneksel
 - [Lima fasulyesi (Phaseolus lunatus L.)](https://bitkitabani.com/limafasulyesi/): Dikkat, kanıt: geleneksel
 - [Rocoto (Capsicum pubescens Ruiz & Pav.)](https://bitkitabani.com/rocoto/): Dikkat, kanıt: geleneksel
 - [Huacatay (Tagetes minuta L.)](https://bitkitabani.com/huacatay/): Dikkat, kanıt: geleneksel
-- [Çerimoya (Annona cherimola Mill.)](https://bitkitabani.com/cerimoya/): Genelde güvenli, kanıt: geleneksel
+- [Çerimoya (Annona cherimola Mill.)](https://bitkitabani.com/cerimoya/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Kırmızı melek borazanı (Brugmansia sanguinea (Ruiz & Pav.) D.Don)](https://bitkitabani.com/kirmizimelekborazani/): Yüksek risk, kanıt: geleneksel
-- [Büyük hıltan (Ammi majus L.)](https://bitkitabani.com/buyukhiltan/): Genelde güvenli, kanıt: klinik
+- [Büyük hıltan (Ammi majus L.)](https://bitkitabani.com/buyukhiltan/): Güvenlik notuna bakın, kanıt: klinik
 - [Limon okaliptüsü (Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson)](https://bitkitabani.com/limonokaliptusu/): Dikkat, kanıt: geleneksel
 - [Dar yapraklı okaliptüs (Eucalyptus radiata Sieber ex DC.)](https://bitkitabani.com/daryaprakliokaliptus/): Dikkat, kanıt: geleneksel
 - [Niaouli (Melaleuca quinquenervia (Cav.) S.T.Blake)](https://bitkitabani.com/niaouli/): Dikkat, kanıt: geleneksel
@@ -339,7 +339,7 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Limon mersini (Backhousia citriodora F.Muell.)](https://bitkitabani.com/limonmersini/): Dikkat, kanıt: geleneksel
 - [Anason mersini (Syzygium anisatum (Vickery) Craven & Biffin)](https://bitkitabani.com/anasonmersini/): Dikkat, kanıt: geleneksel
 - [Dağ biberi (Tasmannia lanceolata (Poir.) A.C.Sm.)](https://bitkitabani.com/dagbiberi/): Dikkat, kanıt: geleneksel
-- [Kakadu eriği (Terminalia ferdinandiana Exell)](https://bitkitabani.com/kakaduerigi/): Genelde güvenli, kanıt: geleneksel
+- [Kakadu eriği (Terminalia ferdinandiana Exell)](https://bitkitabani.com/kakaduerigi/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Acı yavşan (Teucrium polium L.)](https://bitkitabani.com/aciyavsan/): Yüksek risk, kanıt: sınırlı
 - [Kısamahmut otu (Teucrium chamaedrys L.)](https://bitkitabani.com/kisamahmutotu/): Yüksek risk, kanıt: geleneksel
 - [Dağ çayı (tüylü) (Stachys lavandulifolia Vahl)](https://bitkitabani.com/dagcayistachys/): Dikkat, kanıt: geleneksel
@@ -350,21 +350,21 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Dağ nanesi (Cyclotrichium niveum (Boiss.) Manden. & Scheng.)](https://bitkitabani.com/dagnanesi/): Dikkat, kanıt: geleneksel
 - [Dişotu (Ammi visnaga (L.) Lam.)](https://bitkitabani.com/disotu/): Dikkat, kanıt: geleneksel
 - [Aspir (Carthamus tinctorius L.)](https://bitkitabani.com/aspir/): Dikkat, kanıt: sınırlı
-- [Güzelavrat otu (Atropa belladonna L.)](https://bitkitabani.com/guzelavratotu/): Genelde güvenli, kanıt: klinik
+- [Güzelavrat otu (Atropa belladonna L.)](https://bitkitabani.com/guzelavratotu/): Güvenlik notuna bakın, kanıt: klinik
 - [Kişniş (Coriandrum sativum L.)](https://bitkitabani.com/kisnis/): Dikkat, kanıt: geleneksel
 - [Gilaburu (Viburnum opulus L.)](https://bitkitabani.com/gilaburu/): Dikkat, kanıt: geleneksel
 - [Avokado (Persea americana Mill.)](https://bitkitabani.com/avokado/): Dikkat, kanıt: sınırlı
-- [Peygamber çiçeği (Centaurea cyanus L.)](https://bitkitabani.com/peygambercicegi/): Genelde güvenli, kanıt: geleneksel
+- [Peygamber çiçeği (Centaurea cyanus L.)](https://bitkitabani.com/peygambercicegi/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Demirhindi (Tamarindus indica L.)](https://bitkitabani.com/demirhindi/): Dikkat, kanıt: geleneksel
 - [Haritaki (kara helile) (Terminalia chebula Retz.)](https://bitkitabani.com/haritaki/): Dikkat, kanıt: geleneksel
 - [Zahter (Thymbra spicata L.)](https://bitkitabani.com/zahter/): Dikkat, kanıt: geleneksel
 - [Menengiç (Pistacia terebinthus L.)](https://bitkitabani.com/menengic/): Yüksek risk, kanıt: geleneksel
-- [Köpek üzümü (Solanum nigrum L.)](https://bitkitabani.com/kopekuzumu/): Genelde güvenli, kanıt: geleneksel
+- [Köpek üzümü (Solanum nigrum L.)](https://bitkitabani.com/kopekuzumu/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Papaya (Carica papaya L.)](https://bitkitabani.com/papaya/): Dikkat, kanıt: sınırlı
 - [Guava (Psidium guajava L.)](https://bitkitabani.com/guava/): Dikkat, kanıt: sınırlı
 - [Karabiber (Piper nigrum L.)](https://bitkitabani.com/karabiber/): Dikkat, kanıt: sınırlı
-- [Tütün (Nicotiana tabacum L.)](https://bitkitabani.com/tutun/): Genelde güvenli, kanıt: klinik
-- [Kava (Piper methysticum G. Forst.)](https://bitkitabani.com/kava/): Genelde güvenli, kanıt: klinik
+- [Tütün (Nicotiana tabacum L.)](https://bitkitabani.com/tutun/): Güvenlik notuna bakın, kanıt: klinik
+- [Kava (Piper methysticum G. Forst.)](https://bitkitabani.com/kava/): Güvenlik notuna bakın, kanıt: klinik
 
 ## Kültür köprüleri
 - [Aynı molekül, iki ayrı ritüel](https://bitkitabani.com/kopruler/uzerlik-ayahuasca/): İkisi de harmin ve harmalin taşır. Anadolu’da bu alkaloitler nazar dumanında yanar; Amazon’da tören içeceğinin omurgasını oluşturur.
