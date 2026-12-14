@@ -87,7 +87,8 @@ REG_EN = {'anadolu': 'Anatolia and the Mediterranean', 'asya': 'Asia and Siberia
           'afrika': 'Africa', 'okyanusya': 'Oceania'}
 KAT_EN = {'sifa': 'Healing', 'ritual': 'Ritual and shamanic', 'tutsu': 'Incense and protection', 'besin': 'Food', 'zehir': 'Poisonous'}
 KANIT_EN = {'klinik': 'Clinical', 'sinirli': 'Limited', 'geleneksel': 'Traditional'}
-GUV_EN = {'dusuk': 'Generally safe', 'orta': 'Caution', 'yuksek': 'High risk'}
+# 14 Dec 2026 — 'Generally safe' suspended; see the note in build.py.
+GUV_EN = {'dusuk': 'See safety note', 'orta': 'Caution', 'yuksek': 'High risk'}
 KAN_AD_EN = {'klinik': 'Clinical evidence', 'sinirli': 'Limited evidence', 'geleneksel': 'Traditional only', 'yok': 'No evidence'}
 BIO_EN = 'Edanaz Tınmazlar is an artist and herbalist. She left a white-collar life in search of healing and found herself trying to understand the singular world of plants. After travelling and living in many countries, she returned to Türkiye, making it her mission to understand her roots and share them.'
 

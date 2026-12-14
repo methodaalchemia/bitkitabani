@@ -12,6 +12,17 @@ MANTAR = ('Amanita', 'Ganoderma', 'Cordyceps', 'Inonotus', 'Lentinula', 'Psilocy
           'Grifola', 'Agaricus', 'Pleurotus', 'Claviceps')
 
 
+def _guv_aski_en(p):
+    """Mirrors guv_aski() in build.py — the 'Generally safe' label is suspended
+    (14 Dec 2026). An empty label could read as 'nothing to say'; saying why is
+    more honest."""
+    if p.get('guv') != 'dusuk':
+        return ''
+    return ('<p class="aski"><b>Note:</b> The safety label for this plant is '
+            'under review. The safety note above applies; until the label is '
+            'checked against that note, it should not be read as reassurance.</p>')
+
+
 _APA_ONBELLEK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                             'kunye_apa.json'), encoding='utf-8'))
 
@@ -303,7 +314,7 @@ def run(G):
             body_s += sec('Common mistakes', '<ul class="hatalar">' + ''.join(f'<li>{e(h)}</li>' for h in dd['hata']) + '</ul>')
             body_s += sec('Frequently asked', '<div class="faq">' + ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in dd['sss']) + '</div>')
             faq = dd['sss']
-        body_s += sec('Safety', f'<div class="callout {p["guv"]}"><div class="lvl">{GUV_EN[p["guv"]]}</div><p>{ev(x["safety"])}</p></div>')
+        body_s += sec('Safety', f'<div class="callout {p["guv"]}"><div class="lvl">{GUV_EN[p["guv"]]}</div><p>{ev(x["safety"])}</p>{_guv_aski_en(p)}</div>')
         if pid in ETK_EN:
             rows = ''.join(f'<tr><th scope="row">{e(g)}</th><td>{ev(w)}</td></tr>' for g, w in ETK_EN[pid])
             body_s += sec('Drug interactions', f'<div class="tablewrap"><table class="cmp etk"><thead><tr><th scope="col">Medicine or substance</th><th scope="col">Why it matters</th></tr></thead><tbody>{rows}</tbody></table></div><p class="muted-s">This list is not complete. If you take regular medication, ask your pharmacist or doctor before trying {e(x["name"])}.</p>')

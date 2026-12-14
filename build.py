@@ -49,6 +49,22 @@ D = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
 REG, KAT, KANIT, GUV, P, BR, EXTRA = D['REG'], D['KAT'], D['KANIT'], D['GUV'], D['P'], D['BR'], D['EXTRA']
 for i, p in enumerate(P): p['no'] = i + 1
 GUV['yuksek'] = 'Yüksek risk'
+# 14 Aralık 2026 — 'Genelde güvenli' etiketi askıya alındı. Köse değerlendirmesi:
+# maca sayfası bu etiketi taşırken metninde hipertansiyon, hormona bağlı kanser,
+# hamilelik, emzirme ve 12 yaş altı kontrendikasyonları yazıyor. Ölçüldü: 132
+# 'dusuk' kaydın 107'sinin metninde bir uyarı geçiyor, 12'sinde ölüm/zehirlenme.
+# Hangisinin doğru olduğu kayıt hattının kararı; o karar verilene kadar etiket
+# güvence vermiyor, metne yönlendiriyor. Geri almak bu satırı silmek.
+GUV['dusuk'] = 'Güvenlik notuna bakın'
+
+def guv_aski(p):
+    """Etiketin neden güvence vermediğini sayfada yazar. Boş etiket bırakmak,
+    okuyana 'söylenecek bir şey yok' dedirtebilir; sebebini yazmak daha dürüst."""
+    if p.get('guv') != 'dusuk':
+        return ''
+    return ('<p class="aski"><b>Not:</b> Bu bitkinin güvenlik etiketi gözden '
+            'geçiriliyor. Yukarıdaki güvenlik notu geçerlidir; etiket, notla '
+            'tutarlılığı denetlenene kadar bir güvence olarak okunmamalıdır.</p>')
 byId = {p['id']: p for p in P}
 INAT = json.load(open(os.path.join(HERE, 'inat.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'inat.json')) else {}
 AYLAR = ['ocak', 'şubat', 'mart', 'nisan', 'mayıs', 'haziran', 'temmuz', 'ağustos', 'eylül', 'ekim', 'kasım', 'aralık']
@@ -1113,7 +1129,7 @@ for i, p in enumerate(P):
   <section class="sec"><h2>{UI.GELENEKSEL}</h2><div class="uses">{uses}</div>{halk_kutu(pid, p["tr"])}</section>
   {adhtml}
   {der_fayda if pid in DERIN else f'<section class="sec"><h2>{UI.ARASTIRMALAR}</h2><p>' + ev(p["bilim"]) + '</p></section>'}
-  <section class="sec"><h2>{UI.GUVENLIK}</h2><div class="callout {p["guv"]}"><div class="lvl">{GUV[p["guv"]]}</div><p>{ev(p["guvNot"])}</p></div><div class="safelinks"><a href="{('#etk' if pid in ETK else '/rehber/ilac-etkilesimi/?q=' + urllib.parse.quote(p["tr"]))}">{ico('etk','ico-s')}<span>{'Bu bitkinin ilaç etkileşimleri' if pid in ETK else 'İlaç kullanıyorsan: etkileşim aracı'}</span></a><a href="/rehber/hamilelik-emzirme/">{ico('gebe','ico-s')}<span>Hamilelik ve emzirme</span></a>{('<a href="/rehber/zehirli-bitkiler/">' + ico('etk','ico-s') + '<span>Zehirli bitkiler ve karıştırılanlar</span></a>') if p["guv"] == "yuksek" or pid in BKAR else ""}</div>{(f'<p class="titck">Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) bu bitki için resmî bir monograf yayımladı: kullanım alanları, dozu, kimlerin kullanmaması gerektiği ve etkileşimleri. <a href="{TITCK_B + TITCK[pid][1]}" target="_blank" rel="noopener">TİTCK monografı ({e(TITCK[pid][0])}, {('DOCX' if TITCK[pid][1].endswith('.docx') else 'PDF')}) →</a></p>' if pid in TITCK else '')}</section>
+  <section class="sec"><h2>{UI.GUVENLIK}</h2><div class="callout {p["guv"]}"><div class="lvl">{GUV[p["guv"]]}</div><p>{ev(p["guvNot"])}</p>{guv_aski(p)}</div><div class="safelinks"><a href="{('#etk' if pid in ETK else '/rehber/ilac-etkilesimi/?q=' + urllib.parse.quote(p["tr"]))}">{ico('etk','ico-s')}<span>{'Bu bitkinin ilaç etkileşimleri' if pid in ETK else 'İlaç kullanıyorsan: etkileşim aracı'}</span></a><a href="/rehber/hamilelik-emzirme/">{ico('gebe','ico-s')}<span>Hamilelik ve emzirme</span></a>{('<a href="/rehber/zehirli-bitkiler/">' + ico('etk','ico-s') + '<span>Zehirli bitkiler ve karıştırılanlar</span></a>') if p["guv"] == "yuksek" or pid in BKAR else ""}</div>{(f'<p class="titck">Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) bu bitki için resmî bir monograf yayımladı: kullanım alanları, dozu, kimlerin kullanmaması gerektiği ve etkileşimleri. <a href="{TITCK_B + TITCK[pid][1]}" target="_blank" rel="noopener">TİTCK monografı ({e(TITCK[pid][0])}, {('DOCX' if TITCK[pid][1].endswith('.docx') else 'PDF')}) →</a></p>' if pid in TITCK else '')}</section>
   {etkhtml}
   {yas}
   <section class="sec"><h2>{UI.HAZIRLAMA}</h2><p>{ev(p["haz"])}</p>{('<div class="brlinks" style="margin-top:10px">' + tarifler + '</div>') if tarifler else ''}</section>
