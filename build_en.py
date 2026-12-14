@@ -42,6 +42,7 @@ def run(G):
     P, BR, REG, EK, ETK, DERIN, EXTRA = G['P'], G['BR'], G['REG'], G['EK'], G['ETK'], G['DERIN'], G['D'].get('EXTRA', {})
     YASAL, KORUMA = G['YASAL'], G['KORUMA']
     EMA, NCCIH, OTHER, POWO, BAYTOP = G['EMA'], G['NCCIH'], G['OTHER'], G['POWO'], G['BAYTOP']
+    TITCK, TITCK_B = G['TITCK'], G['TITCK_B']   # 14 Ara 2026: monograf kaynakçaya da giriyor
     slug_of, bridge_map, pips, acc, dot = G['slug_of'], G['bridge_map'], G['pips'], G['acc'], G['dot']
     _dot_tr = dot   # Türkçe başlıklı sürüm (yalnızca TR sayfalarda doğru)
     FAV, FONTS, CONTENT_DATE, AUTHOR = G['FAV'], G['FONTS'], G['CONTENT_DATE'], G['AUTHOR']
@@ -239,6 +240,12 @@ def run(G):
             items.append((kind, _apa_en(url, label), url))
         if 'anadolu' in p['bolge'] and any('Anadolu' in w for w, _ in p['kul']):
             items.append(('Book', _tr2en(BAYTOP_APA), ''))
+        # Mirrors build.py (14 Dec 2026): the TİTCK monograph was linked in the
+        # safety section but missing from the bibliography and the export.
+        if pid in TITCK and not any('titck.gov.tr' in (u or '') for _k, _t, u in items):
+            _tu = TITCK_B + TITCK[pid][1]
+            items.append(('TİTCK monograph',
+                          _apa_en(_tu, 'TİTCK. %s.' % TITCK[pid][0].rstrip('.')), _tu))
         nm = POWO.get(pid, short_la(p))
         if nm and not nm.startswith(MANTAR):
             import urllib.parse
