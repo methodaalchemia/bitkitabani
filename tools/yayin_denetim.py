@@ -17,6 +17,8 @@ cümleleri yakalar. Yeni bir arıza biçimini yakalamaz — onun için ikinci bi
 göz gerekir.
 """
 import json, os, re, subprocess, sys, unicodedata, urllib.parse
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, KOK)
@@ -344,6 +346,31 @@ def tutarlilik_kontrol(p, hata, uyari):
         uyari.append(ileti + ' — uyarı bitkinin kendisine mi uçucu yağına mı ait?')
 
 
+def etiket_kontrol(p, hata, uyari):
+    """Güvence veren etiket + koşula bağlı açık yasak = uyarı.
+
+    14 Aralık 2026, Köse değerlendirmesi: maca sayfası "Genelde güvenli"
+    etiketi taşırken kendi notunda hipertansiyon, hormona bağlı kanser ve
+    12 yaş altı kontrendikasyonları yazıyordu.
+
+    Neden hata değil uyarı: yayındaki 27 kayıt bu durumda ve derlemeyi
+    kırmak bütün yayını durdurur — bu, yanlış etiketten daha büyük zarar.
+    Ölüm uyarısı taşıyanlar zaten tutarlilik_kontrol'de hata veriyor.
+    Desen `tools/etiket_denetle.py`'den gelir; tek yerde tanımlı kalsın diye.
+    """
+    if p.get('guv') != 'dusuk':
+        return
+    try:
+        from etiket_denetle import ACIK
+    except ImportError:
+        return
+    g = str(p.get('guvNot') or '')
+    v = ACIK.search(g)
+    if v:
+        uyari.append('%s: etiket güvence veriyor ama notunda açık yasak var — "%s"'
+                     % (p['id'], re.sub(r'\s+', ' ', v.group(0))[:70]))
+
+
 def dil_kontrol(p, hata, uyari):
     metin = _tirnaksiz(' '.join(str(v) for v in p.values() if isinstance(v, str)))
     for kalip, ad in YASAK:
@@ -377,6 +404,7 @@ def main(idler):
         dil_kontrol(p, hata, uyari)
         tarif_kontrol(p, hata)
         tutarlilik_kontrol(p, hata, uyari)
+        etiket_kontrol(p, hata, uyari)
     for u in uyari: print('UYARI  ', u)
     for h in hata: print('HATA   ', h)
     atlanan = list(dict.fromkeys(ATLANDI))   # kayıt başına yinelenmesin

@@ -15,6 +15,11 @@ Kolon adları ne olduklarını söyler, istendiklerini değil. İki yerde ayrıl
   kuyruk dosyası birçok kayıt taşıyor; git o dosyanın son değişikliğini
   biliyor, tek tek kayıtlarınkini değil. Makalede böyle anılmalı.
 
+14 Aralık 2026 — `guvenlik_notu` eklendi. Güvenlik ETİKETİ zaten `guvenlik`
+kolonunda duruyordu (ham anahtar: dusuk/orta/yuksek); eksik olan notun kendisiydi.
+İkisi bir arada olmadan "etiket metniyle çelişiyor mu" sorusu CSV'den
+denetlenemiyordu; `tools/etiket_denetle.py` bu denetimi yapıyor.
+
 `kayit_dili` kolonu istenmişti ama konmadı: kayıtlar dile göre ayrı
 değil, her kaydın TR ve EN sürümü aynı kayıttan üretiliyor. Yerine
 `en_var` konuldu.
@@ -35,8 +40,13 @@ BASLIK = ['kayit_no', 'id', 'bilimsel_ad', 'kabul_edilen_ad', 'yazar_kisaltmasi'
           'sinonim', 'otorite', 'otorite_kontrol_tarihi', 'ad_duzeyi', 'aile',
           'turkce_ad', 'diger_adlar', 'bolge', 'kullanilan_kisim', 'kullanim_metni',
           'gelenek_basliklari', 'neden_burada', 'kaynak_sayisi', 'kaynak_listesi',
-          'kanit_etiketi', 'guvenlik', 'yasal_kisit', 'yayin_tarihi',
+          'kanit_etiketi', 'guvenlik', 'guvenlik_notu', 'yasal_kisit', 'yayin_tarihi',
           'son_degisiklik_dosya', 'kaynak_dosya', 'en_var', 'durum', 'url_tr', 'url_en']
+
+
+def _duz(s):
+    """Vurgu yıldızlarını ve satır sonlarını temizler; CSV tek satır tutar."""
+    return re.sub(r'\s+', ' ', re.sub(r'\*\*|—', ' ', str(s or ''))).strip()
 
 
 def _dosya_tarihleri(yollar):
@@ -156,6 +166,7 @@ def main():
                 q.get('neden', ''),
                 len(kaynak), ' '.join(kaynak),
                 q.get('kanit', ''), q.get('guv', ''),
+                _duz(q.get('guvNot')),
                 'evet' if q.get('yasal') else '',
                 (kq.get(q['id']) or {}).get('yayin', ''),
                 tarih.get(src, ''), src,
