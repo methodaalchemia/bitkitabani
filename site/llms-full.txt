@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 352 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 353 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11220,3 +11220,37 @@ Karıştırma riski: Mapacho (N. rustica) birkaç kat daha fazla nikotin taşır
 
 ### İlginç bilgi
 Kuzey Amerika’da antlaşma pipolarında, Amazon’da şamanın dumanında, Osmanlı kahvehanesinde ve IV. Murad’ın darağacında aynı bitki. Jean Nicot onu Fransa’ya ilaç diye yolladı; adı nikotine kaldı, iddiası kalmadı. Kataloğumuzdaki 278 bitki arasında en çok aranan ve en çok öldüren bu — ve ritüel kategorisinde durmasının nedeni tam da bu ikilik: kutsal bitki, ticari zehir.
+
+## Kava (Piper methysticum G. Forst.)
+
+URL: https://bitkitabani.com/kava/
+Familya: Piperaceae · Bölge: Okyanusya · Kullanılan kısım: Kurutulmuş rizomu (kökgövdesi)
+Bilimsel kanıt: Klinik · Güvenlik: Genelde güvenli
+
+### Geleneksel kullanım
+- Pasifik — yaqona töreni: Kava Polinezya, Melanezya ve Mikronezya’nın tören içeceğidir: rizom ezilip ya da çiğnenip suyla karıştırılır, hindistancevizi kabuğundan sırayla içilir. Fiji’de yaqona töreni misafir karşılama ve anlaşmanın, Tonga ve Samoa’da şeflik meclisinin, Vanuatu’da akşam "nakamal"ının maddesi. Etkisi alkole benzemez: gevşeme, dil uyuşması, berrak zihin. 3000 yıllık Lapita kültürüne kadar izlenen bir gelenek.
+- DSÖ — kaygı ve uykusuzluk: DSÖ monografı (1999) kavayı "klinik verilerle desteklenen kullanım" başlığında veriyor: sinirlilik, stres ya da gerginliğe bağlı hafif kaygı ve uykusuzluğun kısa süreli semptomatik tedavisi. Geleneksel kullanımlar: gevşeme, kilo verme, mantar enfeksiyonu. Doz: günde 60–210 mg kava piron eşdeğeri; üç aydan uzun hekim tavsiyesi olmadan kullanılmaz; araç kullanma yetisi önerilen dozda bile bozulabilir.
+- Avrupa — yükseliş ve yasak: 1990’larda Almanya’da reçeteli anksiyolitik olarak yaygınlaştı; 2003 Cochrane derlemesi 11 çalışmada (645 kişi) kaygıyı plaseboya göre azalttığını buldu. Aynı yıllarda karaciğer yetmezliği ve nakil olguları bildirilince Almanya, Fransa, İsviçre ve İngiltere 2002’de satışı yasakladı; Almanya’da yasak 2014’te mahkeme kararıyla kalktı. Teschke’nin 2010 derlemesi olguları inceliyor: nedensellik çoğu olguda belirsiz, ama risk gerçek. DSÖ monografı bu tartışmadan önce yazılmış olsa da kontrendikasyonlara "karaciğer hastalığı"nı eklemiş.
+
+### Hazırlama
+DSÖ monografı: kuru drog ve özütler, günde 60–210 mg kava piron eşdeğeri. Üç aydan uzun kullanılmaz. Türkiye’de ruhsatlı ürün yok; internetten alınan ürünlerin içeriği ve toksisitesi belirsiz. Geleneksel Pasifik içeceği rizomun sulu süspansiyonudur; Avrupa olgularının çoğu alkol/aseton özütleriyle ilişkilendirildi, ama bu ayrım da kanıtlanmış değil.
+
+### Araştırmalar ne gösteriyor
+Kavanın etkinliği kataloğumuzun en iyi belgelenmişlerinden: 2003 Cochrane derlemesi (Pittler ve Ernst) 11 randomize çalışmayı topladı ve Hamilton kaygı ölçeğinde plaseboya göre anlamlı düşüş buldu (6 çalışma, 345 kişi); yan etkiler hafif ve seyrek. DSÖ monografı ayrıca 4049 ve 3029 hastalık izleme çalışmalarını aktarıyor (yan etki yüzde 1,5 ve 2,3). Sorun etkinlikte değil güvenlikte: 2000’lerin başında Avrupa’da bildirilen karaciğer hasarı olguları — Teschke’nin 2010 klinik derlemesine göre nedensellik çoğunda kesin değil, ama birkaç olguda kava sorumlu ve risk kabul edilmeli. Kanıt düzeyi "klinik"; güvenlik düzeyi karaciğer riski nedeniyle "düşük".
+
+### Güvenlik
+Karaciğer hasarı riski — hepatit, karaciğer yetmezliği ve nakil olguları bildirilmiş; karaciğer hastalığı olanlar, alkol kullananlar ve karaciğere zararlı ilaç alanlar kullanmamalı. Endojen depresyonda kontrendike (DSÖ). Gebelikte ve emzirirken kontrendike. Üç aydan uzun hekimsiz kullanılmaz. Önerilen dozda bile araç ve makine kullanma yetisi bozulabilir. Uzun kullanımda deride ve tırnaklarda geri dönüşlü sarı renklenme, pullu döküntü ("kava dermopatisi"). Yan etkiler: mide şikâyetleri, alerjik deri tepkileri, baş ağrısı, baş dönmesi. Güvenlik düzeyi "düşük".
+
+### İlaç etkileşimleri
+- Alkol, barbitüratlar ve diğer merkezi etkili ilaçlar: DSÖ monografı: bu ilaçların etkisi güçlenebilir. Benzodiazepin, uyku ilacı ve alkolle birlikte alınmaz.
+- Alprazolam: DSÖ monografı kava + alprazolam + simetidin + terazosin ile bir olası etkileşim olgusu (letarji, yönelim bozukluğu) aktarıyor; klinik önemi belirsiz ama benzodiazepinlerle birlikte kullanılmamalı.
+- Karaciğerde metabolize olan ilaçlar: Kava laktonları CYP enzimlerini inhibe eder; parasetamol dahil karaciğere yük bindiren ilaçlarla birlikte risk artar. DSÖ monografında değil, sonraki literatürden.
+
+### Doğada
+Nerede yetişir: Pasifik adalarında (Vanuatu, Fiji, Tonga, Samoa, Hawaii) yetiştirilen, yabani popülasyonu olmayan kültür bitkisi; tohum vermez, çelikle çoğaltılır.
+Toplama mevsimi: Rizom 3–5 yaşında hasat edilir; yıl boyu.
+Yöresel adlar: Kava, kava-kava; Pasifik adları yaqona, ‘awa, sakau (DSÖ listesinde).
+Karıştırma riski: Karabiber (P. nigrum) aynı cins, ayrı bitki. "Kava" adı bazı ürünlerde başka bitkilerle karıştırılmış satılır; toksisite olgularının bir kısmı yaprak ve gövde kullanımına ya da tağşişe bağlandı — monografın drogu yalnızca rizomdur.
+
+### İlginç bilgi
+Fiji’de konuğa sunulan tören içeceği, Almanya’da reçeteli ilaç, sonra yasaklı madde, sonra yine serbest: kava yirmi yılda dört statü değiştirdi. Cochrane "işe yarıyor" dedi, karaciğer olguları "ama" dedi. Karabiberle aynı cinsten — biri sofrada, öteki kaygı ilacı ve tören kadehi. Kataloğumuzda Okyanusya’nın ilk kaydı.
