@@ -120,7 +120,11 @@ Q = [
                    'bulutlu havada kapanır.',
             yetisme='Kaliforniya ve Kuzey Meksika’nın yerli bitkisi; '
                     'bahçelerde süs olarak yetiştiriliyor. '
-                    'Türkiye’de doğal yayılışı yok.',
+                    'Türkiye’de doğal yayılışı yok. Doğallaşma ise belgelendi: '
+                    '2022’de Kuzey Marmara Otoyolu’nun Gebze (Kocaeli) ve '
+                    'Kurtköy-Tuzla (İstanbul) kesimlerinde, yol kenarındaki '
+                    'bozuk habitatlarda doğallaşmış olarak toplandı; ev '
+                    'bahçelerinden kaçtığı düşünülüyor.',
             yoresel='Kaliforniya haşhaşı. TİTCK monografı tek Türkçe '
                     'ad veriyor.',
             karisma='⚠️ Asıl karışma adda: afyon haşhaşı (Papaver '
@@ -144,6 +148,10 @@ Q = [
              'https://pubmed.ncbi.nlm.nih.gov/27054913/'],
             ['Eschscholzia california Cham. monografı, TİTCK Tıbbi Bitki '
              'Listesi', 'https://titck.gov.tr/storage/Archive/2024/dynamicModulesAttachment/EschscholziacaliforniaCham.V2_d331fb1b-294f-4e7e-a287-9e85cedab0cd.pdf'],
+            ['D. Asal, A. Ö. Çimen ve A. Güner, “Türkiye’den İstilâcı '
+             'Bir Bitki Kaydı: Eschscholzia californica Cham.”, '
+             'Bağbahçe Bilim Dergisi 9(2), 2022, s. 29–34',
+             'https://doi.org/10.35163/bagbahce.1128787'],
         ],
         rel=['kediotu', 'melisa'],
         en=dict(
@@ -225,7 +233,12 @@ Q = [
                    'open in sunshine and close in the evening and in cloudy '
                    'weather.',
             habitat='Native to California and northern Mexico; grown as a '
-                    'garden ornamental. No wild distribution in Turkey.',
+                    'garden ornamental. No wild distribution in Turkey. Its '
+                    'naturalisation, though, is documented: in 2022 it was '
+                    'collected as a naturalised plant in disturbed habitats on '
+                    'the roadsides of the Kuzey Marmara Motorway, in the Gebze '
+                    '(Kocaeli) and Kurtköy-Tuzla (İstanbul) sections; it is '
+                    'thought to have escaped from home gardens.',
             local='Kaliforniya haşhaşı — the Turkish monograph gives one '
                   'Turkish name.',
             confusion='⚠️ The real confusion is in the name: it is in the '
