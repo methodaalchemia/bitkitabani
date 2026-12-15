@@ -59,7 +59,7 @@ EN = {
  uses=[('Andes','Grown on Peru’s Junín plateau above 4,000 m, where few other crops survive. It is dried and boiled, made into flour or drinks, and eaten for fertility and strength; Inca soldiers are said to have been given it.')],
  prep='The root is dried and eaten boiled or as powder. Traditionally it is never eaten raw.',
  science='Small clinical studies show slight improvements in libido and menopause symptoms. The studies are small and some are industry-funded.',
- safety='Safe as food. Raw or very large amounts can upset the stomach. People with thyroid problems should be careful.',
+ safety='Raw or very large amounts can upset the stomach. People with thyroid problems should be careful.',
  fact='When Chinese demand for maca boomed in the 2010s, illegal export of seeds and roots from Peru rose; local prices first soared, then crashed.',
  season='Roots are harvested May–July.', habitat='Peru’s Junín plateau at 3,800–4,500 m.', local='No Turkish folk name. Local names: maca, maka, maino', confusion='Black, red and yellow maca are different varieties. Powders on the market vary in quality and purity.'),
 'muna': dict(name='Muña', other='Andean mint, muña-muña', part='Leaves, flowering sprigs',

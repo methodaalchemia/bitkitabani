@@ -64,10 +64,10 @@ Q = [
               'öldürdüğüne dair. DSÖ bilgi notu küresel ölüm yükünü veriyor. '
               'Ritüel kullanımın antropolojisi (Wilbert 1987; Luna 1984) '
               'bitkinin Amerika’daki yerini belgeler; bu etnografya bir '
-              'tedavi iddiası değil, kültür kaydıdır. Güvenlik düzeyi '
-              '"düşük" — kataloğumuzun en çok ölüme yol açan bitkisi.',
+              'tedavi iddiası değil, kültür kaydıdır. Güvenlik etiketi '
+              '"Toksik / kısıtlı" — kataloğumuzun en çok ölüme yol açan bitkisi.',
         kanit='klinik',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Tütün bağımlılık yapar ve öldürür** — DSÖ’ye göre yılda 7 '
                'milyondan fazla insan: akciğer kanseri, KOAH, kalp-damar hastalığı, '
                'inme, birçok kanser türü. Pasif duman yılda 1,6 milyon içmeyeni '
@@ -76,8 +76,8 @@ Q = [
                'yutması acil durumdur; taze yaprağı deriyle temas "yeşil tütün '
                'hastalığı" (bulantı, baş dönmesi, kusma) yapar — tütün '
                'işçilerinin mesleki hastalığı. Gebelikte tütün düşük, erken '
-               'doğum ve düşük doğum ağırlığına yol açar. Güvenlik düzeyi '
-               '"düşük"; kataloğumuzda hiçbir kullanım önerisi yok.',
+               'doğum ve düşük doğum ağırlığına yol açar. Güvenlik etiketi '
+               '"Toksik / kısıtlı"; kataloğumuzda hiçbir kullanım önerisi yok.',
         etk=[
             ['CYP1A2 ile metabolize olan ilaçlar',
              'Tütün dumanının polisiklik hidrokarbonları (nikotin değil) '
@@ -187,7 +187,7 @@ Q = [
                     'anthropology of ritual use (Wilbert 1987; Luna 1984) '
                     'documents the plant’s place in the Americas; that '
                     'ethnography is a cultural record, not a treatment claim. '
-                    'Safety level Low — the plant in this catalog that causes '
+                    'Safety label High risk — the plant in this catalog that causes '
                     'the most deaths.',
             safety='**Tobacco is addictive and kills** — by WHO, more than 7 million '
                    'people a year: lung cancer, COPD, cardiovascular disease, stroke, '
@@ -197,7 +197,7 @@ Q = [
                    'fresh leaf causes "green tobacco sickness" (nausea, '
                    'dizziness, vomiting) — the occupational disease of tobacco '
                    'workers. In pregnancy tobacco causes miscarriage, preterm '
-                   'birth and low birth weight. Safety level Low; this catalog '
+                   'birth and low birth weight. Safety label High risk; this catalog '
                    'offers no recommendation for use.',
             fact='The same plant in North American treaty pipes, in the '
                  'Amazonian shaman’s smoke, in the Ottoman coffee-house and on '

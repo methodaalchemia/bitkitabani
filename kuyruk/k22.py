@@ -39,8 +39,10 @@ Q = [
             ['Kuzey Amerika', 'Bitki Kaliforniya’nın ve Kuzey '
              'Meksika’nın yerli türü ve Kaliforniya eyaletinin resmî '
              'çiçeği. Parlak turuncu çiçekleriyle bahçelerde de '
-             'yetiştiriliyor; Türkiye’de doğal yayılışı yok, ürün '
-             'olarak geliyor.'],
+             'yetiştiriliyor. Türkiye’nin yerli bitkisi değil, ama '
+             '2022’de Kuzey Marmara Otoyolu’nun Gebze ve Kurtköy–Tuzla '
+             'kesimlerinde yol şevlerinde yabanileşmiş olarak kaydedildi; '
+             'piyasadaki ürün ise dışarıdan geliyor.'],
         ],
         haz='Monograf toprak üstü kısmından hazırlanan ağızdan biçimleri '
             'tarif ediyor. Uykuya yardımcı endikasyonda yatmadan önce '
@@ -120,7 +122,12 @@ Q = [
                    'bulutlu havada kapanır.',
             yetisme='Kaliforniya ve Kuzey Meksika’nın yerli bitkisi; '
                     'bahçelerde süs olarak yetiştiriliyor. '
-                    'Türkiye’de doğal yayılışı yok.',
+                    'Türkiye’de doğal yayılışı yok, ama bahçeden kaçıp '
+                    'yabanileştiği biliniyor: 2022’de Kuzey Marmara '
+                    'Otoyolu’nun Gebze (Kocaeli) ve Kurtköy–Tuzla '
+                    '(İstanbul) kesimlerinde bozulmuş yol şevlerinde '
+                    'doğallaşmış olarak kaydedildi (Asal, Çimen ve Güner, '
+                    'Bağbahçe Bilim Dergisi 2022).',
             yoresel='Kaliforniya haşhaşı. TİTCK monografı tek Türkçe '
                     'ad veriyor.',
             karisma='⚠️ Asıl karışma adda: afyon haşhaşı (Papaver '
@@ -133,6 +140,10 @@ Q = [
         ema=[('Eschscholziae herba',
               'https://www.ema.europa.eu/en/medicines/herbal/eschscholziae-herba')],
         kaynak=[
+            ['D. Asal, A. Ö. Çimen, A. Güner, “Türkiye’den istilâcı bir '
+             'bitki kaydı: Eschscholzia californica Cham.”, Bağbahçe Bilim '
+             'Dergisi 9(2): 29–34, 2022',
+             'https://doi.org/10.35163/bagbahce.1128787'],
             ['P. Lemoine ve ark., “A combination of melatonin, vitamin B6 '
              'and medicinal plants in the treatment of mild-to-moderate '
              'insomnia: A prospective pilot study”, Complementary '
@@ -168,8 +179,11 @@ Q = [
                  'surgery. Use under 18 has not been established.'],
                 ['North America', 'The plant is native to California and '
                  'northern Mexico and is the state flower of California. Its '
-                 'bright orange flowers are also grown in gardens; it has no '
-                 'wild distribution in Turkey and arrives as a product.'],
+                 'bright orange flowers are also grown in gardens. It is not '
+                 'native to Turkey, but in 2022 it was recorded as naturalised '
+                 'on road-cut slopes along the Gebze and Kurtköy–Tuzla '
+                 'sections of the Northern Marmara Motorway; the product on '
+                 'the market is imported.'],
             ],
             prep='The monograph describes oral preparations of the aerial '
                  'parts. For the sleep indication it is taken before bed. If '
@@ -225,7 +239,12 @@ Q = [
                    'open in sunshine and close in the evening and in cloudy '
                    'weather.',
             habitat='Native to California and northern Mexico; grown as a '
-                    'garden ornamental. No wild distribution in Turkey.',
+                    'garden ornamental. Not native to Turkey, but known to '
+                    'escape from gardens: in 2022 it was recorded as '
+                    'naturalised on disturbed road-cut slopes along the '
+                    'Gebze (Kocaeli) and Kurtköy–Tuzla (Istanbul) sections '
+                    'of the Northern Marmara Motorway (Asal, Çimen and '
+                    'Güner, Bağbahçe Bilim Dergisi 2022).',
             local='Kaliforniya haşhaşı — the Turkish monograph gives one '
                   'Turkish name.',
             confusion='⚠️ The real confusion is in the name: it is in the '

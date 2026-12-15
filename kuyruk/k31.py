@@ -64,7 +64,7 @@ Q = [
               'bulgularıyla çelişiyor. Kataloğumuzun duruşu monografınkiyle '
               'aynı: gebelikte kullanılmaz.',
         kanit='klinik',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Tohumu ölümcül zehirlidir.** Tohum **risin** taşır — 2005’te '
                'JAMA’da yayımlanan kapsamlı derlemeye göre bilinen en güçlü '
                'bitkisel toksinlerden biri; çiğnenip yutulan birkaç tohum ağır '

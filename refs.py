@@ -319,3 +319,18 @@ DIS.update({
         'license': 'CC BY 4.0', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0',
     },
 })
+
+# 15 Aralık 2026 · Köse değerlendirmesi, kaynak-anma listesi: hazırlama
+# bölümünde dozu bu monograflara dayandırılan kayıtlarda monograf kaynakçada
+# yoktu. Adresler ema_monograf.json (EMA listesi) ile, dozlar monografın 4.2
+# bölümüyle karşılaştırıldı. DSÖ cilt 3'ün Uncaria dozunu EMA'nın Uncaria
+# değerlendirme raporu da (Tablo 3, "WHO 2007") aynı rakamlarla aktarıyor.
+for _k, _v in {
+    'cay':     [('Camelliae sinensis non fermentatum folium', E + 'camelliae-sinensis-non-fermentatum-folium')],
+    'ginseng': [('Ginseng radix', E + 'ginseng-radix')],
+    'guarana': [('Paulliniae semen', E + 'paulliniae-semen')],
+}.items():
+    EMA.setdefault(_k, []).extend(_v)
+OTHER.setdefault('unadegato', []).append(
+    ('WHO monographs on selected medicinal plants, cilt 3: Cortex Uncariae (Dünya Sağlık Örgütü, 2007)',
+     'https://iris.who.int/handle/10665/42052'))

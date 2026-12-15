@@ -40,7 +40,7 @@ pelin,Pelin,EMA,VAR,"EMA, acı pelini iştahsızlık ve hazımsızlık için gel
 maca,Maca,TİTCK,VAR,"TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı has"
 unadegato,Kedi tırnağı,TİTCK,VAR,TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor.
 unadegato,Kedi tırnağı,EMA,VAR,EMA değerlendirme raporu Avrupa için monografi kuramadı; yani ortak kabul görmüş tek bir doz yok.
-unadegato,Kedi tırnağı,DSÖ,YOK,DSÖ monografı kapsül için günde iki–üç kez 300–500 mg veriyor.
+unadegato,Kedi tırnağı,DSÖ,VAR,DSÖ monografı kapsül için günde iki–üç kez 300–500 mg veriyor.
 matico,Matico,EMA,YOKLUK BEYANI,⚠️ Matico (Piper aduncum) için EMA monografı yoktur.
 nane,Nane,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 nane,Nane,EMA,VAR,EMA nane yaprağını hazımsızlık ve gaz için geleneksel kullanımda tanır.
@@ -70,16 +70,16 @@ altinkok,Altın kök,EMA,VAR,"EMA monografında çay yok ölçü kuru ekstre üz
 altinkok,Altın kök,NCCIH,VAR,Yorgunluk ve hafif depresyon üzerine küçük kontrollü çalışmalar vardır; NCCIH kanıtın yetersiz olduğunu belirtir.
 kenevir,Kenevir,EMA,YOKLUK BEYANI,"⚠️ EMA bu tür için monograf kabul etmemiş, yerine bir kamuoyu açıklaması (public statement) yayımlamıştır; dolayısıyla AB düzeyinde tanımlanmış bir doz yoktur."
 cay,Çay,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar bozukluklarında, hipertiroidide, böbrek iltihabında, uykusuzl"
-cay,Çay,EMA,YOK,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 "
+cay,Çay,EMA,VAR,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 "
 isgin,Işgın,EMA,YOK,EMA akrabası Çin raventi (Rheum palmatum) kökünü kısa süreli kabızlık için tanır.
 zerdecal,Zerdeçal,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 zerdecal,Zerdeçal,EMA,VAR,"EMA monografı çay için 0,5–1 g kıyılmış rizomu 150 ml kaynar suda, günde 2–3 kez veriyor."
 zerdecal,Zerdeçal,NCCIH,VAR,Bazı küçük çalışmalarda diz kireçlenmesi ağrısında fayda görülmüştür; NCCIH çoğu iddia için kanıtın zayıf olduğunu belirtir.
 ginseng,Ginseng,TİTCK,VAR,"TİTCK monografı ameliyattan yedi gün önce bırakılmasını yazıyor; yüksek dozda uzun süre kullanıldığında hipertansiyon, uykusuzluk, sinirlilik, çökkünlük, kas se"
-ginseng,Ginseng,EMA,YOK,"EMA monografı beyaz ginseng için kaynatma veriyor: 1.000–2.000 mg kıyılmış kök 150 ml suda, günde 2–3 kez."
+ginseng,Ginseng,EMA,VAR,"EMA monografı beyaz ginseng için kaynatma veriyor: 1.000–2.000 mg kıyılmış kök 150 ml suda, günde 2–3 kez."
 ginseng,Ginseng,NCCIH,VAR,Bazı çalışmalarda kan şekeri ve bağışıklık üzerinde küçük etkiler bulunmuştur; NCCIH kanıtın sınırlı olduğunu belirtir.
 guarana,Guaraná,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar hastalıklarında ve hipertiroidide kullanılmamasını yazıyor; d"
-guarana,Guaraná,EMA,YOK,"EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; günlük üst sınır 2.250 mg."
+guarana,Guaraná,EMA,VAR,"EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; bu, günde en çok 2.250 mg eder."
 acai,Açaí,NCCIH,VAR,"NCCIH, kilo verme ve diğer sağlık iddiaları için güvenilir kanıt bulunmadığını belirtir."
 ekinezya,Ekinezya,TİTCK,VAR,TİTCK monografı sindirim şikâyetleri ve tansiyon düşüklüğü gibi istenmeyen etkilere yol açabildiğini; hamilelikte ve emzirirken önerilmediğini yazıyor.
 ekinezya,Ekinezya,EMA,VAR,EMA E.
@@ -391,7 +391,7 @@ karayerpirasasi,Kara yer pırasası,ESCOP,VAR,"İnsanlarda güvenliği sistemli 
 kurtayagi,Kurt ayağı,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
 kurtayagi,Kurt ayağı,EMA,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
 kurtayagi,Kurt ayağı,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
-chia,Chia,EFSA,YOK,EFSA 2019 görüşünde chia tohumunu değerlendirilen kullanım koşullarında güvenli bulmuştur; günde 50 g’ın 12 hafta verildiği 76 kişilik çalışmada tohuma bağlı is
+chia,Chia,EFSA,VAR,EFSA 2019 görüşünde chia tohumunu değerlendirilen kullanım koşullarında güvenli bulmuştur; günde 50 g’ın 12 hafta verildiği 76 kişilik çalışmada tohuma bağlı is
 amerikankasidesi,Amerikan kasidesi,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 amerikankasidesi,Amerikan kasidesi,EMA,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 amerikankasidesi,Amerikan kasidesi,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."

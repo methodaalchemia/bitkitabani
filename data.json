@@ -402,7 +402,7 @@
    "bilim": "Yapraklarındaki müsilaj boğaz ve mide yüzeyini kaplar. EMA, ebegümecini ağız-boğaz tahrişi ve kuru öksürük için geleneksel kullanımda tanır.",
    "kanit": "geleneksel",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Müsilaj diğer ilaçların emilimini geciktirebilir; ilaçla arasında bir saat bırakılmalı. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "guvNot": "Müsilaj diğer ilaçların emilimini geciktirebilir; ilaçla arasında bir saat bırakılmalı. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
    "ilginc": "Romalı şair Horatius, sade yaşamı anlatırken sofrasındaki ebegümecini över."
   },
   {
@@ -428,7 +428,7 @@
    "bilim": "EMA, hafif stres, uyku sorunları ve hafif sindirim şikâyetleri için geleneksel kullanımda tanır. Küçük klinik çalışmalarda kaygı ve uykuda iyileşme bildirilmiştir.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Tiroit ilacı kullananlar dikkatli olmalı. TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; alkol, yatıştırıcı ilaçlar, şeker ilaçları ve tiroit ilaçlarıyla etkileşir.",
+   "guvNot": "Tiroit ilacı kullananlar dikkatli olmalı. TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; alkol, yatıştırıcı ilaçlar, şeker ilaçları ve tiroit ilaçlarıyla etkileşir.",
    "ilginc": "“Melissa” Yunanca bal arısı demektir."
   },
   {
@@ -492,7 +492,7 @@
    "bilim": "Ağızdan alınan standart lavanta yağı kapsülleri (Silexan) birçok kontrollü çalışmada kaygı bozukluğunda plaseboya üstün bulunmuştur. EMA, hafif stres ve uyku için geleneksel kullanımda tanır.",
    "kanit": "klinik",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Kapsül formu geğirme ve bulantı yapabilir; sakinleştirici ilaçların etkisini artırabilir. TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; aspirin ve varfarin gibi kan sulandırıcılarla ve antiplatelet ilaçlarla birlikte alınmaması öneriliyor, bu ilaçların etkisini artırabilir.",
+   "guvNot": "Kapsül formu geğirme ve bulantı yapabilir; sakinleştirici ilaçların etkisini artırabilir. TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; aspirin ve varfarin gibi kan sulandırıcılarla ve antiplatelet ilaçlarla birlikte alınmaması öneriliyor, bu ilaçların etkisini artırabilir.",
    "ilginc": "Kuyucak’taki tarlalar Temmuz’da çiçeklenir ve her yıl binlerce ziyaretçi çeker."
   },
   {
@@ -550,7 +550,7 @@
    "bilim": "Taze meyve C vitamini bakımından çok zengindir; kurutma ve kaynatma bu vitamini büyük ölçüde azaltır. Kuşburnu tozuyla yapılan birkaç klinik çalışmada diz kireçlenmesinde ağrının hafiflediği bildirilmiştir.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Çekirdeklerin çevresindeki tüyler ağzı ve bağırsağı tahriş eder; süzülmeden tüketilmemeli. TİTCK monografı diyabet, G6PD eksikliği, hemokromatoz, talasemi ve anemi gibi demir metabolizması bozukluğu olanlarla kalp krizi, orak hücre hastalığı, inme, derin ven trombozu ve akciğer embolisi geçirenlerin kullanmamasını yazıyor; 18 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. Antiasitler, flufenazin, östrojenler, lityum ve varfarinle etkileşir.",
+   "guvNot": "Çekirdeklerin çevresindeki tüyler ağzı ve bağırsağı tahriş eder; süzülmeden tüketilmemeli. TİTCK monografı diyabet, G6PD eksikliği, hemokromatoz, talasemi ve anemi gibi demir metabolizması bozukluğu olanlarla kalp krizi, orak hücre hastalığı, inme, derin ven trombozu ve akciğer embolisi geçirenlerin kullanmamasını yazıyor; 18 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. Antiasitler, flufenazin, östrojenler, lityum ve varfarinle etkileşir.",
    "ilginc": "İkinci Dünya Savaşı’nda narenciye gelmeyen İngiltere’de çocuklar C vitamini için kuşburnu toplamaya seferber edildi."
   },
   {
@@ -734,7 +734,7 @@
    "bilim": "EMA, yaprağını hafif idrar söktürücü, kökünü hafif sindirim şikâyetleri için geleneksel kullanımda tanır. İnsan çalışmaları çok azdır.",
    "kanit": "geleneksel",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Safra yolu tıkanıklığında ve papatyagil alerjisinde kullanılmamalı; idrar söktürücü ilaçların etkisini artırabilir. TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazıyor; karaciğer üzerinde zararlı etki ve bazı ilaçların yarılanma süresinde uzama beklenebilir. Hamilelikte ve emzirirken kullanılmamalı. Lityum, potasyum, tiazid grubu idrar söktürücüler ve kinolon antibiyotiklerle etkileşir.",
+   "guvNot": "Safra yolu tıkanıklığında ve papatyagil alerjisinde kullanılmamalı; idrar söktürücü ilaçların etkisini artırabilir. TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazıyor; karaciğer üzerinde zararlı etki ve bazı ilaçların yarılanma süresinde uzama beklenebilir. Hamilelikte ve emzirirken kullanılmamalı. Lityum, potasyum, tiazid grubu idrar söktürücüler ve kinolon antibiyotiklerle etkileşir.",
    "ilginc": "Fransızca adı “pissenlit” (yatağı ıslatan), idrar söktürücü etkisinden gelir."
   },
   {
@@ -795,7 +795,7 @@
    "bilim": "EMA, damla sakızını hafif hazımsızlık ve küçük yaraların iyileşmesi için geleneksel kullanımda tanır. Küçük çalışmalarda mide bakterisi H. pylori üzerinde sınırlı etki görülmüştür.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Antep fıstığı alerjisi olanlarda alerji yapabilir. TİTCK monografı 18 yaşından küçüklerde ağızdan, 12 yaşından küçüklerde cilt üzerine kullanılmamasını; hamilelikte ve emzirirken kullanılmamasını yazıyor. Karaciğer ve böbrek toksisitesine yol açabileceği için dikkatli kullanılması gerekiyor; cilt üzerinde kontakt dermatit yapabilir.",
+   "guvNot": "Antep fıstığı alerjisi olanlarda alerji yapabilir. TİTCK monografı 18 yaşından küçüklerde ağızdan, 12 yaşından küçüklerde cilt üzerine kullanılmamasını; hamilelikte ve emzirirken kullanılmamasını yazıyor. Karaciğer ve böbrek toksisitesine yol açabileceği için dikkatli kullanılması gerekiyor; cilt üzerinde kontakt dermatit yapabilir.",
    "ilginc": "Ağaç Akdeniz’in her yerinde yetişse de bol reçine verenler neredeyse yalnızca Sakız Adası’nın güneyindedir. Osmanlı döneminde damla sakızı saraya vergi olarak gönderilirdi."
   },
   {
@@ -1144,7 +1144,7 @@
    "bilim": "Küçük klinik çalışmalarda cinsel istek ve menopoz belirtilerinde hafif iyileşme görülmüştür. Çalışmalar küçük ve bir kısmı üretici destekli.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Gıda olarak güvenlidir. Çiğ ya da çok yüksek miktarda tüketim mideyi rahatsız edebilir. Tiroit sorunu olanlar dikkatli olmalı. TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmaz. Hipertansiyonda kullanılmaz. 12 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. TİTCK monografı ayrıca kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla, doğum kontrol haplarıyla ve kan basıncını yükselten ya da hormonal etkili takviyelerle etkileştiğini yazıyor.",
+   "guvNot": "Çiğ ya da çok yüksek miktarda tüketim mideyi rahatsız edebilir. Tiroit sorunu olanlar dikkatli olmalı. TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmaz. Hipertansiyonda kullanılmaz. 12 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. TİTCK monografı ayrıca kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla, doğum kontrol haplarıyla ve kan basıncını yükselten ya da hormonal etkili takviyelerle etkileştiğini yazıyor.",
    "ilginc": "2010’larda Çin’de maca talebi patlayınca Peru’dan yasa dışı tohum ve kök çıkışı arttı; yerel fiyatlar önce katlandı, sonra çöktü."
   },
   {
@@ -1617,7 +1617,7 @@
    "bilim": "Nane yağı (Mentha × piperita) kapsülleri, birçok kontrollü çalışmada huzursuz bağırsak sendromunun belirtilerini plaseboya göre azaltmıştır. EMA nane yaprağını hazımsızlık ve gaz için geleneksel kullanımda tanır.",
    "kanit": "klinik",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Reflüyü artırabilir. Saf nane yağı bebeklerin ve küçük çocukların yüzüne sürülmemelidir; solunum durmasına yol açabilir. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "guvNot": "Reflüyü artırabilir. Saf nane yağı bebeklerin ve küçük çocukların yüzüne sürülmemelidir; solunum durmasına yol açabilir. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
    "ilginc": "Yunan mitolojisinde Minthe adlı peri, kıskanç Persephone tarafından naneye dönüştürülür; bitkinin Latince adı buradan gelir."
   },
   {
@@ -1649,7 +1649,7 @@
    "bilim": "Yaprak, oleuropein adlı bir fenol bakımından zengindir. Birkaç kontrollü çalışmada yaprak ekstresi hafif yüksek tansiyonda küçük düşüşler göstermiştir. EMA zeytin yaprağını hafif sistolik hipertansiyonda geleneksel kullanımda tanır.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Tansiyon ve şeker ilaçlarıyla birlikte etkisi artabilir. TİTCK monografı kalp hastalığı ya da böbrek yetmezliği olanların kullanmamasını yazıyor; hamilelikte ve emzirirken önerilmiyor. Yaprak ekstresi tansiyon, şeker, antiplatelet ve kan sulandırıcı ilaçlarla etkileşebilir.",
+   "guvNot": "Tansiyon ve şeker ilaçlarıyla birlikte etkisi artabilir. TİTCK monografı kalp hastalığı ya da böbrek yetmezliği olanların kullanmamasını yazıyor; hamilelikte ve emzirirken önerilmiyor. Yaprak ekstresi tansiyon, şeker, antiplatelet ve kan sulandırıcı ilaçlarla etkileşebilir.",
    "ilginc": "Türkiye’nin bazı köylerinde 1.000 yaşını geçmiş, hâlâ meyve veren zeytin ağaçları bulunur."
   },
   {
@@ -1870,7 +1870,7 @@
    "bilim": "Kökü yüksek oranda müsilaj içerir; bu madde boğaz ve mide yüzeyini kaplar. EMA hatmi kökünü ağız-boğaz tahrişi ve kuru öksürük için geleneksel kullanımda tanır.",
    "kanit": "geleneksel",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Müsilaj diğer ilaçların emilimini geciktirebilir; araya bir saat konmalıdır. TİTCK monografı hamilelikte ve emzirirken önerilmediğini, ameliyattan iki hafta önce bırakılmasını ve kan pıhtılaşmasını azaltan ilaçlarla etkileştiğini yazıyor.",
+   "guvNot": "Müsilaj diğer ilaçların emilimini geciktirebilir; araya bir saat konmalıdır. TİTCK monografı hamilelikte ve emzirirken önerilmediğini, ameliyattan iki hafta önce bırakılmasını ve kan pıhtılaşmasını azaltan ilaçlarla etkileştiğini yazıyor.",
    "ilginc": "İngilizce “marshmallow” adı, bitkinin bataklık (marsh) kenarında yetişen ebegümeci (mallow) akrabası olmasından gelir."
   },
   {
@@ -2124,7 +2124,7 @@
    "bilim": "Müsilaj ve saponin içerir. EMA çiçeğini öksürük ve boğaz tahrişi için geleneksel kullanımda tanır. İnsan çalışması azdır.",
    "kanit": "geleneksel",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Yaprak ve çiçek tüyleri boğazı tahriş eder; çay süzülmeden içilmemelidir. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor. Kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla etkileşir.",
+   "guvNot": "Yaprak ve çiçek tüyleri boğazı tahriş eder; çay süzülmeden içilmemelidir. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor. Kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla etkileşir.",
    "ilginc": "Türkiye’de 200’den fazla Verbascum türü yetişir ve bunların çoğu yalnızca Türkiye’de bulunan endemik türlerdir."
   },
   {
@@ -2599,7 +2599,7 @@
      "Bugün Brezilya’nın en çok satılan gazlı içeceklerinden birine adını verir."
     ]
    ],
-   "haz": "Tohum kavrulup toz edilir ve suyla içilir. EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; günlük üst sınır 2.250 mg. 18 yaşından küçüklerde önerilmiyor; şikâyet bir haftadan uzun sürerse hekime.",
+   "haz": "Tohum kavrulup toz edilir ve suyla içilir. EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; bu, günde en çok 2.250 mg eder. 18 yaşından küçüklerde önerilmiyor; şikâyet bir haftadan uzun sürerse hekime.",
    "bilim": "Tohumlarında kahve çekirdeğinden daha yüksek oranda kafein bulunur. Dikkat ve yorgunluk üzerine küçük çalışmalar vardır.",
    "kanit": "sinirli",
    "guv": "orta",
@@ -3159,7 +3159,7 @@
    "bilim": "Büyük ve iyi tasarlanmış çalışmalar, cüce palmiye ekstresinin prostat büyümesine bağlı idrar belirtilerinde plasebodan üstün olmadığını göstermiştir. EMA bazı ekstreler için bu kullanımı tanır.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir; mide şikâyetleri yapabilir. TİTCK monografı karaciğer hastalarında kullanılmamasını, ameliyattan iki hafta önce bırakılmasını ve katarakt ameliyatında kullanılmamasını yazıyor. 18 yaşından küçüklerde, hamilelikte ve emzirirken kullanılmamalı. Ateş, spazm, idrarda kan, ağrılı idrara çıkma ya da idrar yapamama olursa hekime başvurulmalı. TİTCK monografı iki aydan uzun kullanılmamasını yazıyor.",
+   "guvNot": "Mide şikâyetleri yapabilir. TİTCK monografı karaciğer hastalarında kullanılmamasını, ameliyattan iki hafta önce bırakılmasını ve katarakt ameliyatında kullanılmamasını yazıyor. 18 yaşından küçüklerde, hamilelikte ve emzirirken kullanılmamalı. Ateş, spazm, idrarda kan, ağrılı idrara çıkma ya da idrar yapamama olursa hekime başvurulmalı. TİTCK monografı iki aydan uzun kullanılmamasını yazıyor.",
    "ilginc": "Ürünlerin çoğu Florida’da yabandan toplanan meyvelerden yapılır; toplama izne tabidir."
   },
   {
@@ -3220,7 +3220,7 @@
    "bilim": "EMA kediotu kökünü hafif sinirsel gerginlik ve uyku sorunları için iyi yerleşmiş kullanımda tanır. Uyku üzerine çalışmaların sonuçları karışıktır; bazıları uykuya dalmada küçük bir iyileşme bulur, bazıları plasebodan fark bulmaz.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir; sabah sersemliği ve baş ağrısı yapabilir. Alkol, uyku ilaçları ve yatıştırıcılarla birlikte kullanılmamalı. Nadir karaciğer hasarı vakaları bildirilmiştir. Araç kullanmadan önce alınmamalıdır. TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini, yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor.",
+   "guvNot": "Sabah sersemliği ve baş ağrısı yapabilir. Alkol, uyku ilaçları ve yatıştırıcılarla birlikte kullanılmamalı. Nadir karaciğer hasarı vakaları bildirilmiştir. Araç kullanmadan önce alınmamalıdır. TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini, yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor.",
    "ilginc": "Kökün kokusu kedileri kedi nanesi kadar heyecanlandırır; adı buradan gelir."
   },
   {
@@ -3437,7 +3437,7 @@
    "bilim": "Lif ve doğal şeker bakımından zengindir. Küçük çalışmalarda keçiboynuzu lifinin kolesterolü hafifçe düşürdüğü ve çocuk ishalinde iyileşmeyi hızlandırdığı bildirilmiştir. Tohumundan elde edilen keçiboynuzu gamı (E410) gıdalarda kıvam verici olarak kullanılır.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir. Pekmezi şeker bakımından zengindir; şeker hastaları ölçülü tüketmelidir. TİTCK monografı yeterli veri bulunmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "guvNot": "Pekmezi şeker bakımından zengindir; şeker hastaları ölçülü tüketmelidir. TİTCK monografı yeterli veri bulunmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
    "ilginc": "Kakaonun yerine kullanılabilen keçiboynuzu tozu kafein ve teobromin içermez."
   },
   {
@@ -3592,7 +3592,7 @@
    "bilim": "Tohumdaki silimarin karaciğer üzerine çok çalışılmıştır; EMA hafif hazımsızlıkta geleneksel kullanımda tanır. Karaciğer hastalıklarında kontrollü çalışmaların sonuçları tutarsızdır. Saflaştırılmış silibinin, Avrupa’da ölümcül zehirli mantar zehirlenmesinde hastanede damar yoluyla kullanılır.",
    "kanit": "sinirli",
    "guv": "dusuk",
-   "guvNot": "Genelde güvenlidir; ishal ve mide şikâyetleri yapabilir. Papatyagil alerjisi olanlarda alerji yapabilir. Karaciğer hastalığı olanlar tedavilerini değiştirmeden önce hekime danışmalı. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor. Glukuronidasyona uğrayan ilaçlar (parasetamol, oksazepam, haloperidol, lamotrijin, morfin, zidovudin), tamoksifen, şeker ilaçları, sirolimus, raloksifen ve P-glikoprotein substratlarıyla etkileşir.",
+   "guvNot": "İshal ve mide şikâyetleri yapabilir. Papatyagil alerjisi olanlarda alerji yapabilir. Karaciğer hastalığı olanlar tedavilerini değiştirmeden önce hekime danışmalı. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor. Glukuronidasyona uğrayan ilaçlar (parasetamol, oksazepam, haloperidol, lamotrijin, morfin, zidovudin), tamoksifen, şeker ilaçları, sirolimus, raloksifen ve P-glikoprotein substratlarıyla etkileşir.",
    "ilginc": "Mantar zehirlenmesinde kullanılması, bir bitki maddesinin modern acil tıbba girdiği nadir örneklerdendir."
   },
   {
