@@ -34,6 +34,25 @@ TITCK = os.path.join(KOK, 'veri', 'onbellek', 'titck')
 ATLANDI = []
 
 
+# EMA'nın kendi "Key facts" alanındaki bilinen yazım hataları. Dar tutulur:
+# her satır EMA'nın kendi belgesiyle doğrulanır ve kaynağı yazılır. Geniş bir
+# benzerlik eşleşmesi yerine bu tablo, çünkü "yakın yazım" kuralı gerçek tür
+# tuzağını da (Frangula purshiana / Frangula alnus) susturur.
+#
+# eschscholziae-herba: Key facts "Eschscholzia california Cham." diyor, aynı
+# sayfanın genel bakış metni ve monograf PDF başlığı "Eschscholzia californica
+# Cham." diyor (EMA/HMPC/680372/2013, beş yerde). Geçerli ad californica.
+# 15 Aralık 2026'da EMA sayfası açılıp doğrulandı.
+#
+# ÖNEMLİ: hata iki kopyada birden var — hem depodaki ema_monograf.json hem
+# veri/onbellek/ema_index.json. Önbellek öncelikli olduğu için yalnız depodaki
+# dosyayı düzeltmek denetimi düzeltmiyor; önbellek git'e girmediğinden de
+# kalıcı çözüm burası.
+EMA_YAZIM = {
+    'eschscholzia california': 'eschscholzia californica',
+}
+
+
 def ema_dizin():
     """EMA dizinini döndür: önbellek varsa o, yoksa depodaki ema_monograf.json.
 
@@ -132,10 +151,36 @@ def ema_kontrol(p, hata, uyari):
     iddia_yok = re.search(r'(EMA|Avrupa İlaç Ajansı)[^.]{0,60}(monograf[ıi]? yok|monografı bulunm)', metin)
     tur = (p.get('taxon') or p.get('la') or '').strip()
     if not tur: return
+    # 15 Aralık 2026: kayıt KABUL EDİLEN adı tutuyor olabilir, monografsa
+    # SİNONİMİ. tuylusahinotu'nun `taxon` alanı "Pilosella officinarum",
+    # EMA önbelleğindeki `botanik` ise "Hieracium pilosella L." — aynı bitki,
+    # eşleşme yok. Kaydın `la` alanı ikisini de taşıyor ("... (syn. ...)"),
+    # o yüzden adayların hepsi denenir.
+    _adaylar = {_binom(tur)}
+    _la = str(p.get('la') or '')
+    _adaylar.add(_binom(_la))
+    for _m in re.finditer(r'\(\s*(?:syn\.?\s*)?([A-Z][a-z×\-]+\s+[a-z×\-]+)', _la):
+        _adaylar.add(_binom(_m.group(1)))
+    _adaylar.discard('')
     _b = _binom(tur)
+    # 15 Aralık 2026, kayıt hattının bulgusu: eşleşme `tur` ve `latin` alanlarına
+    # bakıyordu ama önbelleğin TÜR ADINI tuttuğu alan `botanik`. tuylusahinotu
+    # bu yüzden HATA veriyordu: kaydın türü *Hieracium pilosella*, önbellekteki
+    # `pilosellae-herba-cum-radice` kaydının `botanik` alanı birebir
+    # "Hieracium pilosella L." yazıyor — yani eşleşme vardı, bakılmıyordu.
+    def _duzelt(b):
+        return EMA_YAZIM.get(b, b)
+
+    def _alanlar(k):
+        t = ' '.join(str(k.get(a) or '') for a in ('tur', 'latin', 'botanik'))
+        for yanlis, dogru in EMA_YAZIM.items():
+            t = t.replace(yanlis, dogru).replace(yanlis.capitalize(), dogru.capitalize())
+        return t
     tam = [k for k in d.values()
-           if _b and (_b == _binom(k.get('tur') or '') or _b == _binom(k.get('latin') or '')
-                      or _b in ((k.get('tur') or '') + ' ' + (k.get('latin') or '')).lower())
+           if _adaylar and ({_duzelt(_binom(k.get('tur') or '')),
+                             _duzelt(_binom(k.get('latin') or '')),
+                             _duzelt(_binom(k.get('botanik') or ''))} & _adaylar
+                            or any(a in _alanlar(k).lower() for a in _adaylar))
            and 'monograph' in (k.get('sonuc') or '').lower()]
     if iddia_yok and tam:
         hata.append(f'{p["id"]}: "EMA monografı yok" diyor ama EMA bu tür için monograf vermiş '
@@ -149,10 +194,60 @@ def ema_kontrol(p, hata, uyari):
         uyari.append(f'{p["id"]}: kayıt cins/çok tür düzeyinde, EMA eşleşmesi tür düzeyinde doğrulanamadı')
     elif p.get('ema') and not tam:
         cins = tur.split()[0].lower()
-        akraba = [k for k in d.values() if cins in ((k.get('latin') or '') + ' ' + (k.get('tur') or '')).lower()]
-        if akraba:
-            hata.append(f'{p["id"]}: ema alanı dolu ama EMA\'da bu TÜR için monograf yok; '
-                        f'yalnız akraba var ({akraba[0].get("latin")}). Bir türün monografı akrabasına ait değildir.')
+        akraba = [k for k in d.values() if cins in _alanlar(k).lower()]
+        # Monografın kendisi çok türlüyse ("Aloe barbadensis Mill. and Aloe
+        # (various species)") ortada akraba tuzağı yok: monograf zaten birden
+        # çok türü kapsıyor ve kaydın türü o kapsamda olabilir. Önbellek tür
+        # listesini taşımıyor, o yüzden kesin konuşulamaz — ama HATA yanlış,
+        # çünkü capesarisabiri'nde EMA sayfası kapsamı açıkça "mainly Aloe
+        # ferox Mill. and its hybrids" diye yazıyor. Uyarı doğru karşılık.
+        cok_turlu = [k for k in akraba
+                     if re.search(r'various species|spp\.|and Aloe|türleri|and others',
+                                  _alanlar(k), re.I)]
+        if cok_turlu:
+            uyari.append(f'{p["id"]}: EMA monografı çok türlü '
+                         f'("{(cok_turlu[0].get("tur") or cok_turlu[0].get("latin") or "")[:60]}") '
+                         f'— kaydın türü kapsamda mı, monograf sayfasından doğrulanmalı')
+        else:
+            # Aynı TÜR EPİTETİ, başka cins = büyük olasılıkla cins değişikliği
+            # (bazionim / yeni kombinasyon), tür tuzağı değil. kaskara'nın kendi
+            # andığı monograf "Rhamnus purshianus DC."; kaydın türü *Frangula
+            # purshiana* (DC.) A.Gray — IPNI'nin otör künyesi ikisinin aynı
+            # bitki olduğunu gösteriyor (parantezdeki DC. bazionimin otörü).
+            # Böyle bir durumda insan baksın diye UYARI veriyoruz.
+            #
+            # HATA yalnız EPİTET de farklıysa kalır: beyaz pelin dersi tam
+            # buydu — EMA ve TİTCK eşleşmesi *Artemisia absinthium*'du, yani
+            # başka bir TÜR, ve tuyon kısıtlamaları yanlış türe geçecekti.
+            # Cins adı değişir, tür epiteti değişmez; ayrımı buraya koyuyoruz.
+            _ep = _b.split(' ')[-1] if _b else ''
+            ayni_epitet = [k for k in akraba
+                           if _ep and _ep in _alanlar(k).lower().split()]
+            if ayni_epitet:
+                uyari.append(f'{p["id"]}: EMA monografı aynı tür epitetini başka cinsle '
+                             f'veriyor ("{ayni_epitet[0].get("tur") or ayni_epitet[0].get("latin")}") '
+                             f'— cins değişikliği mi, başka tür mü, doğrulanmalı')
+            elif akraba:
+                # Burası HATA'ydı, UYARI'ya indi. Sebebi ölçüldü: bugün bu kolun
+                # verdiği HATA'ların ÜÇÜ DE yanlış pozitifti — tuylusahinotu
+                # (sinonim), capesarisabiri (çok türlü kapsam), kaskara (cins
+                # değişikliği, üstelik önbellekte "Rhamnus purshianusD.C." diye
+                # bozuk yazımla). Dördüncüsü kaliforniyahashasi'ydi, o da EMA'nın
+                # kendi yazım hatasıydı.
+                #
+                # Tür düzeyi eşleşmesi çevrimdışı KESİN çözülemiyor: cins adı
+                # değişince tür epiteti de cinsiyet alıyor (purshiana/purshianus),
+                # önbellekte boşluksuz yazımlar var, monograf kapsamı "various
+                # species" diyebiliyor. Yanlış HATA birleştirmeyi durdurduğu için
+                # kendisi bir arıza biçimi — 27 Kasım'da da aynı sonuca varılmıştı.
+                #
+                # Beyaz pelin dersi kaybolmuyor: orada tuzak kayıt YAZILIRKEN
+                # önerilen eşleşmedeydi (tools/kayit_iskeleti.py işaretler) ve
+                # kayıt hattının işi. Bu kol yayındaki kaydı denetliyor, ve
+                # gördüğü her vakayı yine listeliyor — yalnız kapıyı kilitlemiyor.
+                uyari.append(f'{p["id"]}: EMA eşleşmesi tür düzeyinde doğrulanamadı; '
+                             f'önbellekte yalnız ({akraba[0].get("tur") or akraba[0].get("latin")}) '
+                             f'var. Sinonim mi, cins değişikliği mi, başka tür mü — insan baksın.')
 
 
 def titck_kontrol(p, uyari):
