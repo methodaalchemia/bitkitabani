@@ -3391,6 +3391,19 @@
   "w": 960,
   "w500": 500
  },
+ "mashua": {
+  "artist": "Håkan Svensson",
+  "auto": true,
+  "b1280": "Peru Oca y mashua.jpg",
+  "file": "Peru Oca y mashua.jpg",
+  "h": 720,
+  "h500": 375,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Peru_Oca_y_mashua.jpg",
+  "w": 960,
+  "w500": 500
+ },
  "mate": {
   "artist": "Andrés González",
   "auto": true,

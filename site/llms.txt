@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 354 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 355 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 
@@ -366,6 +366,7 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Tütün (Nicotiana tabacum L.)](https://bitkitabani.com/tutun/): Yüksek risk, kanıt: klinik
 - [Kava (Piper methysticum G. Forst.)](https://bitkitabani.com/kava/): Dikkat, kanıt: klinik
 - [Stevia (şeker otu) (Stevia rebaudiana (Bertoni) Bertoni)](https://bitkitabani.com/stevia/): Dikkat, kanıt: sınırlı
+- [Mashua (Tropaeolum tuberosum Ruiz & Pav.)](https://bitkitabani.com/mashua/): Dikkat, kanıt: geleneksel
 
 ## Kültür köprüleri
 - [Aynı molekül, iki ayrı ritüel](https://bitkitabani.com/kopruler/uzerlik-ayahuasca/): İkisi de harmin ve harmalin taşır. Anadolu’da bu alkaloitler nazar dumanında yanar; Amazon’da tören içeceğinin omurgasını oluşturur.
