@@ -1,5 +1,5 @@
 # TİTCK Tıbbi Bitki Listesi (https://www.titck.gov.tr/dinamikmodul/112): Türkiye İlaç ve Tıbbi Cihaz Kurumu'nun
-# yayımladığı resmî bitki monografları. Katalog id → (monograftaki Latince ad, PDF yolu). Son tarama: 2026-10-30.
+# yayımladığı resmî bitki monografları. Katalog id → (monograftaki Latince ad, PDF yolu). Son tarama: 2026-12-15 (dizinde 202 ad).
 B = 'https://titck.gov.tr/storage/Archive/'
 LISTE = 'https://www.titck.gov.tr/dinamikmodul/112'
 M = {
@@ -146,4 +146,38 @@ M = {
  'kajuput': ('Melaleuca cajuputi Powell', '2023/dynamicModulesAttachment/MelaleucacajuputiPowell_56fc1308-355b-419e-b62a-5a67836dd4b3.pdf'),
  'ucgul': ('Trifolium pratense L.', '2022/dynamicModulesAttachment/TrifoliumpratenseL.03d59e5f8c6844d4a63937bb3fca382f_fa81373a-b038-4849-986d-6d8916555033.pdf'),
  'cingeveni': ('Astragalus membranaceus (Fisch.) Bunge / Astragalus mongholicus Bunge', '2022/dynamicModulesAttachment/AstragalusmembranaceusFisch.Bungeaa3769f4f317421581650a37baf67e19_53dde54b-08df-45f3-af6f-206efd6701ad.pdf'),
+
+ # --- 15 Aralık 2026 taraması: dizinde 202 ad var, haritada 143 vardı. ---
+ # Aşağıdaki 29 kaydın resmî monografı yayımlanmış ama haritaya hiç
+ # girmemişti; yani sayfalar Türkçe resmî kaynağı olmadan duruyordu.
+ # Eşleştirme ikili ada göre yapıldı, 29 adresin hepsi HTTP 200 doğrulandı.
+ 'atkestanesi': ('Aesculus hippocastanum L.', '2026/dynamicModulesAttachment/AesculushippocastanumL.V1_376141ca-8c19-4892-a024-f40b15a253f9.pdf'),
+ 'neem': ('Azadirachta indica A.Juss.', '2023/dynamicModulesAttachment/AzadirachtaindicaA.Juss.yaymlV1_b17dbdc6-a9bc-4c7d-b533-03163e6281cd.pdf'),
+ 'karamuk': ('Berberis vulgaris L.', '2023/dynamicModulesAttachment/BerberisvulgarisyaymlV1_11214ca1-6a99-4495-a66d-94d671a313de.pdf'),
+ 'hus': ('Betula pendula Roth/Betula pubescens Ehrh.', '2022/dynamicModulesAttachment/BetulapendulaRoth.pdfe4f20a39b43e4df38910db1da0524bbf_14c7ed20-ed37-43c3-b96c-2ee1dfc79996.pdf'),
+ 'hodan': ('Borago officinalis L.', '2022/dynamicModulesAttachment/BoragoofficinalisL.24dee51e4e6f45078e49f2ec4a43a746_4e86bb10-065d-488d-8970-e89b6ac105f4.pdf'),
+ 'acibiber': ('Capsicum annuum L. var. minimum (Miller) Heiser', '2022/dynamicModulesAttachment/CapsicumannuumL.var.minimumMillerHeiser1a57bc84143e4c25b2e555ecd599bd21_99b288ba-247e-4ba1-ae8a-843b17243ce7.pdf'),
+ 'gotukola': ('Centella asiatica L.', '2022/dynamicModulesAttachment/CentellaasiaticaL.5b16d28900734e298a12554702181616_f0480a3a-3f39-411e-9f2f-e18878250bfe.pdf'),
+ 'disbudak': ('Fraxinus excelsior L.', '2023/dynamicModulesAttachment/FraxinusexcelsiorL._d877fb8d-f006-4f24-8884-f1efc6f71513.pdf'),
+ 'reishi': ('Ganoderma lucidum (Curtis: Fr.) P. Karst.', '2022/dynamicModulesAttachment/Ganodermalucidum4ab7da21e96341ea9a5bed04f5d64128_6b11ea00-4245-456f-b843-8e8c7e171d04.pdf'),
+ 'hamamelis': ('Hamamelis virginiana L.', '2022/dynamicModulesAttachment/HamamelisvirginianaL.bcde7bf8cb5948cf82d4dde3a8235b1c_ae40b8b7-9e95-49dc-a30d-1ee619ba96d4.pdf'),
+ 'sarmasik': ('Hedera helix L.', '2022/dynamicModulesAttachment/HederahelixL.46da4ab6263f4179b100319e18963e6b_a66612a6-308e-4ce9-b1be-3e24d66a74b6.pdf'),
+ 'serbetciotu': ('Humulus lupulus L.', '2023/dynamicModulesAttachment/HumuluslupulusL_482d86b1-0921-4ad0-9cdb-c94192c8e141.pdf'),
+ 'yildizanason': ('Illicium verum Hook. f.', '2022/dynamicModulesAttachment/IlliciumverumHook.f.4e3887c5d455483cba87f1b91bcc87aa_3f930f18-a9de-4114-949c-69fb7dbe8e3c.pdf'),
+ 'ceviz': ('Juglans regia L.', '2022/dynamicModulesAttachment/Juglansregia.pdfa29a414027714590885b9aa16c09bd9b_b711907f-ffff-44dd-a2db-6a48d150cd7d.pdf'),
+ 'goji': ('Lycium barbarum L.', '2023/dynamicModulesAttachment/LyciumbarbarumL.yaymlv1_3d98758d-ceea-4a2e-ab63-209b29608861.pdf'),
+ 'muskat': ('Myristica fragrans Hout.', '2022/dynamicModulesAttachment/MyristicafragransHout.8b96a367d0584f30b0400c162f889496_832cfd97-f785-4f2f-96f5-d95eb18e4848.pdf'),
+ 'feslegen': ('Ocimum basilicum L.', '2023/dynamicModulesAttachment/OcimumbasilicumL_5ef0b6d3-6cb5-4f2f-b58c-551fd6305334.pdf'),
+ 'mercankosk': ('Origanum majorana L.', '2023/dynamicModulesAttachment/OriganummajoranaL_0019d829-95af-4d0e-bfbb-709dadcc94d4.pdf'),
+ 'sakayik': ('Paeonia lactiflora Pall.', '2023/dynamicModulesAttachment/PaeonialactifloraPall_a5bd579f-5393-41a4-995d-efaedb66e5c0.pdf'),
+ 'gelincik': ('Papaver rhoeas L.', '2022/dynamicModulesAttachment/PapaverrhoeasL.54831328d5114f49befc88afd5a6c7cc_ae084d26-9b57-4de6-a70d-1e24548fc1ea.pdf'),
+ 'pasiflora': ('Passiflora incarnata L.', '2023/dynamicModulesAttachment/PassifloraincarnataL.v2_164a26e4-c932-4d0a-ab75-9222839ccb5f.pdf'),
+ 'anason': ('Pimpinella anisum L.', '2023/dynamicModulesAttachment/PimpinellaanisumL.yaymlV2_48124292-03bf-4d7d-9e47-a8908555ce62.pdf'),
+ 'karniyarik': ('Plantago ovata Forssk.', '2022/dynamicModulesAttachment/PlantagoovataForssk..pdf13db3a84bb1f466ab06f79db489eca8e_d021c0b3-2cbe-46b2-8738-8295f105ee52.pdf'),
+ 'barutagaci': ('Rhamnus frangula L.', '2022/dynamicModulesAttachment/RhamnusfrangulaL.f0b77d85298d45fa994898cd3a153f98_08815d4a-e4d9-46fe-914b-3b811878457d.pdf'),
+ 'ravent': ('Rheum palmatum L.', '2022/dynamicModulesAttachment/RheumpalmatumL.642ddc44bab44773a6e92ce3c5da5e7f_cfa59f56-7695-4dec-9a3d-081393fa0081.pdf'),
+ 'demirdikeni': ('Tribulus terrestris L.', '2022/dynamicModulesAttachment/TribulusterrestrisL.54059cfe3f534f12afe74a145b3b6c95_dcf804e9-d410-461c-a96b-20d5081e7c1f.pdf'),
+ 'turnayemisi': ('Vaccinium macrocarpon Aiton', '2023/dynamicModulesAttachment/VacciniummacrocarponV1_a22a1b4b-8a9b-4eca-a0e7-d94395b39b15.pdf'),
+ 'minecicegi': ('Verbena officinalis L', '2022/dynamicModulesAttachment/VerbenaofficinalisL.4bdb307e929b4e6bb44cb402404849dd_fa5a7655-5497-4ca1-a888-df4d66e4dc77.pdf'),
+ 'asmayapragi': ('Vitis vinifera L.', '2026/dynamicModulesAttachment/VitisviniferaL.v1_f066e76f-99ff-46ca-8e28-91b751022bac.pdf'),
 }
