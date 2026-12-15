@@ -1,354 +1,354 @@
-id,bitki,kayittaki_ad,durum,ONERI_kabul_ad,ONERI_yazar,ONERI_powo_kimlik,ONERI_sinonim,ONAY,duzeltme
-sanpedro,San Pedro,Echinopsis pachanoi,EŞLEŞTİ,Echinopsis pachanoi,(Britton & Rose) H.Friedrich & G.D.Rowley,88444-2,,,
-maca,Maca,Lepidium meyenii,EŞLEŞTİ,Lepidium meyenii,Walp.,286286-1,,,
-uzerlik,Üzerlik,Peganum harmala,EŞLEŞTİ,Peganum harmala,L.,774545-1,,,
-sedef,Sedef otu,Ruta graveolens,EŞLEŞTİ,Ruta graveolens,L.,775099-1,,,
-sigla,Sığla ağacı,Liquidambar orientalis,EŞLEŞTİ,Liquidambar orientalis,Mill.,430714-1,,,
-isirgan,Isırgan,Urtica dioica,EŞLEŞTİ,Urtica dioica,L.,260630-2,,,
-salep,Salep,"Orchis, Anacamptis, Dactylorhiza türleri",ÇOKLU/CİNS,,,,,,
-kekik,Kekik,"Thymus, Origanum, Thymbra, Satureja türleri",ÇOKLU/CİNS,,,,,,
-adacayi,Adaçayı,Salvia fruticosa,EŞLEŞTİ,Salvia fruticosa,Mill.,456249-1,,,
-ihlamur,Ihlamur,"Tilia tomentosa, T. platyphyllos",ÇOKLU/CİNS,,,,,,
-papatya,Papatya,Matricaria chamomilla,EŞLEŞTİ,Matricaria chamomilla,L.,154715-2,,,
-kantaron,Sarı kantaron,Hypericum perforatum,EŞLEŞTİ,Hypericum perforatum,L.,433719-1,,,
-ebegumeci,Ebegümeci,Malva sylvestris,EŞLEŞTİ,Malva sylvestris,L.,561932-1,,,
-melisa,Melisa,Melissa officinalis,EŞLEŞTİ,Melissa officinalis,L.,450084-1,,,
-biberiye,Biberiye,Salvia rosmarinus,EŞLEŞTİ,Salvia rosmarinus,Schleid.,457138-1,,,
-lavanta,Lavanta,Lavandula angustifolia,EŞLEŞTİ,Lavandula angustifolia,Mill.,449008-1,,,
-corekotu,Çörek otu,Nigella sativa,EŞLEŞTİ,Nigella sativa,L.,711687-1,,,
-kusburnu,Kuşburnu,Rosa canina,EŞLEŞTİ,Rosa canina,L.,731955-1,,,
-alic,Alıç,"Crataegus monogyna, C. orientalis",ÇOKLU/CİNS,,,,,,
-meyan,Meyan kökü,Glycyrrhiza glabra,EŞLEŞTİ,Glycyrrhiza glabra,L.,496941-1,,,
-rezene,Rezene,Foeniculum vulgare,EŞLEŞTİ,Foeniculum vulgare,Mill.,842680-1,,,
-defne,Defne,Laurus nobilis,EŞLEŞTİ,Laurus nobilis,L.,465049-1,,,
-murver,Mürver,Sambucus nigra,EŞLEŞTİ,Sambucus nigra,L.,30122169-2,,,
-karahindiba,Karahindiba,Taraxacum officinale,EŞLEŞTİ,Taraxacum officinale,F.H.Wigg.,1003018-2,,,
-hayit,Hayıt,Vitex agnus-castus,EŞLEŞTİ,Vitex agnus-castus,L.,865568-1,,,
-sakiz,Sakız ağacı,Pistacia lentiscus,EŞLEŞTİ,Pistacia lentiscus,L.,70253-1,,,
-ardic,Ardıç,"Juniperus excelsa, J. oxycedrus, J. communis",ÇOKLU/CİNS,,,,,,
-pelin,Pelin,"Artemisia absinthium, A. annua ve diğerleri",ÇOKLU/CİNS,,,,,,
-hashas,Haşhaş,Papaver somniferum,EŞLEŞTİ,Papaver somniferum,L.,673724-1,,,
-banotu,Banotu,Hyoscyamus niger,EŞLEŞTİ,Hyoscyamus niger,L.,815932-1,,,
-adamotu,Adamotu,"Mandragora officinarum, M. autumnalis",ÇOKLU/CİNS,,,,,,
-safran,Safran,Crocus sativus,EŞLEŞTİ,Crocus sativus,L.,436688-1,,,
-ayahuasca,Ayahuasca sarmaşığı,Banisteriopsis caapi,EŞLEŞTİ,Banisteriopsis caapi,(Spruce ex Griseb.) C.V.Morton,29180-2,,,
-chacruna,Chacruna,Psychotria viridis,EŞLEŞTİ,Psychotria viridis,Ruiz & Pav.,763751-1,,,
-koka,Koka,Erythroxylum coca,EŞLEŞTİ,Erythroxylum coca,Lam.,330132-2,,,
-muna,Muña,Minthostachys mollis,EŞLEŞTİ,Minthostachys mollis,(Kunth) Griseb.,451957-1,,,
-palosanto,Palo santo,Bursera graveolens,EŞLEŞTİ,Bursera graveolens,Triana & Planch.,127138-1,,,
-mapacho,Mapacho,Nicotiana rustica,EŞLEŞTİ,Nicotiana rustica,L.,817055-1,,,
-unadegato,Kedi tırnağı,Uncaria tomentosa,EŞLEŞTİ,Uncaria tomentosa,(Willd.) DC.,768322-1,,,
-sangre,Sangre de grado,Croton lechleri,EŞLEŞTİ,Croton lechleri,Müll.Arg.,342842-1,,,
-chuchuhuasi,Chuchuhuasi,Maytenus macrocarpa,EŞLEŞTİ,Maytenus macrocarpa,Briq.,155542-2,,e,
-kinin,Kınakına,Cinchona officinalis,EŞLEŞTİ,Cinchona officinalis,L.,58723-2,,,
-chanca,Chanca piedra,Phyllanthus niruri,EŞLEŞTİ,Phyllanthus niruri,L.,194900-2,,,
-toe,Toé,"Brugmansia suaveolens, B. arborea ve diğerleri",ÇOKLU/CİNS,,,,,,
-guayusa,Guayusa,Ilex guayusa,EŞLEŞTİ,Ilex guayusa,Loes.,127854-2,,,
-achiote,Achiote,Bixa orellana,EŞLEŞTİ,Bixa orellana,L.,33335-2,,,
-kakao,Kakao,Theobroma cacao,EŞLEŞTİ,Theobroma cacao,L.,320783-2,,,
-matico,Matico,Piper aduncum,EŞLEŞTİ,Piper aduncum,L.,680296-1,,,
-sinekmantari,Sinek mantarı,Amanita muscaria,DAMARLI DEĞİL,,,,,,
-akadacayi,Ak adaçayı,Salvia apiana,EŞLEŞTİ,Salvia apiana,Jeps.,290024-2,,,
-nane,Nane,"Mentha × piperita, M. spicata",ÇOKLU/CİNS,,,,,,
-zeytin,Zeytin yaprağı,Olea europaea,EŞLEŞTİ,Olea europaea,L.,610675-1,,,
-sumak,Sumak,Rhus coriaria,EŞLEŞTİ,Rhus coriaria,L.,70477-1,,,
-nar,Nar,Punica granatum,EŞLEŞTİ,Punica granatum,L.,554129-1,,,
-yarpuz,Yarpuz,Mentha pulegium,EŞLEŞTİ,Mentha pulegium,L.,451022-1,,,
-civanpercemi,Civanperçemi,Achillea millefolium,EŞLEŞTİ,Achillea millefolium,L.,2294-2,,,
-okseotu,Ökse otu,Viscum album,EŞLEŞTİ,Viscum album,L.,300881-2,,,
-kapari,Kapari,Capparis spinosa,EŞLEŞTİ,Capparis spinosa,L.,146789-1,,,
-hatmi,Hatmi,Althaea officinalis,EŞLEŞTİ,Althaea officinalis,L.,558872-1,,,
-kizilcik,Kızılcık,Cornus mas,EŞLEŞTİ,Cornus mas,L.,271612-1,,,
-sarimsak,Sarımsak,Allium sativum,EŞLEŞTİ,Allium sativum,L.,528796-1,,,
-cemen,Çemen otu,Trigonella foenum-graecum,EŞLEŞTİ,Trigonella foenum-graecum,L.,523957-1,,,
-kimyon,Kimyon,Cuminum cyminum,EŞLEŞTİ,Cuminum cyminum,L.,840882-1,,,
-keten,Keten tohumu,Linum usitatissimum,EŞLEŞTİ,Linum usitatissimum,L.,544772-1,,,
-kudretnari,Kudret narı,Momordica charantia,EŞLEŞTİ,Momordica charantia,L.,293413-1,,,
-zakkum,Zakkum,Nerium oleander,EŞLEŞTİ,Nerium oleander,L.,80460-1,,,
-sigirkuyrugu,Sığırkuyruğu,Verbascum thapsus ve diğer türler,ÇOKLU/CİNS,,,,,,
-kokboya,Kök boya,Rubia tinctorum,EŞLEŞTİ,Rubia tinctorum,L.,765369-1,,,
-kina,Kına,Lawsonia inermis,EŞLEŞTİ,Lawsonia inermis,L.,553638-1,,,
-gucigdemi,Güz çiğdemi,Colchicum autumnale ve diğer türler,ÇOKLU/CİNS,,,,,,
-tatula,Tatula,Datura stramonium,EŞLEŞTİ,Datura stramonium,L.,314738-2,,,
-cehri,Cehri,Rhamnus petiolaris ve diğer türler,ÇOKLU/CİNS,,,,,,
-altinkok,Altın kök,Rhodiola rosea,EŞLEŞTİ,Rhodiola rosea,L.,315148-2,,,
-efedra,Efedra,"Ephedra sinica, E. major ve diğerleri",ÇOKLU/CİNS,,,,,,
-kenevir,Kenevir,Cannabis sativa,EŞLEŞTİ,Cannabis sativa,L.,306087-2,,,
-cay,Çay,Camellia sinensis,EŞLEŞTİ,Camellia sinensis,(L.) Kuntze,828548-1,,,
-isgin,Işgın,Rheum ribes,EŞLEŞTİ,Rheum ribes,L.,696789-1,,,
-zerdecal,Zerdeçal,Curcuma longa,EŞLEŞTİ,Curcuma longa,L.,796451-1,,,
-yabaniigde,Yaban iğdesi,Hippophae rhamnoides,EŞLEŞTİ,Hippophae rhamnoides,L.,323851-1,,,
-ginseng,Ginseng,Panax ginseng,EŞLEŞTİ,Panax ginseng,C.A.Mey.,91472-1,,,
-huito,Huito,Genipa americana,EŞLEŞTİ,Genipa americana,L.,751331-1,,,
-guarana,Guaraná,Paullinia cupana,EŞLEŞTİ,Paullinia cupana,Kunth,784110-1,,,
-camucamu,Camu camu,Myrciaria dubia,EŞLEŞTİ,Myrciaria dubia,(Kunth) McVaugh,166146-2,,,
-acai,Açaí,Euterpe oleracea,EŞLEŞTİ,Euterpe oleracea,Mart.,666941-1,,,
-yopo,Yopo,Anadenanthera peregrina,EŞLEŞTİ,Anadenanthera peregrina,Speg.,12268-2,,,
-chiricsanango,Chiric sanango,Brunfelsia grandiflora,EŞLEŞTİ,Brunfelsia grandiflora,D.Don,37537-2,,,
-kinoa,Kinoa,Chenopodium quinoa,EŞLEŞTİ,Chenopodium quinoa,Willd.,165175-1,,,
-kantuta,Kantuta,Cantua buxifolia,EŞLEŞTİ,Cantua buxifolia,Lam.,688721-1,,,
-yacon,Yacón,Smallanthus sonchifolius,EŞLEŞTİ,Smallanthus sonchifolius,(Poepp.) H.Rob.,237510-2,,,
-sachainchi,Sacha inchi,Plukenetia volubilis,EŞLEŞTİ,Plukenetia volubilis,L.,354970-1,,,
-molle,Molle,Schinus molle,EŞLEŞTİ,Schinus molle,L.,71044-1,,,
-copaiba,Copaiba,"Copaifera officinalis, C. langsdorffii",ÇOKLU/CİNS,,,,,,
-andiroba,Andiroba,Carapa guianensis,EŞLEŞTİ,Carapa guianensis,Aubl.,45059-2,,,
-abuta,Abuta,Cissampelos pareira,EŞLEŞTİ,Cissampelos pareira,L.,59219-2,,,
-aguaymanto,Altın çilek,Physalis peruviana,EŞLEŞTİ,Physalis peruviana,L.,195473-2,,,
-pauarco,Pau d’arco,Handroanthus impetiginosus,EŞLEŞTİ,Handroanthus impetiginosus,(Mart. ex DC.) Mattos,117330-2,,,
-ekinezya,Ekinezya,"Echinacea purpurea, E. angustifolia",ÇOKLU/CİNS,,,,,,
-peyote,Peyote,Lophophora williamsii,EŞLEŞTİ,Lophophora williamsii,(Lem. ex J.F.Cels) J.M.Coult.,143606-2,,,
-karayilan,Karayılan otu,Actaea racemosa,EŞLEŞTİ,Actaea racemosa,L.,316204-2,,,
-cucepalmiye,Cüce palmiye,Serenoa repens,EŞLEŞTİ,Serenoa repens,(W.Bartram) Small,941782-1,,,
-zencefil,Zencefil,Zingiber officinale,EŞLEŞTİ,Zingiber officinale,Roscoe,798372-1,,,
-kediotu,Kediotu,Valeriana officinalis,EŞLEŞTİ,Valeriana officinalis,L.,860012-1,,,
-ginkgo,Ginkgo,Ginkgo biloba,EŞLEŞTİ,Ginkgo biloba,L.,262125-1,,,
-aloe,Aloe vera,Aloe vera,EŞLEŞTİ,Aloe vera,(L.) Burm.f.,530017-1,,,
-tarcin,Tarçın,"Cinnamomum verum, C. cassia",ÇOKLU/CİNS,,,,,,
-karanfil,Karanfil,Syzygium aromaticum,EŞLEŞTİ,Syzygium aromaticum,(L.) Merr. & L.M.Perry,601421-1,,,
-okaliptus,Okaliptüs,"Eucalyptus globulus, E. camaldulensis",ÇOKLU/CİNS,,,,,,
-ashwagandha,Ashwagandha,Withania somnifera,EŞLEŞTİ,Withania somnifera,(L.) Dunal,821709-1,,,
-keciboynuzu,Keçiboynuzu,Ceratonia siliqua,EŞLEŞTİ,Ceratonia siliqua,L.,485647-1,,,
-hibiskus,Hibiskus,Hibiscus sabdariffa,EŞLEŞTİ,Hibiscus sabdariffa,L.,326388-2,,,
-sinameki,Sinameki,Senna alexandrina,EŞLEŞTİ,Senna alexandrina,Mill.,518323-1,,,
-mersin,Mersin,Myrtus communis,EŞLEŞTİ,Myrtus communis,L.,599719-1,,,
-enginar,Enginar,Cynara cardunculus var. scolymus,EŞLEŞME YOK,,,,,,
-devedikeni,Deve dikeni,Silybum marianum,EŞLEŞTİ,Silybum marianum,(L.) Gaertn.,249211-1,,,
-altinmuhur,Altınmühür,Hydrastis canadensis,EŞLEŞTİ,Hydrastis canadensis,L.,305699-2,,,
-tatliot,Tatlı ot,Hierochloe odorata,EŞLEŞME YOK,,,,,,
-ayiuzumu,Ayı üzümü,Arctostaphylos uva-ursi,EŞLEŞTİ,Arctostaphylos uva-ursi,(L.) Spreng.,1024084-2,,,
-kirmizikaraagac,Kırmızı karaağaç,Ulmus rubra,EŞLEŞTİ,Ulmus rubra,Muhl.,306680-2,,,
-kankoku,Kan kökü,Sanguinaria canadensis,EŞLEŞTİ,Sanguinaria canadensis,L.,673993-1,,,
-dagcayi,Dağ çayı,Sideritis türleri,ÇOKLU/CİNS,,,,,,
-atkestanesi,At kestanesi,Aesculus hippocastanum,EŞLEŞTİ,Aesculus hippocastanum,L.,781594-1,,,
-ceviz,Ceviz,Juglans regia,EŞLEŞTİ,Juglans regia,L.,442427-1,,,
-incir,İncir,Ficus carica,EŞLEŞTİ,Ficus carica,L.,852556-1,,,
-feslegen,Fesleğen,Ocimum basilicum,EŞLEŞTİ,Ocimum basilicum,L.,452874-1,,,
-anason,Anason,Pimpinella anisum,EŞLEŞTİ,Pimpinella anisum,L.,846658-1,,,
-turunc,Turunç,Citrus × aurantium,MELEZ İŞARETİ,Citrus aurantium,L.,59600-2,,,
-kakule,Kakule,Elettaria cardamomum,EŞLEŞTİ,Elettaria cardamomum,(L.) Maton,796556-1,,,
-hodan,Hodan,Borago officinalis,EŞLEŞTİ,Borago officinalis,L.,113618-1,,,
-goji,Goji,Lycium barbarum,EŞLEŞTİ,Lycium barbarum,L.,816356-1,,,
-reishi,Reishi mantarı,"Ganoderma lucidum, G. lingzhi",ÇOKLU/CİNS,,,,,,
-muskat,Muskat,Myristica fragrans,EŞLEŞTİ,Myristica fragrans,Houtt.,586076-1,,,
-gelincik,Gelincik,Papaver rhoeas,EŞLEŞTİ,Papaver rhoeas,L.,306058-2,,,
-sogut,Söğüt,"Salix alba, S. purpurea, S. fragilis",ÇOKLU/CİNS,,,,,,
-pasiflora,Çarkıfelek,Passiflora incarnata,EŞLEŞTİ,Passiflora incarnata,L.,675096-1,,,
-karabas,Karabaş otu,Lavandula stoechas,EŞLEŞTİ,Lavandula stoechas,L.,449089-1,,,
-neem,Neem,Azadirachta indica,EŞLEŞTİ,Azadirachta indica,A.Juss.,1213180-2,,,
-graviola,Graviola,Annona muricata,EŞLEŞTİ,Annona muricata,L.,14308-2,,,
-mahlep,Mahlep,Prunus mahaleb,EŞLEŞTİ,Prunus mahaleb,L.,729931-1,,,
-yildizanason,Yıldız anason,Illicium verum,EŞLEŞTİ,Illicium verum,Hook.f.,554553-1,,,
-gotukola,Gotu kola,Centella asiatica,EŞLEŞTİ,Centella asiatica,(L.) Urb.,1197718-2,,,
-tulsi,Tulsi,Ocimum tenuiflorum,EŞLEŞTİ,Ocimum tenuiflorum,L.,453130-1,,,
-lotus,Lotus,Nelumbo nucifera,EŞLEŞTİ,Nelumbo nucifera,Gaertn.,605422-1,,,
-hamamelis,Cadı fındığı,Hamamelis virginiana,EŞLEŞTİ,Hamamelis virginiana,L.,430697-1,,,
-turnayemisi,Turna yemişi,Vaccinium macrocarpon,EŞLEŞTİ,Vaccinium macrocarpon,Aiton,261912-2,,,
-paico,Paico,Dysphania ambrosioides,EŞLEŞTİ,Dysphania ambrosioides,(L.) Mosyakin & Clemants,1198060-2,,,
-sassafras,Sassafras,Sassafras albidum,EŞLEŞTİ,Sassafras albidum,(Nutt.) Nees,468624-1,,,
-kiwicha,Kiwicha,Amaranthus caudatus,EŞLEŞTİ,Amaranthus caudatus,L.,316347-2,,,
-fitolakka,Fitolakka,Phytolacca americana,EŞLEŞTİ,Phytolacca americana,L.,323290-2,,,
-mayiselmasi,Mayıs elması,Podophyllum peltatum,EŞLEŞTİ,Podophyllum peltatum,L.,107599-1,,,
-salviadivinorum,Kâhin adaçayı,Salvia divinorum,EŞLEŞTİ,Salvia divinorum,Epling & Játiva,456121-1,,,
-ormangulu,Ormangülü,Rhododendron ponticum,EŞLEŞTİ,Rhododendron ponticum,L.,333114-1,,,
-baldiran,Baldıran,Conium maculatum,EŞLEŞTİ,Conium maculatum,L.,840668-1,,,
-yuksukotu,Yüksük otu,Digitalis spp.,ÇOKLU/CİNS,,,,,,
-camalonga,Camalonga (sarı zakkum),Thevetia peruviana (Cascabela thevetia),EŞLEŞTİ,Thevetia peruviana,(Pers.) K.Schum.,252580-2,Cascabela thevetia,,
-huayruro,Huayruro,Ormosia spp.,ÇOKLU/CİNS,,,,,,
-piripiri,Piri piri,Cyperus spp.,ÇOKLU/CİNS,,,,,,
-ajosacha,Ajo sacha (orman sarımsağı),Mansoa alliacea,EŞLEŞTİ,Mansoa alliacea,(Lam.) A.H.Gentry,152672-2,,,
-bobinsana,Bobinsana,Calliandra angustifolia,EŞLEŞTİ,Calliandra angustifolia,Spruce ex Benth.,42066-2,,,
-mucura,Mucura,Petiveria alliacea,EŞLEŞTİ,Petiveria alliacea,L.,323288-2,,,
-gul,Gül,Rosa damascena,MELEZ İŞARETİ,Rosa × damascena,Herrm.,77394892-1,,,
-misir,Mısır,Zea mays,EŞLEŞTİ,Zea mays,L.,426810-1,,,
-hunnap,Hünnap,Ziziphus jujuba,EŞLEŞTİ,Ziziphus jujuba,Mill.,719213-1,,,
-serbetciotu,Şerbetçiotu,Humulus lupulus,EŞLEŞTİ,Humulus lupulus,L.,303502-2,,,
-akgunluk,Akgünlük,"Boswellia sacra, B. serrata",ÇOKLU/CİNS,,,,,,
-hus,Huş ağacı,Betula pendula,EŞLEŞTİ,Betula pendula,Roth,295174-1,,,
-bugday,Buğday,Triticum aestivum,EŞLEŞTİ,Triticum aestivum,L.,332110-2,,,
-mese,Meşe,"Quercus robur, Q. petraea ve diğer türler",ÇOKLU/CİNS,,,,,,
-porsuk,Porsuk ağacı,Taxus baccata,EŞLEŞTİ,Taxus baccata,L.,306036-2,,,
-kusuvezi,Kuş üvezi,Sorbus aucuparia,EŞLEŞTİ,Sorbus aucuparia,L.,741641-1,,,
-disbudak,Dişbudak,Fraxinus excelsior,EŞLEŞTİ,Fraxinus excelsior,L.,609009-1,,,
-minecicegi,Mine çiçeği,Verbena officinalis,EŞLEŞTİ,Verbena officinalis,L.,330554-2,,,
-ejderkani,Ejder kanı,Dracaena cinnabari Balf.f.,EŞLEŞTİ,Dracaena cinnabari,Balf.f.,534145-1,,,
-badem,Badem,Prunus dulcis (Mill.) D.A.Webb,EŞLEŞME YOK,,,,,,
-antepfistigi,Antep fıstığı,Pistacia vera L.,EŞLEŞTİ,Pistacia vera,L.,70280-1,,,
-mercimek,Mercimek,Lens culinaris Medik.,EŞLEŞTİ,Lens culinaris,Medik.,30001819-2,,,
-arpa,Arpa,Hordeum vulgare L.,EŞLEŞTİ,Hordeum vulgare,L.,405391-1,,,
-sarmasik,Sarmaşık,Hedera helix L.,EŞLEŞTİ,Hedera helix,L.,90723-1,,,
-karniyarik,Karnıyarık otu,Plantago ovata Forssk.,EŞLEŞTİ,Plantago ovata,Forssk.,685486-1,,,
-asmayapragi,Asma yaprağı,Vitis vinifera L.,EŞLEŞTİ,Vitis vinifera,L.,30478388-2,,,
-acibiber,Acı biber,Capsicum annuum L. var. minimum (Miller) Heiser,EŞLEŞTİ,Capsicum annuum,L.,316944-2,,,
-barutagaci,Barut ağacı,Rhamnus frangula L.,EŞLEŞTİ,Rhamnus frangula,L.,718338-1,,,
-ravent,Ravent,"Rheum palmatum L., Rheum officinale Baillon",ÇOKLU/CİNS,,,,,,
-seytanpencesi,Şeytanpençesi,Harpagophytum procumbens DC.,EŞLEŞTİ,Harpagophytum procumbens,(Burch.) DC.,675824-1,,,
-karakafesotu,Karakafesotu,Symphytum officinale L.,EŞLEŞTİ,Symphytum officinale,L.,120815-1,,,
-guneyafrikasardunyasi,Güney Afrika sardunyası,Pelargonium sidoides DC.,EŞLEŞTİ,Pelargonium sidoides,DC.,377008-1,,,
-gumusdugme,Gümüş düğme,Tanacetum parthenium (L.) Schultz Bip.,EŞLEŞTİ,Tanacetum parthenium,Sch.Bip.,252460-1,,,
-cayagaci,Çay ağacı,Melaleuca alternifolia (Maiden & Betche) Cheel,EŞLEŞTİ,Melaleuca alternifolia,Cheel,597833-1,,,
-atkuyrugu,At kuyruğu,Equisetum arvense L.,EŞLEŞTİ,Equisetum arvense,L.,300073-2,,,
-kabakcekirdegi,Kabak çekirdeği,Cucurbita pepo L.,EŞLEŞTİ,Cucurbita pepo,L.,292416-1,,,
-arnika,Arnika,Arnica montana L.,EŞLEŞTİ,Arnica montana,L.,30090722-2,,,
-yabanmersini,Yaban mersini,Vaccinium myrtillus L.,EŞLEŞTİ,Vaccinium myrtillus,L.,30006039-2,,,
-aynisefa,Aynısefa,Calendula officinalis L.,EŞLEŞTİ,Calendula officinalis,L.,187894-1,,,
-kirmizikantaron,Kırmızı kantaron,Centaurium erythraea Rafn,EŞLEŞTİ,Centaurium erythraea,Rafn,326619-2,,,
-olmezcicek,Ölmez çiçek,Helichrysum arenarium (L.) Moench,EŞLEŞTİ,Helichrysum arenarium,Moench,212418-1,,,
-cobancantasi,Çoban çantası,Capsella bursa-pastoris (L.) Medik.,EŞLEŞTİ,Capsella bursa-pastoris,(L.) Medik.,30092589-2,,,
-sahtere,Şahtere,Fumaria officinalis L.,EŞLEŞTİ,Fumaria officinalis,L.,30017594-2,,,
-sinirliot,Sinirli ot,Plantago lanceolata L.,EŞLEŞTİ,Plantago lanceolata,L.,321285-2,,,
-ahududuyapragi,Ahududu yaprağı,Rubus idaeus L.,EŞLEŞTİ,Rubus idaeus,L.,298089-2,,,
-tavsanmemesi,Tavşan memesi,Ruscus aculeatus L.,EŞLEŞTİ,Ruscus aculeatus,L.,540443-1,,,
-yakiotu,Yakıotu,Epilobium angustifolium L.,EŞLEŞTİ,Epilobium angustifolium,L.,92411-2,,,
-hindiba,Hindiba,Cichorium intybus L.,EŞLEŞTİ,Cichorium intybus,L.,194533-1,,,
-centiyan,Centiyan,Gentiana lutea L.,EŞLEŞTİ,Gentiana lutea,L.,368453-1,,,
-tuyluladen,Tüylü laden,Cistus creticus L.,EŞLEŞTİ,Cistus creticus,L.,168230-1,,,
-altinbasak,Altınbaşak,Solidago virgaurea L.,EŞLEŞTİ,Solidago virgaurea,L.,249947-1,,,
-kayiskiran,Kayışkıran,Ononis spinosa L.,EŞLEŞTİ,Ononis spinosa,L.,332101-2,,,
-boldo,Boldo,Peumus boldus Molina,EŞLEŞTİ,Peumus boldus,Molina,191376-2,,,
-cayirkralicesi,Çayır kraliçesi,Filipendula ulmaria (L.) Maxim.,EŞLEŞTİ,Filipendula ulmaria,(L.) Maxim.,724943-1,,,
-bozotu,Bozotu,Marrubium vulgare L.,EŞLEŞTİ,Marrubium vulgare,L.,449990-1,,,
-aslankuyrugu,Aslan kuyruğu,Leonurus cardiaca L.,EŞLEŞTİ,Leonurus cardiaca,L.,449168-1,,,
-esmersuyosunu,Esmer su yosunu,Fucus vesiculosus L.,DAMARLI DEĞİL,,,,,,
-izlandalikeni,İzlanda likeni,Cetraria islandica (L.) Ach.,DAMARLI DEĞİL,,,,,,
-mate,Mate,Ilex paraguariensis A.St.-Hil.,EŞLEŞTİ,Ilex paraguariensis,A.St.-Hil.,315555-2,,,
-cuhacicegi,Çuha çiçeği,"Primula veris L., P. elatior (L.) Hill",ÇOKLU/CİNS,,,,,,
-besparmakotu,Beşparmak otu,Potentilla erecta (L.) Raeusch.,EŞLEŞTİ,Potentilla erecta,(L.) Raeusch.,60457410-2,,,
-koyunotu,Koyunotu,Agrimonia eupatoria L.,EŞLEŞTİ,Agrimonia eupatoria,L.,316550-2,,,
-kasikotu,Kasık otu,"Herniaria glabra L., H. hirsuta L., H. incana Lam.",ÇOKLU/CİNS,,,,,,
-dulavratotu,Dulavrat otu,Arctium lappa L.,EŞLEŞTİ,Arctium lappa,L.,178385-1,,,
-ayrikotu,Ayrık otu,Elymus repens (L.) Gould,EŞLEŞTİ,Elymus repens,(L.) Gould,90320-2,,,
-kaliforniyahashasi,Kaliforniya haşhaşı,Eschscholzia californica Cham.,EŞLEŞTİ,Eschscholzia californica,Cham.,30043364-2,,,
-kokuluyonca,Kokulu yonca,Melilotus officinalis (L.) Lam.,EŞLEŞTİ,Melilotus officinalis,Pall.,30429323-2,,,
-aciyonca,Acı yonca,Menyanthes trifoliata L.,EŞLEŞTİ,Menyanthes trifoliata,L.,50970102-1,,,
-yulaf,Yulaf,Avena sativa L.,EŞLEŞTİ,Avena sativa,L.,391732-1,,,
-frenkkimyonu,Frenk kimyonu,Carum carvi L.,EŞLEŞTİ,Carum carvi,L.,839677-1,,,
-romenpapatyasi,Romen papatyası,Chamaemelum nobile (L.) All.,EŞLEŞTİ,Chamaemelum nobile,(L.) All.,192489-1,,,
-kola,Kola,Cola nitida (Vent.) Schott et Endl. ve varyeteleri; Cola acuminata (P. Beauv.) Schott et Endl.,ÇOKLU/CİNS,,,,,,
-javazerdecali,Java zerdeçalı,Curcuma xanthorrhiza Roxb.,EŞLEŞME YOK,,,,,,
-sibiryaginsengi,Sibirya ginsengi,Eleutherococcus senticosus (Rupr. et Maxim.) Maxim.,EŞLEŞTİ,Eleutherococcus senticosus,(Maxim. & Rupr.) Maxim.,90431-1,,,
-yabanicilek,Yabani çilek,Fragaria vesca L.; F. moschata Weston; F. viridis Weston; F. × ananassa (Weston) Duchesne ex Rozier,ÇOKLU/CİNS,,,,,,
-soya,Soya fasulyesi,Glycine max (L.) Merr.,EŞLEŞTİ,Glycine max,(L.) Merr.,60450240-2,,,
-fasulye,Fasulye,Phaseolus vulgaris L.,EŞLEŞTİ,Phaseolus vulgaris,L.,514191-1,,,
-grindelya,Grindelya,Grindelia robusta Nutt.; G. squarrosa (Pursh) Dunal; G. humilis Hook. et Arn.; G. camporum Greene,ÇOKLU/CİNS,,,,,,
-kayaegreltisi,Kaya eğreltisi,Polypodium vulgare L.,EŞLEŞTİ,Polypodium vulgare,L.,300720-2,,,
-ergelenhardali,Ergelen hardalı,Sisymbrium officinale (L.) Scop.,EŞLEŞTİ,Sisymbrium officinale,(L.) Scop.,289589-1,,,
-selamotu,Selam otu,Levisticum officinale W.D.J. Koch,EŞLEŞTİ,Levisticum officinale,W.D.J.Koch,844187-1,,,
-frenkuzumu,Siyah frenk üzümü,Ribes nigrum L.,EŞLEŞTİ,Ribes nigrum,L.,792873-1,,,
-esekotu,Eşek otu,Oenothera biennis L.; Oenothera lamarckiana L.,ÇOKLU/CİNS,,,,,,
-giritkekigi,Girit kekiği,Origanum dictamnus L.,EŞLEŞTİ,Origanum dictamnus,L.,453239-1,,,
-cobandegnegi,Çobandeğneği,Polygonum aviculare L.,EŞLEŞTİ,Polygonum aviculare,L.,695422-1,,,
-mercankosk,Mercanköşk,Origanum majorana L.,EŞLEŞTİ,Origanum majorana,L.,453303-1,,,
-mur,Mür,Commiphora molmol Engler (C. myrrha (Nees) Engl.),EŞLEŞME YOK,,,,,,
-limonverbena,Limon verbena,Aloysia citrodora Paláu (syn. Lippia citriodora Kunth),EŞLEŞTİ,Aloysia citrodora,Paláu,1015994-1,Lippia citriodora Kunth,,
-hercaimenekse,Hercai menekşe,Viola tricolor L.; V. arvensis Murray; V. vulgaris Koch,ÇOKLU/CİNS,,,,,,
-javacayi,Java çayı,Orthosiphon aristatus (Blume) Miq. var. aristatus (syn. O. stamineus Benth.),EŞLEŞTİ,Orthosiphon aristatus,(Blume) Miq.,453446-1,,,
-tuylusahinotu,Tüylü şahinotu,Hieracium pilosella L. (syn. Pilosella officinarum Vaill.),EŞLEŞME YOK,,,,Pilosella officinarum Vaill.,,
-yabanyasemini,Yaban yasemini,Solanum dulcamara L.,EŞLEŞTİ,Solanum dulcamara,L.,285213-2,,,
-hintyagi,Hintyağı bitkisi,Ricinus communis L.,EŞLEŞTİ,Ricinus communis,L.,355498-1,,,
-kutsaldevedikeni,Kutsal devedikeni,Cnicus benedictus L. (syn. Centaurea benedicta (L.) L.),EŞLEŞME YOK,,,,Centaurea benedicta (L.,,
-kirlangicotu,Kırlangıçotu,Chelidonium majus L.,EŞLEŞTİ,Chelidonium majus,L.,303589-2,,,
-demirdikeni,Demirdikeni,Tribulus terrestris L.,EŞLEŞTİ,Tribulus terrestris,L.,873489-1,,,
-andrographis,Andrographis,Andrographis paniculata (Burm.f.) Nees,EŞLEŞTİ,Andrographis paniculata,(Burm.f.) Wall. ex Nees,45226-1,,,
-geven,Geven,Astragalus gummifer Labill.; A. longifolius Lam.; A. muschianus Kotschy & Boiss. ex Boiss.,ÇOKLU/CİNS,,,,,,
-ucgul,Üçgül,Trifolium pratense L.,EŞLEŞTİ,Trifolium pratense,L.,523575-1,,,
-kagitcicegi,Kağıtçiçeği,Xeranthemum annuum L.,EŞLEŞTİ,Xeranthemum annuum,L.,260959-1,,,
-gazalboynuzu,Gazalboynuzu,Lotus corniculatus L.,EŞLEŞTİ,Lotus corniculatus,L.,30179739-2,,,
-ballibaba,Ak ballıbaba,Lamium album L.,EŞLEŞTİ,Lamium album,L.,448792-1,,,
-sogan,Soğan,Allium cepa L.,EŞLEŞTİ,Allium cepa,L.,527795-1,,,
-sakayik,Şakayık,Paeonia lactiflora Pall.,EŞLEŞTİ,Paeonia lactiflora,Pall.,711802-1,,,
-yilankoku,Yılankökü,Rauvolfia serpentina (L.) Benth. ex Kurz,EŞLEŞTİ,Rauvolfia serpentina,(L.) Benth. ex Kurz,81648-1,,,
-cingeveni,Çin geveni,Astragalus membranaceus (Fisch.) Bunge; A. mongholicus Bunge,ÇOKLU/CİNS,,,,,,
-tavsankulagi,Tavşankulağı,Bupleurum falcatum L.; B. chinense DC.,ÇOKLU/CİNS,,,,,,
-baloncicegi,Balon çiçeği,Platycodon grandiflorus (Jacq.) A. DC.,EŞLEŞTİ,Platycodon grandiflorus,A.DC.,144523-1,,,
-karamuk,Karamuk,Berberis vulgaris L.,EŞLEŞTİ,Berberis vulgaris,L.,328527-2,,,
-dereotu,Dereotu,Anethum graveolens L.,EŞLEŞTİ,Anethum graveolens,L.,837530-1,,,
-sater,Sater,Satureja hortensis L.,EŞLEŞME YOK,,,,,,
-dagsateri,Dağ sateri,Satureja cuneifolia Ten.,EŞLEŞME YOK,,,,,,
-izmirkekigi,İzmir kekiği,Origanum onites L.,EŞLEŞTİ,Origanum onites,L.,453331-1,,,
-suriyekekigi,Suriye kekiği,Origanum syriacum L.,EŞLEŞME YOK,,,,,,
-tasnanesi,Taş nanesi,Clinopodium serpyllifolium (M.Bieb.) Kuntze,EŞLEŞME YOK,,,,,,
-dagreyhani,Dağ reyhanı,Ziziphora clinopodioides Lam.,EŞLEŞME YOK,,,,,,
-filiskin,Nane ruhu,Ziziphora tenuior L.,EŞLEŞME YOK,,,,,,
-peygambersupurgesi,Peygamber süpürgesi,Artemisia annua L.,EŞLEŞME YOK,,,,,,
-karabugday,Karabuğday,Fagopyrum esculentum Moench,EŞLEŞME YOK,,,,,,
-ispanak,Ispanak,Spinacia oleracea L.,EŞLEŞME YOK,,,,,,
-egirkoku,Eğir kökü,Acorus calamus L.,EŞLEŞME YOK,,,,,,
-seftali,Şeftali,Prunus persica (L.) Batsch,EŞLEŞME YOK,,,,,,
-yenidunya,Yenidünya,Eriobotrya japonica (Thunb.) Lindl.,EŞLEŞME YOK,,,,,,
-limon,Limon,Citrus × limon (L.) Osbeck,EŞLEŞME YOK,,,,,,
-portakal,Portakal,Citrus × sinensis (L.) Osbeck,EŞLEŞME YOK,,,,,,
-yabanikekik,Yabani kekik,Thymus serpyllum L.,EŞLEŞME YOK,,,,,,
-sunanesi,Su nanesi,Mentha aquatica L.,EŞLEŞME YOK,,,,,,
-zufaotu,Zufa otu,Dracocephalum officinale (L.) Y.P.Chen & B.T.Drew,EŞLEŞME YOK,,,,,,
-kedinanesi,Kedi nanesi,Nepeta cataria L.,EŞLEŞME YOK,,,,,,
-yersarmasigi,Yer sarmaşığı,Glechoma hederacea L.,EŞLEŞME YOK,,,,,,
-gelinotu,Gelin otu,Prunella vulgaris L.,EŞLEŞME YOK,,,,,,
-karayerpirasasi,Kara yer pırasası,Ballota nigra L.,EŞLEŞME YOK,,,,,,
-kurtayagi,Kurt ayağı,Lycopus europaeus L.,EŞLEŞME YOK,,,,,,
-chia,Chia,Salvia hispanica L.,EŞLEŞME YOK,,,,,,
-amerikankasidesi,Amerikan kasidesi,Scutellaria lateriflora L.,EŞLEŞME YOK,,,,,,
-ananaspapatyasi,Ananas papatyası,Matricaria discoidea DC.,EŞLEŞME YOK,,,,,,
-aycicegi,Ayçiçeği,Helianthus annuus L.,EŞLEŞME YOK,,,,,,
-mahonya,Mahonya,Berberis aquifolium Pursh,EŞLEŞME YOK,,,,,,
-yalanciakasya,Yalancı akasya,Robinia pseudoacacia L.,EŞLEŞME YOK,,,,,,
-greyfurt,Greyfurt,Citrus × paradisi Macfad.,EŞLEŞME YOK,,,,,,
-baykaltakkesi,Baykal takke otu,Scutellaria baicalensis Georgi,EŞLEŞTİ,Scutellaria baicalensis,Georgi,458155-1,,,
-yabanihunnap,Yabani hünnap,Ziziphus lotus (L.) Lam.,EŞLEŞME YOK,,,,,,
-beyazpelin,Beyaz pelin,Artemisia herba-alba Asso,EŞLEŞME YOK,,,,,,
-firavuninciri,Firavun inciri,Ficus sycomorus L.,EŞLEŞME YOK,,,,,,
-supurgedarisi,Süpürge darısı,Sorghum bicolor (L.) Moench,EŞLEŞME YOK,,,,,,
-yerbademi,Yer bademi,Cyperus esculentus L.,EŞLEŞME YOK,,,,,,
-karasusam,Kara susam,Sesamum radiatum Thonn. ex Hornem.,EŞLEŞME YOK,,,,,,
-sukabagi,Su kabağı,Lagenaria siceraria (Molina) Standl.,EŞLEŞME YOK,,,,,,
-bestatmeyvesi,Beş tat meyvesi,Schisandra chinensis (Turcz.) Baill.,EŞLEŞTİ,Schisandra chinensis,(Turcz.) Baill.,60456331-2,,,
-manyok,Manyok,Manihot esculenta Crantz,EŞLEŞME YOK,,,,,,
-yerfistigi,Yer fıstığı,Arachis hypogaea L.,EŞLEŞME YOK,,,,,,
-habanero,Habanero,Capsicum chinense Jacq.,EŞLEŞME YOK,,,,,,
-prontoalivio,Pronto alivio,Lippia alba (Mill.) N.E.Br. ex Britton & P.Wilson,EŞLEŞME YOK,,,,,,
-kuasya,Kuasya,Quassia amara L.,EŞLEŞME YOK,,,,,,
-ananas,Ananas,Ananas comosus (L.) Merr.,EŞLEŞME YOK,,,,,,
-carkifelekmeyvesi,Çarkıfelek meyvesi,Passiflora edulis Sims,EŞLEŞME YOK,,,,,,
-chaliponga,Chaliponga,Diplopterys cabrerana (Cuatrec.) B.Gates,EŞLEŞME YOK,,,,,,
-cinyuksukotu,Çin yüksükotu,Rehmannia glutinosa Libosch.,EŞLEŞTİ,Rehmannia glutinosa,Steud.,808644-1,,,
-patates,Patates,Solanum tuberosum L.,EŞLEŞME YOK,,,,,,
-domates,Domates,Solanum lycopersicum L.,EŞLEŞME YOK,,,,,,
-balkabagi,Bal kabağı,Cucurbita maxima Duchesne,EŞLEŞME YOK,,,,,,
-limafasulyesi,Lima fasulyesi,Phaseolus lunatus L.,EŞLEŞME YOK,,,,,,
-rocoto,Rocoto,Capsicum pubescens Ruiz & Pav.,EŞLEŞME YOK,,,,,,
-huacatay,Huacatay,Tagetes minuta L.,EŞLEŞME YOK,,,,,,
-cerimoya,Çerimoya,Annona cherimola Mill.,EŞLEŞME YOK,,,,,,
-kirmizimelekborazani,Kırmızı melek borazanı,Brugmansia sanguinea (Ruiz & Pav.) D.Don,EŞLEŞME YOK,,,,,,
-buyukhiltan,Büyük hıltan,Ammi majus L.,EŞLEŞTİ,Ammi majus,L.,837486-1,,,
-limonokaliptusu,Limon okaliptüsü,Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson,EŞLEŞME YOK,,,,,,
-daryaprakliokaliptus,Dar yapraklı okaliptüs,Eucalyptus radiata Sieber ex DC.,EŞLEŞME YOK,,,,,,
-niaouli,Niaouli,Melaleuca quinquenervia (Cav.) S.T.Blake,EŞLEŞME YOK,,,,,,
-limoncayagaci,Limon çay ağacı,Leptospermum petersonii F.M.Bailey,EŞLEŞME YOK,,,,,,
-limonmersini,Limon mersini,Backhousia citriodora F.Muell.,EŞLEŞME YOK,,,,,,
-anasonmersini,Anason mersini,Syzygium anisatum (Vickery) Craven & Biffin,EŞLEŞME YOK,,,,,,
-dagbiberi,Dağ biberi,Tasmannia lanceolata (Poir.) A.C.Sm.,EŞLEŞME YOK,,,,,,
-kakaduerigi,Kakadu eriği,Terminalia ferdinandiana Exell,EŞLEŞME YOK,,,,,,
-aciyavsan,Acı yavşan,Teucrium polium L.,EŞLEŞME YOK,,,,,,
-kisamahmutotu,Kısamahmut otu,Teucrium chamaedrys L.,EŞLEŞME YOK,,,,,,
-dagcayistachys,Dağ çayı (tüylü),Stachys lavandulifolia Vahl,EŞLEŞME YOK,,,,,,
-calba,Çalba,Phlomis grandiflora H.S.Thomps.,EŞLEŞME YOK,,,,,,
-miskadacayi,Misk adaçayı,Salvia sclarea L.,EŞLEŞME YOK,,,,,,
-kurtreyhani,Kürt reyhanı,Salvia multicaulis Vahl,EŞLEŞME YOK,,,,,,
-mayasilotu,Mayasıl otu,Ajuga chamaepitys (L.) Schreb.,EŞLEŞME YOK,,,,,,
-dagnanesi,Dağ nanesi,Cyclotrichium niveum (Boiss.) Manden. & Scheng.,EŞLEŞME YOK,,,,,,
-disotu,Dişotu,Ammi visnaga (L.) Lam.,EŞLEŞTİ,Ammi visnaga,(L.) Lam.,837503-1,,,
-aspir,Aspir,Carthamus tinctorius L.,EŞLEŞTİ,Carthamus tinctorius,L.,324467-2,,,
-guzelavratotu,Güzelavrat otu,Atropa belladonna L.,EŞLEŞME YOK,,,,,,
-kisnis,Kişniş,Coriandrum sativum L.,EŞLEŞTİ,Coriandrum sativum,L.,840760-1,,,
-gilaburu,Gilaburu,Viburnum opulus L.,EŞLEŞTİ,Viburnum opulus,L.,326268-2,,,
-avokado,Avokado,Persea americana Mill.,EŞLEŞTİ,Persea americana,Mill.,325643-2,,,
-peygambercicegi,Peygamber çiçeği,Centaurea cyanus L.,EŞLEŞME YOK,,,,,,
-demirhindi,Demirhindi,Tamarindus indica L.,EŞLEŞTİ,Tamarindus indica,L.,520167-1,,,
-haritaki,Haritaki (kara helile),Terminalia chebula Retz.,EŞLEŞTİ,Terminalia chebula,Retz.,171037-1,,,
-zahter,Zahter,Thymbra spicata L.,EŞLEŞTİ,Thymbra spicata,L.,460827-1,,,
-menengic,Menengiç,Pistacia terebinthus L.,EŞLEŞTİ,Pistacia terebinthus,L.,70274-1,,,
-kopekuzumu,Köpek üzümü,Solanum nigrum L.,EŞLEŞTİ,Solanum nigrum,L.,30048260-2,,,
-papaya,Papaya,Carica papaya L.,EŞLEŞTİ,Carica papaya,L.,30011248-2,,,
-guava,Guava,Psidium guajava L.,EŞLEŞTİ,Psidium guajava,L.,600841-1,,,
-karabiber,Karabiber,Piper nigrum L.,EŞLEŞTİ,Piper nigrum,L.,682369-1,,,
-tutun,Tütün,Nicotiana tabacum L.,EŞLEŞTİ,Nicotiana tabacum,L.,817077-1,,,
-kava,Kava,Piper methysticum G. Forst.,EŞLEŞTİ,Piper methysticum,G.Forst.,198437-2,,,
+id,bitki,kayittaki_ad,durum,ONERI_kabul_ad,ONERI_yazar,ONERI_powo_kimlik,ONERI_sinonim,ONAY,duzeltme,otor_kontrol,otor_gerekce
+sanpedro,San Pedro,Echinopsis pachanoi,EŞLEŞTİ,Echinopsis pachanoi,(Britton & Rose) H.Friedrich & G.D.Rowley,88444-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+maca,Maca,Lepidium meyenii,EŞLEŞTİ,Lepidium meyenii,Walp.,286286-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+uzerlik,Üzerlik,Peganum harmala,EŞLEŞTİ,Peganum harmala,L.,774545-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sedef,Sedef otu,Ruta graveolens,EŞLEŞTİ,Ruta graveolens,L.,775099-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sigla,Sığla ağacı,Liquidambar orientalis,EŞLEŞTİ,Liquidambar orientalis,Mill.,430714-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+isirgan,Isırgan,Urtica dioica,EŞLEŞTİ,Urtica dioica,L.,260630-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+salep,Salep,"Orchis, Anacamptis, Dactylorhiza türleri",ÇOKLU/CİNS,,,,,,,,
+kekik,Kekik,"Thymus, Origanum, Thymbra, Satureja türleri",ÇOKLU/CİNS,,,,,,,,
+adacayi,Adaçayı,Salvia fruticosa,EŞLEŞTİ,Salvia fruticosa,Mill.,456249-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ihlamur,Ihlamur,"Tilia tomentosa, T. platyphyllos",ÇOKLU/CİNS,,,,,,,,
+papatya,Papatya,Matricaria chamomilla,EŞLEŞTİ,Matricaria chamomilla,L.,154715-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 4 homotipik ad var
+kantaron,Sarı kantaron,Hypericum perforatum,EŞLEŞTİ,Hypericum perforatum,L.,433719-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ebegumeci,Ebegümeci,Malva sylvestris,EŞLEŞTİ,Malva sylvestris,L.,561932-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+melisa,Melisa,Melissa officinalis,EŞLEŞTİ,Melissa officinalis,L.,450084-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+biberiye,Biberiye,Salvia rosmarinus,EŞLEŞTİ,Salvia rosmarinus,Schleid.,457138-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+lavanta,Lavanta,Lavandula angustifolia,EŞLEŞTİ,Lavandula angustifolia,Mill.,449008-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+corekotu,Çörek otu,Nigella sativa,EŞLEŞTİ,Nigella sativa,L.,711687-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kusburnu,Kuşburnu,Rosa canina,EŞLEŞTİ,Rosa canina,L.,731955-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+alic,Alıç,"Crataegus monogyna, C. orientalis",ÇOKLU/CİNS,,,,,,,,
+meyan,Meyan kökü,Glycyrrhiza glabra,EŞLEŞTİ,Glycyrrhiza glabra,L.,496941-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+rezene,Rezene,Foeniculum vulgare,EŞLEŞTİ,Foeniculum vulgare,Mill.,842680-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+defne,Defne,Laurus nobilis,EŞLEŞTİ,Laurus nobilis,L.,465049-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+murver,Mürver,Sambucus nigra,EŞLEŞTİ,Sambucus nigra,L.,30122169-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+karahindiba,Karahindiba,Taraxacum officinale,EŞLEŞTİ,Taraxacum officinale,F.H.Wigg.,1003018-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+hayit,Hayıt,Vitex agnus-castus,EŞLEŞTİ,Vitex agnus-castus,L.,865568-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sakiz,Sakız ağacı,Pistacia lentiscus,EŞLEŞTİ,Pistacia lentiscus,L.,70253-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ardic,Ardıç,"Juniperus excelsa, J. oxycedrus, J. communis",ÇOKLU/CİNS,,,,,,,,
+pelin,Pelin,"Artemisia absinthium, A. annua ve diğerleri",ÇOKLU/CİNS,,,,,,,,
+hashas,Haşhaş,Papaver somniferum,EŞLEŞTİ,Papaver somniferum,L.,673724-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+banotu,Banotu,Hyoscyamus niger,EŞLEŞTİ,Hyoscyamus niger,L.,815932-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+adamotu,Adamotu,"Mandragora officinarum, M. autumnalis",ÇOKLU/CİNS,,,,,,,,
+safran,Safran,Crocus sativus,EŞLEŞTİ,Crocus sativus,L.,436688-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ayahuasca,Ayahuasca sarmaşığı,Banisteriopsis caapi,EŞLEŞTİ,Banisteriopsis caapi,(Spruce ex Griseb.) C.V.Morton,29180-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+chacruna,Chacruna,Psychotria viridis,EŞLEŞTİ,Psychotria viridis,Ruiz & Pav.,763751-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+koka,Koka,Erythroxylum coca,EŞLEŞTİ,Erythroxylum coca,Lam.,330132-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+muna,Muña,Minthostachys mollis,EŞLEŞTİ,Minthostachys mollis,(Kunth) Griseb.,451957-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+palosanto,Palo santo,Bursera graveolens,EŞLEŞTİ,Bursera graveolens,Triana & Planch.,127138-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+mapacho,Mapacho,Nicotiana rustica,EŞLEŞTİ,Nicotiana rustica,L.,817055-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+unadegato,Kedi tırnağı,Uncaria tomentosa,EŞLEŞTİ,Uncaria tomentosa,(Willd.) DC.,768322-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+sangre,Sangre de grado,Croton lechleri,EŞLEŞTİ,Croton lechleri,Müll.Arg.,342842-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+chuchuhuasi,Chuchuhuasi,Maytenus macrocarpa,EŞLEŞTİ,Maytenus macrocarpa,Briq.,155542-2,,e,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+kinin,Kınakına,Cinchona officinalis,EŞLEŞTİ,Cinchona officinalis,L.,58723-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+chanca,Chanca piedra,Phyllanthus niruri,EŞLEŞTİ,Phyllanthus niruri,L.,194900-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 2 homotipik ad var
+toe,Toé,"Brugmansia suaveolens, B. arborea ve diğerleri",ÇOKLU/CİNS,,,,,,,,
+guayusa,Guayusa,Ilex guayusa,EŞLEŞTİ,Ilex guayusa,Loes.,127854-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+achiote,Achiote,Bixa orellana,EŞLEŞTİ,Bixa orellana,L.,33335-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+kakao,Kakao,Theobroma cacao,EŞLEŞTİ,Theobroma cacao,L.,320783-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+matico,Matico,Piper aduncum,EŞLEŞTİ,Piper aduncum,L.,680296-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sinekmantari,Sinek mantarı,Amanita muscaria,DAMARLI DEĞİL,,,,,,,,
+akadacayi,Ak adaçayı,Salvia apiana,EŞLEŞTİ,Salvia apiana,Jeps.,290024-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+nane,Nane,"Mentha × piperita, M. spicata",ÇOKLU/CİNS,,,,,,,,
+zeytin,Zeytin yaprağı,Olea europaea,EŞLEŞTİ,Olea europaea,L.,610675-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sumak,Sumak,Rhus coriaria,EŞLEŞTİ,Rhus coriaria,L.,70477-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+nar,Nar,Punica granatum,EŞLEŞTİ,Punica granatum,L.,554129-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yarpuz,Yarpuz,Mentha pulegium,EŞLEŞTİ,Mentha pulegium,L.,451022-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+civanpercemi,Civanperçemi,Achillea millefolium,EŞLEŞTİ,Achillea millefolium,L.,2294-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 2 homotipik ad var
+okseotu,Ökse otu,Viscum album,EŞLEŞTİ,Viscum album,L.,300881-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kapari,Kapari,Capparis spinosa,EŞLEŞTİ,Capparis spinosa,L.,146789-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+hatmi,Hatmi,Althaea officinalis,EŞLEŞTİ,Althaea officinalis,L.,558872-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kizilcik,Kızılcık,Cornus mas,EŞLEŞTİ,Cornus mas,L.,271612-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sarimsak,Sarımsak,Allium sativum,EŞLEŞTİ,Allium sativum,L.,528796-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+cemen,Çemen otu,Trigonella foenum-graecum,EŞLEŞTİ,Trigonella foenum-graecum,L.,523957-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kimyon,Kimyon,Cuminum cyminum,EŞLEŞTİ,Cuminum cyminum,L.,840882-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+keten,Keten tohumu,Linum usitatissimum,EŞLEŞTİ,Linum usitatissimum,L.,544772-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kudretnari,Kudret narı,Momordica charantia,EŞLEŞTİ,Momordica charantia,L.,293413-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+zakkum,Zakkum,Nerium oleander,EŞLEŞTİ,Nerium oleander,L.,80460-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sigirkuyrugu,Sığırkuyruğu,Verbascum thapsus ve diğer türler,ÇOKLU/CİNS,,,,,,,,
+kokboya,Kök boya,Rubia tinctorum,EŞLEŞTİ,Rubia tinctorum,L.,765369-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kina,Kına,Lawsonia inermis,EŞLEŞTİ,Lawsonia inermis,L.,553638-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+gucigdemi,Güz çiğdemi,Colchicum autumnale ve diğer türler,ÇOKLU/CİNS,,,,,,,,
+tatula,Tatula,Datura stramonium,EŞLEŞTİ,Datura stramonium,L.,314738-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+cehri,Cehri,Rhamnus petiolaris ve diğer türler,ÇOKLU/CİNS,,,,,,,,
+altinkok,Altın kök,Rhodiola rosea,EŞLEŞTİ,Rhodiola rosea,L.,315148-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+efedra,Efedra,"Ephedra sinica, E. major ve diğerleri",ÇOKLU/CİNS,,,,,,,,
+kenevir,Kenevir,Cannabis sativa,EŞLEŞTİ,Cannabis sativa,L.,306087-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+cay,Çay,Camellia sinensis,EŞLEŞTİ,Camellia sinensis,(L.) Kuntze,828548-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+isgin,Işgın,Rheum ribes,EŞLEŞTİ,Rheum ribes,L.,696789-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+zerdecal,Zerdeçal,Curcuma longa,EŞLEŞTİ,Curcuma longa,L.,796451-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yabaniigde,Yaban iğdesi,Hippophae rhamnoides,EŞLEŞTİ,Hippophae rhamnoides,L.,323851-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ginseng,Ginseng,Panax ginseng,EŞLEŞTİ,Panax ginseng,C.A.Mey.,91472-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+huito,Huito,Genipa americana,EŞLEŞTİ,Genipa americana,L.,751331-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+guarana,Guaraná,Paullinia cupana,EŞLEŞTİ,Paullinia cupana,Kunth,784110-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+camucamu,Camu camu,Myrciaria dubia,EŞLEŞTİ,Myrciaria dubia,(Kunth) McVaugh,166146-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+acai,Açaí,Euterpe oleracea,EŞLEŞTİ,Euterpe oleracea,Mart.,666941-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yopo,Yopo,Anadenanthera peregrina,EŞLEŞTİ,Anadenanthera peregrina,Speg.,12268-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+chiricsanango,Chiric sanango,Brunfelsia grandiflora,EŞLEŞTİ,Brunfelsia grandiflora,D.Don,37537-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 2 homotipik ad var
+kinoa,Kinoa,Chenopodium quinoa,EŞLEŞTİ,Chenopodium quinoa,Willd.,165175-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kantuta,Kantuta,Cantua buxifolia,EŞLEŞTİ,Cantua buxifolia,Lam.,688721-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yacon,Yacón,Smallanthus sonchifolius,EŞLEŞTİ,Smallanthus sonchifolius,(Poepp.) H.Rob.,237510-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+sachainchi,Sacha inchi,Plukenetia volubilis,EŞLEŞTİ,Plukenetia volubilis,L.,354970-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+molle,Molle,Schinus molle,EŞLEŞTİ,Schinus molle,L.,71044-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+copaiba,Copaiba,"Copaifera officinalis, C. langsdorffii",ÇOKLU/CİNS,,,,,,,,
+andiroba,Andiroba,Carapa guianensis,EŞLEŞTİ,Carapa guianensis,Aubl.,45059-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 2 homotipik ad var
+abuta,Abuta,Cissampelos pareira,EŞLEŞTİ,Cissampelos pareira,L.,59219-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+aguaymanto,Altın çilek,Physalis peruviana,EŞLEŞTİ,Physalis peruviana,L.,195473-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 2 homotipik ad var
+pauarco,Pau d’arco,Handroanthus impetiginosus,EŞLEŞTİ,Handroanthus impetiginosus,(Mart. ex DC.) Mattos,117330-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+ekinezya,Ekinezya,"Echinacea purpurea, E. angustifolia",ÇOKLU/CİNS,,,,,,,,
+peyote,Peyote,Lophophora williamsii,EŞLEŞTİ,Lophophora williamsii,(Lem. ex J.F.Cels) J.M.Coult.,143606-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+karayilan,Karayılan otu,Actaea racemosa,EŞLEŞTİ,Actaea racemosa,L.,316204-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 6 homotipik ad var
+cucepalmiye,Cüce palmiye,Serenoa repens,EŞLEŞTİ,Serenoa repens,(W.Bartram) Small,941782-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+zencefil,Zencefil,Zingiber officinale,EŞLEŞTİ,Zingiber officinale,Roscoe,798372-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kediotu,Kediotu,Valeriana officinalis,EŞLEŞTİ,Valeriana officinalis,L.,860012-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ginkgo,Ginkgo,Ginkgo biloba,EŞLEŞTİ,Ginkgo biloba,L.,262125-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+aloe,Aloe vera,Aloe vera,EŞLEŞTİ,Aloe vera,(L.) Burm.f.,530017-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+tarcin,Tarçın,"Cinnamomum verum, C. cassia",ÇOKLU/CİNS,,,,,,,,
+karanfil,Karanfil,Syzygium aromaticum,EŞLEŞTİ,Syzygium aromaticum,(L.) Merr. & L.M.Perry,601421-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+okaliptus,Okaliptüs,"Eucalyptus globulus, E. camaldulensis",ÇOKLU/CİNS,,,,,,,,
+ashwagandha,Ashwagandha,Withania somnifera,EŞLEŞTİ,Withania somnifera,(L.) Dunal,821709-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+keciboynuzu,Keçiboynuzu,Ceratonia siliqua,EŞLEŞTİ,Ceratonia siliqua,L.,485647-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+hibiskus,Hibiskus,Hibiscus sabdariffa,EŞLEŞTİ,Hibiscus sabdariffa,L.,326388-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sinameki,Sinameki,Senna alexandrina,EŞLEŞTİ,Senna alexandrina,Mill.,518323-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+mersin,Mersin,Myrtus communis,EŞLEŞTİ,Myrtus communis,L.,599719-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+enginar,Enginar,Cynara cardunculus var. scolymus,EŞLEŞME YOK,,,,,,,,
+devedikeni,Deve dikeni,Silybum marianum,EŞLEŞTİ,Silybum marianum,(L.) Gaertn.,249211-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+altinmuhur,Altınmühür,Hydrastis canadensis,EŞLEŞTİ,Hydrastis canadensis,L.,305699-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+tatliot,Tatlı ot,Hierochloe odorata,EŞLEŞME YOK,,,,,,,,
+ayiuzumu,Ayı üzümü,Arctostaphylos uva-ursi,EŞLEŞTİ,Arctostaphylos uva-ursi,(L.) Spreng.,1024084-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+kirmizikaraagac,Kırmızı karaağaç,Ulmus rubra,EŞLEŞTİ,Ulmus rubra,Muhl.,306680-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kankoku,Kan kökü,Sanguinaria canadensis,EŞLEŞTİ,Sanguinaria canadensis,L.,673993-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+dagcayi,Dağ çayı,Sideritis türleri,ÇOKLU/CİNS,,,,,,,,
+atkestanesi,At kestanesi,Aesculus hippocastanum,EŞLEŞTİ,Aesculus hippocastanum,L.,781594-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ceviz,Ceviz,Juglans regia,EŞLEŞTİ,Juglans regia,L.,442427-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+incir,İncir,Ficus carica,EŞLEŞTİ,Ficus carica,L.,852556-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+feslegen,Fesleğen,Ocimum basilicum,EŞLEŞTİ,Ocimum basilicum,L.,452874-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+anason,Anason,Pimpinella anisum,EŞLEŞTİ,Pimpinella anisum,L.,846658-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+turunc,Turunç,Citrus × aurantium,MELEZ İŞARETİ,Citrus aurantium,L.,59600-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+kakule,Kakule,Elettaria cardamomum,EŞLEŞTİ,Elettaria cardamomum,(L.) Maton,796556-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+hodan,Hodan,Borago officinalis,EŞLEŞTİ,Borago officinalis,L.,113618-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+goji,Goji,Lycium barbarum,EŞLEŞTİ,Lycium barbarum,L.,816356-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+reishi,Reishi mantarı,"Ganoderma lucidum, G. lingzhi",ÇOKLU/CİNS,,,,,,,,
+muskat,Muskat,Myristica fragrans,EŞLEŞTİ,Myristica fragrans,Houtt.,586076-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+gelincik,Gelincik,Papaver rhoeas,EŞLEŞTİ,Papaver rhoeas,L.,306058-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sogut,Söğüt,"Salix alba, S. purpurea, S. fragilis",ÇOKLU/CİNS,,,,,,,,
+pasiflora,Çarkıfelek,Passiflora incarnata,EŞLEŞTİ,Passiflora incarnata,L.,675096-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+karabas,Karabaş otu,Lavandula stoechas,EŞLEŞTİ,Lavandula stoechas,L.,449089-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+neem,Neem,Azadirachta indica,EŞLEŞTİ,Azadirachta indica,A.Juss.,1213180-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+graviola,Graviola,Annona muricata,EŞLEŞTİ,Annona muricata,L.,14308-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 2 homotipik ad var
+mahlep,Mahlep,Prunus mahaleb,EŞLEŞTİ,Prunus mahaleb,L.,729931-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yildizanason,Yıldız anason,Illicium verum,EŞLEŞTİ,Illicium verum,Hook.f.,554553-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+gotukola,Gotu kola,Centella asiatica,EŞLEŞTİ,Centella asiatica,(L.) Urb.,1197718-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+tulsi,Tulsi,Ocimum tenuiflorum,EŞLEŞTİ,Ocimum tenuiflorum,L.,453130-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+lotus,Lotus,Nelumbo nucifera,EŞLEŞTİ,Nelumbo nucifera,Gaertn.,605422-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+hamamelis,Cadı fındığı,Hamamelis virginiana,EŞLEŞTİ,Hamamelis virginiana,L.,430697-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+turnayemisi,Turna yemişi,Vaccinium macrocarpon,EŞLEŞTİ,Vaccinium macrocarpon,Aiton,261912-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+paico,Paico,Dysphania ambrosioides,EŞLEŞTİ,Dysphania ambrosioides,(L.) Mosyakin & Clemants,1198060-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+sassafras,Sassafras,Sassafras albidum,EŞLEŞTİ,Sassafras albidum,(Nutt.) Nees,468624-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+kiwicha,Kiwicha,Amaranthus caudatus,EŞLEŞTİ,Amaranthus caudatus,L.,316347-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+fitolakka,Fitolakka,Phytolacca americana,EŞLEŞTİ,Phytolacca americana,L.,323290-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+mayiselmasi,Mayıs elması,Podophyllum peltatum,EŞLEŞTİ,Podophyllum peltatum,L.,107599-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+salviadivinorum,Kâhin adaçayı,Salvia divinorum,EŞLEŞTİ,Salvia divinorum,Epling & Játiva,456121-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ormangulu,Ormangülü,Rhododendron ponticum,EŞLEŞTİ,Rhododendron ponticum,L.,333114-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+baldiran,Baldıran,Conium maculatum,EŞLEŞTİ,Conium maculatum,L.,840668-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yuksukotu,Yüksük otu,Digitalis spp.,ÇOKLU/CİNS,,,,,,,,
+camalonga,Camalonga (sarı zakkum),Thevetia peruviana (Cascabela thevetia),EŞLEŞTİ,Thevetia peruviana,(Pers.) K.Schum.,252580-2,Cascabela thevetia,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+huayruro,Huayruro,Ormosia spp.,ÇOKLU/CİNS,,,,,,,,
+piripiri,Piri piri,Cyperus spp.,ÇOKLU/CİNS,,,,,,,,
+ajosacha,Ajo sacha (orman sarımsağı),Mansoa alliacea,EŞLEŞTİ,Mansoa alliacea,(Lam.) A.H.Gentry,152672-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+bobinsana,Bobinsana,Calliandra angustifolia,EŞLEŞTİ,Calliandra angustifolia,Spruce ex Benth.,42066-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+mucura,Mucura,Petiveria alliacea,EŞLEŞTİ,Petiveria alliacea,L.,323288-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+gul,Gül,Rosa damascena,MELEZ İŞARETİ,Rosa × damascena,Herrm.,77394892-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+misir,Mısır,Zea mays,EŞLEŞTİ,Zea mays,L.,426810-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+hunnap,Hünnap,Ziziphus jujuba,EŞLEŞTİ,Ziziphus jujuba,Mill.,719213-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+serbetciotu,Şerbetçiotu,Humulus lupulus,EŞLEŞTİ,Humulus lupulus,L.,303502-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+akgunluk,Akgünlük,"Boswellia sacra, B. serrata",ÇOKLU/CİNS,,,,,,,,
+hus,Huş ağacı,Betula pendula,EŞLEŞTİ,Betula pendula,Roth,295174-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+bugday,Buğday,Triticum aestivum,EŞLEŞTİ,Triticum aestivum,L.,332110-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+mese,Meşe,"Quercus robur, Q. petraea ve diğer türler",ÇOKLU/CİNS,,,,,,,,
+porsuk,Porsuk ağacı,Taxus baccata,EŞLEŞTİ,Taxus baccata,L.,306036-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kusuvezi,Kuş üvezi,Sorbus aucuparia,EŞLEŞTİ,Sorbus aucuparia,L.,741641-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+disbudak,Dişbudak,Fraxinus excelsior,EŞLEŞTİ,Fraxinus excelsior,L.,609009-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+minecicegi,Mine çiçeği,Verbena officinalis,EŞLEŞTİ,Verbena officinalis,L.,330554-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ejderkani,Ejder kanı,Dracaena cinnabari Balf.f.,EŞLEŞTİ,Dracaena cinnabari,Balf.f.,534145-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+badem,Badem,Prunus dulcis (Mill.) D.A.Webb,EŞLEŞME YOK,,,,,,,,
+antepfistigi,Antep fıstığı,Pistacia vera L.,EŞLEŞTİ,Pistacia vera,L.,70280-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+mercimek,Mercimek,Lens culinaris Medik.,EŞLEŞTİ,Lens culinaris,Medik.,30001819-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+arpa,Arpa,Hordeum vulgare L.,EŞLEŞTİ,Hordeum vulgare,L.,405391-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sarmasik,Sarmaşık,Hedera helix L.,EŞLEŞTİ,Hedera helix,L.,90723-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+karniyarik,Karnıyarık otu,Plantago ovata Forssk.,EŞLEŞTİ,Plantago ovata,Forssk.,685486-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+asmayapragi,Asma yaprağı,Vitis vinifera L.,EŞLEŞTİ,Vitis vinifera,L.,30478388-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+acibiber,Acı biber,Capsicum annuum L. var. minimum (Miller) Heiser,EŞLEŞTİ,Capsicum annuum,L.,316944-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+barutagaci,Barut ağacı,Rhamnus frangula L.,EŞLEŞTİ,Rhamnus frangula,L.,718338-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ravent,Ravent,"Rheum palmatum L., Rheum officinale Baillon",ÇOKLU/CİNS,,,,,,,,
+seytanpencesi,Şeytanpençesi,Harpagophytum procumbens DC.,EŞLEŞTİ,Harpagophytum procumbens,(Burch.) DC.,675824-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+karakafesotu,Karakafesotu,Symphytum officinale L.,EŞLEŞTİ,Symphytum officinale,L.,120815-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+guneyafrikasardunyasi,Güney Afrika sardunyası,Pelargonium sidoides DC.,EŞLEŞTİ,Pelargonium sidoides,DC.,377008-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+gumusdugme,Gümüş düğme,Tanacetum parthenium (L.) Schultz Bip.,EŞLEŞTİ,Tanacetum parthenium,Sch.Bip.,252460-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+cayagaci,Çay ağacı,Melaleuca alternifolia (Maiden & Betche) Cheel,EŞLEŞTİ,Melaleuca alternifolia,Cheel,597833-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+atkuyrugu,At kuyruğu,Equisetum arvense L.,EŞLEŞTİ,Equisetum arvense,L.,300073-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kabakcekirdegi,Kabak çekirdeği,Cucurbita pepo L.,EŞLEŞTİ,Cucurbita pepo,L.,292416-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+arnika,Arnika,Arnica montana L.,EŞLEŞTİ,Arnica montana,L.,30090722-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yabanmersini,Yaban mersini,Vaccinium myrtillus L.,EŞLEŞTİ,Vaccinium myrtillus,L.,30006039-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+aynisefa,Aynısefa,Calendula officinalis L.,EŞLEŞTİ,Calendula officinalis,L.,187894-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kirmizikantaron,Kırmızı kantaron,Centaurium erythraea Rafn,EŞLEŞTİ,Centaurium erythraea,Rafn,326619-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+olmezcicek,Ölmez çiçek,Helichrysum arenarium (L.) Moench,EŞLEŞTİ,Helichrysum arenarium,Moench,212418-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+cobancantasi,Çoban çantası,Capsella bursa-pastoris (L.) Medik.,EŞLEŞTİ,Capsella bursa-pastoris,(L.) Medik.,30092589-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+sahtere,Şahtere,Fumaria officinalis L.,EŞLEŞTİ,Fumaria officinalis,L.,30017594-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sinirliot,Sinirli ot,Plantago lanceolata L.,EŞLEŞTİ,Plantago lanceolata,L.,321285-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ahududuyapragi,Ahududu yaprağı,Rubus idaeus L.,EŞLEŞTİ,Rubus idaeus,L.,298089-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 3 homotipik ad var
+tavsanmemesi,Tavşan memesi,Ruscus aculeatus L.,EŞLEŞTİ,Ruscus aculeatus,L.,540443-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yakiotu,Yakıotu,Epilobium angustifolium L.,EŞLEŞTİ,Epilobium angustifolium,L.,92411-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+hindiba,Hindiba,Cichorium intybus L.,EŞLEŞTİ,Cichorium intybus,L.,194533-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+centiyan,Centiyan,Gentiana lutea L.,EŞLEŞTİ,Gentiana lutea,L.,368453-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+tuyluladen,Tüylü laden,Cistus creticus L.,EŞLEŞTİ,Cistus creticus,L.,168230-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+altinbasak,Altınbaşak,Solidago virgaurea L.,EŞLEŞTİ,Solidago virgaurea,L.,249947-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kayiskiran,Kayışkıran,Ononis spinosa L.,EŞLEŞTİ,Ononis spinosa,L.,332101-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+boldo,Boldo,Peumus boldus Molina,EŞLEŞTİ,Peumus boldus,Molina,191376-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 4 homotipik ad var
+cayirkralicesi,Çayır kraliçesi,Filipendula ulmaria (L.) Maxim.,EŞLEŞTİ,Filipendula ulmaria,(L.) Maxim.,724943-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+bozotu,Bozotu,Marrubium vulgare L.,EŞLEŞTİ,Marrubium vulgare,L.,449990-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+aslankuyrugu,Aslan kuyruğu,Leonurus cardiaca L.,EŞLEŞTİ,Leonurus cardiaca,L.,449168-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+esmersuyosunu,Esmer su yosunu,Fucus vesiculosus L.,DAMARLI DEĞİL,,,,,,,,
+izlandalikeni,İzlanda likeni,Cetraria islandica (L.) Ach.,DAMARLI DEĞİL,,,,,,,,
+mate,Mate,Ilex paraguariensis A.St.-Hil.,EŞLEŞTİ,Ilex paraguariensis,A.St.-Hil.,315555-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+cuhacicegi,Çuha çiçeği,"Primula veris L., P. elatior (L.) Hill",ÇOKLU/CİNS,,,,,,,,
+besparmakotu,Beşparmak otu,Potentilla erecta (L.) Raeusch.,EŞLEŞTİ,Potentilla erecta,(L.) Raeusch.,60457410-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+koyunotu,Koyunotu,Agrimonia eupatoria L.,EŞLEŞTİ,Agrimonia eupatoria,L.,316550-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kasikotu,Kasık otu,"Herniaria glabra L., H. hirsuta L., H. incana Lam.",ÇOKLU/CİNS,,,,,,,,
+dulavratotu,Dulavrat otu,Arctium lappa L.,EŞLEŞTİ,Arctium lappa,L.,178385-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ayrikotu,Ayrık otu,Elymus repens (L.) Gould,EŞLEŞTİ,Elymus repens,(L.) Gould,90320-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+kaliforniyahashasi,Kaliforniya haşhaşı,Eschscholzia californica Cham.,EŞLEŞTİ,Eschscholzia californica,Cham.,30043364-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kokuluyonca,Kokulu yonca,Melilotus officinalis (L.) Lam.,EŞLEŞTİ,Melilotus officinalis,Pall.,30429323-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+aciyonca,Acı yonca,Menyanthes trifoliata L.,EŞLEŞTİ,Menyanthes trifoliata,L.,50970102-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yulaf,Yulaf,Avena sativa L.,EŞLEŞTİ,Avena sativa,L.,391732-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+frenkkimyonu,Frenk kimyonu,Carum carvi L.,EŞLEŞTİ,Carum carvi,L.,839677-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+romenpapatyasi,Romen papatyası,Chamaemelum nobile (L.) All.,EŞLEŞTİ,Chamaemelum nobile,(L.) All.,192489-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+kola,Kola,Cola nitida (Vent.) Schott et Endl. ve varyeteleri; Cola acuminata (P. Beauv.) Schott et Endl.,ÇOKLU/CİNS,,,,,,,,
+javazerdecali,Java zerdeçalı,Curcuma xanthorrhiza Roxb.,EŞLEŞME YOK,,,,,,,,
+sibiryaginsengi,Sibirya ginsengi,Eleutherococcus senticosus (Rupr. et Maxim.) Maxim.,EŞLEŞTİ,Eleutherococcus senticosus,(Maxim. & Rupr.) Maxim.,90431-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+yabanicilek,Yabani çilek,Fragaria vesca L.; F. moschata Weston; F. viridis Weston; F. × ananassa (Weston) Duchesne ex Rozier,ÇOKLU/CİNS,,,,,,,,
+soya,Soya fasulyesi,Glycine max (L.) Merr.,EŞLEŞTİ,Glycine max,(L.) Merr.,60450240-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+fasulye,Fasulye,Phaseolus vulgaris L.,EŞLEŞTİ,Phaseolus vulgaris,L.,514191-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+grindelya,Grindelya,Grindelia robusta Nutt.; G. squarrosa (Pursh) Dunal; G. humilis Hook. et Arn.; G. camporum Greene,ÇOKLU/CİNS,,,,,,,,
+kayaegreltisi,Kaya eğreltisi,Polypodium vulgare L.,EŞLEŞTİ,Polypodium vulgare,L.,300720-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ergelenhardali,Ergelen hardalı,Sisymbrium officinale (L.) Scop.,EŞLEŞTİ,Sisymbrium officinale,(L.) Scop.,289589-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+selamotu,Selam otu,Levisticum officinale W.D.J. Koch,EŞLEŞTİ,Levisticum officinale,W.D.J.Koch,844187-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+frenkuzumu,Siyah frenk üzümü,Ribes nigrum L.,EŞLEŞTİ,Ribes nigrum,L.,792873-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+esekotu,Eşek otu,Oenothera biennis L.; Oenothera lamarckiana L.,ÇOKLU/CİNS,,,,,,,,
+giritkekigi,Girit kekiği,Origanum dictamnus L.,EŞLEŞTİ,Origanum dictamnus,L.,453239-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+cobandegnegi,Çobandeğneği,Polygonum aviculare L.,EŞLEŞTİ,Polygonum aviculare,L.,695422-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+mercankosk,Mercanköşk,Origanum majorana L.,EŞLEŞTİ,Origanum majorana,L.,453303-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+mur,Mür,Commiphora molmol Engler (C. myrrha (Nees) Engl.),EŞLEŞME YOK,,,,,,,,
+limonverbena,Limon verbena,Aloysia citrodora Paláu (syn. Lippia citriodora Kunth),EŞLEŞTİ,Aloysia citrodora,Paláu,1015994-1,Lippia citriodora Kunth,,,DOĞRULA,POWO sayfasında parantez olabilir — 3 homotipik ad var
+hercaimenekse,Hercai menekşe,Viola tricolor L.; V. arvensis Murray; V. vulgaris Koch,ÇOKLU/CİNS,,,,,,,,
+javacayi,Java çayı,Orthosiphon aristatus (Blume) Miq. var. aristatus (syn. O. stamineus Benth.),EŞLEŞTİ,Orthosiphon aristatus,(Blume) Miq.,453446-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+tuylusahinotu,Tüylü şahinotu,Hieracium pilosella L. (syn. Pilosella officinarum Vaill.),EŞLEŞME YOK,,,,Pilosella officinarum Vaill.,,,,
+yabanyasemini,Yaban yasemini,Solanum dulcamara L.,EŞLEŞTİ,Solanum dulcamara,L.,285213-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+hintyagi,Hintyağı bitkisi,Ricinus communis L.,EŞLEŞTİ,Ricinus communis,L.,355498-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kutsaldevedikeni,Kutsal devedikeni,Cnicus benedictus L. (syn. Centaurea benedicta (L.) L.),EŞLEŞME YOK,,,,Centaurea benedicta (L.,,,,
+kirlangicotu,Kırlangıçotu,Chelidonium majus L.,EŞLEŞTİ,Chelidonium majus,L.,303589-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+demirdikeni,Demirdikeni,Tribulus terrestris L.,EŞLEŞTİ,Tribulus terrestris,L.,873489-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+andrographis,Andrographis,Andrographis paniculata (Burm.f.) Nees,EŞLEŞTİ,Andrographis paniculata,(Burm.f.) Wall. ex Nees,45226-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+geven,Geven,Astragalus gummifer Labill.; A. longifolius Lam.; A. muschianus Kotschy & Boiss. ex Boiss.,ÇOKLU/CİNS,,,,,,,,
+ucgul,Üçgül,Trifolium pratense L.,EŞLEŞTİ,Trifolium pratense,L.,523575-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kagitcicegi,Kağıtçiçeği,Xeranthemum annuum L.,EŞLEŞTİ,Xeranthemum annuum,L.,260959-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+gazalboynuzu,Gazalboynuzu,Lotus corniculatus L.,EŞLEŞTİ,Lotus corniculatus,L.,30179739-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+ballibaba,Ak ballıbaba,Lamium album L.,EŞLEŞTİ,Lamium album,L.,448792-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sogan,Soğan,Allium cepa L.,EŞLEŞTİ,Allium cepa,L.,527795-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sakayik,Şakayık,Paeonia lactiflora Pall.,EŞLEŞTİ,Paeonia lactiflora,Pall.,711802-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yilankoku,Yılankökü,Rauvolfia serpentina (L.) Benth. ex Kurz,EŞLEŞTİ,Rauvolfia serpentina,(L.) Benth. ex Kurz,81648-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+cingeveni,Çin geveni,Astragalus membranaceus (Fisch.) Bunge; A. mongholicus Bunge,ÇOKLU/CİNS,,,,,,,,
+tavsankulagi,Tavşankulağı,Bupleurum falcatum L.; B. chinense DC.,ÇOKLU/CİNS,,,,,,,,
+baloncicegi,Balon çiçeği,Platycodon grandiflorus (Jacq.) A. DC.,EŞLEŞTİ,Platycodon grandiflorus,A.DC.,144523-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+karamuk,Karamuk,Berberis vulgaris L.,EŞLEŞTİ,Berberis vulgaris,L.,328527-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+dereotu,Dereotu,Anethum graveolens L.,EŞLEŞTİ,Anethum graveolens,L.,837530-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+sater,Sater,Satureja hortensis L.,EŞLEŞME YOK,,,,,,,,
+dagsateri,Dağ sateri,Satureja cuneifolia Ten.,EŞLEŞME YOK,,,,,,,,
+izmirkekigi,İzmir kekiği,Origanum onites L.,EŞLEŞTİ,Origanum onites,L.,453331-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+suriyekekigi,Suriye kekiği,Origanum syriacum L.,EŞLEŞME YOK,,,,,,,,
+tasnanesi,Taş nanesi,Clinopodium serpyllifolium (M.Bieb.) Kuntze,EŞLEŞME YOK,,,,,,,,
+dagreyhani,Dağ reyhanı,Ziziphora clinopodioides Lam.,EŞLEŞME YOK,,,,,,,,
+filiskin,Nane ruhu,Ziziphora tenuior L.,EŞLEŞME YOK,,,,,,,,
+peygambersupurgesi,Peygamber süpürgesi,Artemisia annua L.,EŞLEŞME YOK,,,,,,,,
+karabugday,Karabuğday,Fagopyrum esculentum Moench,EŞLEŞME YOK,,,,,,,,
+ispanak,Ispanak,Spinacia oleracea L.,EŞLEŞME YOK,,,,,,,,
+egirkoku,Eğir kökü,Acorus calamus L.,EŞLEŞME YOK,,,,,,,,
+seftali,Şeftali,Prunus persica (L.) Batsch,EŞLEŞME YOK,,,,,,,,
+yenidunya,Yenidünya,Eriobotrya japonica (Thunb.) Lindl.,EŞLEŞME YOK,,,,,,,,
+limon,Limon,Citrus × limon (L.) Osbeck,EŞLEŞME YOK,,,,,,,,
+portakal,Portakal,Citrus × sinensis (L.) Osbeck,EŞLEŞME YOK,,,,,,,,
+yabanikekik,Yabani kekik,Thymus serpyllum L.,EŞLEŞME YOK,,,,,,,,
+sunanesi,Su nanesi,Mentha aquatica L.,EŞLEŞME YOK,,,,,,,,
+zufaotu,Zufa otu,Dracocephalum officinale (L.) Y.P.Chen & B.T.Drew,EŞLEŞME YOK,,,,,,,,
+kedinanesi,Kedi nanesi,Nepeta cataria L.,EŞLEŞME YOK,,,,,,,,
+yersarmasigi,Yer sarmaşığı,Glechoma hederacea L.,EŞLEŞME YOK,,,,,,,,
+gelinotu,Gelin otu,Prunella vulgaris L.,EŞLEŞME YOK,,,,,,,,
+karayerpirasasi,Kara yer pırasası,Ballota nigra L.,EŞLEŞME YOK,,,,,,,,
+kurtayagi,Kurt ayağı,Lycopus europaeus L.,EŞLEŞME YOK,,,,,,,,
+chia,Chia,Salvia hispanica L.,EŞLEŞME YOK,,,,,,,,
+amerikankasidesi,Amerikan kasidesi,Scutellaria lateriflora L.,EŞLEŞME YOK,,,,,,,,
+ananaspapatyasi,Ananas papatyası,Matricaria discoidea DC.,EŞLEŞME YOK,,,,,,,,
+aycicegi,Ayçiçeği,Helianthus annuus L.,EŞLEŞME YOK,,,,,,,,
+mahonya,Mahonya,Berberis aquifolium Pursh,EŞLEŞME YOK,,,,,,,,
+yalanciakasya,Yalancı akasya,Robinia pseudoacacia L.,EŞLEŞME YOK,,,,,,,,
+greyfurt,Greyfurt,Citrus × paradisi Macfad.,EŞLEŞME YOK,,,,,,,,
+baykaltakkesi,Baykal takke otu,Scutellaria baicalensis Georgi,EŞLEŞTİ,Scutellaria baicalensis,Georgi,458155-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+yabanihunnap,Yabani hünnap,Ziziphus lotus (L.) Lam.,EŞLEŞME YOK,,,,,,,,
+beyazpelin,Beyaz pelin,Artemisia herba-alba Asso,EŞLEŞME YOK,,,,,,,,
+firavuninciri,Firavun inciri,Ficus sycomorus L.,EŞLEŞME YOK,,,,,,,,
+supurgedarisi,Süpürge darısı,Sorghum bicolor (L.) Moench,EŞLEŞME YOK,,,,,,,,
+yerbademi,Yer bademi,Cyperus esculentus L.,EŞLEŞME YOK,,,,,,,,
+karasusam,Kara susam,Sesamum radiatum Thonn. ex Hornem.,EŞLEŞME YOK,,,,,,,,
+sukabagi,Su kabağı,Lagenaria siceraria (Molina) Standl.,EŞLEŞME YOK,,,,,,,,
+bestatmeyvesi,Beş tat meyvesi,Schisandra chinensis (Turcz.) Baill.,EŞLEŞTİ,Schisandra chinensis,(Turcz.) Baill.,60456331-2,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+manyok,Manyok,Manihot esculenta Crantz,EŞLEŞME YOK,,,,,,,,
+yerfistigi,Yer fıstığı,Arachis hypogaea L.,EŞLEŞME YOK,,,,,,,,
+habanero,Habanero,Capsicum chinense Jacq.,EŞLEŞME YOK,,,,,,,,
+prontoalivio,Pronto alivio,Lippia alba (Mill.) N.E.Br. ex Britton & P.Wilson,EŞLEŞME YOK,,,,,,,,
+kuasya,Kuasya,Quassia amara L.,EŞLEŞME YOK,,,,,,,,
+ananas,Ananas,Ananas comosus (L.) Merr.,EŞLEŞME YOK,,,,,,,,
+carkifelekmeyvesi,Çarkıfelek meyvesi,Passiflora edulis Sims,EŞLEŞME YOK,,,,,,,,
+chaliponga,Chaliponga,Diplopterys cabrerana (Cuatrec.) B.Gates,EŞLEŞME YOK,,,,,,,,
+cinyuksukotu,Çin yüksükotu,Rehmannia glutinosa Libosch.,EŞLEŞTİ,Rehmannia glutinosa,Steud.,808644-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+patates,Patates,Solanum tuberosum L.,EŞLEŞME YOK,,,,,,,,
+domates,Domates,Solanum lycopersicum L.,EŞLEŞME YOK,,,,,,,,
+balkabagi,Bal kabağı,Cucurbita maxima Duchesne,EŞLEŞME YOK,,,,,,,,
+limafasulyesi,Lima fasulyesi,Phaseolus lunatus L.,EŞLEŞME YOK,,,,,,,,
+rocoto,Rocoto,Capsicum pubescens Ruiz & Pav.,EŞLEŞME YOK,,,,,,,,
+huacatay,Huacatay,Tagetes minuta L.,EŞLEŞME YOK,,,,,,,,
+cerimoya,Çerimoya,Annona cherimola Mill.,EŞLEŞME YOK,,,,,,,,
+kirmizimelekborazani,Kırmızı melek borazanı,Brugmansia sanguinea (Ruiz & Pav.) D.Don,EŞLEŞME YOK,,,,,,,,
+buyukhiltan,Büyük hıltan,Ammi majus L.,EŞLEŞTİ,Ammi majus,L.,837486-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+limonokaliptusu,Limon okaliptüsü,Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson,EŞLEŞME YOK,,,,,,,,
+daryaprakliokaliptus,Dar yapraklı okaliptüs,Eucalyptus radiata Sieber ex DC.,EŞLEŞME YOK,,,,,,,,
+niaouli,Niaouli,Melaleuca quinquenervia (Cav.) S.T.Blake,EŞLEŞME YOK,,,,,,,,
+limoncayagaci,Limon çay ağacı,Leptospermum petersonii F.M.Bailey,EŞLEŞME YOK,,,,,,,,
+limonmersini,Limon mersini,Backhousia citriodora F.Muell.,EŞLEŞME YOK,,,,,,,,
+anasonmersini,Anason mersini,Syzygium anisatum (Vickery) Craven & Biffin,EŞLEŞME YOK,,,,,,,,
+dagbiberi,Dağ biberi,Tasmannia lanceolata (Poir.) A.C.Sm.,EŞLEŞME YOK,,,,,,,,
+kakaduerigi,Kakadu eriği,Terminalia ferdinandiana Exell,EŞLEŞME YOK,,,,,,,,
+aciyavsan,Acı yavşan,Teucrium polium L.,EŞLEŞME YOK,,,,,,,,
+kisamahmutotu,Kısamahmut otu,Teucrium chamaedrys L.,EŞLEŞME YOK,,,,,,,,
+dagcayistachys,Dağ çayı (tüylü),Stachys lavandulifolia Vahl,EŞLEŞME YOK,,,,,,,,
+calba,Çalba,Phlomis grandiflora H.S.Thomps.,EŞLEŞME YOK,,,,,,,,
+miskadacayi,Misk adaçayı,Salvia sclarea L.,EŞLEŞME YOK,,,,,,,,
+kurtreyhani,Kürt reyhanı,Salvia multicaulis Vahl,EŞLEŞME YOK,,,,,,,,
+mayasilotu,Mayasıl otu,Ajuga chamaepitys (L.) Schreb.,EŞLEŞME YOK,,,,,,,,
+dagnanesi,Dağ nanesi,Cyclotrichium niveum (Boiss.) Manden. & Scheng.,EŞLEŞME YOK,,,,,,,,
+disotu,Dişotu,Ammi visnaga (L.) Lam.,EŞLEŞTİ,Ammi visnaga,(L.) Lam.,837503-1,,,,PARANTEZLİ,mevcut künye bazionim otörünü taşıyor
+aspir,Aspir,Carthamus tinctorius L.,EŞLEŞTİ,Carthamus tinctorius,L.,324467-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+guzelavratotu,Güzelavrat otu,Atropa belladonna L.,EŞLEŞME YOK,,,,,,,,
+kisnis,Kişniş,Coriandrum sativum L.,EŞLEŞTİ,Coriandrum sativum,L.,840760-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+gilaburu,Gilaburu,Viburnum opulus L.,EŞLEŞTİ,Viburnum opulus,L.,326268-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+avokado,Avokado,Persea americana Mill.,EŞLEŞTİ,Persea americana,Mill.,325643-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
+peygambercicegi,Peygamber çiçeği,Centaurea cyanus L.,EŞLEŞME YOK,,,,,,,,
+demirhindi,Demirhindi,Tamarindus indica L.,EŞLEŞTİ,Tamarindus indica,L.,520167-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+haritaki,Haritaki (kara helile),Terminalia chebula Retz.,EŞLEŞTİ,Terminalia chebula,Retz.,171037-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+zahter,Zahter,Thymbra spicata L.,EŞLEŞTİ,Thymbra spicata,L.,460827-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+menengic,Menengiç,Pistacia terebinthus L.,EŞLEŞTİ,Pistacia terebinthus,L.,70274-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kopekuzumu,Köpek üzümü,Solanum nigrum L.,EŞLEŞTİ,Solanum nigrum,L.,30048260-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+papaya,Papaya,Carica papaya L.,EŞLEŞTİ,Carica papaya,L.,30011248-2,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+guava,Guava,Psidium guajava L.,EŞLEŞTİ,Psidium guajava,L.,600841-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+karabiber,Karabiber,Piper nigrum L.,EŞLEŞTİ,Piper nigrum,L.,682369-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+tutun,Tütün,Nicotiana tabacum L.,EŞLEŞTİ,Nicotiana tabacum,L.,817077-1,,,,TEK OTÖR,"homotipik adı yok, yeni kombinasyon değil"
+kava,Kava,Piper methysticum G. Forst.,EŞLEŞTİ,Piper methysticum,G.Forst.,198437-2,,,,DOĞRULA,POWO sayfasında parantez olabilir — 1 homotipik ad var
