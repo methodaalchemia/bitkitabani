@@ -1,37 +1,39 @@
 Bitki Tabanı — katalog dışa aktarımı
-üretim tarihi: 2026-12-14
-toplam kayıt (katalog): 353
-toplam satır (dosya)  : 353
+üretim tarihi: 2026-12-15
+toplam kayıt (katalog): 354
+toplam satır (dosya)  : 354
 kolon                 : 30
 
+kaynak hesabı imzası  : 8c4b33e3af3e7583
+
 alan doluluk:
-  kayit_no                    353/353  %100.0
-  id                          353/353  %100.0
-  bilimsel_ad                 353/353  %100.0
-  kabul_edilen_ad               0/353  %0.0
-  yazar_kisaltmasi              0/353  %0.0
-  sinonim                       0/353  %0.0
-  otorite                       0/353  %0.0
-  otorite_kontrol_tarihi        0/353  %0.0
-  ad_duzeyi                   353/353  %100.0
-  aile                        353/353  %100.0
-  turkce_ad                   353/353  %100.0
-  diger_adlar                 353/353  %100.0
-  bolge                       353/353  %100.0
-  kullanilan_kisim            353/353  %100.0
-  kullanim_metni              353/353  %100.0
-  gelenek_basliklari          353/353  %100.0
-  neden_burada                  0/353  %0.0
-  kaynak_sayisi               353/353  %100.0
-  kaynak_listesi              353/353  %100.0
-  kanit_etiketi               353/353  %100.0
-  guvenlik                    353/353  %100.0
-  guvenlik_notu               353/353  %100.0
-  yasal_kisit                  15/353  %4.2
-  yayin_tarihi                234/353  %66.3
-  son_degisiklik_dosya        350/353  %99.2
-  kaynak_dosya                353/353  %100.0
-  en_var                      353/353  %100.0
-  durum                       353/353  %100.0
-  url_tr                      353/353  %100.0
-  url_en                      353/353  %100.0
+  kayit_no                    354/354  %100.0
+  id                          354/354  %100.0
+  bilimsel_ad                 354/354  %100.0
+  kabul_edilen_ad               0/354  %0.0
+  yazar_kisaltmasi              0/354  %0.0
+  sinonim                       0/354  %0.0
+  otorite                       0/354  %0.0
+  otorite_kontrol_tarihi        0/354  %0.0
+  ad_duzeyi                   354/354  %100.0
+  aile                        354/354  %100.0
+  turkce_ad                   354/354  %100.0
+  diger_adlar                 354/354  %100.0
+  bolge                       354/354  %100.0
+  kullanilan_kisim            354/354  %100.0
+  kullanim_metni              354/354  %100.0
+  gelenek_basliklari          354/354  %100.0
+  neden_burada                  0/354  %0.0
+  kaynak_sayisi               354/354  %100.0
+  kaynak_listesi              354/354  %100.0
+  kanit_etiketi               354/354  %100.0
+  guvenlik                    354/354  %100.0
+  guvenlik_notu               354/354  %100.0
+  yasal_kisit                  15/354  %4.2
+  yayin_tarihi                235/354  %66.4
+  son_degisiklik_dosya        354/354  %100.0
+  kaynak_dosya                354/354  %100.0
+  en_var                      354/354  %100.0
+  durum                       354/354  %100.0
+  url_tr                      354/354  %100.0
+  url_en                      354/354  %100.0
