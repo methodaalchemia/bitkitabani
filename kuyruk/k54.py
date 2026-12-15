@@ -277,9 +277,9 @@ Q = [
               '2006 kılavuzu kanıta dayalı eşik (30 mg/kg) koydu; ABD FDA '
               'reçetesiz ürünlerde kafuru yüzde 11 ile sınırlar. TİTCK '
               'monografı bu yüzden kataloğumuzun en uzun güvenlik uyarılarından '
-              'birini taşıyor. Kanıt düzeyi "geleneksel"; güvenlik "düşük".',
+              'birini taşıyor. Kanıt düzeyi "geleneksel"; güvenlik etiketi "Dikkat".',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Yutulması çocukta ölümcül olabilir** (TİTCK): bulantı, '
                'kusma, ajitasyon, nöbet — küçük dozda bile. **2 yaş altında '
                'kullanılmaz**; 12 yaş altında masaj yağı önerilmiyor. '
@@ -288,7 +288,7 @@ Q = [
                'hepatik ensefalopati olguları. Deride tahriş, kızarıklık, temas '
                'dermatiti; göz ve mukozayla temas etmez. Astım, amfizem ve '
                'sigara içenlerde dikkat. Epilepside kaçınılmalı. Güvenlik '
-               'düzeyi "düşük".',
+               'etiketi "Dikkat".',
         etk=[
             ['Karaciğere zararlı ilaçlar',
              'TİTCK: hepatotoksik ilaçlarla etkileşir — parasetamol yüksek '
@@ -392,7 +392,7 @@ Q = [
                     'camphor in over-the-counter products to 11%. That is why '
                     'the Turkish monograph carries one of the longest safety '
                     'warnings in this catalog. Evidence level Traditional; '
-                    'safety Low.',
+                    'safety label Caution.',
             safety='**Swallowing can be fatal in a child** (Turkish monograph): '
                    'nausea, vomiting, agitation, seizures — even at small doses. '
                    '**Not used under 2 years**; not recommended as massage oil '
@@ -401,7 +401,7 @@ Q = [
                    'toxicity in infants; cases of hepatic encephalopathy. Skin '
                    'irritation, redness, contact dermatitis; no contact with '
                    'eyes or mucous membranes. Care in asthma, emphysema and '
-                   'smokers. Avoid in epilepsy. Safety level Low.',
+                   'smokers. Avoid in epilepsy. Safety label Caution.',
             fact='The thousand-year sacred tree of the Shinto shrine, the kapur '
                  'of the Hindu puja flame, Taiwan’s gunpowder raw material, '
                  'Turkey’s "mint-camphor" lotion — and the first sentence of '

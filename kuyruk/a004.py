@@ -119,8 +119,9 @@ Q = [
              'https://link.springer.com/article/10.1663/0013-0001(2003)057%5b0604:EOCSHL%5d2.0.CO;2'],
             ['EFSA NDA Panel (D. Turck ve ark.), “Safety of chia seeds '
              '(Salvia hispanica L.) as a novel food for extended uses '
-             'pursuant to Regulation (EU) 2015/2283”, EFSA Journal, 2019',
-             'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7009096/'],
+             'pursuant to Regulation (EU) 2015/2283”, EFSA Journal 17(4): '
+             '5657, 2019',
+             'https://doi.org/10.2903/j.efsa.2019.5657'],
             ['S. L. Teoh, N. M. Lai, P. Vanichkulpitak, V. Vuksan, H. Ho, '
              'N. Chaiyakunapruk, “Clinical evidence on dietary '
              'supplementation with chia seed (Salvia hispanica L.): a '

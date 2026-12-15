@@ -34,13 +34,15 @@ sys.path.insert(0, KOK)
 KURUM = [
     ('TİTCK', r'TİTCK|Türkiye İlaç ve Tıbbi Cihaz Kurumu', ('titck.gov.tr',)),
     ('EMA', r'\bEMA\b|Avrupa İlaç Ajansı', ('ema.europa.eu',)),
-    ('DSÖ', r'\bDSÖ\b|Dünya Sağlık Örgütü|\bWHO\b', ('who.int',)),
+    # JECFA (FAO/WHO) belgeleri DSÖ yayınıdır, inchem.org'da yayımlanır.
+    ('DSÖ', r'\bDSÖ\b|Dünya Sağlık Örgütü|\bWHO\b', ('who.int', 'inchem.org/documents/jecfa')),
     ('NCCIH', r'\bNCCIH\b', ('nccih.nih.gov',)),
     ('FDA', r'\bFDA\b', ('fda.gov',)),
     ('UNODC', r'\bUNODC\b', ('unodc.org',)),
     ('IARC', r'\bIARC\b|Uluslararası Kanser Araştırmaları', ('iarc.who.int',)),
     ('Resmî Gazete', r'Resmî Gazete|Resmi Gazete', ('resmigazete.gov.tr',)),
-    ('EFSA', r'\bEFSA\b', ('efsa.europa.eu',)),
+    # 10.2903 EFSA Journal'ın kendi DOI öneki; kaynakçada çoğunlukla DOI'siyle geçer.
+    ('EFSA', r'\bEFSA\b', ('efsa.europa.eu', 'doi.org/10.2903/')),
     ('ESCOP', r'\bESCOP\b', ('escop.com',)),
     ('Baytop', r'Baytop', ('',)),   # kitap: adressiz künye olarak geçer
 ]

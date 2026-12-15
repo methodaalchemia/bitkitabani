@@ -40,7 +40,7 @@ pelin,Pelin,EMA,VAR,"EMA, acı pelini iştahsızlık ve hazımsızlık için gel
 maca,Maca,TİTCK,VAR,"TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı has"
 unadegato,Kedi tırnağı,TİTCK,VAR,TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor.
 unadegato,Kedi tırnağı,EMA,VAR,EMA değerlendirme raporu Avrupa için monografi kuramadı; yani ortak kabul görmüş tek bir doz yok.
-unadegato,Kedi tırnağı,DSÖ,YOK,DSÖ monografı kapsül için günde iki–üç kez 300–500 mg veriyor.
+unadegato,Kedi tırnağı,DSÖ,VAR,DSÖ monografı kapsül için günde iki–üç kez 300–500 mg veriyor.
 matico,Matico,EMA,YOKLUK BEYANI,⚠️ Matico (Piper aduncum) için EMA monografı yoktur.
 nane,Nane,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 nane,Nane,EMA,VAR,EMA nane yaprağını hazımsızlık ve gaz için geleneksel kullanımda tanır.
@@ -70,16 +70,16 @@ altinkok,Altın kök,EMA,VAR,"EMA monografında çay yok ölçü kuru ekstre üz
 altinkok,Altın kök,NCCIH,VAR,Yorgunluk ve hafif depresyon üzerine küçük kontrollü çalışmalar vardır; NCCIH kanıtın yetersiz olduğunu belirtir.
 kenevir,Kenevir,EMA,YOKLUK BEYANI,"⚠️ EMA bu tür için monograf kabul etmemiş, yerine bir kamuoyu açıklaması (public statement) yayımlamıştır; dolayısıyla AB düzeyinde tanımlanmış bir doz yoktur."
 cay,Çay,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar bozukluklarında, hipertiroidide, böbrek iltihabında, uykusuzl"
-cay,Çay,EMA,YOK,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 "
+cay,Çay,EMA,VAR,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 "
 isgin,Işgın,EMA,YOK,EMA akrabası Çin raventi (Rheum palmatum) kökünü kısa süreli kabızlık için tanır.
 zerdecal,Zerdeçal,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 zerdecal,Zerdeçal,EMA,VAR,"EMA monografı çay için 0,5–1 g kıyılmış rizomu 150 ml kaynar suda, günde 2–3 kez veriyor."
 zerdecal,Zerdeçal,NCCIH,VAR,Bazı küçük çalışmalarda diz kireçlenmesi ağrısında fayda görülmüştür; NCCIH çoğu iddia için kanıtın zayıf olduğunu belirtir.
 ginseng,Ginseng,TİTCK,VAR,"TİTCK monografı ameliyattan yedi gün önce bırakılmasını yazıyor; yüksek dozda uzun süre kullanıldığında hipertansiyon, uykusuzluk, sinirlilik, çökkünlük, kas se"
-ginseng,Ginseng,EMA,YOK,"EMA monografı beyaz ginseng için kaynatma veriyor: 1.000–2.000 mg kıyılmış kök 150 ml suda, günde 2–3 kez."
+ginseng,Ginseng,EMA,VAR,"EMA monografı beyaz ginseng için kaynatma veriyor: 1.000–2.000 mg kıyılmış kök 150 ml suda, günde 2–3 kez."
 ginseng,Ginseng,NCCIH,VAR,Bazı çalışmalarda kan şekeri ve bağışıklık üzerinde küçük etkiler bulunmuştur; NCCIH kanıtın sınırlı olduğunu belirtir.
 guarana,Guaraná,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar hastalıklarında ve hipertiroidide kullanılmamasını yazıyor; d"
-guarana,Guaraná,EMA,YOK,"EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; günlük üst sınır 2.250 mg."
+guarana,Guaraná,EMA,VAR,"EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; bu, günde en çok 2.250 mg eder."
 acai,Açaí,NCCIH,VAR,"NCCIH, kilo verme ve diğer sağlık iddiaları için güvenilir kanıt bulunmadığını belirtir."
 ekinezya,Ekinezya,TİTCK,VAR,TİTCK monografı sindirim şikâyetleri ve tansiyon düşüklüğü gibi istenmeyen etkilere yol açabildiğini; hamilelikte ve emzirirken önerilmediğini yazıyor.
 ekinezya,Ekinezya,EMA,VAR,EMA E.
@@ -391,7 +391,7 @@ karayerpirasasi,Kara yer pırasası,ESCOP,VAR,"İnsanlarda güvenliği sistemli 
 kurtayagi,Kurt ayağı,TİTCK,YOK,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
 kurtayagi,Kurt ayağı,EMA,YOK,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
 kurtayagi,Kurt ayağı,DSÖ,YOK,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
-chia,Chia,EFSA,YOK,EFSA 2019 görüşünde chia tohumunu değerlendirilen kullanım koşullarında güvenli bulmuştur; günde 50 g’ın 12 hafta verildiği 76 kişilik çalışmada tohuma bağlı is
+chia,Chia,EFSA,VAR,EFSA 2019 görüşünde chia tohumunu değerlendirilen kullanım koşullarında güvenli bulmuştur; günde 50 g’ın 12 hafta verildiği 76 kişilik çalışmada tohuma bağlı is
 amerikankasidesi,Amerikan kasidesi,TİTCK,YOK,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 amerikankasidesi,Amerikan kasidesi,EMA,YOK,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 amerikankasidesi,Amerikan kasidesi,DSÖ,YOK,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
@@ -418,8 +418,8 @@ yerfistigi,Yer fıstığı,EMA,VAR,"Avrupa İlaç Ajansı’nın ürün sayfası
 yerfistigi,Yer fıstığı,DSÖ,VAR,"Dünya Sağlık Örgütü’nün ""Mycotoxins"" bilgi notu, yer fıstığı dahil kabuklu yemişlerin düzenli olarak aflatoksinle bulaştığını yazar; küf izi aranarak gözden geç"
 habanero,Habanero,EMA,VAR,Avrupa İlaç Ajansı’nın Capsici fructus monografı (4.4) haricî biber hazırlığının göz çevresine ve mukozalara uygulanmaması gerektiğini yazar; monograf bu türe a
 habanero,Habanero,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Kuzeydoğu Hindistan naga biberi Journal of Ethnopharmacology’deki derleme, aynı türün Hindistan’ın kuzeydoğusuna özgü ""naga biberi"" ya da ""bhut jolokia"" çeşidin"
-prontoalivio,Pronto alivio,Phytomedicine,DOĞRULANAMAZ,"Phytomedicine’de yayımlanan iki çalışma migrende hidroalkolik özütü denemiştir: ilki ikinci evre, kontrolsüz bir kohort çalışmasıdır ve hastaların %80’inden faz"
 prontoalivio,Pronto alivio,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Journal of Ethnopharmacology’deki derleme yatıştırıcı ve kaygı giderici etkiler için kısmî ve olumlu sonuçlar bulunduğunu, ama türün birçok endikasyonu için iyi"
+prontoalivio,Pronto alivio,Phytomedicine,DOĞRULANAMAZ,"Phytomedicine’de yayımlanan iki çalışma migrende hidroalkolik özütü denemiştir: ilki ikinci evre, kontrolsüz bir kohort çalışmasıdır ve hastaların %80’inden faz"
 kuasya,Kuasya,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Üstelik farede sıtmaya karşı etki bildiren çalışma (Ajaiyeoba ve ark., 1999, Journal of Ethnopharmacology) Q."
 carkifelekmeyvesi,Çarkıfelek meyvesi,EMA,YOK,Çarkıfelek çayı diye satılan ürün genellikle bu tür değildir: yatıştırıcı kullanımı olan ve Avrupa İlaç Ajansı monografı bulunan bitki Passiflora incarnata’dır;
 carkifelekmeyvesi,Çarkıfelek meyvesi,Frontiers in Pharmacology,DOĞRULANAMAZ,"Frontiers in Pharmacology’deki derleme, olağan dozlarda günlük tüketimin zehirli olmadığını yazar ve bitkinin geniş bir etki yelpazesi için araştırıldığını özet"
@@ -428,11 +428,11 @@ cinyuksukotu,Çin yüksükotu,DSÖ,VAR,Kronik karaciğer ve mide-bağırsak hast
 patates,Patates,EFSA,YOK,O tek ölümün atfını zayıflatan bir ayrıntıyı da yazmak gerekiyor: EFSA 2020 aynı olgu için otopside ölüm nedeninin bağırsak boğulması olduğunu ve bunun aşırı ku
 domates,Domates,EFSA,YOK,"EFSA, yeşil domates yemekten ötürü insanda akut toksisite bildirimi bulunmadığını aktarır, ama domates glikoalkaloitleri için veri yetersizliğinden risk nitelen"
 balkabagi,Bal kabağı,EMA,VAR,"Kültür kabakları kukurbitasinsiz olacak şekilde ıslah edilmiştir; EMA’nın kendi değerlendirme raporu ""geri mutasyonlar rastgele olur ve bu, zehirli ve acı meyve"
-limafasulyesi,Lima fasulyesi,DSÖ,YOK,"Ama bu ""zehirlenme olmamış"" demek değildir: Dünya Sağlık Örgütü’nün Gıda Katkı Maddeleri Dizisi 65 ’inde (siyanojenik glikozitler, 74."
-limafasulyesi,Lima fasulyesi,EFSA,YOK,"EFSA insanda akut siyanür için öldürücü ağızdan dozu kilogram başına 0,5–3,5 mg olarak bildirir ve akut referans dozu kilogram başına 20 mikrogramdır."
+limafasulyesi,Lima fasulyesi,DSÖ,VAR,"Ama bu ""zehirlenme olmamış"" demek değildir: Dünya Sağlık Örgütü’nün Gıda Katkı Maddeleri Dizisi 65 ’inde (siyanojenik glikozitler, 74."
+limafasulyesi,Lima fasulyesi,EFSA,VAR,"EFSA insanda akut siyanür için öldürücü ağızdan dozu kilogram başına 0,5–3,5 mg olarak bildirir ve akut referans dozu kilogram başına 20 mikrogramdır."
 huacatay,Huacatay,TİTCK,VAR,"Fototoksisiteden ayrı, aile düzeyinde bir aşırı duyarlılık uyarısı da var: TİTCK’in Asteraceae monografları *Tagetes* cinsini aşırı duyarlılık gerekçesiyle adıy"
 huacatay,Huacatay,Journal of Ethnopharmacology,DOĞRULANAMAZ,"And mutfağı huacatay Journal of Ethnopharmacology’de 2021’de yayımlanan çalışma türü şöyle tanıtır: ""*Tagetes minuta* ‘Huacatay’ Güney Amerika’ya özgü bir türdü"
-cerimoya,Çerimoya,EFSA,YOK,"EFSA’nın bitkiler külliyatı ise cins düzeyinde bir ""Annona spp."" girişi taşır ve çerimoyayı adıyla anar."
+cerimoya,Çerimoya,EFSA,VAR,"EFSA’nın bitkiler külliyatı ise cins düzeyinde bir ""Annona spp."" girişi taşır ve çerimoyayı adıyla anar."
 kirmizimelekborazani,Kırmızı melek borazanı,EFSA,YOK,"Buna karşılık EFSA’nın belirlediği grup akut referans dozu, hiyosiyamin ile skopolamin toplamı için kilogram vücut ağırlığı başına yalnızca 0,016 mikrogramdır v"
 buyukhiltan,Büyük hıltan,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde hıltan için monograf yok.
 buyukhiltan,Büyük hıltan,DSÖ,VAR,"Işığa duyarlılık yapan hastalıklarda, kataraktta, invaziv skuamöz hücreli kanserde, psoralen duyarlılığında ve 12 yaş altında kontrendike; gebelikte, emzirirken"
@@ -443,7 +443,7 @@ niaouli,Niaouli,EMA,VAR,"Çay ağacı yağı için yazılmış monograf ve kıs�
 niaouli,Niaouli,DSÖ,YOK,"Sivrisinek denetiminde Küba’da yapılan ölçüm Asian Pacific Journal of Tropical Medicine’da 2016’da yayımlanan çalışma, türün uçucu yağını Dünya Sağlık Örgütü’nü"
 limonmersini,Limon mersini,Journal of Ethnopharmacology,DOĞRULANAMAZ,Journal of Ethnopharmacology’de 2023’te yayımlanan çalışma yağın HepG2 hücrelerinde hücre döngüsünü S evresinde durdurduğunu ve apoptozu başlattığını bildirir b
 anasonmersini,Anason mersini,EMA,VAR,Karanfil (*Syzygium aromaticum*) için yazılmış monograf ve kısıtlamalar bu türe ait değildir: Avrupa İlaç Ajansı’nın *Caryophylli floris aetheroleum* monografı 
-anasonmersini,Anason mersini,DSÖ,YOK,Anetolün kendisi için bir toksikoloji değerlendirmesi vardır: FAO/WHO Gıda Katkı Maddeleri Ortak Uzman Komitesi (JECFA) 51.
+anasonmersini,Anason mersini,DSÖ,VAR,Anetolün kendisi için bir toksikoloji değerlendirmesi vardır: FAO/WHO Gıda Katkı Maddeleri Ortak Uzman Komitesi (JECFA) 51.
 dagbiberi,Dağ biberi,Journal of Ethnopharmacology,DOĞRULANAMAZ,Journal of Ethnopharmacology’de 2021’de yayımlanan derleme türü seçilmiş Avustralya bitkileri arasında antioksidan ve olası tedavi değeri açısından anar; derlem
 kakaduerigi,Kakadu eriği,Journal of Ethnopharmacology,DOĞRULANAMAZ,Journal of Ethnopharmacology’de 2021’de yayımlanan derleme türü seçilmiş Avustralya bitkileri arasında antioksidan ve olası tedavi değeri açısından anar; derlem
 aciyavsan,Acı yavşan,Phytomedicine,DOĞRULANAMAZ,"Avicenna Journal of Phytomedicine’daki 2022 derlemesi, *T."

@@ -122,7 +122,7 @@ EN = {
  uses=[('North America','The Seminole of Florida ate the fruit as food.'),('Today','The fruit extract is widely used for urinary complaints from benign prostate enlargement.')],
  prep='The fruit extract is taken as capsules.',
  science='Large, well-designed trials showed saw palmetto extract works no better than placebo for urinary symptoms from prostate enlargement. The EMA recognises this use for some extracts.',
- safety='Generally safe; can cause stomach complaints.',
+ safety='Can cause stomach complaints.',
  fact='Most products are made from fruit wild-harvested in Florida; collecting requires a permit.',
  season='Fruit is picked August–October.', habitat='The US southeast, especially Florida’s sandy pine forests.', local='cüce palmiye, testere palmiyesi', confusion='Its leaf stalks are toothed like a saw, which gives it its name.'),
 }
