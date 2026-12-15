@@ -764,8 +764,17 @@ def ik(p, alan, html_):
         nlar = sorted({no[k] for k in d.get('kaynak', []) if k in no})
         if hedef not in html_ or not nlar:
             continue
+        # Güvenlik notunda kaynak numarası basılır ama KANIT ROZETİ BASILMAZ.
+        # Kontrendikasyonun kaynağını göstermek Köse'nin istediği şeydi; yanına
+        # "Sınırlı kanıt" ya da "Kanıt yok" yazmak ise tersini yapar — okuyan
+        # bunu "uyarıyı dikkate almaya gerek yok" diye okuyabilir. Güvenlik
+        # uyarısı ihtiyat ilkesine dayanır, kanıt gücüne değil: zaten "yeterli
+        # veri olmadığı için hamilelikte kullanılmamalı" diyen monograflarla
+        # dolu. Kanıt düzeyi yarar iddiaları için var, risk uyarıları için değil.
+        rozet = (f' <span class="kv {d["kanit"]}">{KAN_AD[d["kanit"]]}</span>'
+                 if d.get('kanit') in KAN_AD and alan != 'guvNot' else '')
         isaret = ('<sup class="ik">' + ','.join(f'<a href="#kaynak-{n}" title="Kaynak {n}">{n}</a>' for n in nlar) + '</sup>'
-                  + (f' <span class="kv {d["kanit"]}">{KAN_AD[d["kanit"]]}</span>' if d.get('kanit') in KAN_AD else ''))
+                  + rozet)
         html_ = html_.replace(hedef, hedef + isaret, 1)
     return html_
 
