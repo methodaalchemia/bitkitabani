@@ -31,6 +31,15 @@ sys.path.insert(0, KOK)
 # duramaz; kaydın ya etiketi ya cümlesi yanlıştır.
 # 'bölüm' sözcüğü 'ölüm' içeriyor: ayrıkotu kaydı "etkileşim bölümleri boş"
 # dediği için AĞIR'a düşmüştü. Önündeki harf sesliyse/harfse eşleşme sayılmaz.
+# 15 Aralık 2026, kayıt hattının bulgusu: AĞIR kademesi olumsuzlamayı
+# çözmüyordu. `sunanesi`nin cümlesi 8 g/kg'a kadar ölüm GÖRÜLMEDİĞİNİ söylüyor,
+# `gelincik`inki "insanlar için yeterli veri yoktur" diyor — ikisi de çelişki
+# değil, biri güvenlik kanıtı öteki yokluk beyanı. Olumsuzlanan ölüm, ölüm
+# değildir.
+OLUMSUZ = re.compile(
+    r'(görülme|rastlan|bildirilme|saptanma|gözlenme)\w*\s*(di|dı|miş|mış|yor)?'
+    r'\w*\b|yeterli veri (yok|bulunm)|veri yoktur|kanıt (yok|bulunm)', re.I)
+
 AGIR = re.compile(r'(?<![0-9A-Za-zÇĞİÖŞÜçğıöşü])(ölümcül|ölüm\w*|öldür\w*)'
                   r'|zehirlen|fatal\b|letal\b', re.I)
 
@@ -102,7 +111,7 @@ def bak(q):
     if not not_:
         return ('BOŞ NOT', 'güvenlik notu yok, etiket yine de güvence veriyor', '')
     for c in _cumleler(not_):
-        if AGIR.search(c):
+        if AGIR.search(c) and not OLUMSUZ.search(c):
             return ('AĞIR', 'ölüm/zehirlenme anılıyor', c)
     for c in _cumleler(not_):
         if ACIK.search(c):
