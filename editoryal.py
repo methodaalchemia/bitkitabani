@@ -532,4 +532,105 @@ Sağlık tarafı ölçülü: küçük çalışmalarda nar suyunun tansiyonu hafi
 
 bitkitabani.com/nar"""),
 
+
+# --- Kısıtlama ekseni denemesi (15 Aralık 2026, Sosyal hattı) ---
+# Mevcut editoryal gönderiler kültür/hikâye ekseninde açıyor (16, 19, 20, 21, 23 Aralık).
+# Aşağıdaki dört gönderi aynı kanalda, aynı yuva tiplerinde, yalnızca ekseni değiştirerek
+# açıyor: "kimler kullanmamalı · hangi ilaçla çakışır". Amaç iki hafta sonra ikisini
+# karşılaştırmak. Bütün iddialar katalog kaydından; uydurma yok, kaynak kişi/köy adı yok.
+
+dict(yayin='2026-12-17', yuva='ogle', bitki='sarimsak',
+ metin="""Ameliyat olacaksanız sarımsağı önceden bırakmanız isteniyor.
+
+Sebebi şu: yüksek dozda sarımsak kan sulandırıcı ilaçların etkisini artırabiliyor. Yemekte kullandığınız miktar güvenli — mesele takviye ve yüksek doz.
+
+Sarımsak, etkileşim listesi en uzun bitkilerden biri. TİTCK monografı şunları sayıyor: kan sulandırıcılar, şeker ve tansiyon ilaçları, statinler, proteaz inhibitörleri, siklosporin, izoniyazit, indometazin. Aynı monograf, yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
+
+Bunların hiçbiri sarımsağın işe yaramadığı anlamına gelmiyor: meta-analizler sarımsak preparatlarının tansiyonu ve kolesterolü hafifçe düşürdüğünü gösteriyor. NCCIH etkinin küçük olduğunu belirtiyor.
+
+Düzenli ilaç kullanıyorsanız ve sarımsak takviyesi düşünüyorsanız eczacınıza danışın.
+
+Kaynaklarıyla: bitkitabani.com/sarimsak""",
+ threads="""Ameliyat olacaksanız sarımsağı önceden bırakmanız isteniyor.
+
+Yüksek doz sarımsak kan sulandırıcıların etkisini artırabiliyor. Yemekteki miktar güvenli; mesele takviye.
+
+TİTCK monografında etkileşim listesi uzun: kan sulandırıcı, şeker ve tansiyon ilaçları, statinler, siklosporin. Hamilelikte ve emzirirken önerilmiyor.
+
+İşe yaramadığı anlamına gelmiyor — tansiyonu ve kolesterolü hafifçe düşürüyor.
+
+Takviye düşünüyorsanız eczacınıza danışın.
+
+bitkitabani.com/sarimsak"""),
+
+dict(yayin='2026-12-18', yuva='soru', bitki='melisa',
+ metin="""Melisa çayı masum görünür. Tiroit ilacı kullanıyorsanız o kadar değil.
+
+Adı Yunanca bal arısı demek: arıcılar kovanları bu otla ovarak arı oğulunu çekiyordu, adı oradan geliyor. Çayı Anadolu'da uyku ve sinir için içilir. EMA da hafif stres, uyku sorunları ve hafif sindirim şikâyetleri için geleneksel kullanımda tanıyor; küçük klinik çalışmalarda kaygı ve uykuda iyileşme bildirilmiş.
+
+Sınır şurada: TİTCK monografı melisanın alkol, yatıştırıcı ilaçlar, şeker ilaçları ve tiroit ilaçlarıyla etkileştiğini yazıyor. Hamilelikte ve emzirirken kullanılmamasını öneriyor.
+
+Akşam çayı olarak içilen bir bitkinin ilaç etkileşimi olması tuhaf gelebilir. Oluyor — çay kelimesi dozu küçültmüyor, sadece öyle hissettiriyor.
+
+Tiroit ya da uyku ilacı kullanıyorsanız eczacınıza danışın.
+
+Kaynaklarıyla: bitkitabani.com/melisa""",
+ threads="""Melisa çayı masum görünür. Tiroit ilacı kullanıyorsanız o kadar değil.
+
+Adı Yunanca bal arısı demek: arıcılar kovanları bu otla ovup oğul çekerdi.
+
+EMA hafif stres ve uyku için geleneksel kullanımda tanıyor. Ama TİTCK monografı melisanın alkol, yatıştırıcılar, şeker ve tiroit ilaçlarıyla etkileştiğini yazıyor.
+
+Çay kelimesi dozu küçültmüyor, sadece öyle hissettiriyor.
+
+Tiroit ya da uyku ilacı kullanıyorsanız eczacınıza danışın.
+
+bitkitabani.com/melisa"""),
+
+dict(yayin='2026-12-22', yuva='ogle', bitki='rezene',
+ metin="""Bebeklerde gaz sancısı için verilen rezene çayının bir sınırı var.
+
+Anadolu'da bebek gazına ve emziren annede süte iyi geldiği için içilir. EMA rezene tohumunu hafif sindirim şikâyetleri, gaz ve adet sancısı için tanıyor; bebek koliğiyle ilgili küçük çalışmalar da var.
+
+Sınır şurada: rezene estragol içeriyor. Bu yüzden EMA küçük çocuklarda ve gebelikte uzun süreli kullanımı önermiyor. TİTCK monografı da yeterli veri olmadığı için emzirirken kullanılmasını önermiyor. Kereviz ya da havuç alerjiniz varsa çapraz alerji görülebilir.
+
+Yani soru rezene zararlı mı değil; ne kadar süre ve kime.
+
+Bebeğinize düzenli vermeyi düşünüyorsanız hekiminize ya da eczacınıza danışın.
+
+Kaynaklarıyla: bitkitabani.com/rezene""",
+ threads="""Bebeklerde gaz sancısı için verilen rezene çayının bir sınırı var.
+
+EMA rezene tohumunu gaz ve hafif sindirim şikâyetleri için tanıyor; bebek koliğiyle ilgili küçük çalışmalar da var.
+
+Sınır şu: rezene estragol içeriyor. EMA küçük çocuklarda ve gebelikte uzun süreli kullanımı önermiyor. TİTCK emzirirken önermiyor. Kereviz ve havuç alerjisinde çapraz alerji olabilir.
+
+Soru zararlı mı değil; ne kadar süre ve kime.
+
+bitkitabani.com/rezene"""),
+
+dict(yayin='2026-12-24', yuva='soru', bitki='cemen',
+ metin="""Çemen yiyenlerin terine ve idrarına akçaağaç şurubu gibi tatlı bir koku geçer.
+
+Pastırmayı saran çemenin temeli, çemen otunun öğütülmüş tohumu. Anadolu'da emziren annelerde süt ve şeker için kullanılır; Ayurveda'da sindirim ve şeker için.
+
+Kanıt tarafı ölçülü: bazı çalışmalarda kan şekerinde düşüş görülmüş, NCCIH kanıtın kesin olmadığını belirtiyor. EMA tohumu iştahsızlık ve hafif cilt iltihabı için geleneksel kullanımda tanıyor.
+
+Dikkat edilecek yer tam da o şekere iyi geliyor kısmı: çemen, şeker ve kan sulandırıcı ilaçların etkisini artırabiliyor. Gebelikte yüksek dozda kullanılmamalı. Fıstık ve nohut alerjisi olanlarda alerji yapabilir.
+
+Şeker ilacı kullanıyorsanız ve çemen takviyesi düşünüyorsanız eczacınıza danışın.
+
+Kaynaklarıyla: bitkitabani.com/cemen""",
+ threads="""Çemen yiyenlerin terine akçaağaç şurubu gibi tatlı bir koku geçer.
+
+Pastırmayı saran çemenin temeli çemen otunun tohumu. Halk arasında süt ve şeker için kullanılır.
+
+Bazı çalışmalarda kan şekerinde düşüş görülmüş; NCCIH kanıtın kesin olmadığını söylüyor.
+
+Dikkat tam da orada: çemen şeker ve kan sulandırıcı ilaçların etkisini artırabiliyor. Gebelikte yüksek doz kullanılmamalı.
+
+Şeker ilacı kullanıyorsanız eczacınıza danışın.
+
+bitkitabani.com/cemen"""),
+
 ]
