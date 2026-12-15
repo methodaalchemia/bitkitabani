@@ -34,15 +34,18 @@ sys.path.insert(0, KOK)
 KURUM = [
     ('TİTCK', r'TİTCK|Türkiye İlaç ve Tıbbi Cihaz Kurumu', ('titck.gov.tr',)),
     ('EMA', r'\bEMA\b|Avrupa İlaç Ajansı', ('ema.europa.eu',)),
-    # JECFA (FAO/WHO) belgeleri DSÖ yayınıdır, inchem.org'da yayımlanır.
-    ('DSÖ', r'\bDSÖ\b|Dünya Sağlık Örgütü|\bWHO\b', ('who.int', 'inchem.org/documents/jecfa')),
+    # 15 Aralık 2026: adres eşlemesi DOI biçimli künyeyi kaçırıyordu. Lima
+    # fasulyesinin EFSA görüşü kaynakçada doi.org/10.2903/... olarak duruyor;
+    # araç 'EFSA yok' diyordu. Makale hattının bulgusu, haklı.
+    ('DSÖ', r'\bDSÖ\b|Dünya Sağlık Örgütü|\bWHO\b',
+     ('who.int', 'inchem.org')),
     ('NCCIH', r'\bNCCIH\b', ('nccih.nih.gov',)),
     ('FDA', r'\bFDA\b', ('fda.gov',)),
     ('UNODC', r'\bUNODC\b', ('unodc.org',)),
-    ('IARC', r'\bIARC\b|Uluslararası Kanser Araştırmaları', ('iarc.who.int',)),
+    ('IARC', r'\bIARC\b|Uluslararası Kanser Araştırmaları',
+     ('iarc.who.int', 'publications.iarc')),
     ('Resmî Gazete', r'Resmî Gazete|Resmi Gazete', ('resmigazete.gov.tr',)),
-    # 10.2903 EFSA Journal'ın kendi DOI öneki; kaynakçada çoğunlukla DOI'siyle geçer.
-    ('EFSA', r'\bEFSA\b', ('efsa.europa.eu', 'doi.org/10.2903/')),
+    ('EFSA', r'\bEFSA\b', ('efsa.europa.eu', '10.2903/')),
     ('ESCOP', r'\bESCOP\b', ('escop.com',)),
     ('Baytop', r'Baytop', ('',)),   # kitap: adressiz künye olarak geçer
 ]
@@ -68,6 +71,11 @@ KIMLIK = re.compile(r'\b(PMID[: ]?\d{6,9}|PMC\d{6,9}|10\.\d{4,9}/\S+)\b', re.I)
 # da görülmüştü: olmayan bir kısıtlamayı anmak, kısıtlama koymak değil.
 YOKLUK = re.compile(
     r'monograf[ıi]?\s*(yok|bulunmuyor|mevcut değil)|monograf\w*\s*kabul etme|'
+    # 15 Aralık 2026: 26 TİTCK 'eksiği'nin neredeyse hepsi aslında yokluk
+    # beyanıymış — 'monograf bulunmadığından', 'bulunamadı', 'yer almıyor'.
+    # Desen bu kalıpları tanımıyordu, dürüst kayıtlar eksik sayılıyordu.
+    r'bulunma(dığ|yan|mas)\w*|bulunamad\w*|yer almıyor|rastlanmad\w*|'
+    r'arasında (yok|bulunmuyor)|listele\w*\s*(de|da|nde|nda)[^.]{0,40}bulunma|'
     r'ne\s+\w+\s+ne\s+\w+\s+monograf\w*\s+var|'
     r'(yok|bulunmuyor|kabul etmemiş|yayımlamamış|tanımıyor|değerlendirmemiş)\b', re.I)
 
