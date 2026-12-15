@@ -1,0 +1,5 @@
+# id | Latince ad | önerilen Türkçe ad | bölge | kategori
+# Tek kayıtlık parti: ERA makalesinin ikinci L0 vakası. Peru/ERA hattının
+# 13 Aralık 2026 tarihli isteği (claude/peruden-kayit-hattina-mashua-ve-l0-2026-12-13.md).
+# Planlı p011–p124 partilerinin numarası çalınmasın diye yeni numara açıldı.
+mashua | Tropaeolum tuberosum | Mashua | and | besin,sifa
