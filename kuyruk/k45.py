@@ -458,9 +458,9 @@ Q = [
               'araştırmalar hücre düzeyinde kaldı. TİTCK’nin iktidarsızlık ve '
               'kısırlık uyarısının kaynağı monografta belirtilmiyor; hayvan '
               'verisi olmalı. Kanıt düzeyi "geleneksel"; monografın sert '
-              'uyarıları nedeniyle güvenlik "düşük".',
+              'uyarıları nedeniyle güvenlik etiketi "Dikkat".',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Tansiyon hastaları kullanmamalı** — TİTCK. **Dört haftadan '
                'uzun kullanım iktidarsızlık ve kısırlığa yol açar** (TİTCK '
                'ifadesi; kaynağı belirtilmemiş, ihtiyatla aktarılıyor). '
@@ -470,7 +470,7 @@ Q = [
                'kullanılmaz — geleneksel olarak düşük yapıcı sayılır ve '
                'bebeklerde methemoglobinemi olgusu bildirilmiştir. Mutfak '
                'dozunda (bir tutam, pişmiş) baharat olarak yaygın ve '
-               'tolere edilir. Güvenlik düzeyi "düşük".',
+               'tolere edilir. Güvenlik etiketi "Dikkat".',
         etk=[
             ['Antihipertansifler',
              'TİTCK listesinde; monografın tansiyon uyarısıyla birlikte '
@@ -568,7 +568,7 @@ Q = [
                     'antiviral sesquiterpene coumarins stayed at cell level. The '
                     'source of the Turkish impotence and infertility warning is '
                     'not stated in the monograph; it must be animal data. '
-                    'Evidence level Traditional; safety Low because of the '
+                    'Evidence level Traditional; safety label Caution because of the '
                     'monograph’s hard warnings.',
             safety='**Not for blood-pressure patients** — Turkish monograph. '
                    '**Use beyond four weeks causes impotence and infertility** '
@@ -579,7 +579,7 @@ Q = [
                    'or lactation — traditionally counted abortifacient, and a '
                    'case of methaemoglobinaemia has been reported in infants. '
                    'At kitchen dose (a pinch, cooked) a widespread and tolerated '
-                   'spice. Safety level Low.',
+                   'spice. Safety label Caution.',
             fact='Named "devil’s dung", yet the saviour of the onion-garlic '
                  'prohibition in Indian cooking; deputy for the silphium Rome '
                  'wiped out; the plague amulet hung at the neck in the Middle '

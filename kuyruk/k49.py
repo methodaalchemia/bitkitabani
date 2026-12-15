@@ -481,10 +481,10 @@ Q = [
               'ışıkla DNA hasarı ve östrojenik etki kaygısı olmalı — tek '
               'başına kök için insan verisi yok. Antikoagülan etkileşimi '
               'olgu bildirimleriyle destekli (varfarinle INR yükselmesi). '
-              'Kanıt düzeyi "geleneksel"; güvenlik "düşük" hormon ve kanama '
+              'Kanıt düzeyi "geleneksel"; güvenlik etiketi "Dikkat" hormon ve kanama '
               'uyarıları nedeniyle.',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Gebelikte kullanılmaz** (DSÖ ve TİTCK) — rahim üzerine '
                'etkisi, geleneksel adet söktürücü. **Hormona duyarlı kanser, '
                'endometriozis ve miyomda kullanılmaz** (TİTCK). **Kanama '
@@ -494,7 +494,7 @@ Q = [
                '**Fototoksik** — güneşten kaçınılmalı. Uzun süreli kullanımda '
                'kanser riski uyarısı (TİTCK). İshalde kullanılmaz (DSÖ). '
                'Çocuklarda kullanılmaz. Yan etki: duyarlı kişide baş ağrısı. '
-               'Güvenlik düzeyi "düşük".' ' TİTCK monografı yeterli veri olmadığı için emzirirken kullanılmasını önermiyor.',
+               'Güvenlik etiketi "Dikkat".' ' TİTCK monografı yeterli veri olmadığı için emzirirken kullanılmasını önermiyor.',
         etk=[
             ['Varfarin ve diğer antikoagülanlar',
              'DSÖ (hayvan) ve TİTCK; insanda varfarinle INR yükselmesi ve '
@@ -599,7 +599,7 @@ Q = [
                     'effect — there are no human data for the root alone. The '
                     'anticoagulant interaction is supported by case reports '
                     '(INR rise with warfarin). Evidence level Traditional; '
-                    'safety Low because of the hormone and bleeding warnings.',
+                    'safety label Caution because of the hormone and bleeding warnings.',
             safety='**Not used in pregnancy** (WHO and Turkish monograph) — '
                    'effect on the uterus, a traditional emmenagogue. **Not used '
                    'in hormone-sensitive cancer, endometriosis or fibroids** '
@@ -609,7 +609,7 @@ Q = [
                    'reported with warfarin. **Phototoxic** — avoid the sun. '
                    'Cancer-risk warning in long-term use (Turkish monograph). '
                    'Not used in diarrhoea (WHO). Not used in children. Adverse '
-                   'effect: headache in sensitive people. Safety level Low.',
+                   'effect: headache in sensitive people. Safety label Caution.',
             fact='The "female ginseng" came to the West as a menopause remedy; '
                  'the one clinical trial in the WHO monograph did not reduce '
                  'hot flushes. A two-thousand-year blood medicine in China, on '

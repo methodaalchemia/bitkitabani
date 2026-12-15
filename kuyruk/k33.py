@@ -445,8 +445,7 @@ Q = [
              'girmesinin ders kitabı örneği.'],
         ],
         haz='Bu kayıt kullanım için doz vermiyor: DSÖ monografındaki dozlar '
-            '(toz drog günde 200 mg, idame 50–300 mg; reserpin alkaloitlerine '
-            'göre ayarlanarak, en az on günlük aralıklarla küçük artışlarla) '
+            'reserpin alkaloitlerine göre ayarlanan ve '
             'hekim gözetiminde kullanılan bir ilacın dozlarıdır. Yılankökü '
             'kendi başına kullanılacak bir bitki değildir; aktar ya da takviye '
             'ürünü olarak alınmamalıdır.',
@@ -465,7 +464,7 @@ Q = [
               'için aynı sonuç geçerli değildir: alkaloit içeriği kökten köke '
               'değişir ve dozlanamaz.',
         kanit='klinik',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Depresyona yol açabilir** — DSÖ monografının en ağır uyarısı: '
                'ilaç kaynaklı depresyon kesildikten sonra aylarca sürebilir ve '
                'intiharla sonuçlanacak kadar ağır olabilir; depresyon belirtisi '
@@ -477,7 +476,7 @@ Q = [
                've makine kullanımı sakıncalıdır. Bradikardi ve aritmi '
                '(özellikle digoksin ya da kinidinle birlikte), burun '
                'tıkanıklığı, ödem, mide salgısında artış bildirilmiş. Gebelikte '
-               've emzirirken kullanılmaz. Güvenlik düzeyi "düşük": bu bir '
+               've emzirirken kullanılmaz. Güvenlik etiketi "Toksik / kısıtlı": bu bir '
                'bitki değil, bitki biçiminde bir ilaçtır.',
         etk=[
             ['Digoksin ve kinidin',
@@ -560,9 +559,7 @@ Q = [
                  'unsynthesised substance.'],
             ],
             prep='This record gives no dose for use: the doses in the WHO '
-                 'monograph (powdered drug 200 mg daily, maintenance 50–300 '
-                 'mg; adjusted by reserpine alkaloid content in small '
-                 'increments at intervals of at least ten days) are those of '
+                 'monograph are adjusted by reserpine alkaloid content and are those of '
                  'a drug used under medical supervision. Snakeroot is not a '
                  'plant to use on one’s own and should not be bought as a '
                  'herbalist’s or supplement product.',
@@ -596,7 +593,7 @@ Q = [
                    'Bradycardia and arrhythmia (especially with digoxin or '
                    'quinidine), nasal congestion, oedema and increased gastric '
                    'secretion have been reported. Not in pregnancy or '
-                   'lactation. Safety level Low: this is not a plant but a '
+                   'lactation. Safety label High risk: this is not a plant but a '
                    'drug in the shape of a plant.',
             fact='From one plant root came one of the most important '
                  'substances in the history of medicine: in the 1950s '
