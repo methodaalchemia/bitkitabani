@@ -55,7 +55,9 @@ def _imza():
     `tools/disa_taze.py` bunu bugünkü hesapla karşılaştırır.
     """
     h = hashlib.sha256()
-    for ad in ('build.py', 'refs.py', 'data.json'):
+    # titck.py de kaynakçayı üretiyor: 15 Aralık'ta 29 monograf eklendi ve
+    # imza değişmedi, yani bu gözcü kendi gözetlediği şeyi kaçırmıştı.
+    for ad in ('build.py', 'refs.py', 'data.json', 'titck.py'):
         yol = os.path.join(KOK, ad)
         if os.path.exists(yol):
             h.update(open(yol, 'rb').read())
