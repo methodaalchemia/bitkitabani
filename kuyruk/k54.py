@@ -62,10 +62,10 @@ Q = [
               'güvenlikte — aloe-emodinin genotoksisitesi ve uzun kullanımda '
               'kolorektal kanser hipotezi (nedensellik gösterilmedi). ABD '
               'FDA 2002’de aloe lateksini reçetesiz müshillerden çıkardı '
-              '(kaskara ile aynı kararla). Kanıt düzeyi "klinik"; güvenlik '
-              '"düşük" — süre kısıtlı.',
+              '(kaskara ile aynı kararla). Kanıt düzeyi "klinik"; güvenlik etiketi '
+              '"Dikkat" — süre kısıtlı.',
         kanit='klinik',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Kontrendike** (TİTCK/AB): bağırsak tıkanıklığı ve darlığı, '
                'atoni, apandisit, Crohn ve ülseratif kolit, nedeni bilinmeyen '
                'karın ağrısı, ağır sıvı-elektrolit kaybı; **gebelik ve '
@@ -170,7 +170,7 @@ Q = [
                     'hypothesis in long use (causality not shown). The US FDA '
                     'removed aloe latex from over-the-counter laxatives in 2002 '
                     '(in the same decision as cascara). Evidence level Clinical; '
-                    'safety Low — duration-limited.',
+                    'safety label Caution — duration-limited.',
             safety='**Contraindicated** (Turkish/EU): intestinal obstruction '
                    'and stenosis, atony, appendicitis, Crohn’s and ulcerative '
                    'colitis, abdominal pain of unknown origin, severe fluid and '
@@ -179,7 +179,7 @@ Q = [
                    'potassium loss, pseudomelanosis coli, electrolyte risk in '
                    'kidney impairment. Abdominal pain, cramps, watery stool — '
                    'above all in irritable bowel. Colours the urine red-brown '
-                   '(harmless). Safety level Low.',
+                   '(harmless). Safety label Caution.',
             fact='In Arabic "sabır" is both this plant’s juice and "to endure '
                  'bitterness": one word. The Khoisan harvest of South Africa, '
                  'the ancient trade of Socotra and the Ottoman herbalist’s '

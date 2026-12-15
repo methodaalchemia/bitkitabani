@@ -68,7 +68,7 @@ Q = [
               'kanıtı bulamadığını yazıyor. Kanıt düzeyi "geleneksel": '
               'yarar için kanıt yok, zarar için var.',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Karaciğer hasarı yapabilir.** Avrupa İlaç Ajansı ağızdan '
                'kullanımın yarar-zarar dengesini olumsuz buldu; literatür '
                'kırlangıçotu hepatotoksisitesini bitkiye bağlı karaciğer '
@@ -79,7 +79,7 @@ Q = [
                'gidilmeli. **Ağızdan kullanılmaması gerektiği** kataloğumuzun '
                'duruşudur. Taze sütü tahriş edicidir; göze ve mukozaya '
                'değmemeli, çocuklar bitkiyle oynamamalı. Gebelikte ve '
-               'emzirirken kullanılmaz. Güvenlik düzeyi "düşük".',
+               'emzirirken kullanılmaz. Güvenlik etiketi "Toksik / kısıtlı".',
         etk=[
             ['Karaciğere zararlı ilaçlar ve alkol',
              'Monograf olmadığı için resmî bir etkileşim listesi yok; ama '
@@ -206,7 +206,7 @@ Q = [
                    'not be taken orally** is this catalog’s position. The '
                    'fresh latex is irritant; keep it from the eyes and mucous '
                    'membranes, and children should not play with the plant. '
-                   'Not in pregnancy or lactation. Safety level Low.',
+                   'Not in pregnancy or lactation. Safety label High risk.',
             fact='The first plant in this catalog to which the European '
                  'regulator said an explicit "no". Issuing a public statement '
                  'instead of a monograph is the most negative decision the '

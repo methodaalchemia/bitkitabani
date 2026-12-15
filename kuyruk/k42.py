@@ -298,10 +298,10 @@ Q = [
               'Avrupa’da bildirilen karaciğer hasarı olguları — Teschke’nin '
               '2010 klinik derlemesine göre nedensellik çoğunda kesin değil, '
               'ama birkaç olguda kava sorumlu ve risk kabul edilmeli. Kanıt '
-              'düzeyi "klinik"; güvenlik düzeyi karaciğer riski nedeniyle '
-              '"düşük".',
+              'düzeyi "klinik"; güvenlik etiketi karaciğer riski nedeniyle '
+              '"Dikkat".',
         kanit='klinik',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Karaciğer hasarı riski** — hepatit, karaciğer yetmezliği ve '
                'nakil olguları bildirilmiş; karaciğer hastalığı olanlar, alkol '
                'kullananlar ve karaciğere zararlı ilaç alanlar kullanmamalı. '
@@ -311,7 +311,7 @@ Q = [
                'Uzun kullanımda deride ve tırnaklarda geri dönüşlü sarı '
                'renklenme, pullu döküntü ("kava dermopatisi"). Yan etkiler: '
                'mide şikâyetleri, alerjik deri tepkileri, baş ağrısı, baş '
-               'dönmesi. Güvenlik düzeyi "düşük".',
+               'dönmesi. Güvenlik etiketi "Dikkat".',
         etk=[
             ['Alkol, barbitüratlar ve diğer merkezi etkili ilaçlar',
              'DSÖ monografı: bu ilaçların etkisi güçlenebilir. Benzodiazepin, '
@@ -416,7 +416,7 @@ Q = [
                     'reported in Europe in the early 2000s — by Teschke’s 2010 '
                     'clinical review, causality is not certain in most, but in '
                     'a few kava is responsible and the risk must be accepted. '
-                    'Evidence level Clinical; safety level Low because of the '
+                    'Evidence level Clinical; safety label Caution because of the '
                     'liver risk.',
             safety='**Risk of liver injury** — hepatitis, liver failure and '
                    'transplant cases reported; not for anyone with liver '
@@ -429,7 +429,7 @@ Q = [
                    'reversible yellow discoloration of skin and nails and a '
                    'scaly rash ("kava dermopathy"). Adverse effects: stomach '
                    'complaints, allergic skin reactions, headache, dizziness. '
-                   'Safety level Low.',
+                   'Safety label Caution.',
             fact='The ceremonial drink offered to a guest in Fiji, a '
                  'prescription drug in Germany, then a banned substance, then '
                  'free again: kava changed status four times in twenty years. '

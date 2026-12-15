@@ -65,10 +65,10 @@ Q = [
               'emodin ve aloe-emodinin genotoksik riskine dayandırıyor. 2000 '
               'tarihli bir olgu bildirimi kaskaraya bağlı kolestatik hepatit '
               'anlatıyor; AB monografı kronik aşırı dozun toksik hepatite yol '
-              'açabileceğini kaydediyor. Kanıt düzeyi "klinik"; güvenlik '
-              '"düşük" — kısa kullanımda güvenli, uzun kullanımda tehlikeli.',
+              'açabileceğini kaydediyor. Kanıt düzeyi "klinik"; güvenlik etiketi '
+              '"Dikkat" — kısa kullanımda güvenli, uzun kullanımda tehlikeli.',
         kanit='klinik',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Kontrendike** (DSÖ/AB): bağırsak tıkanıklığı ve darlığı, '
                'atoni, apandisit, iltihaplı bağırsak hastalığı (Crohn, ülseratif '
                'kolit), nedeni bilinmeyen karın ağrısı, ağır sıvı-elektrolit '
@@ -78,7 +78,7 @@ Q = [
                'potasyum kaybı, bağırsak atonisi ve pseudomelanosis coli yapar. '
                'Aşırı dozda kramp, sulu ishal; kronik aşırı dozda toksik '
                'hepatit (AB). İdrarı turuncuya boyar (zararsız). Yaşlılarda '
-               'halsizlik ve tansiyon düşmesi. Güvenlik düzeyi "düşük".',
+               'halsizlik ve tansiyon düşmesi. Güvenlik etiketi "Dikkat".',
         etk=[
             ['Kalp glikozitleri (digoksin) ve antiaritmikler',
              'DSÖ ve AB: müshil kaynaklı potasyum kaybı digoksin ve kinidin '
@@ -186,7 +186,7 @@ Q = [
                     'aloe-emodin. A 2000 case report describes cholestatic '
                     'hepatitis from cascara; the EU monograph records that '
                     'chronic overdose may lead to toxic hepatitis. Evidence '
-                    'level Clinical; safety Low — safe in short use, dangerous '
+                    'level Clinical; safety label Caution — safe in short use, dangerous '
                     'in long.',
             safety='**Contraindicated** (WHO/EU): intestinal obstruction and '
                    'stenosis, atony, appendicitis, inflammatory bowel disease '
@@ -199,7 +199,7 @@ Q = [
                    'coli. Cramps and watery diarrhoea in overdose; toxic '
                    'hepatitis in chronic overdose (EU). Colours the urine orange '
                    '(harmless). Weakness and low blood pressure in the elderly. '
-                   'Safety level Low.',
+                   'Safety label Caution.',
             fact='The "sacred bark" of the Pacific Northwest was the standard '
                  'laxative of the American pharmacy for a century; in 2002 the '
                  'FDA took it off the shelf, and the same year the WHO '

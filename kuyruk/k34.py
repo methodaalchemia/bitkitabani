@@ -265,7 +265,7 @@ Q = [
               'ama laboratuvar bulgusu klinik kanıt değildir. Kanıt düzeyi '
               '"geleneksel".',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Sho-saiko-to ile interstisyel pnömoni.** Tavşankulağı içeren '
                'bu Kampo formülüne bağlı interstisyel pnömoni ve akut solunum '
                'yetmezliği olguları Japonya’da bildirilmiş; 2011 derlemesine '
@@ -276,7 +276,7 @@ Q = [
                '**yüksek dozda sedasyon**, araç ve makine kullanımında dikkat; '
                'alkol ve öteki merkezi sinir sistemi depresanlarıyla sedasyon '
                'artabilir; halsizlik ve uyuşukluk sık; gebelikte ve emzirirken '
-               'kullanılmaz. Güvenlik düzeyi "düşük": pnömoni olguları '
+               'kullanılmaz. Güvenlik etiketi "Dikkat": pnömoni olguları '
                'nedeniyle.',
         etk=[
             ['İnterferon (sho-saiko-to formülü içinde)',
@@ -375,7 +375,7 @@ Q = [
                    'caution with driving and machinery; sedation may increase '
                    'with alcohol and other CNS depressants; lassitude and '
                    'drowsiness are frequent; not in pregnancy or lactation. '
-                   'Safety level Low, on account of the pneumonia cases.',
+                   'Safety label Caution, on account of the pneumonia cases.',
             fact='Bupleurum is almost never used alone in Chinese medicine; '
                  'its name travels with a formula’s: sho-saiko-to, a '
                  'prescription Kampo drug for hepatitis in Japan. That '
