@@ -26,6 +26,7 @@ değil, her kaydın TR ve EN sürümü aynı kayıttan üretiliyor. Yerine
 """
 import argparse
 import csv
+import hashlib
 import os
 import re
 import subprocess
@@ -42,6 +43,23 @@ BASLIK = ['kayit_no', 'id', 'bilimsel_ad', 'kabul_edilen_ad', 'yazar_kisaltmasi'
           'gelenek_basliklari', 'neden_burada', 'kaynak_sayisi', 'kaynak_listesi',
           'kanit_etiketi', 'guvenlik', 'guvenlik_notu', 'yasal_kisit', 'yayin_tarihi',
           'son_degisiklik_dosya', 'kaynak_dosya', 'en_var', 'durum', 'url_tr', 'url_en']
+
+
+def _imza():
+    """Kaynakçayı üreten dosyaların içerik imzası.
+
+    15 Aralık 2026: 14 Aralık'ta `ref_items`'a TİTCK monografı eklendi ama CSV
+    yeniden üretilmeden commit'lendi. Sayfa doğruydu, veri eskiydi; makale hattı
+    CSV'ye bakıp maca'nın kaynağının hâlâ eksik olduğunu bildirdi — haklıydı.
+    İmza, dışa aktarımın hangi kaynak hesabıyla üretildiğini yazar;
+    `tools/disa_taze.py` bunu bugünkü hesapla karşılaştırır.
+    """
+    h = hashlib.sha256()
+    for ad in ('build.py', 'refs.py', 'data.json'):
+        yol = os.path.join(KOK, ad)
+        if os.path.exists(yol):
+            h.update(open(yol, 'rb').read())
+    return h.hexdigest()[:16]
 
 
 def _duz(s):
@@ -190,6 +208,7 @@ def main():
         f.write('toplam kayıt (katalog): %d\n' % len(P))
         f.write('toplam satır (dosya)  : %d\n' % len(r))
         f.write('kolon                 : %d\n\n' % len(BASLIK))
+        f.write('kaynak hesabı imzası  : %s\n\n' % _imza())
         f.write('alan doluluk:\n')
         for k in BASLIK:
             f.write('  %-26s %4d/%d  %%%.1f\n' % (k, dolu[k], len(r), 100.0 * dolu[k] / len(r)))

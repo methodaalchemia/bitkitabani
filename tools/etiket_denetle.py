@@ -49,6 +49,14 @@ YUMUSAK = {
     'ilaç etkileşimi': re.compile(r'etkileş|birlikte kullanıl', re.I),
 }
 
+# Notun KENDİ ilk cümlesi de güvence verebilir: maca'nın güvenlik notu
+# "Gıda olarak güvenlidir." ile başlıyor, tiroit uyarısı ondan sonra geliyor.
+# Rozet askıya alındı ama bu cümle kaydın kendi metni; ayrı sütunda işaretlenir
+# ki kayıt hattı aynı satırda görsün. 15 Aralık 2026, makale hattının bulgusu.
+ILK_GUVENCE = re.compile(
+    r'^(genelde güvenli|güvenli(dir)?|gıda olarak güvenli|besin olarak güvenli|'
+    r'yaygın(ca)? kullanıl)', re.I)
+
 # Etiketin güvence verdiği kademe. data.json'daki GUV eşlemesi değişirse
 # burası da değişmeli; etiketin metni değil anahtarı ölçülür.
 GUVENCE = ('dusuk',)
@@ -120,7 +128,8 @@ def main():
             s = bak(q)
             if s:
                 satir.append([q['id'], q.get('tr', ''), q.get('la', ''), durum,
-                              q.get('guv', ''), q.get('kanit', ''), s[0], s[1], s[2]])
+                              q.get('guv', ''), q.get('kanit', ''), s[0], s[1], s[2],
+                              'e' if ILK_GUVENCE.match(_duz(q.get('guvNot'))) else ''])
 
     def dok(ad, K):
         say = {}
@@ -145,7 +154,8 @@ def main():
     with open(ns.cikti, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f)
         w.writerow(['id', 'bitki', 'bilimsel_ad', 'durum', 'etiket_anahtari',
-                    'kanit', 'kademe', 'sebep', 'kanit_cumlesi'])
+                    'kanit', 'kademe', 'sebep', 'kanit_cumlesi',
+                    'not_ilk_cumlesi_guvence'])
         w.writerows(satir)
     print('yazıldı: %s · %d satır' % (ns.cikti, len(satir)))
     return 0
