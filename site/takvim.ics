@@ -1641,6 +1641,17 @@ DESCRIPTION:Kabuk ilkbaharda\, özsu yürüdüğünde 2–3 yaşındaki d
 URL:https://bitkitabani.com/sogut/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-stevia@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Stevia (şeker otu) toplama mevsimi
+DESCRIPTION:Yaz sonunda küçük beyaz çiçekler\; yaprak çiçeklenmede
+ n önce toplandığında en tatlıdır. https://bitkitabani.com/stevia/
+URL:https://bitkitabani.com/stevia/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-sunanesi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260601

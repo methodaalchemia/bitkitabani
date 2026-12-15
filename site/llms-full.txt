@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 353 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 354 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11254,3 +11254,37 @@ Karıştırma riski: Karabiber (P. nigrum) aynı cins, ayrı bitki. "Kava" adı 
 
 ### İlginç bilgi
 Fiji’de konuğa sunulan tören içeceği, Almanya’da reçeteli ilaç, sonra yasaklı madde, sonra yine serbest: kava yirmi yılda dört statü değiştirdi. Cochrane "işe yarıyor" dedi, karaciğer olguları "ama" dedi. Karabiberle aynı cinsten — biri sofrada, öteki kaygı ilacı ve tören kadehi. Kataloğumuzda Okyanusya’nın ilk kaydı.
+
+## Stevia (şeker otu) (Stevia rebaudiana (Bertoni) Bertoni)
+
+URL: https://bitkitabani.com/stevia/
+Familya: Asteraceae · Bölge: And Dağları, Anadolu ve Akdeniz · Kullanılan kısım: Yaprakları
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı yaprağı listeliyor; uyarıları kısa: aşırı duyarlılık; tansiyon ve diyabeti olanlar mutlaka hekim kontrolünde; 12 yaş altında kullanılmaz; gebelik ve emzirmede önerilmiyor. Etkileşimler: antidiyabetikler, antihipertansifler ve lityum. Kaynakları PDR ve Fitoterapi Derneği (FFD) 2017. Türkiye’de yaprak aktarlarda ve "stevia" tatlandırıcılar marketlerde; ikisi aynı şey değil.
+- Paraguay — ka’a he’ê: Stevia Paraguay ve Brezilya sınırındaki Guarani halkının bitkisi; yaprağı yüzyıllardır mate çayını ve ilaçları tatlandırmakta, halk hekimliğinde kalp ve şeker için kullanılmış. 1899’da İsviçreli botanikçi Bertoni tanımladı; 1970’lerde Japonya ilk kez sanayi tatlandırıcısı olarak kullandı. Bugün Çin başlıca üretici.
+- Tatlandırıcı olarak — iki ayrı ürün: Steviol glikozitleri (stevioside, rebaudioside A) şekerden 200–300 kat tatlı ve kalorisiz; AB, ABD ve Türkiye’de saflaştırılmış biçimi tatlandırıcı katkı maddesi olarak izinli. Yaprağın kendisi ve ham özütü AB’de "yeni gıda" statüsünde ve onaysız. TİTCK monografı yaprağa ait; tatlandırıcı paketinin uyarısı başka kurumun işi.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Halk kullanımında birkaç taze ya da kuru yaprak çaya atılır. Saflaştırılmış tatlandırıcı için JECFA kabul edilebilir günlük alım 4 mg/kg steviol eşdeğeri. Tansiyon ve diyabet ilacı kullananlar hekime danışmalı; 12 yaş altı, gebelik ve emzirmede yaprak önerilmiyor (tatlandırıcı katkı maddesi ayrı değerlendirme).
+
+### Araştırmalar ne gösteriyor
+Stevianın insan verisi yaprağa değil, saflaştırılmış steviol glikozitlerine ait. 2019’da Nutrients dergisinde yayımlanan Aarhus Üniversitesi meta-analizi (9 randomize çalışma, 462 kişi) steviol glikozitlerinin sistolik kan basıncını plaseboya göre yaklaşık 6 mmHg düşürdüğünü, vücut kitle indeksi, açlık şekeri, HbA1c ve lipitlerde anlamlı etki olmadığını buldu; heterojenite yüksek, çalışmalar küçük. Yani "şeker düşürücü" iddiası doğrulanmıyor; kan basıncı etkisi var ama mütevazı. TİTCK’nin tansiyon ve diyabet uyarısı bu veriyle tutarlı. Yaprağın kendisi için klinik çalışma yok. Kanıt düzeyi "sınırlı".
+
+### Güvenlik
+Saflaştırılmış steviol glikozitleri JECFA ve EFSA tarafından kabul edilebilir alım düzeyinde güvenli bulunmuş. Yaprak için TİTCK: tansiyon ve diyabet ilacı kullananlar hekim kontrolünde — kan basıncı ve kan şekeri etkisi ilaçla üst üste binebilir. Lityum kullananlar dikkat (aşağıda). Papatyagil alerjisi olanlar tepki verebilir. 12 yaş altında yaprak kullanılmaz; gebelik ve emzirmede önerilmiyor. Tatlandırıcı olarak ölçülü kullanımda sorun bildirilmemiş; güvenlik düzeyi "orta" yaprak monografı için.
+
+### İlaç etkileşimleri
+- Antidiyabetikler: TİTCK listesinde. Meta-analiz kan şekerinde anlamlı etki bulmasa da monograf ihtiyatı korur; birlikte kullanımda hipoglisemi izlenmeli.
+- Antihipertansifler: TİTCK listesinde; meta-analizin sistolik basınç düşüşü bulgusuyla tutarlı. Tansiyon ilacıyla birlikte baş dönmesi ve düşük tansiyon olabilir.
+- Lityum: TİTCK listesinde. Stevianın idrar söktürücü etkisi lityumun böbrekten atılımını azaltıp kan düzeyini yükseltebilir; lityum dar aralıklı bir ilaçtır, birlikte kullanılmaz.
+
+### Doğada
+Nerede yetişir: Paraguay–Brezilya sınırındaki yüksek ovalara yerli; Çin, Paraguay, Kenya ve Hindistan’da tarımı. Türkiye’de bahçe bitkisi olarak yetiştirilebiliyor.
+Toplama mevsimi: Yaz sonunda küçük beyaz çiçekler; yaprak çiçeklenmeden önce toplandığında en tatlıdır.
+Yöresel adlar: Şekerotu, balotu, stevia — TİTCK listesinde.
+Karıştırma riski: "Stevia" etiketi yaprak tozu, ham özüt ve saflaştırılmış steviol glikoziti için ayrım gözetmeden kullanılır; monograf yaprak içindir. Eritritol karışımlı "stevia" tatlandırıcılar çoğunlukla eritritoldür.
+
+### İlginç bilgi
+Guarani’nin mate tatlandırdığı yaprak, Japonya’da sanayi tatlandırıcısı, AB’de "onaysız yeni gıda" ve aynı AB’de izinli katkı maddesi E 960 — hepsi aynı bitki, farklı işleme düzeyi. "Şeker düşürür" diye alınan yaprağın meta-analizi şekeri düşürmüyor, tansiyonu düşürüyor; TİTCK da zaten "tansiyon ilacıyla dikkat" demiş. Kataloğumuzun 280. bitkisi.
