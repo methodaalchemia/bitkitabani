@@ -4,17 +4,17 @@ toplam kayıt (katalog): 354
 toplam satır (dosya)  : 354
 kolon                 : 30
 
-kaynak hesabı imzası  : 8c4b33e3af3e7583
+kaynak hesabı imzası  : 4d11f99cc59a4b9f
 
 alan doluluk:
   kayit_no                    354/354  %100.0
   id                          354/354  %100.0
   bilimsel_ad                 354/354  %100.0
-  kabul_edilen_ad               0/354  %0.0
-  yazar_kisaltmasi              0/354  %0.0
-  sinonim                       0/354  %0.0
-  otorite                       0/354  %0.0
-  otorite_kontrol_tarihi        0/354  %0.0
+  kabul_edilen_ad               1/354  %0.3
+  yazar_kisaltmasi              1/354  %0.3
+  sinonim                       1/354  %0.3
+  otorite                       1/354  %0.3
+  otorite_kontrol_tarihi        1/354  %0.3
   ad_duzeyi                   354/354  %100.0
   aile                        354/354  %100.0
   turkce_ad                   354/354  %100.0
