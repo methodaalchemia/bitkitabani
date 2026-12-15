@@ -113,7 +113,7 @@ def duvar(pid):
            maxw=W - 2 * PM)
     c.rect(W / 2 - 60, H - 120, 120, 1, fill='#55503f')
     c.text(W / 2, H - 92, temiz(q.get('fam')), SNS, 'Regular', 24, SIS,
-           anchor='middle')
+           anchor='middle', maxw=W - 2 * PM)
     c.text(W / 2, H - 42, up('bitkitabani.com'), MONO, 'Regular', 19, '#c08478',
            ls=3, anchor='middle')
     return c.save(pid + '.svg')

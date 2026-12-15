@@ -158,9 +158,20 @@ PAD = 96
 def up(t): return t.replace('i', 'İ').replace('ı', 'I').upper()
 
 def wrap_block(d, xy, text, fonts, width, max_h, fill, gap=1.3, align='left'):
+    """Aday boylar tükenince de max_h'ye sığdırır.
+
+    Eski hâli ig.block ile aynı hatayı taşıyordu: hiçbir aday sığmazsa en
+    küçüğüyle yine de çiziyordu ve metin alttaki bloğun üstüne biniyordu."""
+    f = fonts[0]; lines = base.wrap(d, text, f, width); lh = int(f.size * gap)
     for f in fonts:
         lines = base.wrap(d, text, f, width); lh = int(f.size * gap)
         if len(lines) * lh <= max_h: break
+    while len(lines) * lh > max_h and f.size > base.TABAN_BOY:
+        f = f.font_variant(size=max(base.TABAN_BOY, f.size - 2))
+        lines = base.wrap(d, text, f, width); lh = int(f.size * gap)
+    if len(lines) * lh > max_h:
+        lines = lines[:max(1, max_h // lh)]
+        lines[-1] = lines[-1].rstrip() + '…'
     x, y = xy
     for ln in lines:
         lx = x if align == 'left' else x + (width - d.textlength(ln, font=f)) / 2
@@ -205,7 +216,8 @@ def slides2(p, img_path, label):
     if label.startswith('Yeni'):
         f = sans_b(28); tw = d.textlength(up('Yeni eklendi'), font=f)
         d.rounded_rectangle([PAD, 90, PAD + tw + 40, 146], radius=28, fill=CREAM); d.text((PAD + 20, 102), up('Yeni eklendi'), font=f, fill=CLAY)
-    d.text((PAD, 760), up(p['tr']), font=sans_b(40), fill=(240, 226, 196))
+    _f, _s = base.tek(d, up(p['tr']), sans_b(40), W - 2 * PAD)
+    d.text((PAD, 760), _s, font=_f, fill=(240, 226, 196))
     wrap_block(d, (PAD, 820), m['kapak'], [serif(108, 800), serif(96, 800), serif(84, 800)], W - 2 * PAD, 340, (255, 255, 255), gap=1.06)
     d.text((PAD, H - 92), 'bitkitabani', font=serif(34, 700), fill=(236, 230, 218))
     t = 'kaydırın'; f = sans_b(30); tx = W - PAD - d.textlength(t, font=f) - 56
@@ -215,8 +227,10 @@ def slides2(p, img_path, label):
     out.append(im)
     # 2. kısaca
     im, d = card(2, T); y = eyebrow(d, 150, 'Kısaca')
-    d.text((PAD, y), p['tr'], font=serif(96, 800), fill=INK); y += 112
-    d.text((PAD, y), p['la'], font=serif_i(44), fill=MUTED); y += 110
+    _f, _s = base.tek(d, p['tr'], serif(96, 800), W - 2 * PAD)
+    d.text((PAD, y), _s, font=_f, fill=INK); y += 112
+    _f, _s = base.tek(d, p['la'], serif_i(44), W - 2 * PAD)
+    d.text((PAD, y), _s, font=_f, fill=MUTED); y += 110
     for k, v in m['kisaca']:
         d.line([(PAD, y), (W - PAD, y)], fill=LINE, width=2); y += 30
         d.text((PAD, y), up(k), font=sans_b(28), fill=LEAF); y += 46

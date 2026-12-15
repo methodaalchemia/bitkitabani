@@ -87,13 +87,84 @@ def sar(d, t, font, maxw):
         satir.append(cur)
     return satir
 
-def blok(d, xy, t, font, fill, maxw, lh=None, ls=0):
-    """Çok satırlı yazı; son satırın üst y'sini döndürür."""
-    lh = lh or int(font.size * 1.25)
+BLOK_TABAN = 22   # gövde yazısında inilecek en küçük punto
+
+
+def tek_satir(d, t, yapici, boy, maxw, ls=0, en_az=None):
+    """Tek satırı genişliğe sığdırır: punto iner, tabanda da sığmazsa kısalır.
+
+    (yazı tipi, metin) döndürür. Kart içindeki ad ve künye satırları buradan
+    geçmiyordu; uzun Latince adlar kartın dışına taşıyordu
+    (Grindelia robusta Nutt.; G. squarrosa … 475 px dışarı)."""
+    t = (t or '').strip()
+    en_az = en_az or max(18, int(boy * 0.6))
+    gen = lambda f, s: d.textlength(s, font=f) + ls * max(0, len(s) - 1)
+    boy = int(boy)
+    while boy > en_az:
+        f = yapici(boy)
+        if gen(f, t) <= maxw:
+            return f, t
+        boy -= 2
+    f = yapici(en_az)
+    if gen(f, t) > maxw:
+        while t and gen(f, t + '…') > maxw:
+            t = t[:-1].rstrip()
+        t = (t + '…') if t else ''
+        _kesildi('tek_satir', t)
+    return f, t
+
+
+def blok(d, xy, t, font, fill, maxw, lh=None, ls=0, maxh=None):
+    """Çok satırlı yazı; son satırın üst y'sini döndürür.
+
+    maxh verilirse metin o yüksekliğe SIĞDIRILIR: önce punto tabana kadar
+    küçülür, tabanda da sığmazsa son satır üç noktayla kesilir. maxh hiçbir
+    koşulda aşılmaz.
+
+    sigan() başlıklar için yazılmıştı ve sığmayınca hata veriyor — başlık
+    kısalmalı çünkü. Gövde metni kayıttan aynen geliyor ve her gün otomatik
+    çiziliyor; orada hata vermek yayını durdurur. Bu yüzden gövde küçülüp
+    gerekirse kesiliyor, taşmıyor.
+
+    maxh verilmezse eski davranış sürer; o çağrılar kutusu belli olmayan
+    yerlerdir."""
+    if maxh is None:
+        lh = lh or int(font.size * 1.25)
+        x, y = xy
+        for ln in sar(d, t, font, maxw):
+            yaz(d, (x, y), ln, font, fill, ls); y += lh
+        return y - lh
+
+    f, lh0 = font, lh
+    while True:
+        lh_ = lh0 or int(f.size * 1.25)
+        satir = sar(d, t, f, maxw)
+        if (len(satir) - 1) * lh_ + int(f.size * 1.25) <= maxh or f.size <= BLOK_TABAN:
+            break
+        f = f.font_variant(size=f.size - 2)
+        if lh0:
+            lh0 = max(int(f.size * 1.1), lh0 - 2)
+    lh_ = lh0 or int(f.size * 1.25)
+    if (len(satir) - 1) * lh_ + int(f.size * 1.25) > maxh:
+        n = max(1, (maxh - int(f.size * 1.25)) // lh_ + 1)
+        satir = satir[:n]
+        satir[-1] = satir[-1].rstrip() + '…'
+        _kesildi('blok', t)
     x, y = xy
-    for ln in sar(d, t, font, maxw):
-        yaz(d, (x, y), ln, font, fill, ls); y += lh
-    return y - lh
+    for ln in satir:
+        yaz(d, (x, y), ln, f, fill, ls); y += lh_
+    return y - lh_
+
+# Kesme sayacı. Metin kısaltmak sessiz bir kayıptır: kart sığıyor görünür ama
+# cümlenin kuyruğu gitmiştir. Güvenlik uyarısı ya da gebelik monografı metni
+# kesilirse bunu kimsenin fark etmemesi en kötüsü. Araçlar bunu sayar,
+# tools/tasma_testi.py toplamı basar. 15 Aralık 2026, yayın kapısı şartı.
+KESILENLER = []
+
+
+def _kesildi(nerede, metin):
+    KESILENLER.append((nerede, metin[:70]))
+
 
 DIP_UST = H - 150        # dip yazısının bandı; hiçbir blok buraya giremez
 
@@ -204,8 +275,12 @@ def karsilastirma(pa, pb, ad_a, ad_b, soru, aciklama, alan='bitkitabani.com'):
     d.rectangle([W // 2 - 1, 0, W // 2 + 1, BANT], fill=KREM)
     d.rectangle([0, BANT, W, H], fill=YUK)
     serit(im, d)                                   # fotoğraf tepesi parlak olabilir
-    yaz(d, (80, 790), up(ad_a), sns_b(38), AK, ls=4)
-    yaz(d, (620, 790), up(ad_b), sns_b(38), AK, ls=4)
+    # İki ad sabit x'teydi: uzun ad ortadaki sınırı geçip ötekinin üstüne
+    # biniyordu (camalonga ↔ baykal takke otu) ya da sağdan taşıyordu.
+    _f, _s = tek_satir(d, up(ad_a), sns_b, 38, 620 - 80 - 24, ls=4)
+    yaz(d, (80, 790), _s, _f, AK, ls=4)
+    _f, _s = tek_satir(d, up(ad_b), sns_b, 38, W - 80 - 620, ls=4)
+    yaz(d, (620, 790), _s, _f, AK, ls=4)
     # Başlık kutusu alt başlığın yerini yemeyecek. 252'ydi: başlık 1180'e
     # kadar inebiliyordu, alt başlığa -2px kalıyordu ve alt başlık dip
     # yazısının üstüne biniyordu — 124 kapağın 15'i böyleydi (anason-baldıran
@@ -235,17 +310,24 @@ def karistirmayin(pid, guvenli, zehirli, baslik, altbaslik, dipnot, alan='bitkit
           maxh=max(60, 560 - y), lh_k=1.32)
     # üst kart — satırlar 50'şer px (Eda'nın ölçüsü)
     kutu_a(im, 80, 700, 920, 176, (255, 255, 255, 31), KREM, 2, 12)
-    yaz(d, (112, 720), up(guvenli[0]), sns_b(40), AK)          # harf aralığı 0
-    d.text((112, 766), guvenli[1], font=srf_i(34, 400), fill=BEJ)
-    d.text((112, 822), guvenli[2], font=sns(32), fill=KREM)
+    KART_IC = 1000 - 112 - 32          # kart sağ kenarı 1000; içeride kalınacak
+    _f, _s = tek_satir(d, up(guvenli[0]), sns_b, 40, KART_IC)
+    yaz(d, (112, 720), _s, _f, AK)                             # harf aralığı 0
+    _f, _s = tek_satir(d, guvenli[1], lambda v: srf_i(v, 400), 34, KART_IC)
+    d.text((112, 766), _s, font=_f, fill=BEJ)
+    _f, _s = tek_satir(d, guvenli[2], sns, 32, KART_IC)
+    d.text((112, 822), _s, font=_f, fill=KREM)
     # alt kart — kiremit
     kutu(d, 80, 902, 920, 176, fill=YUK, rx=12)
     elmas(d, 138, 944, 35, stroke=AK, sw=3)                    # Eda: 46 → 35
     yaz(d, (138, 926), '!', srf(32, 700), AK, anchor='mt')
-    yaz(d, (180, 922), up(zehirli[0]), sns_b(40), AK)
-    d.text((112, 969), zehirli[1], font=srf_i(34, 400), fill=(255, 226, 218))
-    d.text((112, 1025), zehirli[2], font=sns_b(32), fill=AK)
-    blok(d, (80, 1120), dipnot, srf_i(30, 400), KREM, 920, 40)
+    _f, _s = tek_satir(d, up(zehirli[0]), sns_b, 40, 1000 - 180 - 32)
+    yaz(d, (180, 922), _s, _f, AK)
+    _f, _s = tek_satir(d, zehirli[1], lambda v: srf_i(v, 400), 34, KART_IC)
+    d.text((112, 969), _s, font=_f, fill=(255, 226, 218))
+    _f, _s = tek_satir(d, zehirli[2], sns_b, 32, KART_IC)
+    d.text((112, 1025), _s, font=_f, fill=AK)
+    blok(d, (80, 1120), dipnot, srf_i(30, 400), KREM, 920, 40, maxh=DIP_UST - 1120)
     dip(d, 'Ad karışması', alan)
     return im
 
@@ -285,11 +367,11 @@ def efsane(pid, soru, soylem, kanit, dipnot, alan='bitkitabani.com'):
           maxh=620, lh_k=1.12)
     kutu_a(im, 80, 850, 920, 118, (255, 255, 255, 34), KREM, 2, 10)
     yaz(d, (112, 872), up('Yaygın söylem'), sns_b(26), AK, ls=6)
-    blok(d, (112, 906), soylem, srf(36, 700), AK, 860)
+    blok(d, (112, 906), soylem, srf(36, 700), AK, 860, maxh=62)
     kutu(d, 80, 990, 920, 118, fill=YESIL, rx=10)
     yaz(d, (112, 1012), up('Kanıt'), sns_b(26), BEJ, ls=6)
-    blok(d, (112, 1046), kanit, srf(36, 700), AK, 860)
-    blok(d, (80, 1134), dipnot, sns(32), KREM, 920, 42)
+    blok(d, (112, 1046), kanit, srf(36, 700), AK, 860, maxh=62)
+    blok(d, (80, 1134), dipnot, sns(32), KREM, 920, 42, maxh=DIP_UST - 1134)
     dip(d, 'Kanıt düzeyi', alan)
     return im
 
@@ -311,7 +393,7 @@ def yoresel_adlar(pid, baslik, adlar, dipnot, alan='bitkitabani.com'):
         d.rectangle([80, y, 88, y + 116], fill=ACC)
         d.text((124, y + 5), a, font=srf(46, 700), fill=INK)
         d.text((124, y + 71), b, font=sns(26), fill=SOLUK)
-    blok(d, (80, 1196), dipnot, sns(30), KREM, 920, 40)
+    blok(d, (80, 1196), dipnot, sns(30), KREM, 920, 40, maxh=H - 60 - 1196)
     dip(d, 'Yöresel adlar', alan)
     return im
 
@@ -337,10 +419,10 @@ def gebelik(pid, ad, baslik, monograf, alan='bitkitabani.com'):
     sigan(d, (80, 656), baslik, lambda v: srf(v, 700), 72, AK, 920,
           maxh=160, lh_k=1.14)
     yaz(d, (80, 830), up('Monograf ne diyor?'), sns_b(30), ACC, ls=5)
-    blok(d, (80, 890), monograf, srf(46, 400), INK, 920, 64)
+    blok(d, (80, 890), monograf, srf(46, 400), INK, 920, 64, maxh=1190 - 890 - 16)
     d.rectangle([80, 1190, W - 80, 1192], fill=CIZGI)
     blok(d, (80, 1206), 'Site tedavi önerisi vermez; kayıtları ve uyarıları birlikte yayımlar.',
-         srf_i(30, 400), SOLUK, 920, 40)
+         srf_i(30, 400), SOLUK, 920, 40, maxh=H - 50 - 1206)
     yaz(d, (W - 80, 1272), alan, mono(28), ACC, anchor='rt')
     return im
 
@@ -360,10 +442,10 @@ def yore(pid, soru, satirlar, dipnot, alan='bitkitabani.com/yore'):
     for i, (et, dg) in enumerate(satirlar[:5]):
         y = 470 + i * 122
         yaz(d, (120, y), up(et), sns_b(26), ACC, ls=6)
-        blok(d, (120, y + 36), dg, srf(44, 700), INK, 840)
+        blok(d, (120, y + 36), dg, srf(44, 700), INK, 840, maxh=78)
         if i < len(satirlar[:5]) - 1:
             d.rectangle([120, y + 104, 960, y + 105], fill=CIZGI)
-    blok(d, (80, 1120), dipnot, srf_i(30, 400), KREM, 920, 40)
+    blok(d, (80, 1120), dipnot, srf_i(30, 400), KREM, 920, 40, maxh=DIP_UST - 1120)
     dip(d, 'Yöreden kayıtlar', alan)
     return im
 
@@ -386,7 +468,7 @@ def takvim(pid, ay_no, soru, baslik, bitkiler, alan='bitkitabani.com/toplama-tak
              stroke=(ACC if bu else CIZGI), sw=2, rx=8)
         yaz(d, (cx + 70, cy + 26), a, sns_b(30), (AK if bu else SOLUK), ls=3, anchor='mt')
     yaz(d, (80, 830), up(baslik), sns_b(28), ACC, ls=5)
-    blok(d, (80, 880), ' · '.join(bitkiler), srf(46, 700), INK, 920, 62)
+    blok(d, (80, 880), ' · '.join(bitkiler), srf(46, 700), INK, 920, 62, maxh=1120 - 880)
     d.rectangle([80, H - 120, W - 80, H - 118], fill=CIZGI)
     d.text((80, H - 96), 'Toplama takvimi', font=srf(32, 700), fill=INK)
     yaz(d, (W - 80, H - 90), alan, mono(28), ACC, anchor='rt')
@@ -449,6 +531,6 @@ def nedir(pid, ad, latince, familya, nerede, kullanim, alan='bitkitabani.com',
         dip, renk = 'Yüksek riskli bitki. Kaynaklı kayıttır; tedavi önerisi değildir.', ACC
     else:
         dip, renk = 'Kaynaklı kayıttır; tedavi önerisi değildir.', SOLUK
-    blok(d, (80, 1206), dip, srf_i(30, 400), renk, 920, 40)
+    blok(d, (80, 1206), dip, srf_i(30, 400), renk, 920, 40, maxh=H - 50 - 1206)
     yaz(d, (W - 80, 1272), alan, mono(28), ACC, anchor='rt')
     return im

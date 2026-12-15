@@ -7,6 +7,13 @@ Paylaşımı worker.js yapar: açılış günü 12 post yarım saat arayla, sonr
 Sıra: Türkiye’de en çok arandığını tahmin ettiğimiz bitkilerden başlar (IG_ORDER), sonra kataloğun geri kalanı.
 Yüksek riskli ve Türkiye’de yasak/kısıtlı bitkiler Instagram’a konmaz. Kuyruktaki bitkiler yayın gününden önce paylaşılmaz.
 """
+# Kesme sayacı icerik_kapagi ile ortak: sessiz metin kaybı ölçülsün.
+try:
+    from icerik_kapagi import _kesildi
+except Exception:                      # tek başına çalıştırılırsa
+    def _kesildi(nerede, metin):
+        pass
+
 import json, os, re, sys, datetime, textwrap, html, math, shutil
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -62,15 +69,48 @@ def wrap(d, text, font, width):
         lines.append(cur)
     return lines
 
+TABAN_BOY = 18   # bunun altına inilmez; buraya kadar sığmayan metin kısaltılır
+
+
 def block(d, xy, text, fonts, width, max_h, fill, gap=1.38):
-    """Metni sığdığı en büyük yazı boyutuyla yazar; kullanılan yüksekliği döndürür."""
+    """Metni sığdığı en büyük yazı boyutuyla yazar; kullanılan yüksekliği döndürür.
+
+    Aday boyların hiçbiri sığmazsa taban boya kadar küçültmeye devam eder;
+    taban boyda da sığmazsa son satırı üç noktayla keser. max_h hiçbir
+    koşulda aşılmaz — eski sürüm aday listesi tükenince yine de çiziyordu
+    ve taşmaların kaynağı buydu."""
+    f = fonts[0]; lines = wrap(d, text, f, width); lh = int(f.size * gap)
     for f in fonts:
         lines = wrap(d, text, f, width); lh = int(f.size * gap)
         if len(lines) * lh <= max_h: break
+    while len(lines) * lh > max_h and f.size > TABAN_BOY:
+        f = f.font_variant(size=max(TABAN_BOY, f.size - 2))
+        lines = wrap(d, text, f, width); lh = int(f.size * gap)
+    if len(lines) * lh > max_h:
+        lines = lines[:max(1, max_h // lh)]
+        lines[-1] = lines[-1].rstrip() + '…'
+        _kesildi('ig.sar', t)
     x, y = xy
     for ln in lines:
         d.text((x, y), ln, font=f, fill=fill); y += lh
     return y - xy[1]
+
+
+def tek(d, t, font, maxw, en_az=TABAN_BOY):
+    """Tek satırı genişliğe sığdırır: önce küçültür, yetmezse kısaltır.
+
+    (yazı tipi, metin) döndürür. Çizmeden önce buradan geçirilen her satır
+    tuvalin dışına çıkamaz."""
+    t = (t or '').strip()
+    f = font
+    while f.size > en_az and d.textlength(t, font=f) > maxw:
+        f = f.font_variant(size=f.size - 2)
+    if d.textlength(t, font=f) > maxw:
+        while t and d.textlength(t + '…', font=f) > maxw:
+            t = t[:-1].rstrip()
+        t = (t + '…') if t else ''
+        _kesildi('ig.tek', t)
+    return f, t
 
 def motif(d, y, color, h=22):
     x = 0
@@ -86,7 +126,9 @@ def frame(p, n, total, kod=None, alt=None):
     d.text((80, 96), f'BİTKİ TABANI · {kod or "BT-%03d" % p["no"]}', font=mono(28), fill=C['muted'])
     t = f'{n}/{total}'; d.text((W - 80 - d.textlength(t, font=mono(28)), 96), t, font=mono(28), fill=C['muted'])
     d.line([(80, H - 120), (W - 80, H - 120)], fill=C['rule'], width=2)
-    d.text((80, H - 96), alt or p['tr'], font=serif(34), fill=C['ink'])
+    _kalan = W - 160 - d.textlength('bitkitabani.com', font=mono(28)) - 24
+    _f, _s = tek(d, alt or p['tr'], serif(34), _kalan)
+    d.text((80, H - 96), _s, font=_f, fill=C['ink'])
     u = 'bitkitabani.com'; d.text((W - 80 - d.textlength(u, font=mono(28)), H - 90), u, font=mono(28), fill=C['accent'])
     return im, d
 
@@ -106,7 +148,8 @@ def cover(p, photo, total, label):
         im.paste(src.crop((l, t, l + W, t + ph_h)), (0, 0))
     else:
         d.rectangle([0, 0, W, ph_h], fill=C['sheet'])
-        d.text((80, ph_h // 2 - 40), p['la'], font=serif_i(60), fill=C['muted'])
+        _f, _s = tek(d, p['la'], serif_i(60), W - 160)
+        d.text((80, ph_h // 2 - 40), _s, font=_f, fill=C['muted'])
     d.rectangle([0, ph_h, W, ph_h + 10], fill=REGC.get(p['bolge'][0], C['accent']))
     lab = up(label); f = sans_b(28); tw = d.textlength(lab, font=f)
     d.rounded_rectangle([60, 56, 60 + tw + 44, 56 + 58], radius=29, fill=C['paper'])
@@ -114,10 +157,13 @@ def cover(p, photo, total, label):
     y = ph_h + 44
     h = block(d, (80, y), p['tr'], [serif(112, 800), serif(96, 800), serif(80, 800)], W - 160, 150, C['ink'], gap=1.05)
     y += h + 18
-    d.text((80, y), p['la'], font=serif_i(46), fill=C['muted']); y += 80
+    _f, _s = tek(d, p['la'], serif_i(46), W - 160)
+    d.text((80, y), _s, font=_f, fill=C['muted']); y += 80
     x = 80
     for r in p['bolge']:
         name = R[r]; f = sans_b(28); tw = d.textlength(name, font=f)
+        if x + 32 + tw > W - 80:   # satıra sığmayan rozet çizilmez
+            break
         d.ellipse([x, y + 8, x + 22, y + 30], fill=REGC.get(r, C['accent'])); d.text((x + 32, y + 2), name, font=f, fill=C['ink']); x += tw + 70
     d.text((80, H - 74), 'Kaydır', font=mono(30), fill=C['accent'])
     ax = 80 + d.textlength('Kaydır', font=mono(30)) + 14; ay = H - 56
