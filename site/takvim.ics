@@ -553,17 +553,6 @@ DESCRIPTION:Kışlık buğday sonbaharda ekilir\, Haziran–Temmuz’da h
 URL:https://bitkitabani.com/bugday/
 END:VEVENT
 BEGIN:VEVENT
-UID:toplama-buyukhiltan@bitkitabani.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260602
-RRULE:FREQ=YEARLY
-SUMMARY:🌿 Büyük hıltan toplama mevsimi
-DESCRIPTION:Yazın beyaz şemsiye çiçekler\; meyveler yaz sonunda olgun
- laşır. https://bitkitabani.com/buyukhiltan/
-URL:https://bitkitabani.com/buyukhiltan/
-END:VEVENT
-BEGIN:VEVENT
 UID:toplama-cehri@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -924,18 +913,6 @@ DESCRIPTION:Yaz boyunca papatyayı andıran beyaz-sarı çiçekler açar\
 URL:https://bitkitabani.com/gumusdugme/
 END:VEVENT
 BEGIN:VEVENT
-UID:toplama-guzelavratotu@bitkitabani.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260602
-RRULE:FREQ=YEARLY
-SUMMARY:🌿 Güzelavrat otu toplama mevsimi
-DESCRIPTION:Haziran–Eylül arasında kahverengi-mor çan çiçekler\; s
- onbaharda parlak siyah\, kiraz büyüklüğünde meyveler. https://bitkit
- abani.com/guzelavratotu/
-URL:https://bitkitabani.com/guzelavratotu/
-END:VEVENT
-BEGIN:VEVENT
 UID:toplama-hatmi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260701
@@ -1228,18 +1205,6 @@ SUMMARY:🌿 Keten tohumu toplama mevsimi
 DESCRIPTION:Tohumlar Temmuz–Ağustos’ta toplanır. https://bitkitaban
  i.com/keten/
 URL:https://bitkitabani.com/keten/
-END:VEVENT
-BEGIN:VEVENT
-UID:toplama-kirlangicotu@bitkitabani.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260401
-DTEND;VALUE=DATE:20260402
-RRULE:FREQ=YEARLY
-SUMMARY:🌿 Kırlangıçotu toplama mevsimi
-DESCRIPTION:Nisan–Ekim arasında dört taçyapraklı sarı çiçekler\;
-  gövde kırılınca turuncu süt akar. https://bitkitabani.com/kirlangic
- otu/
-URL:https://bitkitabani.com/kirlangicotu/
 END:VEVENT
 BEGIN:VEVENT
 UID:toplama-kirmizikantaron@bitkitabani.com
@@ -1733,18 +1698,6 @@ SUMMARY:🌿 Turunç toplama mevsimi
 DESCRIPTION:Çiçekler Mart–Nisan’da açar\; meyveler Aralık–Şuba
  t’ta olgunlaşır. https://bitkitabani.com/turunc/
 URL:https://bitkitabani.com/turunc/
-END:VEVENT
-BEGIN:VEVENT
-UID:toplama-tutun@bitkitabani.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260602
-RRULE:FREQ=YEARLY
-SUMMARY:🌿 Tütün toplama mevsimi
-DESCRIPTION:Yazın pembe boru çiçekler\; yaprak Temmuz–Eylül arasın
- da alttan yukarı kademeli toplanır\, kurutulur ve fermente edilir. http
- s://bitkitabani.com/tutun/
-URL:https://bitkitabani.com/tutun/
 END:VEVENT
 BEGIN:VEVENT
 UID:toplama-tuyluladen@bitkitabani.com

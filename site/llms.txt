@@ -256,10 +256,10 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Hercai menekşe (Viola tricolor L.; V. arvensis Murray; V. vulgaris Koch)](https://bitkitabani.com/hercaimenekse/): Dikkat, kanıt: geleneksel
 - [Java çayı (Orthosiphon aristatus (Blume) Miq. var. aristatus (syn. O. stamineus Benth.))](https://bitkitabani.com/javacayi/): Yüksek risk, kanıt: sınırlı
 - [Tüylü şahinotu (Hieracium pilosella L. (syn. Pilosella officinarum Vaill.))](https://bitkitabani.com/tuylusahinotu/): Dikkat, kanıt: geleneksel
-- [Yaban yasemini (Solanum dulcamara L.)](https://bitkitabani.com/yabanyasemini/): Güvenlik notuna bakın, kanıt: geleneksel
-- [Hintyağı bitkisi (Ricinus communis L.)](https://bitkitabani.com/hintyagi/): Güvenlik notuna bakın, kanıt: klinik
+- [Yaban yasemini (Solanum dulcamara L.)](https://bitkitabani.com/yabanyasemini/): Dikkat, kanıt: geleneksel
+- [Hintyağı bitkisi (Ricinus communis L.)](https://bitkitabani.com/hintyagi/): Dikkat, kanıt: klinik
 - [Kutsal devedikeni (Cnicus benedictus L. (syn. Centaurea benedicta (L.) L.))](https://bitkitabani.com/kutsaldevedikeni/): Yüksek risk, kanıt: geleneksel
-- [Kırlangıçotu (Chelidonium majus L.)](https://bitkitabani.com/kirlangicotu/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Kırlangıçotu (Chelidonium majus L.)](https://bitkitabani.com/kirlangicotu/): Yüksek risk, kanıt: geleneksel
 - [Demirdikeni (Tribulus terrestris L.)](https://bitkitabani.com/demirdikeni/): Dikkat, kanıt: sınırlı
 - [Andrographis (Andrographis paniculata (Burm.f.) Nees)](https://bitkitabani.com/andrographis/): Dikkat, kanıt: sınırlı
 - [Geven (Astragalus gummifer Labill.; A. longifolius Lam.; A. muschianus Kotschy & Boiss. ex Boiss.)](https://bitkitabani.com/geven/): Güvenlik notuna bakın, kanıt: geleneksel
@@ -269,9 +269,9 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Ak ballıbaba (Lamium album L.)](https://bitkitabani.com/ballibaba/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Soğan (Allium cepa L.)](https://bitkitabani.com/sogan/): Yüksek risk, kanıt: sınırlı
 - [Şakayık (Paeonia lactiflora Pall.)](https://bitkitabani.com/sakayik/): Dikkat, kanıt: sınırlı
-- [Yılankökü (Rauvolfia serpentina (L.) Benth. ex Kurz)](https://bitkitabani.com/yilankoku/): Güvenlik notuna bakın, kanıt: klinik
+- [Yılankökü (Rauvolfia serpentina (L.) Benth. ex Kurz)](https://bitkitabani.com/yilankoku/): Yüksek risk, kanıt: klinik
 - [Çin geveni (Astragalus membranaceus (Fisch.) Bunge; A. mongholicus Bunge)](https://bitkitabani.com/cingeveni/): Dikkat, kanıt: sınırlı
-- [Tavşankulağı (Bupleurum falcatum L.; B. chinense DC.)](https://bitkitabani.com/tavsankulagi/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Tavşankulağı (Bupleurum falcatum L.; B. chinense DC.)](https://bitkitabani.com/tavsankulagi/): Dikkat, kanıt: geleneksel
 - [Balon çiçeği (Platycodon grandiflorus (Jacq.) A. DC.)](https://bitkitabani.com/baloncicegi/): Dikkat, kanıt: sınırlı
 - [Karamuk (Berberis vulgaris L.)](https://bitkitabani.com/karamuk/): Dikkat, kanıt: sınırlı
 - [Dereotu (Anethum graveolens L.)](https://bitkitabani.com/dereotu/): Dikkat, kanıt: sınırlı
@@ -331,7 +331,7 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Huacatay (Tagetes minuta L.)](https://bitkitabani.com/huacatay/): Dikkat, kanıt: geleneksel
 - [Çerimoya (Annona cherimola Mill.)](https://bitkitabani.com/cerimoya/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Kırmızı melek borazanı (Brugmansia sanguinea (Ruiz & Pav.) D.Don)](https://bitkitabani.com/kirmizimelekborazani/): Yüksek risk, kanıt: geleneksel
-- [Büyük hıltan (Ammi majus L.)](https://bitkitabani.com/buyukhiltan/): Güvenlik notuna bakın, kanıt: klinik
+- [Büyük hıltan (Ammi majus L.)](https://bitkitabani.com/buyukhiltan/): Yüksek risk, kanıt: klinik
 - [Limon okaliptüsü (Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson)](https://bitkitabani.com/limonokaliptusu/): Dikkat, kanıt: geleneksel
 - [Dar yapraklı okaliptüs (Eucalyptus radiata Sieber ex DC.)](https://bitkitabani.com/daryaprakliokaliptus/): Dikkat, kanıt: geleneksel
 - [Niaouli (Melaleuca quinquenervia (Cav.) S.T.Blake)](https://bitkitabani.com/niaouli/): Dikkat, kanıt: geleneksel
@@ -350,7 +350,7 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Dağ nanesi (Cyclotrichium niveum (Boiss.) Manden. & Scheng.)](https://bitkitabani.com/dagnanesi/): Dikkat, kanıt: geleneksel
 - [Dişotu (Ammi visnaga (L.) Lam.)](https://bitkitabani.com/disotu/): Dikkat, kanıt: geleneksel
 - [Aspir (Carthamus tinctorius L.)](https://bitkitabani.com/aspir/): Dikkat, kanıt: sınırlı
-- [Güzelavrat otu (Atropa belladonna L.)](https://bitkitabani.com/guzelavratotu/): Güvenlik notuna bakın, kanıt: klinik
+- [Güzelavrat otu (Atropa belladonna L.)](https://bitkitabani.com/guzelavratotu/): Yüksek risk, kanıt: klinik
 - [Kişniş (Coriandrum sativum L.)](https://bitkitabani.com/kisnis/): Dikkat, kanıt: geleneksel
 - [Gilaburu (Viburnum opulus L.)](https://bitkitabani.com/gilaburu/): Dikkat, kanıt: geleneksel
 - [Avokado (Persea americana Mill.)](https://bitkitabani.com/avokado/): Dikkat, kanıt: sınırlı
@@ -359,12 +359,12 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Haritaki (kara helile) (Terminalia chebula Retz.)](https://bitkitabani.com/haritaki/): Dikkat, kanıt: geleneksel
 - [Zahter (Thymbra spicata L.)](https://bitkitabani.com/zahter/): Dikkat, kanıt: geleneksel
 - [Menengiç (Pistacia terebinthus L.)](https://bitkitabani.com/menengic/): Yüksek risk, kanıt: geleneksel
-- [Köpek üzümü (Solanum nigrum L.)](https://bitkitabani.com/kopekuzumu/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Köpek üzümü (Solanum nigrum L.)](https://bitkitabani.com/kopekuzumu/): Dikkat, kanıt: geleneksel
 - [Papaya (Carica papaya L.)](https://bitkitabani.com/papaya/): Dikkat, kanıt: sınırlı
 - [Guava (Psidium guajava L.)](https://bitkitabani.com/guava/): Dikkat, kanıt: sınırlı
 - [Karabiber (Piper nigrum L.)](https://bitkitabani.com/karabiber/): Dikkat, kanıt: sınırlı
-- [Tütün (Nicotiana tabacum L.)](https://bitkitabani.com/tutun/): Güvenlik notuna bakın, kanıt: klinik
-- [Kava (Piper methysticum G. Forst.)](https://bitkitabani.com/kava/): Güvenlik notuna bakın, kanıt: klinik
+- [Tütün (Nicotiana tabacum L.)](https://bitkitabani.com/tutun/): Yüksek risk, kanıt: klinik
+- [Kava (Piper methysticum G. Forst.)](https://bitkitabani.com/kava/): Dikkat, kanıt: klinik
 - [Stevia (şeker otu) (Stevia rebaudiana (Bertoni) Bertoni)](https://bitkitabani.com/stevia/): Dikkat, kanıt: sınırlı
 
 ## Kültür köprüleri

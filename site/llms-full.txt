@@ -369,7 +369,7 @@ Kuru yaprak ve çiçek demlenir ya da soğuk suda bekletilir. EMA monografı 1,8
 Yapraklarındaki müsilaj boğaz ve mide yüzeyini kaplar. EMA, ebegümecini ağız-boğaz tahrişi ve kuru öksürük için geleneksel kullanımda tanır.
 
 ### Güvenlik
-Genelde güvenlidir. Müsilaj diğer ilaçların emilimini geciktirebilir; ilaçla arasında bir saat bırakılmalı. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
+Müsilaj diğer ilaçların emilimini geciktirebilir; ilaçla arasında bir saat bırakılmalı. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 
 ### İddialar ve kanıt
 - Boğaz tahrişi ve kuru öksürükte yatıştırır: Yalnızca geleneksel. EMA geleneksel kullanımda tanır; müsilaj boğaz yüzeyini kaplar.
@@ -402,7 +402,7 @@ Taze ya da kuru yaprak kapağı kapalı demlenir; uçucu yağı kolay kaçar. EM
 EMA, hafif stres, uyku sorunları ve hafif sindirim şikâyetleri için geleneksel kullanımda tanır. Küçük klinik çalışmalarda kaygı ve uykuda iyileşme bildirilmiştir.
 
 ### Güvenlik
-Genelde güvenlidir. Tiroit ilacı kullananlar dikkatli olmalı. TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; alkol, yatıştırıcı ilaçlar, şeker ilaçları ve tiroit ilaçlarıyla etkileşir.
+Tiroit ilacı kullananlar dikkatli olmalı. TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; alkol, yatıştırıcı ilaçlar, şeker ilaçları ve tiroit ilaçlarıyla etkileşir.
 
 ### İddialar ve kanıt
 - Hafif stres ve kaygıyı azaltır: Sınırlı kanıt. Küçük kontrollü çalışmalarda iyileşme; EMA geleneksel kullanımda tanır.
@@ -470,7 +470,7 @@ Kurusu demlenir ya da yastığa konur; yağı koklanır veya seyreltilip cilde s
 Ağızdan alınan standart lavanta yağı kapsülleri (Silexan) birçok kontrollü çalışmada kaygı bozukluğunda plaseboya üstün bulunmuştur. EMA, hafif stres ve uyku için geleneksel kullanımda tanır.
 
 ### Güvenlik
-Genelde güvenlidir. Kapsül formu geğirme ve bulantı yapabilir; sakinleştirici ilaçların etkisini artırabilir. TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; aspirin ve varfarin gibi kan sulandırıcılarla ve antiplatelet ilaçlarla birlikte alınmaması öneriliyor, bu ilaçların etkisini artırabilir.
+Kapsül formu geğirme ve bulantı yapabilir; sakinleştirici ilaçların etkisini artırabilir. TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; aspirin ve varfarin gibi kan sulandırıcılarla ve antiplatelet ilaçlarla birlikte alınmaması öneriliyor, bu ilaçların etkisini artırabilir.
 
 ### İddialar ve kanıt
 - Kaygıyı azaltır (ağızdan alınan standart yağ kapsülü): Klinik kanıt. Silexan ile yapılan birçok kontrollü çalışmada plaseboya üstün.
@@ -537,7 +537,7 @@ Meyve ezilip demlenir ya da kaynatılır; tüylü çekirdekleri süzülür. ⚠�
 Taze meyve C vitamini bakımından çok zengindir; kurutma ve kaynatma bu vitamini büyük ölçüde azaltır. Kuşburnu tozuyla yapılan birkaç klinik çalışmada diz kireçlenmesinde ağrının hafiflediği bildirilmiştir.
 
 ### Güvenlik
-Genelde güvenlidir. Çekirdeklerin çevresindeki tüyler ağzı ve bağırsağı tahriş eder; süzülmeden tüketilmemeli. TİTCK monografı diyabet, G6PD eksikliği, hemokromatoz, talasemi ve anemi gibi demir metabolizması bozukluğu olanlarla kalp krizi, orak hücre hastalığı, inme, derin ven trombozu ve akciğer embolisi geçirenlerin kullanmamasını yazıyor; 18 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. Antiasitler, flufenazin, östrojenler, lityum ve varfarinle etkileşir.
+Çekirdeklerin çevresindeki tüyler ağzı ve bağırsağı tahriş eder; süzülmeden tüketilmemeli. TİTCK monografı diyabet, G6PD eksikliği, hemokromatoz, talasemi ve anemi gibi demir metabolizması bozukluğu olanlarla kalp krizi, orak hücre hastalığı, inme, derin ven trombozu ve akciğer embolisi geçirenlerin kullanmamasını yazıyor; 18 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. Antiasitler, flufenazin, östrojenler, lityum ve varfarinle etkileşir.
 
 ### İddialar ve kanıt
 - C vitamini bakımından zengindir: Klinik kanıt. Taze meyvede çok yüksek; kurutma ve kaynatma büyük ölçüde azaltır.
@@ -740,7 +740,7 @@ Yaprak taze yenir; kök kurutulup demlenir ya da kavrulup kahve gibi içilir. EM
 EMA, yaprağını hafif idrar söktürücü, kökünü hafif sindirim şikâyetleri için geleneksel kullanımda tanır. İnsan çalışmaları çok azdır.
 
 ### Güvenlik
-Genelde güvenlidir. Safra yolu tıkanıklığında ve papatyagil alerjisinde kullanılmamalı; idrar söktürücü ilaçların etkisini artırabilir. TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazıyor; karaciğer üzerinde zararlı etki ve bazı ilaçların yarılanma süresinde uzama beklenebilir. Hamilelikte ve emzirirken kullanılmamalı. Lityum, potasyum, tiazid grubu idrar söktürücüler ve kinolon antibiyotiklerle etkileşir.
+Safra yolu tıkanıklığında ve papatyagil alerjisinde kullanılmamalı; idrar söktürücü ilaçların etkisini artırabilir. TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazıyor; karaciğer üzerinde zararlı etki ve bazı ilaçların yarılanma süresinde uzama beklenebilir. Hamilelikte ve emzirirken kullanılmamalı. Lityum, potasyum, tiazid grubu idrar söktürücüler ve kinolon antibiyotiklerle etkileşir.
 
 ### İddialar ve kanıt
 - Hafif idrar söktürür (yaprak): Yalnızca geleneksel. EMA geleneksel kullanımda tanır; tek bir küçük insan çalışması var.
@@ -809,7 +809,7 @@ Reçine çiğnenir ya da toz edilip yemeğe katılır.
 EMA, damla sakızını hafif hazımsızlık ve küçük yaraların iyileşmesi için geleneksel kullanımda tanır. Küçük çalışmalarda mide bakterisi H. pylori üzerinde sınırlı etki görülmüştür.
 
 ### Güvenlik
-Genelde güvenlidir. Antep fıstığı alerjisi olanlarda alerji yapabilir. TİTCK monografı 18 yaşından küçüklerde ağızdan, 12 yaşından küçüklerde cilt üzerine kullanılmamasını; hamilelikte ve emzirirken kullanılmamasını yazıyor. Karaciğer ve böbrek toksisitesine yol açabileceği için dikkatli kullanılması gerekiyor; cilt üzerinde kontakt dermatit yapabilir.
+Antep fıstığı alerjisi olanlarda alerji yapabilir. TİTCK monografı 18 yaşından küçüklerde ağızdan, 12 yaşından küçüklerde cilt üzerine kullanılmamasını; hamilelikte ve emzirirken kullanılmamasını yazıyor. Karaciğer ve böbrek toksisitesine yol açabileceği için dikkatli kullanılması gerekiyor; cilt üzerinde kontakt dermatit yapabilir.
 
 ### Doğada
 Nerede yetişir: Ege ve Akdeniz makiliklerinde yaygın bir çalı; bol reçine veren ağaçlar ise Sakız Adası’nın güneyinde.
@@ -1164,7 +1164,7 @@ Kök kurutulur, kaynatılarak ya da toz hâlinde yenir. Gelenekte çiğ yenmez.
 Küçük klinik çalışmalarda cinsel istek ve menopoz belirtilerinde hafif iyileşme görülmüştür. Çalışmalar küçük ve bir kısmı üretici destekli.
 
 ### Güvenlik
-Gıda olarak güvenlidir. Çiğ ya da çok yüksek miktarda tüketim mideyi rahatsız edebilir. Tiroit sorunu olanlar dikkatli olmalı. TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmaz. Hipertansiyonda kullanılmaz. 12 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. TİTCK monografı ayrıca kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla, doğum kontrol haplarıyla ve kan basıncını yükselten ya da hormonal etkili takviyelerle etkileştiğini yazıyor.
+Çiğ ya da çok yüksek miktarda tüketim mideyi rahatsız edebilir. Tiroit sorunu olanlar dikkatli olmalı. TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmaz. Hipertansiyonda kullanılmaz. 12 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. TİTCK monografı ayrıca kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla, doğum kontrol haplarıyla ve kan basıncını yükselten ya da hormonal etkili takviyelerle etkileştiğini yazıyor.
 
 ### Doğada
 Nerede yetişir: Peru’nun Junín platosunda 3.800–4.500 metre yükseklikte.
@@ -1642,7 +1642,7 @@ Taze ya da kuru yaprak kapağı kapalı demlenir; uçucu yağı seyreltilerek ş
 Nane yağı (Mentha × piperita) kapsülleri, birçok kontrollü çalışmada huzursuz bağırsak sendromunun belirtilerini plaseboya göre azaltmıştır. EMA nane yaprağını hazımsızlık ve gaz için geleneksel kullanımda tanır.
 
 ### Güvenlik
-Genelde güvenlidir. Reflüyü artırabilir. Saf nane yağı bebeklerin ve küçük çocukların yüzüne sürülmemelidir; solunum durmasına yol açabilir. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
+Reflüyü artırabilir. Saf nane yağı bebeklerin ve küçük çocukların yüzüne sürülmemelidir; solunum durmasına yol açabilir. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 
 ### İddialar ve kanıt
 - Huzursuz bağırsak sendromu belirtilerini azaltır (nane yağı kapsülü): Klinik kanıt. Birçok kontrollü çalışma ve meta-analiz plaseboya üstün bulmuştur.
@@ -1676,7 +1676,7 @@ EMA monografı iki yol veriyor. Kaynatma: 10 g taze ya da 5 g kuru yaprak 150 ml
 Yaprak, oleuropein adlı bir fenol bakımından zengindir. Birkaç kontrollü çalışmada yaprak ekstresi hafif yüksek tansiyonda küçük düşüşler göstermiştir. EMA zeytin yaprağını hafif sistolik hipertansiyonda geleneksel kullanımda tanır.
 
 ### Güvenlik
-Genelde güvenlidir. Tansiyon ve şeker ilaçlarıyla birlikte etkisi artabilir. TİTCK monografı kalp hastalığı ya da böbrek yetmezliği olanların kullanmamasını yazıyor; hamilelikte ve emzirirken önerilmiyor. Yaprak ekstresi tansiyon, şeker, antiplatelet ve kan sulandırıcı ilaçlarla etkileşebilir.
+Tansiyon ve şeker ilaçlarıyla birlikte etkisi artabilir. TİTCK monografı kalp hastalığı ya da böbrek yetmezliği olanların kullanmamasını yazıyor; hamilelikte ve emzirirken önerilmiyor. Yaprak ekstresi tansiyon, şeker, antiplatelet ve kan sulandırıcı ilaçlarla etkileşebilir.
 
 ### İddialar ve kanıt
 - Hafif yüksek tansiyonu düşürür (yaprak): Sınırlı kanıt. EMA geleneksel kullanımda tanır; birkaç kontrollü çalışmada küçük düşüş.
@@ -1895,7 +1895,7 @@ Kök soğuk suda bekletilir ve hazırlanır hazırlanmaz içilir; ısıtılmaz. 
 Kökü yüksek oranda müsilaj içerir; bu madde boğaz ve mide yüzeyini kaplar. EMA hatmi kökünü ağız-boğaz tahrişi ve kuru öksürük için geleneksel kullanımda tanır.
 
 ### Güvenlik
-Genelde güvenlidir. Müsilaj diğer ilaçların emilimini geciktirebilir; araya bir saat konmalıdır. TİTCK monografı hamilelikte ve emzirirken önerilmediğini, ameliyattan iki hafta önce bırakılmasını ve kan pıhtılaşmasını azaltan ilaçlarla etkileştiğini yazıyor.
+Müsilaj diğer ilaçların emilimini geciktirebilir; araya bir saat konmalıdır. TİTCK monografı hamilelikte ve emzirirken önerilmediğini, ameliyattan iki hafta önce bırakılmasını ve kan pıhtılaşmasını azaltan ilaçlarla etkileştiğini yazıyor.
 
 ### Doğada
 Nerede yetişir: Nemli ve tuzlu topraklar, dere ve göl kenarları; Türkiye genelinde.
@@ -2144,7 +2144,7 @@ Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 Müsilaj ve saponin içerir. EMA çiçeğini öksürük ve boğaz tahrişi için geleneksel kullanımda tanır. İnsan çalışması azdır.
 
 ### Güvenlik
-Genelde güvenlidir. Yaprak ve çiçek tüyleri boğazı tahriş eder; çay süzülmeden içilmemelidir. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor. Kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla etkileşir.
+Yaprak ve çiçek tüyleri boğazı tahriş eder; çay süzülmeden içilmemelidir. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor. Kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla etkileşir.
 
 ### Doğada
 Nerede yetişir: Kuru yamaçlar, yol kenarları ve kayalıklar; Türkiye genelinde.
@@ -2619,7 +2619,7 @@ Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 - Brezilya: Bugün Brezilya’nın en çok satılan gazlı içeceklerinden birine adını verir.
 
 ### Hazırlama
-Tohum kavrulup toz edilir ve suyla içilir. EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; günlük üst sınır 2.250 mg. 18 yaşından küçüklerde önerilmiyor; şikâyet bir haftadan uzun sürerse hekime.
+Tohum kavrulup toz edilir ve suyla içilir. EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; bu, günde en çok 2.250 mg eder. 18 yaşından küçüklerde önerilmiyor; şikâyet bir haftadan uzun sürerse hekime.
 
 ### Araştırmalar ne gösteriyor
 Tohumlarında kahve çekirdeğinden daha yüksek oranda kafein bulunur. Dikkat ve yorgunluk üzerine küçük çalışmalar vardır.
@@ -3169,7 +3169,7 @@ Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 Büyük ve iyi tasarlanmış çalışmalar, cüce palmiye ekstresinin prostat büyümesine bağlı idrar belirtilerinde plasebodan üstün olmadığını göstermiştir. EMA bazı ekstreler için bu kullanımı tanır.
 
 ### Güvenlik
-Genelde güvenlidir; mide şikâyetleri yapabilir. TİTCK monografı karaciğer hastalarında kullanılmamasını, ameliyattan iki hafta önce bırakılmasını ve katarakt ameliyatında kullanılmamasını yazıyor. 18 yaşından küçüklerde, hamilelikte ve emzirirken kullanılmamalı. Ateş, spazm, idrarda kan, ağrılı idrara çıkma ya da idrar yapamama olursa hekime başvurulmalı. TİTCK monografı iki aydan uzun kullanılmamasını yazıyor.
+Mide şikâyetleri yapabilir. TİTCK monografı karaciğer hastalarında kullanılmamasını, ameliyattan iki hafta önce bırakılmasını ve katarakt ameliyatında kullanılmamasını yazıyor. 18 yaşından küçüklerde, hamilelikte ve emzirirken kullanılmamalı. Ateş, spazm, idrarda kan, ağrılı idrara çıkma ya da idrar yapamama olursa hekime başvurulmalı. TİTCK monografı iki aydan uzun kullanılmamasını yazıyor.
 
 ### Doğada
 Nerede yetişir: ABD’nin güneydoğusu, özellikle Florida’nın kumlu çam ormanları.
@@ -3225,7 +3225,7 @@ Kurutulmuş kök soğuk ya da ılık suda bekletilir; kokusu güçlüdür. EMA m
 EMA kediotu kökünü hafif sinirsel gerginlik ve uyku sorunları için iyi yerleşmiş kullanımda tanır. Uyku üzerine çalışmaların sonuçları karışıktır; bazıları uykuya dalmada küçük bir iyileşme bulur, bazıları plasebodan fark bulmaz.
 
 ### Güvenlik
-Genelde güvenlidir; sabah sersemliği ve baş ağrısı yapabilir. Alkol, uyku ilaçları ve yatıştırıcılarla birlikte kullanılmamalı. Nadir karaciğer hasarı vakaları bildirilmiştir. Araç kullanmadan önce alınmamalıdır. TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini, yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor.
+Sabah sersemliği ve baş ağrısı yapabilir. Alkol, uyku ilaçları ve yatıştırıcılarla birlikte kullanılmamalı. Nadir karaciğer hasarı vakaları bildirilmiştir. Araç kullanmadan önce alınmamalıdır. TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini, yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor.
 
 ### Doğada
 Nerede yetişir: Kuzey ve Doğu Anadolu’nun nemli çayırları ve dere kenarları.
@@ -3448,7 +3448,7 @@ Meyve kurutulup yenir, öğütülüp un yapılır ya da kaynatılıp pekmeze dö
 Lif ve doğal şeker bakımından zengindir. Küçük çalışmalarda keçiboynuzu lifinin kolesterolü hafifçe düşürdüğü ve çocuk ishalinde iyileşmeyi hızlandırdığı bildirilmiştir. Tohumundan elde edilen keçiboynuzu gamı (E410) gıdalarda kıvam verici olarak kullanılır.
 
 ### Güvenlik
-Genelde güvenlidir. Pekmezi şeker bakımından zengindir; şeker hastaları ölçülü tüketmelidir. TİTCK monografı yeterli veri bulunmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
+Pekmezi şeker bakımından zengindir; şeker hastaları ölçülü tüketmelidir. TİTCK monografı yeterli veri bulunmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 
 ### Doğada
 Nerede yetişir: Akdeniz ve Ege kıyıları; Antalya, Mersin ve Muğla’da yaygın.
@@ -3595,7 +3595,7 @@ Tohum öğütülüp yenir ya da standart silimarin ekstresi olarak alınır; ça
 Tohumdaki silimarin karaciğer üzerine çok çalışılmıştır; EMA hafif hazımsızlıkta geleneksel kullanımda tanır. Karaciğer hastalıklarında kontrollü çalışmaların sonuçları tutarsızdır. Saflaştırılmış silibinin, Avrupa’da ölümcül zehirli mantar zehirlenmesinde hastanede damar yoluyla kullanılır.
 
 ### Güvenlik
-Genelde güvenlidir; ishal ve mide şikâyetleri yapabilir. Papatyagil alerjisi olanlarda alerji yapabilir. Karaciğer hastalığı olanlar tedavilerini değiştirmeden önce hekime danışmalı. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor. Glukuronidasyona uğrayan ilaçlar (parasetamol, oksazepam, haloperidol, lamotrijin, morfin, zidovudin), tamoksifen, şeker ilaçları, sirolimus, raloksifen ve P-glikoprotein substratlarıyla etkileşir.
+İshal ve mide şikâyetleri yapabilir. Papatyagil alerjisi olanlarda alerji yapabilir. Karaciğer hastalığı olanlar tedavilerini değiştirmeden önce hekime danışmalı. TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor. Glukuronidasyona uğrayan ilaçlar (parasetamol, oksazepam, haloperidol, lamotrijin, morfin, zidovudin), tamoksifen, şeker ilaçları, sirolimus, raloksifen ve P-glikoprotein substratlarıyla etkileşir.
 
 ### Doğada
 Nerede yetişir: Türkiye genelinde tarla kenarları, yol kenarları ve boş araziler.
@@ -4198,7 +4198,7 @@ Kurutulmuş toprak üstü kısımlardan bir çay kaşığı bir bardak kaynar su
 EMA çarkıfeleği hafif stres belirtileri ve uykuya dalmaya yardım için geleneksel kullanımda tanır. Sistematik derleme (2020) kaygı ve ameliyat öncesi gerginlik üzerine olumlu sonuçlar bulmuş, ama çalışmaların küçük ve kısa olduğunu vurgulamıştır. Ameliyattan önce verilen tek dozun kaygıyı azalttığını gösteren plasebolu çalışmalar vardır.
 
 ### Güvenlik
-Genelde güvenlidir; uyku hâli ve baş dönmesi yapabilir, araç kullanmadan önce alınmamalıdır. Hamilelikte kullanılmamalıdır. Alkol, uyku ilaçları ve sakinleştiricilerle birlikte etkisi artabilir.
+Uyku hâli ve baş dönmesi yapabilir, araç kullanmadan önce alınmamalıdır. Hamilelikte kullanılmamalıdır. Alkol, uyku ilaçları ve sakinleştiricilerle birlikte etkisi artabilir.
 
 ### Doğada
 Nerede yetişir: Güneydoğu ABD’nin açık ormanlık alanlarında yetişir; Türkiye’de süs bitkisi olarak çitlerde ve pergolelerde yaygındır (çoğu başka türlerdir).
@@ -4497,7 +4497,7 @@ Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 Cochrane derlemesi (2023), turna yemişi ürünlerinin tekrarlayan idrar yolu enfeksiyonu geçiren kadınlarda, çocuklarda ve bazı tıbbi girişimlerden sonra enfeksiyon riskini azalttığını bulmuştur. Bakımevindeki yaşlılarda, hamilelerde ve mesane boşaltma sorunu olanlarda fayda görülmemiştir. Turna yemişi enfeksiyonu tedavi etmez; var olan enfeksiyonda antibiyotiğin yerini tutmaz.
 
 ### Güvenlik
-Genelde güvenlidir. Çok miktarda meyve suyu mide rahatsızlığı ve ishal yapabilir; şekerli suları kan şekerini yükseltir. Böbrek taşı geçmişi olanlar yüksek dozdan kaçınmalıdır. Varfarin kullananlarda etkileşim bildirilmiştir, ama yeni çalışmalar ciddi bir etki göstermez; yine de INR izlenmelidir.
+Çok miktarda meyve suyu mide rahatsızlığı ve ishal yapabilir; şekerli suları kan şekerini yükseltir. Böbrek taşı geçmişi olanlar yüksek dozdan kaçınmalıdır. Varfarin kullananlarda etkileşim bildirilmiştir, ama yeni çalışmalar ciddi bir etki göstermez; yine de INR izlenmelidir.
 
 ### Doğada
 Nerede yetişir: Kuzeydoğu ABD ve Kanada’nın asidik turbalıklarında ve bataklıklarında sürünen bodur bir çalıdır.
@@ -4617,7 +4617,7 @@ Kökü, olgun yaprakları ve tohumları zehirlidir; meyveleri de özellikle çoc
 ### Doğada
 Nerede yetişir: Doğu Kuzey Amerika’dan gelir; Avrupa’da ve Türkiye’de yer yer yol kenarlarında, orman açıklıklarında ve bahçelerde yabanileşmiştir.
 Toplama mevsimi: Meyveler Ağustos–Ekim’de kararır; bitki her yıl kökünden yeniden sürer.
-Yöresel adlar: Türkçede yerleşik bir adı yoktur
+Yöresel adlar: Türkiye Bitkileri Listesi’ndeki Türkçe adı şekerciboyasıdır. Fitolakka adı cins adından gelir.
 Karıştırma riski: Siyah, salkım hâlindeki meyveleri mürver ya da yaban mersini sanılabilir; fitolakka meyveleri pembe-mor bir sap üzerinde, yassı ve dilimli olur.
 
 ### İlginç bilgi
@@ -6900,7 +6900,7 @@ Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
 ### Geleneksel kullanım
 - Avrupa — iki endikasyon: Avrupa İlaç Ajansı monografı iki endikasyonu da "geleneksel kullanım" başlığına koyuyor: (1) hafif ruhsal gerginlik belirtilerinin hafifletilmesi; (2) uykuya yardımcı olmak.
 - Türkiye — resmî liste: TİTCK monografı kullanılan kısmı "toprak üstü kısımları" diye veriyor ve iki pratik uyarı ekliyor: araç ve makine kullanımı gibi dikkat gerektiren durumlarda olumsuz etkiler görülebilir, ve cerrahi operasyondan iki hafta önce kullanım kesilmelidir. 18 yaş altında kullanımı belirlenmemiş.
-- Kuzey Amerika: Bitki Kaliforniya’nın ve Kuzey Meksika’nın yerli türü ve Kaliforniya eyaletinin resmî çiçeği. Parlak turuncu çiçekleriyle bahçelerde de yetiştiriliyor; Türkiye’de doğal yayılışı yok, ürün olarak geliyor.
+- Kuzey Amerika: Bitki Kaliforniya’nın ve Kuzey Meksika’nın yerli türü ve Kaliforniya eyaletinin resmî çiçeği. Parlak turuncu çiçekleriyle bahçelerde de yetiştiriliyor. Türkiye’nin yerli bitkisi değil, ama 2022’de Kuzey Marmara Otoyolu’nun Gebze ve Kurtköy–Tuzla kesimlerinde yol şevlerinde yabanileşmiş olarak kaydedildi; piyasadaki ürün ise dışarıdan geliyor.
 
 ### Hazırlama
 Monograf toprak üstü kısmından hazırlanan ağızdan biçimleri tarif ediyor. Uykuya yardımcı endikasyonda yatmadan önce alınıyor. İki haftadan uzun kullanımda belirtiler geçmezse hekim ya da eczacıya danışılmalı. Cerrahi operasyondan iki hafta önce kullanım kesilmeli. 18 yaş altında kullanımı belirlenmemiş.
@@ -6917,7 +6917,7 @@ Araç ve makine kullanımı: AB monografı bitkinin bu yeteneği bozabileceğini
 - EMA monografında bildirilmiş etkileşim yok: Avrupa monografı etkileşim bölümünde bir şey saymıyor; TİTCK bir grup bildiriyor.
 
 ### Doğada
-Nerede yetişir: Kaliforniya ve Kuzey Meksika’nın yerli bitkisi; bahçelerde süs olarak yetiştiriliyor. Türkiye’de doğal yayılışı yok.
+Nerede yetişir: Kaliforniya ve Kuzey Meksika’nın yerli bitkisi; bahçelerde süs olarak yetiştiriliyor. Türkiye’de doğal yayılışı yok, ama bahçeden kaçıp yabanileştiği biliniyor: 2022’de Kuzey Marmara Otoyolu’nun Gebze (Kocaeli) ve Kurtköy–Tuzla (İstanbul) kesimlerinde bozulmuş yol şevlerinde doğallaşmış olarak kaydedildi (Asal, Çimen ve Güner, Bağbahçe Bilim Dergisi 2022).
 Toplama mevsimi: İlkbahardan yaz sonuna kadar parlak turuncu çiçekler açar; çiçekler güneşte açılıp akşam ve bulutlu havada kapanır.
 Yöresel adlar: Kaliforniya haşhaşı. TİTCK monografı tek Türkçe ad veriyor.
 Karıştırma riski: ⚠️ Asıl karışma adda: afyon haşhaşı (Papaver somniferum) ile aynı familyadan ama ayrı cinstir ve morfin içermez. Ayrıca bahçelerde yetiştirilen süs çeşitleri farklı renklerde olabiliyor; AB monografı türün kendisini kapsıyor, çeşit ayrımı yapmıyor.
@@ -7762,7 +7762,7 @@ Kataloğumuzda drogu "kökü ile birlikte bütün bitki" olarak tanımlanan tek 
 
 URL: https://bitkitabani.com/yabanyasemini/
 Familya: Solanaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: İlkbaharda yapraklanmadan önce toplanan 2–3 yıllık gövdeleri
-Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Avrupa — tek endikasyon: Avrupa İlaç Ajansı monografı tek endikasyonu "geleneksel kullanım" başlığına koyuyor: hafif yineleyen egzamanın belirtilerinin hafifletilmesi — yalnızca cilt üstü, infüzyon ya da dekoksiyonun oda sıcaklığında temiz bir sargıyla sürülmesi. 18 yaş altında belirlenmemiş; iki hafta. Ağızdan kullanım monografta yok.
@@ -7776,7 +7776,7 @@ Yalnızca cilt üstü: 1–2 g parçalanmış gövde 250 ml suda infüzyon ya da
 Yaban yasemininin insanda yapılmış bir klinik çalışması yok; güncel yayınlar genom dizileri, metabolit analizleri ve toksikoloji. AB monografı endikasyonu uzun kullanıma dayandırıyor. Toksikoloji tarafı ise iyi belgeli: 2026’da Planta Medica dergisinde yayımlanan kapsamlı derleme, güzelavrat otu, yaban yasemini ve köpek üzümü zehirlenmelerini topluca inceliyor — yaban yasemini solanin, solasodin ve β-solamarin gibi glikoalkaloitler taşıyor; literatürde bu iki Solanum türüne bağlı zehirlenme bildiren 41 çalışma var ve bunlar çoğunlukla meyve yenmesinden kaynaklanıyor, tablo antikolinerjik sendrom. Yani monografın drogu (gövde, dışarıdan) ile zehirlenme kaynağı (meyve, ağızdan) aynı bitkinin iki ayrı kısmı ve iki ayrı yolu. Kanıt düzeyi "geleneksel".
 
 ### Güvenlik
-Kırmızı meyveleri zehirlidir; özellikle çocuklar için. 2026 Planta Medica derlemesine göre yaban yasemini ve köpek üzümü zehirlenmeleri çoğunlukla meyve yenmesinden kaynaklanıyor ve antikolinerjik sendrom (ağız kuruluğu, genişlemiş göz bebeği, çarpıntı, bilinç bulanıklığı) ile seyrediyor; meyve yenmişse zehir danışma hattı aranmalı. Monografın drogu gövdedir ve yalnızca cilt üstüne uygulanır; monograf ağızdan kullanım vermiyor ve bu kayıt da vermez. Etkin maddeye aşırı duyarlılık görülebilir. Belirtiler kötüleşirse hekime. 18 yaş altında, gebelikte ve emzirirken önerilmiyor. Güvenlik düzeyini "düşük" yazdık: drog kullanımı güvenli olabilir, ama bitkinin kendisi bahçede ve doğada tanınması gereken bir zehirli bitkidir.
+Kırmızı meyveleri zehirlidir; özellikle çocuklar için. 2026 Planta Medica derlemesine göre yaban yasemini ve köpek üzümü zehirlenmeleri çoğunlukla meyve yenmesinden kaynaklanıyor ve antikolinerjik sendrom (ağız kuruluğu, genişlemiş göz bebeği, çarpıntı, bilinç bulanıklığı) ile seyrediyor; meyve yenmişse zehir danışma hattı aranmalı. Monografın drogu gövdedir ve yalnızca cilt üstüne uygulanır; monograf ağızdan kullanım vermiyor ve bu kayıt da vermez. Etkin maddeye aşırı duyarlılık görülebilir. Belirtiler kötüleşirse hekime. 18 yaş altında, gebelikte ve emzirirken önerilmiyor. Güvenlik etiketini "Dikkat" yaptık: drog kullanımı güvenli olabilir, ama bitkinin kendisi bahçede ve doğada tanınması gereken bir zehirli bitkidir.
 
 ### İlaç etkileşimleri
 - EMA monografında bildirilmiş etkileşim yok: Avrupa monografı etkileşim bölümünde bir şey saymıyor; cilt üstü kullanımda sistemik etkileşim beklentisi düşüktür. TİTCK monografı yok.
@@ -7795,7 +7795,7 @@ Adı iki kez yanıltıyor. "Yaban yasemini" denir ama yaseminle hiç ilgisi yok;
 
 URL: https://bitkitabani.com/hintyagi/
 Familya: Euphorbiaceae · Bölge: Afrika, Asya ve Sibirya · Kullanılan kısım: Tohumlarından soğuk sıkımla elde edilen sabit yağ
-Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Klinik · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Avrupa — iyi bilinen kullanım: Avrupa İlaç Ajansı monografı hintyağını kataloğumuzda nadir görülen "iyi bilinen kullanım" kategorisine koyuyor: ara sıra görülen kabızlıkta kısa süreli laksatif. Günlük tek doz 2–5 g (2,1–5,3 ml); genellikle haftada 2–3 kez yeter; etki 2–6 saatte başlar. Gebelikte ve emzirirken kontrendike — çünkü doğumu etkileyebilir ve süte geçebilir.
@@ -7861,7 +7861,7 @@ Adı bir dönemin iddiasını taşıyor: "kutsanmış diken", Orta Çağ’da ve
 
 URL: https://bitkitabani.com/kirlangicotu/
 Familya: Papaveraceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Çiçekli toprak üstü kısımları; taze sütü (halk kullanımı)
-Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Geleneksel · Güvenlik: Yüksek risk
 
 ### Geleneksel kullanım
 - Avrupa — monograf yok, kamu açıklaması var: Avrupa İlaç Ajansı’nın Bitkisel Tıbbi Ürünler Komitesi (HMPC) 13 Eylül 2011’de şu sonuca vardı: "ağızdan kullanımın yarar-zarar değerlendirmesi olumsuzdur" ve "söz konusu endikasyonda daha güvenli bitkisel ürünler mevcuttur." Gerekçe karaciğer: WHO veritabanında 56 olgu bildirimi, 124 karaciğer ve safra yolu istenmeyen etkisi (çoğu Almanya’dan); bazı ülkelerde ruhsatlar karaciğer toksisitesi nedeniyle geri çekilmiş. Komite günlük 2,5 mg alkaloit sınırının güvenli olduğu savını da ikna edici bulmadı.
@@ -7875,7 +7875,7 @@ Bu kayıt doz vermiyor: Avrupa İlaç Ajansı ağızdan kullanımın yarar-zarar
 Kırlangıçotunun kanıt durumu tersine çevrilmiş bir hikâye: kanıt var ama zarar yönünde. 2017’de European Review for Medical and Pharmacological Sciences dergisinde yayımlanan derleme, karaciğer hedefli nedensellik değerlendirme yöntemleriyle "olası" ya da "yüksek olasılıkla" kırlangıçotuna bağlanan çok sayıda hepatotoksisite olgusunu topluyor ve bunu, metabolik tipte idiyosenkratik bir tepki olarak, bitkiye bağlı karaciğer hasarının (HILI) ayrı bir biçimi diye tanımlıyor; yazarların vurgusu şu: bu risk, bitkinin kayda değer bir yararının gösterilememiş olmasıyla birlikte okunmalı. 2024’te American Journal of Therapeutics dergisinde yayımlanan iki yeni olgu sunumu, açıklanamayan transaminaz yüksekliğinin "gizli nedeni" olarak kırlangıçotunu gösteriyor. Avrupa İlaç Ajansı da tek bileşenli klinik etkinlik kanıtı bulamadığını yazıyor. Kanıt düzeyi "geleneksel": yarar için kanıt yok, zarar için var.
 
 ### Güvenlik
-Karaciğer hasarı yapabilir. Avrupa İlaç Ajansı ağızdan kullanımın yarar-zarar dengesini olumsuz buldu; literatür kırlangıçotu hepatotoksisitesini bitkiye bağlı karaciğer hasarının ayrı bir biçimi olarak tanımlıyor ve olgular sarılık ve transaminaz yüksekliğiyle başvuruyor. Kırlangıçotu içeren bir ürün kullanırken halsizlik, koyu idrar, sarılık ya da sağ üst karın ağrısı başlarsa ürün kesilmeli ve hekime gidilmeli. Ağızdan kullanılmaması gerektiği kataloğumuzun duruşudur. Taze sütü tahriş edicidir; göze ve mukozaya değmemeli, çocuklar bitkiyle oynamamalı. Gebelikte ve emzirirken kullanılmaz. Güvenlik düzeyi "düşük".
+Karaciğer hasarı yapabilir. Avrupa İlaç Ajansı ağızdan kullanımın yarar-zarar dengesini olumsuz buldu; literatür kırlangıçotu hepatotoksisitesini bitkiye bağlı karaciğer hasarının ayrı bir biçimi olarak tanımlıyor ve olgular sarılık ve transaminaz yüksekliğiyle başvuruyor. Kırlangıçotu içeren bir ürün kullanırken halsizlik, koyu idrar, sarılık ya da sağ üst karın ağrısı başlarsa ürün kesilmeli ve hekime gidilmeli. Ağızdan kullanılmaması gerektiği kataloğumuzun duruşudur. Taze sütü tahriş edicidir; göze ve mukozaya değmemeli, çocuklar bitkiyle oynamamalı. Gebelikte ve emzirirken kullanılmaz. Güvenlik etiketi "Toksik / kısıtlı".
 
 ### İlaç etkileşimleri
 - Karaciğere zararlı ilaçlar ve alkol: Monograf olmadığı için resmî bir etkileşim listesi yok; ama bitkinin karaciğer riski, karaciğeri zorlayan her şeyle (parasetamol, bazı antibiyotikler, statinler, alkol) üst üste biner. Bu bir kuramsal nottur ve kataloğumuz zaten ağızdan kullanımı önermiyor.
@@ -8196,7 +8196,7 @@ Karıştırma riski: ⚠️ Türkiye’de yabani şakayıklar (Paeonia mascula, 
 
 URL: https://bitkitabani.com/yilankoku/
 Familya: Apocynaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Kurutulmuş kökü
-Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Klinik · Güvenlik: Yüksek risk
 
 ### Geleneksel kullanım
 - DSÖ monografı (1999): "Klinik veriyle desteklenen kullanım": hafif esansiyel hipertansiyon — genellikle sıvı tutulumunu önlemek için bir diüretikle birlikte. Farmakopelerde: sinir ve ruh hastalıklarında sakinleştirici. Monografın kontrendikasyon ve uyarı bölümleri bir reçeteli ilacınki kadar uzun: depresyon öyküsü (özellikle intihar eğilimi), MAO inhibitörü tedavisi, aktif peptik ülser, sinüs düğümü bozuklukları, ülseratif kolit, epilepsi, böbrek yetmezliği, elektrokonvülsif tedavi.
@@ -8204,13 +8204,13 @@ Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 - Hindistan — sarpagandha: Ayurveda’nın yılan ısırığı, uykusuzluk ve "delilik" bitkisi; adı Sanskritçe sarpagandha (yılan kokusu). 1950’lerde kökünden ayrılan reserpin, modern tıbbın ilk etkili tansiyon ve antipsikotik ilaçlarından oldu — ve bir bitkinin sentetik olmayan tek bir maddeyle ilaç rafına girmesinin ders kitabı örneği.
 
 ### Hazırlama
-Bu kayıt kullanım için doz vermiyor: DSÖ monografındaki dozlar (toz drog günde 200 mg, idame 50–300 mg; reserpin alkaloitlerine göre ayarlanarak, en az on günlük aralıklarla küçük artışlarla) hekim gözetiminde kullanılan bir ilacın dozlarıdır. Yılankökü kendi başına kullanılacak bir bitki değildir; aktar ya da takviye ürünü olarak alınmamalıdır.
+Bu kayıt kullanım için doz vermiyor: DSÖ monografındaki dozlar reserpin alkaloitlerine göre ayarlanan ve hekim gözetiminde kullanılan bir ilacın dozlarıdır. Yılankökü kendi başına kullanılacak bir bitki değildir; aktar ya da takviye ürünü olarak alınmamalıdır.
 
 ### Araştırmalar ne gösteriyor
 Yılankökü, kataloğumuzda bitkiden ilaca geçişin en net örneği: kökündeki reserpin ruhsatlı bir tansiyon ilacı. 2016 Cochrane derlemesi reserpinin birincil hipertansiyondaki etkisini inceledi: 237 katılımcılı dört randomize çalışmada reserpin plaseboya göre sistolik kan basıncını anlamlı ölçüde düşürdü ve yazarlar etkiyi "kabaca öteki birinci basamak tansiyon ilaçları kadar" diye niteledi; ama çalışma sayısı az olduğu için doz-yanıt ilişkisi ve doza bağlı güvenlik profili belirlenemedi. DSÖ monografı da hipertansiyonu "klinik veriyle desteklenen" tek kullanım sayıyor. Kanıt düzeyini "klinik" yazıyoruz — ama bu kanıt bitkinin çayına değil, kökünden ayrılmış ve dozu ayarlanmış alkaloide aittir. Bitkinin kendisi için aynı sonuç geçerli değildir: alkaloit içeriği kökten köke değişir ve dozlanamaz.
 
 ### Güvenlik
-Depresyona yol açabilir — DSÖ monografının en ağır uyarısı: ilaç kaynaklı depresyon kesildikten sonra aylarca sürebilir ve intiharla sonuçlanacak kadar ağır olabilir; depresyon belirtisi (çökkünlük, sabah erken uyanma, iştahsızlık, cinsel isteksizlik, kendini küçümseme) başlar başlamaz kesilmeli. Depresyon öyküsü olanlarda, MAO inhibitörü kullananlarda, aktif ülserde, sinüs düğümü bozukluklarında, ülseratif kolitte, epilepside ve böbrek yetmezliğinde kontrendike. Uyanıklığı azaltır; araç ve makine kullanımı sakıncalıdır. Bradikardi ve aritmi (özellikle digoksin ya da kinidinle birlikte), burun tıkanıklığı, ödem, mide salgısında artış bildirilmiş. Gebelikte ve emzirirken kullanılmaz. Güvenlik düzeyi "düşük": bu bir bitki değil, bitki biçiminde bir ilaçtır.
+Depresyona yol açabilir — DSÖ monografının en ağır uyarısı: ilaç kaynaklı depresyon kesildikten sonra aylarca sürebilir ve intiharla sonuçlanacak kadar ağır olabilir; depresyon belirtisi (çökkünlük, sabah erken uyanma, iştahsızlık, cinsel isteksizlik, kendini küçümseme) başlar başlamaz kesilmeli. Depresyon öyküsü olanlarda, MAO inhibitörü kullananlarda, aktif ülserde, sinüs düğümü bozukluklarında, ülseratif kolitte, epilepside ve böbrek yetmezliğinde kontrendike. Uyanıklığı azaltır; araç ve makine kullanımı sakıncalıdır. Bradikardi ve aritmi (özellikle digoksin ya da kinidinle birlikte), burun tıkanıklığı, ödem, mide salgısında artış bildirilmiş. Gebelikte ve emzirirken kullanılmaz. Güvenlik etiketi "Toksik / kısıtlı": bu bir bitki değil, bitki biçiminde bir ilaçtır.
 
 ### İlaç etkileşimleri
 - Digoksin ve kinidin: DSÖ monografı birlikte kullanımda bradikardi ve aritmi riskinin arttığını yazıyor.
@@ -8263,7 +8263,7 @@ Türkçede "geven" bozkırın dikenli yastıklarının adı; Anadolu’da yüzle
 
 URL: https://bitkitabani.com/tavsankulagi/
 Familya: Apiaceae · Bölge: Asya ve Sibirya · Kullanılan kısım: Kurutulmuş kökü
-Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - DSÖ monografı (1999): "Klinik veriyle desteklenen kullanım": yok. Farmakopelerde ve geleneksel sistemlerde: grip ve soğuk algınlığına bağlı ateş, ağrı ve iltihap; göğüs ve böğür ağrısında ağrı kesici; amenore; özütleri kronik hepatit, nefrotik sendrom ve otoimmün hastalıklarda. Günlük 3–9 g. Yüksek dozda sedasyon yapar; araç ve makine kullanımında dikkat. Sık istenmeyen etkiler: halsizlik, uyuşukluk; yüksek dozda iştahsızlık, gaz ve karın şişkinliği.
@@ -8277,7 +8277,7 @@ DSÖ monografı günlük 3–9 g kurutulmuş kök veriyor, dekoksiyon olarak. Ge
 Tavşankulağının tek başına sınandığı klinik çalışma yok; insan verisi neredeyse tamamen çok bileşenli Kampo ve Çin formüllerine, özellikle sho-saiko-to’ya ait. 2011’de Hepatology Research dergisinde yayımlanan derleme, sho-saiko-to’nun kronik karaciğer hastalığında Japonya’daki klinik kullanımını topluyor ve aynı zamanda sınırını çiziyor: formül yedi bitkiden oluşuyor, dolayısıyla hangi etkinin tavşankulağına ait olduğu ayrıştırılamıyor. Laboratuvar düzeyinde saikosaponinlerin iltihap karşıtı ve karaciğer koruyucu etkileri çok çalışılmış, ama laboratuvar bulgusu klinik kanıt değildir. Kanıt düzeyi "geleneksel".
 
 ### Güvenlik
-Sho-saiko-to ile interstisyel pnömoni. Tavşankulağı içeren bu Kampo formülüne bağlı interstisyel pnömoni ve akut solunum yetmezliği olguları Japonya’da bildirilmiş; 2011 derlemesine göre risk interferonla birlikte kullanımda, uzun süreli kullanımda ve yaşlılarda artıyor. Bu, tek başına köke değil formüle ait bir bulgu — ama tavşankulağı o formülün adını veren bitkisidir ve kataloğumuz bunu atlamaz. DSÖ monografı: yüksek dozda sedasyon, araç ve makine kullanımında dikkat; alkol ve öteki merkezi sinir sistemi depresanlarıyla sedasyon artabilir; halsizlik ve uyuşukluk sık; gebelikte ve emzirirken kullanılmaz. Güvenlik düzeyi "düşük": pnömoni olguları nedeniyle.
+Sho-saiko-to ile interstisyel pnömoni. Tavşankulağı içeren bu Kampo formülüne bağlı interstisyel pnömoni ve akut solunum yetmezliği olguları Japonya’da bildirilmiş; 2011 derlemesine göre risk interferonla birlikte kullanımda, uzun süreli kullanımda ve yaşlılarda artıyor. Bu, tek başına köke değil formüle ait bir bulgu — ama tavşankulağı o formülün adını veren bitkisidir ve kataloğumuz bunu atlamaz. DSÖ monografı: yüksek dozda sedasyon, araç ve makine kullanımında dikkat; alkol ve öteki merkezi sinir sistemi depresanlarıyla sedasyon artabilir; halsizlik ve uyuşukluk sık; gebelikte ve emzirirken kullanılmaz. Güvenlik etiketi "Dikkat": pnömoni olguları nedeniyle.
 
 ### İlaç etkileşimleri
 - İnterferon (sho-saiko-to formülü içinde): Japonya’da sho-saiko-to ile interferonun birlikte kullanımı interstisyel pnömoni riskini artırdığı için kontrendike sayılıyor. Hepatit tedavisi gören birinin tavşankulağı içeren herhangi bir formülü hekimine söylemesi şarttır.
@@ -10140,21 +10140,21 @@ Tür adı eski literatürde *Datura sanguinea* olarak geçer ve bu yalnız bir a
 
 URL: https://bitkitabani.com/buyukhiltan/
 Familya: Apiaceae · Bölge: Anadolu ve Akdeniz, Afrika, Avrupa · Kullanılan kısım: Kurutulmuş olgun meyveleri
-Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Klinik · Güvenlik: Yüksek risk
 
 ### Geleneksel kullanım
 - DSÖ monografı — klinik veriyle desteklenen kullanım: Dünya Sağlık Örgütü monografı (Cilt 3, 2007) bu bitkiyi kataloğumuzda nadir görülen bir yere koyuyor: klinik veriyle desteklenen kullanım: sedef ve vitiligo gibi deri hastalıklarının tedavisi. Nedeni meyvedeki furanokumarinler — başta ksantotoksin (8-metoksipsoralen) — ve bunların UVA ışığıyla birlikte kullanıldığı fotokemoterapi (PUVA). Geleneksel tıpta: adet düzenleyici, idrar söktürücü; cüzzam, böbrek taşı, idrar yolu enfeksiyonu.
 - Türkiye: TİTCK Tıbbi Bitki Listesi’nde hıltan için monograf yok. Bitki Türkiye’nin batı ve güneyinde tarla kenarlarında yetişir. Mısır kökenli olan bu tür, Mısır halk hekimliğinde vitiligo için yüzyıllardır kullanılıyordu; modern PUVA tedavisi 1940’larda Mısır’da bu gelenekten çıktı.
-- Mısır’dan dermatoloji kliniğine: DSÖ monografı doz olarak günde 0,02–0,04 g meyve ya da kilo başına 0,25–0,7 mg ksantotoksin veriyor ve ekliyor: klinik tedavi bir sağlık uzmanının yönetimini gerektirir. Bu, kataloğumuzda doğrudan "evde kullanılmaz" anlamına gelen tek monograf cümlesi.
+- Mısır’dan dermatoloji kliniğine: DSÖ monografı fotokemoterapi dozunu verirken ekliyor: klinik tedavi bir sağlık uzmanının yönetimini gerektirir. Bu, kataloğumuzda doğrudan "evde kullanılmaz" anlamına gelen tek monograf cümlesi.
 
 ### Hazırlama
-Bu kayıt ev kullanımı için doz vermiyor. DSÖ monografının dozu (günde 0,02–0,04 g meyve; ksantotoksin 0,25–0,7 mg/kg) fotokemoterapi içindir ve monograf tedavinin hekim yönetiminde olmasını şart koşuyor. Losyonlar yalnızca hekim gözetiminde uygulanır, hastaya verilmez.
+Bu kayıt ev kullanımı için doz vermiyor. DSÖ monografının dozu fotokemoterapi içindir ve monograf tedavinin hekim yönetiminde olmasını şart koşuyor. Losyonlar yalnızca hekim gözetiminde uygulanır, hastaya verilmez.
 
 ### Araştırmalar ne gösteriyor
 Büyük hıltan, kataloğumuzda etkin maddesi modern tıbba geçmiş bitkilerden: meyvedeki ksantotoksin (8-MOP), UVA ışığıyla birlikte uygulanan PUVA fotokemoterapisinin ilacıdır ve sedef ile vitiligoda onlarca yıldır kullanılır. 2015 Cochrane derlemesi (vitiligo müdahaleleri; 96 çalışma, 4.512 katılımcı) PUVA’yı karşılaştırma standardı olarak alıyor: üç çalışmanın meta-analizinde dar bant UVB, PUVA’ya kıyasla %75’ten fazla repigmentasyon oranında anlamlı olmayan bir üstünlük gösterdi (RR 1,60; %95 GA 0,74–3,45) ve daha az bulantı ve kızarıklık yaptı — yani PUVA etkili ama yerini büyük ölçüde daha güvenli UVB’ye bıraktı. Çalışmaların çoğu küçük, birleşik tedaviler daha iyi sonuç veriyor. Kanıt düzeyi "klinik" — ama bu kanıt bitkinin çayına değil, saflaştırılmış psoralen ve ölçülü ışık dozuna aittir.
 
 ### Güvenlik
-Işığa duyarlılık yapan hastalıklarda, kataraktta, invaziv skuamöz hücreli kanserde, psoralen duyarlılığında ve 12 yaş altında kontrendike; gebelikte, emzirirken, tüberkülozda, karaciğer ve böbrek hastalığında, HIV ve otoimmün hastalıklarda da kontrendike — DSÖ monografı. Doz ve ışık programı doğru tutulmazsa cam arkasından bile ciddi yanıklar olabilir. Ağızdan tedaviden sonra 8 saat, cilt üstü tedaviden sonra 12–48 saat güneşten kaçınılmalı; 24 saat güneş gözlüğü. Meyveye dokunup güneşe çıkanlarda 48–72 saat içinde kızarıklık başlamış ve günlerce sürmüş — bitkiyi toplamak bile fototoksiktir. Uzun kullanım ya da doz aşımı bulantı, baş dönmesi, kabızlık, uykusuzluk yapabilir. Tedavi sırasında furanokumarin içeren gıdalardan (misket limonu, incir, maydanoz, kereviz, havuç, hardal) kaçınılmalı. Güvenlik düzeyi "düşük": bu bir ev bitkisi değil, klinik bir ilaçtır.
+Işığa duyarlılık yapan hastalıklarda, kataraktta, invaziv skuamöz hücreli kanserde, psoralen duyarlılığında ve 12 yaş altında kontrendike; gebelikte, emzirirken, tüberkülozda, karaciğer ve böbrek hastalığında, HIV ve otoimmün hastalıklarda da kontrendike — DSÖ monografı. Doz ve ışık programı doğru tutulmazsa cam arkasından bile ciddi yanıklar olabilir. Ağızdan tedaviden sonra 8 saat, cilt üstü tedaviden sonra 12–48 saat güneşten kaçınılmalı; 24 saat güneş gözlüğü. Meyveye dokunup güneşe çıkanlarda 48–72 saat içinde kızarıklık başlamış ve günlerce sürmüş — bitkiyi toplamak bile fototoksiktir. Uzun kullanım ya da doz aşımı bulantı, baş dönmesi, kabızlık, uykusuzluk yapabilir. Tedavi sırasında furanokumarin içeren gıdalardan (misket limonu, incir, maydanoz, kereviz, havuç, hardal) kaçınılmalı. Güvenlik etiketi "Toksik / kısıtlı": bu bir ev bitkisi değil, klinik bir ilaçtır.
 
 ### İlaç etkileşimleri
 - Diğer ışığa duyarlılaştırıcılar: DSÖ monografı: kömür katranı, ditranol, griseofulvin, nalidiksik asit, fenotiyazinler, sülfonamidler ve tetrasiklinlerle birlikte toksisite artar. Bu ilaçların çoğu da ışığa duyarlılık yapar.
@@ -10167,7 +10167,7 @@ Yöresel adlar: Hıltan, büyük hıltan — yaygın Türkçe adlar; Arapça khe
 Karıştırma riski: ⚠️ Dişotu (Ammi visnaga) ile hem Türkçe "hıltan" hem Arapça "khella" adını paylaşır; ikisinin etkin maddeleri (psoralen / kellin) ve kullanımları tamamen farklıdır. Maydanozgillerin tohumu doğadan toplanmamalı; familyada baldıran gibi ölümcül türler var.
 
 ### İlginç bilgi
-Vitiligo için PUVA tedavisi bir laboratuvarda değil, Mısır’da bir halk geleneğinde başladı: Nil kıyısında yüzyıllardır vitiligo için yenen hıltan tohumu, 1940’larda Kahire’de ksantotoksinin saflaştırılmasıyla fotokemoterapinin ilacı oldu. DSÖ monografı bu bitkiyi "klinik veriyle desteklenen kullanım" sınıfına koyuyor ve aynı nefeste "tedavi hekim yönetimi gerektirir" diyor. Kataloğumuzda klinik kanıt düzeyi ile düşük güvenlik düzeyinin bir arada durduğu nadir kayıtlardan: etkili olduğu için tehlikeli.
+Vitiligo için PUVA tedavisi bir laboratuvarda değil, Mısır’da bir halk geleneğinde başladı: Nil kıyısında yüzyıllardır vitiligo için yenen hıltan tohumu, 1940’larda Kahire’de ksantotoksinin saflaştırılmasıyla fotokemoterapinin ilacı oldu. DSÖ monografı bu bitkiyi "klinik veriyle desteklenen kullanım" sınıfına koyuyor ve aynı nefeste "tedavi hekim yönetimi gerektirir" diyor. Kataloğumuzda klinik kanıt düzeyi ile "Toksik / kısıtlı" güvenlik etiketinin bir arada durduğu nadir kayıtlardan: etkili olduğu için tehlikeli.
 
 ## Limon okaliptüsü (Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson)
 
@@ -10745,7 +10745,7 @@ Aspir üç ayrı hayat yaşamış bir bitki: önce boya (kumaşlara kırmızı v
 
 URL: https://bitkitabani.com/guzelavratotu/
 Familya: Solanaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Yaprakları ve kökü (ilaç hammaddesi); meyvesi (zehirlenme kaynağı)
-Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Klinik · Güvenlik: Yüksek risk
 
 ### Geleneksel kullanım
 - Modern tıp — atropin ve skopolamin: Bitkinin tropan alkaloitleri — atropin, hiyosiyamin, skopolamin — modern farmakolojinin temel ilaçlarıdır: atropin göz muayenesinde göz bebeğini büyütmek, ameliyat öncesi salgıları azaltmak, kalp yavaşlamasını ve organofosfat (böcek ilacı, sinir gazı) zehirlenmesini tedavi etmek için kullanılır ve Dünya Sağlık Örgütü temel ilaç listesindedir; skopolamin yol tutmasına karşı bantta. Bu ilaçlar bugün sentezle de üretilir, ama kaynağı ve adı bu bitkidir.
@@ -10759,7 +10759,7 @@ Bu kayıt doz vermiyor ve bitkinin hiçbir biçimde evde kullanılmaması gereki
 Güzelavrat otu, kataloğumuzda kanıt düzeyinin bitkiye değil alkaloitlerine ait olduğu kayıtlardan: atropin ve skopolamin yüz yılı aşkın farmakoloji ve klinik deneyimle yerleşik ilaçlardır, kanıt düzeyini bu yüzden "klinik" yazdık. Bitkinin kendisi için ise tablo tersine: 2026’da Planta Medica dergisinde yayımlanan kapsamlı toksikoloji derlemesi, Avrupa, Kuzey Afrika ve Batı Asya’nın üç patlıcangil türünü birlikte inceliyor ve güzelavrat otunu üçünün en sık zehirleyeni olarak tanımlıyor — kazara zehirlenmeler çoğunlukla yenilebilir bitkilerle karıştırmadan ve bitkisel/homeopatik preparatların yanlış kullanımından; tablo antikolinerjik sendrom. Bitkinin ham hâliyle bir hastalığı tedavi ettiğine dair klinik çalışma yoktur ve olamaz: doz aralığı ölçülemez.
 
 ### Güvenlik
-Bütün bitki ölümcül zehirlidir; meyvesi çocuklar için en büyük tehlikedir. Belirtiler antikolinerjik sendromdur: ağız kuruluğu, genişlemiş göz bebekleri, kızarık sıcak deri, çarpıntı, idrar yapamama, ajitasyon, sanrılar, nöbet, koma. Türkiye’den 2011 olgu bildirimi zehirlenmenin akut subdural hematomla (beyin zarı altı kanama) seyrettiğini aktarıyor. Yendiğinden şüphelenildiğinde zehir danışma hattı aranmalı ve hastaneye gidilmeli; özgül panzehir (fizostigmin) hastanede uygulanır. Bitkiyle çalışırken eller göze değmemeli: alkaloitler deriden ve gözden emilir. Gebelikte, emzirirken ve her yaşta kullanılmaz. Güvenlik düzeyi "düşük" — kataloğumuzun en tehlikeli bitkilerinden.
+Bütün bitki ölümcül zehirlidir; meyvesi çocuklar için en büyük tehlikedir. Belirtiler antikolinerjik sendromdur: ağız kuruluğu, genişlemiş göz bebekleri, kızarık sıcak deri, çarpıntı, idrar yapamama, ajitasyon, sanrılar, nöbet, koma. Türkiye’den 2011 olgu bildirimi zehirlenmenin akut subdural hematomla (beyin zarı altı kanama) seyrettiğini aktarıyor. Yendiğinden şüphelenildiğinde zehir danışma hattı aranmalı ve hastaneye gidilmeli; özgül panzehir (fizostigmin) hastanede uygulanır. Bitkiyle çalışırken eller göze değmemeli: alkaloitler deriden ve gözden emilir. Gebelikte, emzirirken ve her yaşta kullanılmaz. Güvenlik etiketi "Toksik / kısıtlı" — kataloğumuzun en tehlikeli bitkilerinden.
 
 ### İlaç etkileşimleri
 - Antikolinerjik ilaçlar: Bitkinin alkaloitleriyle aynı yönde etki eden ilaçlar — bazı antidepresanlar, antihistaminikler, antipsikotikler, idrar kaçırma ilaçları — zehirlenme tablosunu ağırlaştırır. Bu bir monograf etkileşimi değil, farmakolojinin düz sonucu.
@@ -11056,7 +11056,7 @@ Menengiç kahvesi kahve değil, bıttım sabunu da bıttım değil: ikisi aynı 
 
 URL: https://bitkitabani.com/kopekuzumu/
 Familya: Solanaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Olgun meyvesi (bazı kültürlerde besin); yaprakları ve toprak üstü kısmı (Çin tıbbı)
-Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Anadolu — tarla yabancı otu ve halk ilacı: Köpek üzümü Anadolu’nun her bahçesinde biten bir yabancı ot; siyah meyvesi çocuklar tarafından yenir ve adı ("köpek", "it") küçümseyici — yani "yenmez" demek. Halk hekimliğinde yaprağı lapa olarak çıban, yanık ve egzamaya sürülmüş; iç kullanımı Anadolu’da yaygın değil. 2026 Planta Medica derlemesi S. nigrum’u güzelavrat otu ve yaban yasemini ile birlikte "Avrupa, Kuzey Afrika ve Batı Asya’nın üç zehirli patlıcangili" olarak ele alıyor.
@@ -11067,10 +11067,10 @@ Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 Bu kayıt doz vermiyor ve bitkinin evde kullanılması önerilmiyor. Olgunlaşmamış meyve ve yaprak çiğ yenmez. Olgun siyah meyvesi bazı kültürlerde yenir ama tür tanısı belirsizken risk alınmaz. Dış kullanım (lapa) halk geleneği; tıbbi doz yok.
 
 ### Araştırmalar ne gösteriyor
-Köpek üzümünün tek başına ve hastalık için sınandığı randomize çalışma yok; 2022 derlemesi "klinik çalışmalar" başlığında küçük Çin çalışmalarını sayıyor ama çoğu çok bitkili karışım ve kontrolsüz. Toksikoloji daha net: 2026 Planta Medica derlemesi olgunlaşmamış meyvenin glikoalkaloit (solanin) yükünü ve zehirlenme tablosunu (mide-bağırsak + sinir sistemi) belgeliyor ve S. nigrum’u güzelavrat otundan daha az tehlikeli ama yine de zehirli olarak sınıflıyor. Antitümör iddiaları hücre ve fare düzeyinde. Kanıt düzeyi "geleneksel"; güvenlik "düşük" tür karışıklığı ve zehirli kısımlar nedeniyle.
+Köpek üzümünün tek başına ve hastalık için sınandığı randomize çalışma yok; 2022 derlemesi "klinik çalışmalar" başlığında küçük Çin çalışmalarını sayıyor ama çoğu çok bitkili karışım ve kontrolsüz. Toksikoloji daha net: 2026 Planta Medica derlemesi olgunlaşmamış meyvenin glikoalkaloit (solanin) yükünü ve zehirlenme tablosunu (mide-bağırsak + sinir sistemi) belgeliyor ve S. nigrum’u güzelavrat otundan daha az tehlikeli ama yine de zehirli olarak sınıflıyor. Antitümör iddiaları hücre ve fare düzeyinde. Kanıt düzeyi "geleneksel"; güvenlik etiketi "Dikkat": tür karışıklığı ve zehirli kısımlar nedeniyle.
 
 ### Güvenlik
-Olgunlaşmamış (yeşil) meyve ve yaprak solanin içerir; zehirlidir. Belirtiler bulantı, kusma, karın ağrısı, ishal; ağır olgularda baş dönmesi, genişlemiş göz bebekleri, çarpıntı, nöbet. Çocuklar meyveyi güzelavrat otu meyvesiyle karıştırabilir — ikisi de siyah, ikincisi ölümcül. Olgun meyve bile tür ve yetişme yerine göre değişken alkaloit taşır. Gebelikte ve emzirirken kullanılmaz. Glikoalkaloitler ısıya kısmen dayanıklıdır; pişirmek azaltır, sıfırlamaz. Güvenlik düzeyi "düşük".
+Olgunlaşmamış (yeşil) meyve ve yaprak solanin içerir; zehirlidir. Belirtiler bulantı, kusma, karın ağrısı, ishal; ağır olgularda baş dönmesi, genişlemiş göz bebekleri, çarpıntı, nöbet. Çocuklar meyveyi güzelavrat otu meyvesiyle karıştırabilir — ikisi de siyah, ikincisi ölümcül. Olgun meyve bile tür ve yetişme yerine göre değişken alkaloit taşır. Gebelikte ve emzirirken kullanılmaz. Glikoalkaloitler ısıya kısmen dayanıklıdır; pişirmek azaltır, sıfırlamaz. Güvenlik etiketi "Dikkat".
 
 ### İlaç etkileşimleri
 - Antikolinerjik ve sedatif ilaçlar (kuramsal): Patlıcangil glikoalkaloitleri kolinesterazı inhibe eder; merkezi sinir sistemi ilaçlarıyla etkileşim kuramsal. Monograf yok.
@@ -11191,7 +11191,7 @@ Roma’nın altınını Hindistan’a akıtan, Vasco da Gama’yı Ümit Burnu�
 
 URL: https://bitkitabani.com/tutun/
 Familya: Solanaceae · Bölge: Kuzey Amerika, Amazon, And Dağları, Anadolu ve Akdeniz · Kullanılan kısım: Yaprakları (kurutulmuş, fermente)
-Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Klinik · Güvenlik: Yüksek risk
 
 ### Geleneksel kullanım
 - Amerika — kutsal bitki: Tütün Amerika kıtasının kutsal bitkisidir: Kuzey Amerika yerli halklarında pipo ve tütün sunusu barış, dua ve antlaşmanın maddesi; Orta Amerika’da Maya ritüellerinde; Güney Amerika’da şamanın temel aracı — Wilbert’in 1987 tarihli ethnografyası tütünün yüzlerce toplumda içilerek, çiğnenerek, burna çekilerek, lavman ve merhem olarak büyüsel-dinsel kullanımını belgeliyor. Amazon mestizo şamanlığında tütün dumanı hastayı ve bitkileri "temizler" (Luna 1984); orada kullanılan tür çoğunlukla güçlü akraba mapachodur, ama N. tabacum da sunuda ve dumanda yer alır.
@@ -11202,10 +11202,10 @@ Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 Bu kayıt tütünün hiçbir biçimde kullanılmasını önermez. Ritüel bağlamdaki sunu (ateşe atılan, toprağa serpilen tütün) içilmeden yapılır. Nikotin yerine koyma ürünleri eczane ilacıdır; dozlarını hekim ve eczacı belirler. Yaprak lapa olarak deriye uygulanmaz — nikotin deriden emilir ve zehirler ("yeşil tütün hastalığı").
 
 ### Araştırmalar ne gösteriyor
-Tütün, kataloğumuzda kanıtın bitkinin lehine değil aleyhine olduğu en açık kayıt. Nikotinin farmakolojisi ve nikotin yerine koyma tedavisinin bırakmadaki etkinliği onlarca randomize çalışma ve Cochrane derlemeleriyle yerleşiktir — bu yüzden kanıt düzeyi "klinik": kanıt var, ama kanıt bitkinin molekülünün bırakmaya yardım ettiğine, bitkinin kendisinin öldürdüğüne dair. DSÖ bilgi notu küresel ölüm yükünü veriyor. Ritüel kullanımın antropolojisi (Wilbert 1987; Luna 1984) bitkinin Amerika’daki yerini belgeler; bu etnografya bir tedavi iddiası değil, kültür kaydıdır. Güvenlik düzeyi "düşük" — kataloğumuzun en çok ölüme yol açan bitkisi.
+Tütün, kataloğumuzda kanıtın bitkinin lehine değil aleyhine olduğu en açık kayıt. Nikotinin farmakolojisi ve nikotin yerine koyma tedavisinin bırakmadaki etkinliği onlarca randomize çalışma ve Cochrane derlemeleriyle yerleşiktir — bu yüzden kanıt düzeyi "klinik": kanıt var, ama kanıt bitkinin molekülünün bırakmaya yardım ettiğine, bitkinin kendisinin öldürdüğüne dair. DSÖ bilgi notu küresel ölüm yükünü veriyor. Ritüel kullanımın antropolojisi (Wilbert 1987; Luna 1984) bitkinin Amerika’daki yerini belgeler; bu etnografya bir tedavi iddiası değil, kültür kaydıdır. Güvenlik etiketi "Toksik / kısıtlı" — kataloğumuzun en çok ölüme yol açan bitkisi.
 
 ### Güvenlik
-Tütün bağımlılık yapar ve öldürür — DSÖ’ye göre yılda 7 milyondan fazla insan: akciğer kanseri, KOAH, kalp-damar hastalığı, inme, birçok kanser türü. Pasif duman yılda 1,6 milyon içmeyeni öldürür. Nikotin zehirdir: çocukların sigara ya da nikotin sıvısı yutması acil durumdur; taze yaprağı deriyle temas "yeşil tütün hastalığı" (bulantı, baş dönmesi, kusma) yapar — tütün işçilerinin mesleki hastalığı. Gebelikte tütün düşük, erken doğum ve düşük doğum ağırlığına yol açar. Güvenlik düzeyi "düşük"; kataloğumuzda hiçbir kullanım önerisi yok.
+Tütün bağımlılık yapar ve öldürür — DSÖ’ye göre yılda 7 milyondan fazla insan: akciğer kanseri, KOAH, kalp-damar hastalığı, inme, birçok kanser türü. Pasif duman yılda 1,6 milyon içmeyeni öldürür. Nikotin zehirdir: çocukların sigara ya da nikotin sıvısı yutması acil durumdur; taze yaprağı deriyle temas "yeşil tütün hastalığı" (bulantı, baş dönmesi, kusma) yapar — tütün işçilerinin mesleki hastalığı. Gebelikte tütün düşük, erken doğum ve düşük doğum ağırlığına yol açar. Güvenlik etiketi "Toksik / kısıtlı"; kataloğumuzda hiçbir kullanım önerisi yok.
 
 ### İlaç etkileşimleri
 - CYP1A2 ile metabolize olan ilaçlar: Tütün dumanının polisiklik hidrokarbonları (nikotin değil) CYP1A2’yi uyarır: klozapin, olanzapin, teofilin ve kafein daha hızlı yıkılır. Sigarayı bırakan kişide bu ilaçların kan düzeyi yükselir — klozapin için klinik olarak önemli.
@@ -11225,7 +11225,7 @@ Kuzey Amerika’da antlaşma pipolarında, Amazon’da şamanın dumanında, Osm
 
 URL: https://bitkitabani.com/kava/
 Familya: Piperaceae · Bölge: Okyanusya · Kullanılan kısım: Kurutulmuş rizomu (kökgövdesi)
-Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Klinik · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Pasifik — yaqona töreni: Kava Polinezya, Melanezya ve Mikronezya’nın tören içeceğidir: rizom ezilip ya da çiğnenip suyla karıştırılır, hindistancevizi kabuğundan sırayla içilir. Fiji’de yaqona töreni misafir karşılama ve anlaşmanın, Tonga ve Samoa’da şeflik meclisinin, Vanuatu’da akşam "nakamal"ının maddesi. Etkisi alkole benzemez: gevşeme, dil uyuşması, berrak zihin. 3000 yıllık Lapita kültürüne kadar izlenen bir gelenek.
@@ -11236,10 +11236,10 @@ Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
 DSÖ monografı: kuru drog ve özütler, günde 60–210 mg kava piron eşdeğeri. Üç aydan uzun kullanılmaz. Türkiye’de ruhsatlı ürün yok; internetten alınan ürünlerin içeriği ve toksisitesi belirsiz. Geleneksel Pasifik içeceği rizomun sulu süspansiyonudur; Avrupa olgularının çoğu alkol/aseton özütleriyle ilişkilendirildi, ama bu ayrım da kanıtlanmış değil.
 
 ### Araştırmalar ne gösteriyor
-Kavanın etkinliği kataloğumuzun en iyi belgelenmişlerinden: 2003 Cochrane derlemesi (Pittler ve Ernst) 11 randomize çalışmayı topladı ve Hamilton kaygı ölçeğinde plaseboya göre anlamlı düşüş buldu (6 çalışma, 345 kişi); yan etkiler hafif ve seyrek. DSÖ monografı ayrıca 4049 ve 3029 hastalık izleme çalışmalarını aktarıyor (yan etki yüzde 1,5 ve 2,3). Sorun etkinlikte değil güvenlikte: 2000’lerin başında Avrupa’da bildirilen karaciğer hasarı olguları — Teschke’nin 2010 klinik derlemesine göre nedensellik çoğunda kesin değil, ama birkaç olguda kava sorumlu ve risk kabul edilmeli. Kanıt düzeyi "klinik"; güvenlik düzeyi karaciğer riski nedeniyle "düşük".
+Kavanın etkinliği kataloğumuzun en iyi belgelenmişlerinden: 2003 Cochrane derlemesi (Pittler ve Ernst) 11 randomize çalışmayı topladı ve Hamilton kaygı ölçeğinde plaseboya göre anlamlı düşüş buldu (6 çalışma, 345 kişi); yan etkiler hafif ve seyrek. DSÖ monografı ayrıca 4049 ve 3029 hastalık izleme çalışmalarını aktarıyor (yan etki yüzde 1,5 ve 2,3). Sorun etkinlikte değil güvenlikte: 2000’lerin başında Avrupa’da bildirilen karaciğer hasarı olguları — Teschke’nin 2010 klinik derlemesine göre nedensellik çoğunda kesin değil, ama birkaç olguda kava sorumlu ve risk kabul edilmeli. Kanıt düzeyi "klinik"; güvenlik etiketi karaciğer riski nedeniyle "Dikkat".
 
 ### Güvenlik
-Karaciğer hasarı riski — hepatit, karaciğer yetmezliği ve nakil olguları bildirilmiş; karaciğer hastalığı olanlar, alkol kullananlar ve karaciğere zararlı ilaç alanlar kullanmamalı. Endojen depresyonda kontrendike (DSÖ). Gebelikte ve emzirirken kontrendike. Üç aydan uzun hekimsiz kullanılmaz. Önerilen dozda bile araç ve makine kullanma yetisi bozulabilir. Uzun kullanımda deride ve tırnaklarda geri dönüşlü sarı renklenme, pullu döküntü ("kava dermopatisi"). Yan etkiler: mide şikâyetleri, alerjik deri tepkileri, baş ağrısı, baş dönmesi. Güvenlik düzeyi "düşük".
+Karaciğer hasarı riski — hepatit, karaciğer yetmezliği ve nakil olguları bildirilmiş; karaciğer hastalığı olanlar, alkol kullananlar ve karaciğere zararlı ilaç alanlar kullanmamalı. Endojen depresyonda kontrendike (DSÖ). Gebelikte ve emzirirken kontrendike. Üç aydan uzun hekimsiz kullanılmaz. Önerilen dozda bile araç ve makine kullanma yetisi bozulabilir. Uzun kullanımda deride ve tırnaklarda geri dönüşlü sarı renklenme, pullu döküntü ("kava dermopatisi"). Yan etkiler: mide şikâyetleri, alerjik deri tepkileri, baş ağrısı, baş dönmesi. Güvenlik etiketi "Dikkat".
 
 ### İlaç etkileşimleri
 - Alkol, barbitüratlar ve diğer merkezi etkili ilaçlar: DSÖ monografı: bu ilaçların etkisi güçlenebilir. Benzodiazepin, uyku ilacı ve alkolle birlikte alınmaz.
