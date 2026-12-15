@@ -7,6 +7,13 @@ Paylaşımı worker.js yapar: açılış günü 12 post yarım saat arayla, sonr
 Sıra: Türkiye’de en çok arandığını tahmin ettiğimiz bitkilerden başlar (IG_ORDER), sonra kataloğun geri kalanı.
 Yüksek riskli ve Türkiye’de yasak/kısıtlı bitkiler Instagram’a konmaz. Kuyruktaki bitkiler yayın gününden önce paylaşılmaz.
 """
+# Kesme sayacı icerik_kapagi ile ortak: sessiz metin kaybı ölçülsün.
+try:
+    from icerik_kapagi import _kesildi
+except Exception:                      # tek başına çalıştırılırsa
+    def _kesildi(nerede, metin):
+        pass
+
 import json, os, re, sys, datetime, textwrap, html, math, shutil
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -82,6 +89,7 @@ def block(d, xy, text, fonts, width, max_h, fill, gap=1.38):
     if len(lines) * lh > max_h:
         lines = lines[:max(1, max_h // lh)]
         lines[-1] = lines[-1].rstrip() + '…'
+        _kesildi('ig.sar', t)
     x, y = xy
     for ln in lines:
         d.text((x, y), ln, font=f, fill=fill); y += lh
@@ -101,6 +109,7 @@ def tek(d, t, font, maxw, en_az=TABAN_BOY):
         while t and d.textlength(t + '…', font=f) > maxw:
             t = t[:-1].rstrip()
         t = (t + '…') if t else ''
+        _kesildi('ig.tek', t)
     return f, t
 
 def motif(d, y, color, h=22):

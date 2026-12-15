@@ -289,12 +289,38 @@ def bicimler_ciftli():
     return [('K.karsilastirma', karsi, K.W, K.H), ('K.karistirmayin', karistir, K.W, K.H)]
 
 
+def _kesme_raporu():
+    """Kaç metin kısaltıldı. Taşmamak yetmiyor: kart sığıyor görünürken
+    cümlenin kuyruğu gitmiş olabilir ve bunu kimse fark etmez. Sayı sıfır
+    değilse hangi biçimde ne kesildiği görünsün. 15 Aralık 2026, yayın kapısı."""
+    try:
+        from icerik_kapagi import KESILENLER
+    except Exception:
+        return
+    if not KESILENLER:
+        print('Kısaltılan metin yok.')
+        return
+    print('\nKISALTILAN METİN: %d' % len(KESILENLER))
+    sayi = {}
+    for nerede, _m in KESILENLER:
+        sayi[nerede] = sayi.get(nerede, 0) + 1
+    for k, v in sorted(sayi.items(), key=lambda x: -x[1]):
+        print('  %-12s %4d' % (k, v))
+    for nerede, metin in KESILENLER[:6]:
+        print('   %-12s %s' % (nerede, metin))
+    if len(KESILENLER) > 6:
+        print('   … %d tane daha' % (len(KESILENLER) - 6))
+
+
 if __name__ == '__main__':
     hizli = '--hizli' in sys.argv
     toplam, bozuk = kos(hizli)
     print('%d render denetlendi\n' % toplam)
     if not bozuk:
-        print('Taşma yok.'); sys.exit(0)
+        print('Taşma yok.')
+        _kesme_raporu()
+        sys.exit(0)
+    _kesme_raporu()
     n = 0
     for baslik in sorted(bozuk):
         liste = bozuk[baslik]; n += len(liste)

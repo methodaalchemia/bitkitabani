@@ -110,6 +110,7 @@ def tek_satir(d, t, yapici, boy, maxw, ls=0, en_az=None):
         while t and gen(f, t + '…') > maxw:
             t = t[:-1].rstrip()
         t = (t + '…') if t else ''
+        _kesildi('tek_satir', t)
     return f, t
 
 
@@ -148,10 +149,22 @@ def blok(d, xy, t, font, fill, maxw, lh=None, ls=0, maxh=None):
         n = max(1, (maxh - int(f.size * 1.25)) // lh_ + 1)
         satir = satir[:n]
         satir[-1] = satir[-1].rstrip() + '…'
+        _kesildi('blok', t)
     x, y = xy
     for ln in satir:
         yaz(d, (x, y), ln, f, fill, ls); y += lh_
     return y - lh_
+
+# Kesme sayacı. Metin kısaltmak sessiz bir kayıptır: kart sığıyor görünür ama
+# cümlenin kuyruğu gitmiştir. Güvenlik uyarısı ya da gebelik monografı metni
+# kesilirse bunu kimsenin fark etmemesi en kötüsü. Araçlar bunu sayar,
+# tools/tasma_testi.py toplamı basar. 15 Aralık 2026, yayın kapısı şartı.
+KESILENLER = []
+
+
+def _kesildi(nerede, metin):
+    KESILENLER.append((nerede, metin[:70]))
+
 
 DIP_UST = H - 150        # dip yazısının bandı; hiçbir blok buraya giremez
 
