@@ -64,7 +64,7 @@ Q = [
               'bulgularıyla çelişiyor. Kataloğumuzun duruşu monografınkiyle '
               'aynı: gebelikte kullanılmaz.',
         kanit='klinik',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Tohumu ölümcül zehirlidir.** Tohum **risin** taşır — 2005’te '
                'JAMA’da yayımlanan kapsamlı derlemeye göre bilinen en güçlü '
                'bitkisel toksinlerden biri; çiğnenip yutulan birkaç tohum ağır '
@@ -81,7 +81,9 @@ Q = [
                'gün laksatif gerekiyorsa kabızlığın nedeni araştırılmalı — '
                'uzun kullanım bağırsak işlevini bozar. Bulantı, kusma, karın '
                'ağrısı ve şiddetli ishal görülebilir. 18 yaş altında '
-               'önerilmiyor.',
+               'önerilmiyor. Güvenlik düzeyi "orta": monografın drogu '
+               'sıkılmış yağdır ve risin yağa geçmez — "ölümcül" '
+               'uyarısı tohumun kendisine aittir, droga değil.',
         etk=[
             ['Kalp glikozitleri ve antiaritmikler',
              'Monograf doğrudan yazıyor: uzun süreli laksatif kötüye '
@@ -210,7 +212,11 @@ Q = [
                    'laxative is needed every day the cause of constipation '
                    'should be investigated — prolonged use impairs bowel '
                    'function. Nausea, vomiting, abdominal pain and severe '
-                   'diarrhoea may occur. Not recommended under 18.',
+                   'diarrhoea may occur. Not recommended under 18. '
+                   'Safety level Medium: the monograph drug is the '
+                   'pressed oil and ricin does not pass into it — the '
+                   '"lethal" warning belongs to the seed itself, not '
+                   'to the drug.',
             fact='Two things come from the same seed: on one side the '
                  'world’s oldest and best-known purgative, on the other '
                  'ricin, one of the most poisonous plant substances known. '

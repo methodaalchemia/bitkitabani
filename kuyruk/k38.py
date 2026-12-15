@@ -71,7 +71,7 @@ Q = [
               'hâliyle bir hastalığı tedavi ettiğine dair klinik çalışma yoktur '
               've olamaz: doz aralığı ölçülemez.',
         kanit='klinik',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Bütün bitki ölümcül zehirlidir; meyvesi çocuklar için en '
                'büyük tehlikedir.** Belirtiler antikolinerjik sendromdur: '
                'ağız kuruluğu, genişlemiş göz bebekleri, kızarık sıcak deri, '
@@ -82,8 +82,8 @@ Q = [
                'hastaneye gidilmeli; özgül panzehir (fizostigmin) hastanede '
                'uygulanır. Bitkiyle çalışırken eller göze değmemeli: '
                'alkaloitler deriden ve gözden emilir. Gebelikte, emzirirken ve '
-               'her yaşta kullanılmaz. Güvenlik düzeyi "düşük" — kataloğumuzun '
-               'en tehlikeli bitkilerinden.',
+               'her yaşta kullanılmaz. Güvenlik düzeyi "yüksek risk" — '
+               'kataloğumuzun en tehlikeli bitkilerinden.',
         etk=[
             ['Antikolinerjik ilaçlar',
              'Bitkinin alkaloitleriyle aynı yönde etki eden ilaçlar — bazı '
@@ -204,8 +204,8 @@ Q = [
                    '(physostigmine) is given in hospital. Hands must not touch '
                    'the eyes when handling the plant: the alkaloids are absorbed '
                    'through skin and eye. Not used in pregnancy, lactation or at '
-                   'any age. Safety level Low — among the most dangerous plants '
-                   'in this catalog.',
+                   'any age. Safety level High — among the most '
+                   'dangerous plants in this catalog.',
             fact='Its name carries both ends at once: the genus Atropa, the '
                  'Fate who cuts the thread of life; the species belladonna, '
                  'the "beautiful lady" of dilated pupils. One plant, both death '

@@ -253,16 +253,16 @@ Q = [
               'bağlı nöbet yaptığını, kabul edilebilir günlük alımın bitkisel '
               'ürünlerle 3–7 mg düzeyinde olduğunu ve insan doz-etki '
               'ilişkisinin hâlâ belirsiz olduğunu yazıyor. Kanıt düzeyi '
-              '"geleneksel"; güvenlik "düşük".',
+              '"geleneksel"; güvenlik "yüksek risk".',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Tujon nörotoksiktir: nöbet yapar** — epilepsi ve nöbet eşiğini '
                'düşüren ilaç kullananlar kesinlikle kaçınmalı. **Gebelikte '
                'kesinlikle kullanılmaz** — rahim kasılması, düşük; geleneksel '
                'düşük yapıcı. Emzirmede kullanılmaz. Aşırı dozda karaciğer ve '
                'böbrek hasarı, ölüm. Uçucu yağ ağızdan alınmaz. Çocuklarda '
                'kullanılmaz; park ağacının dalı çocuk için de zehirlidir. '
-               'Deriye tahriş ve alerji. Güvenlik düzeyi "düşük".',
+               'Deriye tahriş ve alerji. Güvenlik düzeyi "yüksek risk".',
         etk=[
             ['Nöbet eşiğini düşüren ilaçlar',
              'TİTCK: anestezikler, antibiyotikler (kinolonlar), antiaritmikler, '
@@ -368,7 +368,7 @@ Q = [
                     'and causes dose-dependent seizures, that the acceptable '
                     'daily intake via herbal products is of the order of 3–7 '
                     'mg, and that the human dose–effect relationship is still '
-                    'uncertain. Evidence level Traditional; safety Low.',
+                    'uncertain. Evidence level Traditional; safety High.',
             safety='**Thujone is neurotoxic: it causes seizures** — anyone with '
                    'epilepsy or on drugs that lower the seizure threshold must '
                    'avoid it absolutely. **Absolutely not in pregnancy** — '
@@ -377,7 +377,7 @@ Q = [
                    'and death in overdose. The essential oil is not taken by '
                    'mouth. Not used in children; the park tree’s bough is '
                    'poisonous to a child too. Irritation and allergy on the '
-                   'skin. Safety level Low.',
+                   'skin. Safety level High.',
             fact='One of the four sacred plants for the Ojibwe, a scurvy cure '
                  'for Cartier, a homeopathic wart drop for Europe, and for the '
                  'Turkish agency a monograph whose first word is "toxic". The '

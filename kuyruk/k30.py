@@ -411,7 +411,7 @@ Q = [
               'zehirlenme kaynağı (meyve, ağızdan) aynı bitkinin iki ayrı '
               'kısmı ve iki ayrı yolu. Kanıt düzeyi "geleneksel".',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Kırmızı meyveleri zehirlidir; özellikle çocuklar için.** '
                '2026 Planta Medica derlemesine göre yaban yasemini ve köpek '
                'üzümü zehirlenmeleri çoğunlukla meyve yenmesinden kaynaklanıyor '
@@ -422,9 +422,10 @@ Q = [
                'ağızdan kullanım vermiyor ve bu kayıt da vermez. Etkin maddeye '
                'aşırı duyarlılık görülebilir. Belirtiler kötüleşirse hekime. '
                '18 yaş altında, gebelikte ve emzirirken önerilmiyor. '
-               'Güvenlik düzeyini "düşük" yazdık: drog kullanımı güvenli '
-               'olabilir, ama bitkinin kendisi bahçede ve doğada tanınması '
-               'gereken bir zehirli bitkidir.',
+               'Güvenlik düzeyi "orta": monografın drogu cilt üstünde '
+               'kullanıldığında güvenli olabilir, ama bitkinin kendisi '
+               'bahçede ve doğada tanınması gereken bir zehirli '
+               'bitkidir.',
         etk=[
             ['EMA monografında bildirilmiş etkileşim yok',
              'Avrupa monografı etkileşim bölümünde bir şey saymıyor; cilt '
@@ -528,10 +529,11 @@ Q = [
                    'the skin only**; the monograph gives no oral use and '
                    'neither does this record. Hypersensitivity to the active '
                    'substance can occur. See a doctor if symptoms worsen. Not '
-                   'recommended under 18, in pregnancy or lactation. We '
-                   'record the safety level as Low: use of the drug may be '
-                   'safe, but the plant itself is a poisonous one to be '
-                   'recognised in garden and countryside.',
+                   'recommended under 18, in pregnancy or lactation. '
+                   'Safety level Medium: the monograph drug may be safe '
+                   'when used on the skin, but the plant itself is a '
+                   'poisonous one to be recognised in garden and '
+                   'countryside.',
             fact='Its name misleads twice. It is called "wild jasmine" in '
                  'Turkish yet has nothing to do with jasmine; it is a '
                  'nightshade, kin to henbane and thornapple. Its Latin name '

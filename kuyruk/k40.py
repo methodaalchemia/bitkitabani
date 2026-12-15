@@ -420,10 +420,10 @@ Q = [
               'zehirlenme tablosunu (mide-bağırsak + sinir sistemi) belgeliyor '
               've S. nigrum’u güzelavrat otundan daha az tehlikeli ama '
               'yine de zehirli olarak sınıflıyor. Antitümör iddiaları hücre ve '
-              'fare düzeyinde. Kanıt düzeyi "geleneksel"; güvenlik "düşük" '
-              'tür karışıklığı ve zehirli kısımlar nedeniyle.',
+              'fare düzeyinde. Kanıt düzeyi "geleneksel"; güvenlik '
+              '"orta" tür karışıklığı ve zehirli kısımlar nedeniyle.',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Olgunlaşmamış (yeşil) meyve ve yaprak solanin içerir; '
                'zehirlidir.** Belirtiler bulantı, kusma, karın ağrısı, ishal; '
                'ağır olgularda baş dönmesi, genişlemiş göz bebekleri, '
@@ -432,7 +432,7 @@ Q = [
                'meyve bile tür ve yetişme yerine göre değişken alkaloit '
                'taşır. Gebelikte ve emzirirken kullanılmaz. Glikoalkaloitler '
                'ısıya kısmen dayanıklıdır; pişirmek azaltır, sıfırlamaz. '
-               'Güvenlik düzeyi "düşük".',
+               'Güvenlik düzeyi "orta".',
         etk=[
             ['Antikolinerjik ve sedatif ilaçlar (kuramsal)',
              'Patlıcangil glikoalkaloitleri kolinesterazı inhibe eder; '
@@ -522,8 +522,8 @@ Q = [
                     '(gastrointestinal plus nervous system), and classes S. '
                     'nigrum as less dangerous than deadly nightshade but still '
                     'poisonous. The anti-tumour claims are at cell and mouse '
-                    'level. Evidence level Traditional; safety Low because of '
-                    'species confusion and poisonous parts.',
+                    'level. Evidence level Traditional; safety Medium '
+                    'because of species confusion and poisonous parts.',
             safety='**Unripe (green) fruit and leaf contain solanine; they are '
                    'poisonous.** Symptoms are nausea, vomiting, abdominal pain, '
                    'diarrhoea; in severe cases dizziness, dilated pupils, '
@@ -532,7 +532,7 @@ Q = [
                    'ripe fruit carries alkaloids that vary by species and '
                    'growing site. Not used in pregnancy or lactation. '
                    'Glycoalkaloids are partly heat-stable; cooking reduces, '
-                   'never zeroes them. Safety level Low.',
+                   'never zeroes them. Safety level Medium.',
             fact='Its name says "dog grape", but in Kenya it is a vegetable, '
                  'in China a cancer-drug candidate, in Anatolia a weed. One '
                  'plant with three statuses on three continents, and all may '
