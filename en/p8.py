@@ -122,7 +122,7 @@ EN = {
  uses=[('North America','Many Indigenous peoples use the inner bark for sore throats, coughs, wounds and burns; in times of famine bark porridge was food.'),('Today','Used in throat lozenges and stomach teas.')],
  prep='Inner bark powder is mixed with water into a paste or drunk.',
  science='The inner bark is rich in mucilage that turns jelly-like in water and coats the throat and stomach. The US FDA accepts slippery elm as an over-the-counter throat soother; other uses are little studied.',
- safety='Generally safe. The mucilage can delay absorption of medicines; take it an hour or two apart.',
+ safety='No serious side effects are reported with moderate, traditional use. The mucilage can delay absorption of medicines; take it an hour or two apart.',
  fact='The tree dies when its trunk bark is stripped; together with Dutch elm disease, this has reduced wild populations.',
  season='Bark is peeled in spring when the sap runs.', habitat='Forests of the eastern US and southern Canada.', local='No established Turkish name; kırmızı karaağaç, kaygan karaağaç', confusion='Commercial powders may contain other elm species.'),
 'kankoku': dict(name='Bloodroot', other='Sanguinaria, red puccoon', part='Root and rhizome',
