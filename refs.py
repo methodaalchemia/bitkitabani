@@ -319,3 +319,30 @@ DIS.update({
         'license': 'CC BY 4.0', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0',
     },
 })
+
+# Köse değerlendirmesi, 15 Aralık 2026: hazırlama bölümündeki dozun dayandığı
+# ama kaynakçada görünmeyen monograflar. Adreslerin hepsi bu turda açıldı ve
+# monografın kapsadığı TÜR ile kaydın türü tek tek karşılaştırıldı.
+# ⚠ Doz RAKAMLARI doğrulanmadı: sayılar monograf PDF'inde, açılış sayfalarında
+#   yok; bu oturumda PDF indirilemedi (kabuk ağ listesi) ve WebFetch de açamadı.
+#   Teknik hat için iş: tools/ema_cek.py ile PDF'leri çekip haz alanındaki
+#   miktarları monografla karşılaştırmak.
+EMA.update({
+    # Camellia sinensis (L.) Kuntze, fermente olmamış yaprak — kayıtla birebir
+    'cay': [('Camelliae sinensis non fermentatum folium',
+             'https://www.ema.europa.eu/en/medicines/herbal/camelliae-sinensis-non-fermentatum-folium')],
+    # Panax ginseng C.A.Mey. — kayıtla birebir
+    'ginseng': [('Ginseng radix',
+                 'https://www.ema.europa.eu/en/medicines/herbal/ginseng-radix')],
+    # Paullinia cupana Kunth — kayıtla birebir
+    'guarana': [('Paulliniae semen',
+                 'https://www.ema.europa.eu/en/medicines/herbal/paulliniae-semen')],
+})
+# Uña de gato: EMA Avrupa monografı kuramadı (değerlendirme raporu zaten
+# kaynakçada). Kayıttaki doz DSÖ monografına dayanıyor; o monograf
+# "Cortex Uncariae" adıyla WHO monographs on selected medicinal plants
+# Volume 3 (2007) içinde, s. 349.
+OTHER.setdefault('unadegato', []).append(
+    ('Cortex Uncariae, WHO monographs on selected medicinal plants, Volume 3 '
+     '(Dünya Sağlık Örgütü, 2007), s. 349',
+     'https://iris.who.int/handle/10665/42052'))

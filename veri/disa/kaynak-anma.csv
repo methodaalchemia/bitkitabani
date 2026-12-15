@@ -40,7 +40,7 @@ pelin,Pelin,EMA,VAR,"EMA, acı pelini iştahsızlık ve hazımsızlık için gel
 maca,Maca,TİTCK,VAR,"TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı has"
 unadegato,Kedi tırnağı,TİTCK,VAR,TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor.
 unadegato,Kedi tırnağı,EMA,VAR,EMA değerlendirme raporu Avrupa için monografi kuramadı; yani ortak kabul görmüş tek bir doz yok.
-unadegato,Kedi tırnağı,DSÖ,YOK,DSÖ monografı kapsül için günde iki–üç kez 300–500 mg veriyor.
+unadegato,Kedi tırnağı,DSÖ,VAR,DSÖ monografı kapsül için günde iki–üç kez 300–500 mg veriyor.
 matico,Matico,EMA,YOKLUK BEYANI,⚠️ Matico (Piper aduncum) için EMA monografı yoktur.
 nane,Nane,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 nane,Nane,EMA,VAR,EMA nane yaprağını hazımsızlık ve gaz için geleneksel kullanımda tanır.
@@ -70,16 +70,16 @@ altinkok,Altın kök,EMA,VAR,"EMA monografında çay yok ölçü kuru ekstre üz
 altinkok,Altın kök,NCCIH,VAR,Yorgunluk ve hafif depresyon üzerine küçük kontrollü çalışmalar vardır; NCCIH kanıtın yetersiz olduğunu belirtir.
 kenevir,Kenevir,EMA,YOKLUK BEYANI,"⚠️ EMA bu tür için monograf kabul etmemiş, yerine bir kamuoyu açıklaması (public statement) yayımlamıştır; dolayısıyla AB düzeyinde tanımlanmış bir doz yoktur."
 cay,Çay,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar bozukluklarında, hipertiroidide, böbrek iltihabında, uykusuzl"
-cay,Çay,EMA,YOK,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 "
+cay,Çay,EMA,VAR,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 "
 isgin,Işgın,EMA,YOK,EMA akrabası Çin raventi (Rheum palmatum) kökünü kısa süreli kabızlık için tanır.
 zerdecal,Zerdeçal,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 zerdecal,Zerdeçal,EMA,VAR,"EMA monografı çay için 0,5–1 g kıyılmış rizomu 150 ml kaynar suda, günde 2–3 kez veriyor."
 zerdecal,Zerdeçal,NCCIH,VAR,Bazı küçük çalışmalarda diz kireçlenmesi ağrısında fayda görülmüştür; NCCIH çoğu iddia için kanıtın zayıf olduğunu belirtir.
 ginseng,Ginseng,TİTCK,VAR,"TİTCK monografı ameliyattan yedi gün önce bırakılmasını yazıyor; yüksek dozda uzun süre kullanıldığında hipertansiyon, uykusuzluk, sinirlilik, çökkünlük, kas se"
-ginseng,Ginseng,EMA,YOK,"EMA monografı beyaz ginseng için kaynatma veriyor: 1.000–2.000 mg kıyılmış kök 150 ml suda, günde 2–3 kez."
+ginseng,Ginseng,EMA,VAR,"EMA monografı beyaz ginseng için kaynatma veriyor: 1.000–2.000 mg kıyılmış kök 150 ml suda, günde 2–3 kez."
 ginseng,Ginseng,NCCIH,VAR,Bazı çalışmalarda kan şekeri ve bağışıklık üzerinde küçük etkiler bulunmuştur; NCCIH kanıtın sınırlı olduğunu belirtir.
 guarana,Guaraná,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar hastalıklarında ve hipertiroidide kullanılmamasını yazıyor; d"
-guarana,Guaraná,EMA,YOK,"EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; günlük üst sınır 2.250 mg."
+guarana,Guaraná,EMA,VAR,"EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; günlük üst sınır 2.250 mg."
 acai,Açaí,NCCIH,VAR,"NCCIH, kilo verme ve diğer sağlık iddiaları için güvenilir kanıt bulunmadığını belirtir."
 ekinezya,Ekinezya,TİTCK,VAR,TİTCK monografı sindirim şikâyetleri ve tansiyon düşüklüğü gibi istenmeyen etkilere yol açabildiğini; hamilelikte ve emzirirken önerilmediğini yazıyor.
 ekinezya,Ekinezya,EMA,VAR,EMA E.
@@ -474,8 +474,8 @@ haritaki,Haritaki (kara helile),DSÖ,VAR,"DSÖ monografı tek kontrendikasyon ve
 haritaki,Haritaki (kara helile),Phytotherapy Research,DOĞRULANAMAZ,"Monograftan sonra yapılmış randomize çalışmalar var ama küçük ve tek merkezli: 2020’de Phytotherapy Research dergisinde yayımlanan Hindistan çalışması, 60 tip 2"
 zahter,Zahter,TİTCK,YOKLUK BEYANI,"Türkiye’de yılda yirmi sekiz bin kez aranan, Hatay sofrasında her gün yenen bir bitkinin tek bir resmî monografı yok: TİTCK listesi kekiği, mercanköşkü ve Girit"
 zahter,Zahter,EMA,YOK,Her iki çalışma da ana etken olarak karvakrolü gösteriyor kekik ve mercanköşkle aynı molekül; kataloğumuzdaki kekik kaydının klinik verisi (EMA monografı) zahte
-kopekuzumu,Köpek üzümü,Frontiers in Pharmacology,DOĞRULANAMAZ,"Çin long kui 2022 Frontiers in Pharmacology derlemesi Çin tıbbındaki geleneksel kullanımları sıralıyor: çeşitli kanserler, akut nefrit, üretrit, boğaz ağrısı, d"
 kopekuzumu,Köpek üzümü,Planta Medica,DOĞRULANAMAZ,Toksikoloji daha net: 2026 Planta Medica derlemesi olgunlaşmamış meyvenin glikoalkaloit (solanin) yükünü ve zehirlenme tablosunu (mide-bağırsak + sinir sistemi)
+kopekuzumu,Köpek üzümü,Frontiers in Pharmacology,DOĞRULANAMAZ,"Çin long kui 2022 Frontiers in Pharmacology derlemesi Çin tıbbındaki geleneksel kullanımları sıralıyor: çeşitli kanserler, akut nefrit, üretrit, boğaz ağrısı, d"
 papaya,Papaya,TİTCK,YOKLUK BEYANI,"""Papaya yaprağı çayı"" ve ""papaya enzimi"" kapsülleri aktarlarda satılıyor; TİTCK listesinde olmadığı için resmî bir uyarı metni yok."
 guava,Guava,DSÖ,VAR,DSÖ monografı tek yan etki bildiriyor: yaprak çayının deriye sürülmesinden sonra bir alerjik dermatit olgusu.
 karabiber,Karabiber,TİTCK,VAR,2019’da Critical Reviews in Food Science and Nutrition dergisinde yayımlanan sistematik derleme (TİTCK’nin de kaynağı) halk kullanımlarından farmakolojiye kadar
