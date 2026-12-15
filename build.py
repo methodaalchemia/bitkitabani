@@ -741,8 +741,33 @@ def ref_items(p):
                           'https://powo.science.kew.org/results?q=' + urllib.parse.quote(name)))
     return items
 
+# 15 Aralık 2026 — iddia–kaynak bağı (iddia.py, veri/iddia.json). Kaydı olan
+# sayfada kaynakça satırları numara çapası alır ve bağlı cümlenin ardına o
+# numara (ve varsa iddia başına kanıt düzeyi) basılır. Bağı olmayan kayıtta
+# sayfa bir bayt bile değişmez. Hangi cümlenin neye dayandığını kayıt hattı yazar.
+from iddia import yukle as _iddia_yukle, kaynak_kimlikleri as _ik_kimlik, denetle as _ik_denetle
+IDDIA = _iddia_yukle()
+
 def refs(p):
-    return '<ol class="refs">' + ''.join((f'<li><span class="kind">{e(k)}</span><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' if u else f'<li><span class="kind">{e(k)}</span><cite>{e(t)}</cite></li>') for k, t, u in ref_items(p)) + '</ol>'
+    _cp = p['id'] in IDDIA
+    return '<ol class="refs">' + ''.join(((f'<li id="kaynak-{n}">' if _cp else '<li>') + (f'<span class="kind">{e(k)}</span><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' if u else f'<span class="kind">{e(k)}</span><cite>{e(t)}</cite></li>')) for n, (k, t, u) in enumerate(ref_items(p), 1)) + '</ol>'
+
+def ik(p, alan, html_):
+    """Bağlı cümlenin ardına kaynak numarasını basar. Cümle metinde yoksa
+    (bağ koptuysa) dokunmaz; tools/iddia_denetim.py onu listeler."""
+    bag = [d for d in IDDIA.get(p['id'], ()) if d.get('alan') == alan and d.get('cumle')]
+    if not bag:
+        return html_
+    no = {kid: n for kid, n, _k, _t in _ik_kimlik(ref_items(p))}
+    for d in bag:
+        hedef = ev(d['cumle'].strip())
+        nlar = sorted({no[k] for k in d.get('kaynak', []) if k in no})
+        if hedef not in html_ or not nlar:
+            continue
+        isaret = ('<sup class="ik">' + ','.join(f'<a href="#kaynak-{n}" title="Kaynak {n}">{n}</a>' for n in nlar) + '</sup>'
+                  + (f' <span class="kv {d["kanit"]}">{KAN_AD[d["kanit"]]}</span>' if d.get('kanit') in KAN_AD else ''))
+        html_ = html_.replace(hedef, hedef + isaret, 1)
+    return html_
 
 # --- dış kimlikler: Taxon düğümünü Wikidata, POWO/IPNI ve GBIF'e bağlar ---
 # Kaynak: dis_kimlik.csv (bilimsel ada göre eşleştirildi, Türkçe ada göre değil).
@@ -1035,7 +1060,7 @@ for i, p in enumerate(P):
     if len(title) < 44: title += ' | Bitki Tabanı'
     ld = {"@context":"https://schema.org","@type":"Article","headline":f'{p["tr"]} ({short_la(p)})',"inLanguage":"tr","about":{"@type":"Taxon","name":short_la(p),"alternateName":[p['tr']] + adlar_of(p),"taxonRank":taxon_rank(p),**({"sameAs":_tsa} if (_tsa := taxon_sameas(p)) else {}),"parentTaxon":{"@type":"Taxon","name":p['fam'].split(' ')[0],"taxonRank":"family"}},"citation":cite_ld(ref_items(p)),"description":desc_for(p),"author":AUTHOR,"isPartOf":{"@type":"WebSite","name":"Bitki Tabanı","url":BASE+"/"},"dateModified":(max(CONTENT_DATE, YENI[pid].isoformat()) if pid in YENI else CONTENT_DATE),**({"datePublished":YENI[pid].isoformat()} if pid in YENI else {}),**({"reviewedBy":{"@type":"Person","name":GZ_KISI['ad'],"jobTitle":GZ_KISI.get('unvan','Eczacı')},"lastReviewed":GZ[pid]} if GZ_KISI and pid in GZ else {}),"url":f'{BASE}/{pid}/',"image":(f'{BASE}/img/{pid}-960.jpg' if pid in IMG else None),"publisher":{"@type":"Organization","name":"Bitki Tabanı","url":BASE+"/","logo":BASE+"/assets/logo-512.png","sameAs":["https://www.instagram.com/bitkitabani/","https://www.threads.net/@bitkitabani","https://www.facebook.com/profile.php?id=61595314033889","https://www.pinterest.com/bitkitabani/","https://www.youtube.com/@bitkitabani","https://t.me/bitkitabani"]}}
     crumbs = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Katalog","item":BASE+"/katalog/"},{"@type":"ListItem","position":3,"name":p['tr'],"item":f'{BASE}/{pid}/'}]}
-    uses = ''.join(f'<div class="use"><div class="who">{e(w)}</div><p>{ev(t)}</p></div>' for w, t in p['kul'])
+    uses = ''.join(f'<div class="use"><div class="who">{e(w)}</div><p>{ik(p, "kul", ev(t))}</p></div>' for w, t in p['kul'])
     # Veri makalesi için açılan alanlar (Faz 0). Hepsi isteğe bağlı: boşken
     # sayfada hiçbir şey değişmiyor. `la` alanına DOKUNULMADI — taşımaya
     # Eda karar verecek. `otorite` ve `otorite_tarih` kendiliğinden
@@ -1074,7 +1099,7 @@ for i, p in enumerate(P):
     if pid in DERIN:
         dd = DERIN[pid]
         rows_ = ''.join(f'<tr><th scope="row">{e(i)}</th><td><span class="kv {k}">{KAN_AD[k]}</span></td><td>{e(n)}</td></tr>' for i, k, n in dd['iddia'])
-        der_fayda = f'<section class="sec"><h2>{UI.KANIT}</h2><p>{ev(p["bilim"])}</p><p class="muted-s">İnternette {e(p["tr"].replace("I","ı").replace("İ","i").lower())} için sık tekrarlanan iddialar ve bilimin bugün söyledikleri.</p><div class="tablewrap"><table class="cmp etk kanit"><thead><tr><th scope="col">İddia</th><th scope="col">Kanıt</th><th scope="col">Açıklama</th></tr></thead><tbody>{rows_}</tbody></table></div></section>'
+        der_fayda = f'<section class="sec"><h2>{UI.KANIT}</h2><p>{ik(p, "bilim", ev(p["bilim"]))}</p><p class="muted-s">İnternette {e(p["tr"].replace("I","ı").replace("İ","i").lower())} için sık tekrarlanan iddialar ve bilimin bugün söyledikleri.</p><div class="tablewrap"><table class="cmp etk kanit"><thead><tr><th scope="col">İddia</th><th scope="col">Kanıt</th><th scope="col">Açıklama</th></tr></thead><tbody>{rows_}</tbody></table></div></section>'
         der_hata = f'<section class="sec"><h2>{UI.HATALAR}</h2><ul class="hatalar">' + ''.join(f'<li>{e(h)}</li>' for h in dd['hata']) + '</ul></section>'
         der_sss = f'<section class="sec"><h2>{UI.SSS}</h2><div class="faq">' + ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in dd['sss']) + '</div></section>'
         faqld = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in dd['sss']]}
@@ -1136,7 +1161,7 @@ for i, p in enumerate(P):
       <h1>{e(p["tr"])}</h1>
       <span class="latin">{e(p["la"])}</span>
       <div class="badges"><span class="ev">{pips(p["kanit"])} Kanıt: {kan_txt(p)}</span> <span class="sf {p["guv"]}">{GUV[p["guv"]]}</span>{tags(p).replace('<div class="tags">','').replace('</div>','')}</div>
-      <p class="intro">{ev(p["ilginc"])}</p>
+      <p class="intro">{ik(p, "ilginc", ev(p["ilginc"]))}</p>
       <dl class="meta">
     <div><dt>Diğer adlar</dt><dd>{e(p["diger"])}</dd></div>
     <div><dt>Kullanılan kısım</dt><dd>{e(p["kisim"])}</dd></div>
@@ -1152,11 +1177,11 @@ for i, p in enumerate(P):
   {nedenhtml}
   <section class="sec"><h2>{UI.GELENEKSEL}</h2><div class="uses">{uses}</div>{halk_kutu(pid, p["tr"])}</section>
   {adhtml}
-  {der_fayda if pid in DERIN else f'<section class="sec"><h2>{UI.ARASTIRMALAR}</h2><p>' + ev(p["bilim"]) + '</p></section>'}
-  <section class="sec"><h2>{UI.GUVENLIK}</h2><div class="callout {p["guv"]}"><div class="lvl">{GUV[p["guv"]]}</div><p>{ev(p["guvNot"])}</p>{guv_aski(p)}</div><div class="safelinks"><a href="{('#etk' if pid in ETK else '/rehber/ilac-etkilesimi/?q=' + urllib.parse.quote(p["tr"]))}">{ico('etk','ico-s')}<span>{'Bu bitkinin ilaç etkileşimleri' if pid in ETK else 'İlaç kullanıyorsan: etkileşim aracı'}</span></a><a href="/rehber/hamilelik-emzirme/">{ico('gebe','ico-s')}<span>Hamilelik ve emzirme</span></a>{('<a href="/rehber/zehirli-bitkiler/">' + ico('etk','ico-s') + '<span>Zehirli bitkiler ve karıştırılanlar</span></a>') if p["guv"] == "yuksek" or pid in BKAR else ""}</div>{(f'<p class="titck">Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) bu bitki için resmî bir monograf yayımladı: kullanım alanları, dozu, kimlerin kullanmaması gerektiği ve etkileşimleri. <a href="{TITCK_B + TITCK[pid][1]}" target="_blank" rel="noopener">TİTCK monografı ({e(TITCK[pid][0])}, {('DOCX' if TITCK[pid][1].endswith('.docx') else 'PDF')}) →</a></p>' if pid in TITCK else '')}</section>
+  {der_fayda if pid in DERIN else f'<section class="sec"><h2>{UI.ARASTIRMALAR}</h2><p>' + ik(p, "bilim", ev(p["bilim"])) + '</p></section>'}
+  <section class="sec"><h2>{UI.GUVENLIK}</h2><div class="callout {p["guv"]}"><div class="lvl">{GUV[p["guv"]]}</div><p>{ik(p, "guvNot", ev(p["guvNot"]))}</p>{guv_aski(p)}</div><div class="safelinks"><a href="{('#etk' if pid in ETK else '/rehber/ilac-etkilesimi/?q=' + urllib.parse.quote(p["tr"]))}">{ico('etk','ico-s')}<span>{'Bu bitkinin ilaç etkileşimleri' if pid in ETK else 'İlaç kullanıyorsan: etkileşim aracı'}</span></a><a href="/rehber/hamilelik-emzirme/">{ico('gebe','ico-s')}<span>Hamilelik ve emzirme</span></a>{('<a href="/rehber/zehirli-bitkiler/">' + ico('etk','ico-s') + '<span>Zehirli bitkiler ve karıştırılanlar</span></a>') if p["guv"] == "yuksek" or pid in BKAR else ""}</div>{(f'<p class="titck">Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) bu bitki için resmî bir monograf yayımladı: kullanım alanları, dozu, kimlerin kullanmaması gerektiği ve etkileşimleri. <a href="{TITCK_B + TITCK[pid][1]}" target="_blank" rel="noopener">TİTCK monografı ({e(TITCK[pid][0])}, {('DOCX' if TITCK[pid][1].endswith('.docx') else 'PDF')}) →</a></p>' if pid in TITCK else '')}</section>
   {etkhtml}
   {yas}
-  <section class="sec"><h2>{UI.HAZIRLAMA}</h2><p>{ev(p["haz"])}</p>{('<div class="brlinks" style="margin-top:10px">' + tarifler + '</div>') if tarifler else ''}</section>
+  <section class="sec"><h2>{UI.HAZIRLAMA}</h2><p>{ik(p, "haz", ev(p["haz"]))}</p>{('<div class="brlinks" style="margin-top:10px">' + tarifler + '</div>') if tarifler else ''}</section>
   {dogada}
   {korhtml}
   {der_hata}
@@ -3213,6 +3238,11 @@ if os.path.exists(_pnl):
     print('panel sayfası yazıldı')
 
 print('CSP', _csp(), 'satır içi betik özeti')
+# İddia–kaynak bağında kopan çapa, kaynakçada olmayan kimlik: derlemeyi durdurmaz.
+_ik_sorun = sum(len(_ik_denetle(byId[_i], _d, ref_items(byId[_i]))) if _i in byId else 1
+                for _i, _d in IDDIA.items())
+if _ik_sorun:
+    print(f'UYARI — iddia–kaynak bağı: {_ik_sorun} sorun. ayrıntı için: python3 tools/iddia_denetim.py')
 # Türkçeye eklenen bir kısıtlama ya da miktar İngilizceye geçmemişse burada görünür.
 # Derlemeyi durdurmaz: yarım kalan site gönderilmesin diye (24 Kasım 2026 kesintisi).
 try:
