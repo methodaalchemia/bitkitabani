@@ -32,20 +32,21 @@ sys.path.insert(0, KOK)
 
 # Anılınca kaynakçada adresi beklenen kurumlar.
 KURUM = [
-    ('TİTCK', r'TİTCK|Türkiye İlaç ve Tıbbi Cihaz Kurumu', ('titck.gov.tr',)),
-    ('EMA', r'\bEMA\b|Avrupa İlaç Ajansı', ('ema.europa.eu',)),
+    ('TİTCK', r'TİTCK|Türkiye İlaç ve Tıbbi Cihaz Kurumu',
+     ('titck.gov.tr', 'titck')),
+    ('EMA', r'\bEMA\b|Avrupa İlaç Ajansı', ('ema.europa.eu', 'avrupa ilaç ajansı')),
     # 15 Aralık 2026: adres eşlemesi DOI biçimli künyeyi kaçırıyordu. Lima
     # fasulyesinin EFSA görüşü kaynakçada doi.org/10.2903/... olarak duruyor;
     # araç 'EFSA yok' diyordu. Makale hattının bulgusu, haklı.
     ('DSÖ', r'\bDSÖ\b|Dünya Sağlık Örgütü|\bWHO\b',
-     ('who.int', 'inchem.org')),
+     ('who.int', 'inchem.org', 'dünya sağlık örgütü', 'fao/who', 'jecfa')),
     ('NCCIH', r'\bNCCIH\b', ('nccih.nih.gov',)),
     ('FDA', r'\bFDA\b', ('fda.gov',)),
     ('UNODC', r'\bUNODC\b', ('unodc.org',)),
     ('IARC', r'\bIARC\b|Uluslararası Kanser Araştırmaları',
      ('iarc.who.int', 'publications.iarc')),
     ('Resmî Gazete', r'Resmî Gazete|Resmi Gazete', ('resmigazete.gov.tr',)),
-    ('EFSA', r'\bEFSA\b', ('efsa.europa.eu', '10.2903/')),
+    ('EFSA', r'\bEFSA\b', ('efsa.europa.eu', '10.2903/', 'efsa gıda', 'efsa panel')),
     ('ESCOP', r'\bESCOP\b', ('escop.com',)),
     ('Baytop', r'Baytop', ('',)),   # kitap: adressiz künye olarak geçer
 ]
@@ -123,7 +124,13 @@ def main():
             if ad == 'Baytop':
                 var = 'Baytop' in kunye
             else:
-                var = any(a and a in adres for a in alanlar)
+                # 15 Aralık 2026, kayıt hattının bulgusu: kurum kaynakçada
+                # TÜRKÇE künyeyle duruyor olabilir — "EFSA Gıda Zinciri
+                # Bulaşanları Paneli", "FAO/WHO Gıda Katkı Maddeleri Ortak
+                # Uzman Komitesi". Yalnız adrese bakınca bunlar "yok"
+                # sayılıyordu; chia'yı ben de böyle eksik ölçmüştüm.
+                hepsi = (adres + ' ' + kunye.lower())
+                var = any(a and a in hepsi for a in alanlar)
             c = _cumle(t, desen)
             if var:
                 durum = 'VAR'
