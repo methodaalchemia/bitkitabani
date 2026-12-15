@@ -1,39 +1,39 @@
 Bitki Tabanı — katalog dışa aktarımı
 üretim tarihi: 2026-12-15
-toplam kayıt (katalog): 354
-toplam satır (dosya)  : 354
+toplam kayıt (katalog): 355
+toplam satır (dosya)  : 355
 kolon                 : 30
 
-kaynak hesabı imzası  : 73c5a9f3f7bba809
+kaynak hesabı imzası  : 06ccb8926d45a17b
 
 alan doluluk:
-  kayit_no                    354/354  %100.0
-  id                          354/354  %100.0
-  bilimsel_ad                 354/354  %100.0
-  kabul_edilen_ad               1/354  %0.3
-  yazar_kisaltmasi              1/354  %0.3
-  sinonim                       1/354  %0.3
-  otorite                       1/354  %0.3
-  otorite_kontrol_tarihi        1/354  %0.3
-  ad_duzeyi                   354/354  %100.0
-  aile                        354/354  %100.0
-  turkce_ad                   354/354  %100.0
-  diger_adlar                 354/354  %100.0
-  bolge                       354/354  %100.0
-  kullanilan_kisim            354/354  %100.0
-  kullanim_metni              354/354  %100.0
-  gelenek_basliklari          354/354  %100.0
-  neden_burada                  0/354  %0.0
-  kaynak_sayisi               354/354  %100.0
-  kaynak_listesi              354/354  %100.0
-  kanit_etiketi               354/354  %100.0
-  guvenlik                    354/354  %100.0
-  guvenlik_notu               354/354  %100.0
-  yasal_kisit                  15/354  %4.2
-  yayin_tarihi                235/354  %66.4
-  son_degisiklik_dosya        354/354  %100.0
-  kaynak_dosya                354/354  %100.0
-  en_var                      354/354  %100.0
-  durum                       354/354  %100.0
-  url_tr                      354/354  %100.0
-  url_en                      354/354  %100.0
+  kayit_no                    355/355  %100.0
+  id                          355/355  %100.0
+  bilimsel_ad                 355/355  %100.0
+  kabul_edilen_ad               1/355  %0.3
+  yazar_kisaltmasi              1/355  %0.3
+  sinonim                       1/355  %0.3
+  otorite                       1/355  %0.3
+  otorite_kontrol_tarihi        1/355  %0.3
+  ad_duzeyi                   355/355  %100.0
+  aile                        355/355  %100.0
+  turkce_ad                   355/355  %100.0
+  diger_adlar                 355/355  %100.0
+  bolge                       355/355  %100.0
+  kullanilan_kisim            355/355  %100.0
+  kullanim_metni              355/355  %100.0
+  gelenek_basliklari          355/355  %100.0
+  neden_burada                  0/355  %0.0
+  kaynak_sayisi               355/355  %100.0
+  kaynak_listesi              355/355  %100.0
+  kanit_etiketi               355/355  %100.0
+  guvenlik                    355/355  %100.0
+  guvenlik_notu               355/355  %100.0
+  yasal_kisit                  15/355  %4.2
+  yayin_tarihi                236/355  %66.5
+  son_degisiklik_dosya        354/355  %99.7
+  kaynak_dosya                355/355  %100.0
+  en_var                      355/355  %100.0
+  durum                       355/355  %100.0
+  url_tr                      355/355  %100.0
+  url_en                      355/355  %100.0
