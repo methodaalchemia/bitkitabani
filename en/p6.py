@@ -94,7 +94,7 @@ EN = {
  uses=[('Amazon','The Sateré-Mawé roast the seeds into a paste and dry it into sticks; a stick is grated on a rasp made from a fish tongue and stirred into water.'),('Brazil','Today it gives its name to one of Brazil’s best-selling soft drinks.')],
  prep='Seeds are roasted, powdered and drunk with water.',
  science='The seeds contain more caffeine than coffee beans. There are small studies on attention and fatigue.',
- safety='High in caffeine; people with heart rhythm problems, anxiety or insomnia should be careful. In energy drinks it may combine with other stimulants. The EMA monograph does not recommend use under 18, and sets a daily limit of 2,250 mg.',
+ safety='High in caffeine; people with heart rhythm problems, anxiety or insomnia should be careful. In energy drinks it may combine with other stimulants. The EMA monograph does not recommend use under 18, and its dosing comes to at most 2,250 mg a day.',
  fact='In a Sateré-Mawé legend, the first guaraná sprouted from the eyes of a murdered child; the open fruit really does look like an eye.',
  season='Fruit is picked October–January when it reddens and splits.', habitat='The Brazilian Amazon, especially the Maués region.', local='No Turkish folk name. Local names: guaraná, warana', confusion='Guaraná extracts are called “natural” in energy drinks, but they are high in caffeine.'),
 }

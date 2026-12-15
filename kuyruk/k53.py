@@ -449,9 +449,8 @@ Q = [
              'verilerle desteklenen kullanım: yok" diyor; farmakope kullanımı '
              '(Çin, Vietnam): **amipli dizanteri ve sıtma**. Halk kullanımı '
              '(kanıtsız): çıban lapası, mantar, kıl kurdu, solucan, şerit, '
-             'basur, dalak büyümesi; tohum yağı siğil ve nasıra. Doz: '
-             'amipli dizanteride günde 4–16 g, 3–7 gün; sıtmada 3–6 g, 4–5 '
-             'gün, yemekten sonra. **Kontrendike: çocuklar ve gebeler**; '
+             'basur, dalak büyümesi; tohum yağı siğil ve nasıra. Monografın dozları hekim gözetimi ister ve '
+             'burada verilmez. **Kontrendike: çocuklar ve gebeler**; '
              'emzirmede verilmez. Yan etki: dış uygulamada anafilaksi '
              'olguları.'],
             ['Güneydoğu Asya ve Çin — acı tohum', 'Çalı Güney Çin’den '
@@ -482,17 +481,17 @@ Q = [
               'Bruceantin 1970–80’lerde ABD Ulusal Kanser Enstitüsü’nde faz II '
               'denemelere girdi, etkisizlik ve toksisite nedeniyle bırakıldı. '
               'Çin’in yağ emülsiyonu meta-analizleri olumlu ama metodolojik '
-              'olarak zayıf. Kanıt düzeyi "geleneksel"; güvenlik "düşük" — '
+              'olarak zayıf. Kanıt düzeyi "geleneksel"; güvenlik etiketi "Toksik / kısıtlı" — '
               'DSÖ’nün çocuk ve gebe yasağı, anafilaksi ve kassinoit '
               'toksisitesi.',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Çocuklara ve gebelere verilmez** — DSÖ kontrendikasyonu; '
                'emzirmede verilmez. Kassinoitler sitotoksiktir: aşırı dozda '
                'bulantı, kusma, karın ağrısı, karaciğer ve böbrek hasarı '
                'bildirilmiştir (Çin literatürü). **Dış uygulamada anafilaksi** '
                '(DSÖ). Mide-bağırsak tahrişi; mide ülserinde kullanılmaz. '
-               'Kısa süreli kullanım (DSÖ: 3–7 gün). Güvenlik düzeyi "düşük".',
+               'Kısa süreli kullanım (DSÖ: 3–7 gün). Güvenlik etiketi "Toksik / kısıtlı".',
         etk=[
             ['Bilinen etkileşim verisi yok (DSÖ)',
              'Monograf "bilgi yok" diyor. Yağ emülsiyonu kemoterapiyle '
@@ -545,8 +544,8 @@ Q = [
                  'use (China, Viet Nam): **amoebic dysentery and malaria**. '
                  'Folk uses (without evidence): poultice on boils, ringworm, '
                  'whipworm, roundworm, tapeworm, haemorrhoids, enlarged spleen; '
-                 'seed oil for warts and corns. Dose: 4–16 g a day for 3–7 days '
-                 'in amoebiasis; 3–6 g for 4–5 days after meals in malaria. '
+                 'seed oil for warts and corns. The monograph doses require medical supervision and '
+                 'are not given here. '
                  '**Contraindicated: children and pregnant women**; not given '
                  'in lactation. Adverse reaction: cases of anaphylaxis after '
                  'external application.'],
@@ -584,8 +583,8 @@ Q = [
                     'phase II trials at the US National Cancer Institute in the '
                     '1970s–80s and was dropped for inefficacy and toxicity. '
                     'China’s oil-emulsion meta-analyses are positive but '
-                    'methodologically weak. Evidence level Traditional; safety '
-                    'Low — the WHO’s ban in children and pregnancy, '
+                    'methodologically weak. Evidence level Traditional; safety label '
+                    'High risk — the WHO’s ban in children and pregnancy, '
                     'anaphylaxis and quassinoid toxicity.',
             safety='**Not given to children or pregnant women** — WHO '
                    'contraindication; not given in lactation. Quassinoids are '
@@ -593,7 +592,7 @@ Q = [
                    'kidney damage reported in overdose (Chinese literature). '
                    '**Anaphylaxis on external application** (WHO). '
                    'Gastrointestinal irritation; not used in gastric ulcer. '
-                   'Short-term use (WHO: 3–7 days). Safety level Low.',
+                   'Short-term use (WHO: 3–7 days). Safety label High risk.',
             fact='Its name is "duck-gall seed" — as bitter as gall. The Chinese '
                  'patient swallows it wrapped in longan skin; the US National '
                  'Cancer Institute tried the same seed’s molecule as a cancer '

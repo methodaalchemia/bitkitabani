@@ -64,10 +64,10 @@ Q = [
               'öldürdüğüne dair. DSÖ bilgi notu küresel ölüm yükünü veriyor. '
               'Ritüel kullanımın antropolojisi (Wilbert 1987; Luna 1984) '
               'bitkinin Amerika’daki yerini belgeler; bu etnografya bir '
-              'tedavi iddiası değil, kültür kaydıdır. Güvenlik düzeyi '
-              '"düşük" — kataloğumuzun en çok ölüme yol açan bitkisi.',
+              'tedavi iddiası değil, kültür kaydıdır. Güvenlik etiketi '
+              '"Toksik / kısıtlı" — kataloğumuzun en çok ölüme yol açan bitkisi.',
         kanit='klinik',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Tütün bağımlılık yapar ve öldürür** — DSÖ’ye göre yılda 7 '
                'milyondan fazla insan: akciğer kanseri, KOAH, kalp-damar hastalığı, '
                'inme, birçok kanser türü. Pasif duman yılda 1,6 milyon içmeyeni '
@@ -76,8 +76,8 @@ Q = [
                'yutması acil durumdur; taze yaprağı deriyle temas "yeşil tütün '
                'hastalığı" (bulantı, baş dönmesi, kusma) yapar — tütün '
                'işçilerinin mesleki hastalığı. Gebelikte tütün düşük, erken '
-               'doğum ve düşük doğum ağırlığına yol açar. Güvenlik düzeyi '
-               '"düşük"; kataloğumuzda hiçbir kullanım önerisi yok.',
+               'doğum ve düşük doğum ağırlığına yol açar. Güvenlik etiketi '
+               '"Toksik / kısıtlı"; kataloğumuzda hiçbir kullanım önerisi yok.',
         etk=[
             ['CYP1A2 ile metabolize olan ilaçlar',
              'Tütün dumanının polisiklik hidrokarbonları (nikotin değil) '
@@ -187,7 +187,7 @@ Q = [
                     'anthropology of ritual use (Wilbert 1987; Luna 1984) '
                     'documents the plant’s place in the Americas; that '
                     'ethnography is a cultural record, not a treatment claim. '
-                    'Safety level Low — the plant in this catalog that causes '
+                    'Safety label High risk — the plant in this catalog that causes '
                     'the most deaths.',
             safety='**Tobacco is addictive and kills** — by WHO, more than 7 million '
                    'people a year: lung cancer, COPD, cardiovascular disease, stroke, '
@@ -197,7 +197,7 @@ Q = [
                    'fresh leaf causes "green tobacco sickness" (nausea, '
                    'dizziness, vomiting) — the occupational disease of tobacco '
                    'workers. In pregnancy tobacco causes miscarriage, preterm '
-                   'birth and low birth weight. Safety level Low; this catalog '
+                   'birth and low birth weight. Safety label High risk; this catalog '
                    'offers no recommendation for use.',
             fact='The same plant in North American treaty pipes, in the '
                  'Amazonian shaman’s smoke, in the Ottoman coffee-house and on '
@@ -298,10 +298,10 @@ Q = [
               'Avrupa’da bildirilen karaciğer hasarı olguları — Teschke’nin '
               '2010 klinik derlemesine göre nedensellik çoğunda kesin değil, '
               'ama birkaç olguda kava sorumlu ve risk kabul edilmeli. Kanıt '
-              'düzeyi "klinik"; güvenlik düzeyi karaciğer riski nedeniyle '
-              '"düşük".',
+              'düzeyi "klinik"; güvenlik etiketi karaciğer riski nedeniyle '
+              '"Dikkat".',
         kanit='klinik',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Karaciğer hasarı riski** — hepatit, karaciğer yetmezliği ve '
                'nakil olguları bildirilmiş; karaciğer hastalığı olanlar, alkol '
                'kullananlar ve karaciğere zararlı ilaç alanlar kullanmamalı. '
@@ -311,7 +311,7 @@ Q = [
                'Uzun kullanımda deride ve tırnaklarda geri dönüşlü sarı '
                'renklenme, pullu döküntü ("kava dermopatisi"). Yan etkiler: '
                'mide şikâyetleri, alerjik deri tepkileri, baş ağrısı, baş '
-               'dönmesi. Güvenlik düzeyi "düşük".',
+               'dönmesi. Güvenlik etiketi "Dikkat".',
         etk=[
             ['Alkol, barbitüratlar ve diğer merkezi etkili ilaçlar',
              'DSÖ monografı: bu ilaçların etkisi güçlenebilir. Benzodiazepin, '
@@ -416,7 +416,7 @@ Q = [
                     'reported in Europe in the early 2000s — by Teschke’s 2010 '
                     'clinical review, causality is not certain in most, but in '
                     'a few kava is responsible and the risk must be accepted. '
-                    'Evidence level Clinical; safety level Low because of the '
+                    'Evidence level Clinical; safety label Caution because of the '
                     'liver risk.',
             safety='**Risk of liver injury** — hepatitis, liver failure and '
                    'transplant cases reported; not for anyone with liver '
@@ -429,7 +429,7 @@ Q = [
                    'reversible yellow discoloration of skin and nails and a '
                    'scaly rash ("kava dermopathy"). Adverse effects: stomach '
                    'complaints, allergic skin reactions, headache, dizziness. '
-                   'Safety level Low.',
+                   'Safety label Caution.',
             fact='The ceremonial drink offered to a guest in Fiji, a '
                  'prescription drug in Germany, then a banned substance, then '
                  'free again: kava changed status four times in twenty years. '

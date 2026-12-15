@@ -62,10 +62,10 @@ Q = [
               'güvenlikte — aloe-emodinin genotoksisitesi ve uzun kullanımda '
               'kolorektal kanser hipotezi (nedensellik gösterilmedi). ABD '
               'FDA 2002’de aloe lateksini reçetesiz müshillerden çıkardı '
-              '(kaskara ile aynı kararla). Kanıt düzeyi "klinik"; güvenlik '
-              '"düşük" — süre kısıtlı.',
+              '(kaskara ile aynı kararla). Kanıt düzeyi "klinik"; güvenlik etiketi '
+              '"Dikkat" — süre kısıtlı.',
         kanit='klinik',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Kontrendike** (TİTCK/AB): bağırsak tıkanıklığı ve darlığı, '
                'atoni, apandisit, Crohn ve ülseratif kolit, nedeni bilinmeyen '
                'karın ağrısı, ağır sıvı-elektrolit kaybı; **gebelik ve '
@@ -170,7 +170,7 @@ Q = [
                     'hypothesis in long use (causality not shown). The US FDA '
                     'removed aloe latex from over-the-counter laxatives in 2002 '
                     '(in the same decision as cascara). Evidence level Clinical; '
-                    'safety Low — duration-limited.',
+                    'safety label Caution — duration-limited.',
             safety='**Contraindicated** (Turkish/EU): intestinal obstruction '
                    'and stenosis, atony, appendicitis, Crohn’s and ulcerative '
                    'colitis, abdominal pain of unknown origin, severe fluid and '
@@ -179,7 +179,7 @@ Q = [
                    'potassium loss, pseudomelanosis coli, electrolyte risk in '
                    'kidney impairment. Abdominal pain, cramps, watery stool — '
                    'above all in irritable bowel. Colours the urine red-brown '
-                   '(harmless). Safety level Low.',
+                   '(harmless). Safety label Caution.',
             fact='In Arabic "sabır" is both this plant’s juice and "to endure '
                  'bitterness": one word. The Khoisan harvest of South Africa, '
                  'the ancient trade of Socotra and the Ottoman herbalist’s '
@@ -277,9 +277,9 @@ Q = [
               '2006 kılavuzu kanıta dayalı eşik (30 mg/kg) koydu; ABD FDA '
               'reçetesiz ürünlerde kafuru yüzde 11 ile sınırlar. TİTCK '
               'monografı bu yüzden kataloğumuzun en uzun güvenlik uyarılarından '
-              'birini taşıyor. Kanıt düzeyi "geleneksel"; güvenlik "düşük".',
+              'birini taşıyor. Kanıt düzeyi "geleneksel"; güvenlik etiketi "Dikkat".',
         kanit='geleneksel',
-        guv='dusuk',
+        guv='orta',
         guvNot='**Yutulması çocukta ölümcül olabilir** (TİTCK): bulantı, '
                'kusma, ajitasyon, nöbet — küçük dozda bile. **2 yaş altında '
                'kullanılmaz**; 12 yaş altında masaj yağı önerilmiyor. '
@@ -288,7 +288,7 @@ Q = [
                'hepatik ensefalopati olguları. Deride tahriş, kızarıklık, temas '
                'dermatiti; göz ve mukozayla temas etmez. Astım, amfizem ve '
                'sigara içenlerde dikkat. Epilepside kaçınılmalı. Güvenlik '
-               'düzeyi "düşük".',
+               'etiketi "Dikkat".',
         etk=[
             ['Karaciğere zararlı ilaçlar',
              'TİTCK: hepatotoksik ilaçlarla etkileşir — parasetamol yüksek '
@@ -392,7 +392,7 @@ Q = [
                     'camphor in over-the-counter products to 11%. That is why '
                     'the Turkish monograph carries one of the longest safety '
                     'warnings in this catalog. Evidence level Traditional; '
-                    'safety Low.',
+                    'safety label Caution.',
             safety='**Swallowing can be fatal in a child** (Turkish monograph): '
                    'nausea, vomiting, agitation, seizures — even at small doses. '
                    '**Not used under 2 years**; not recommended as massage oil '
@@ -401,7 +401,7 @@ Q = [
                    'toxicity in infants; cases of hepatic encephalopathy. Skin '
                    'irritation, redness, contact dermatitis; no contact with '
                    'eyes or mucous membranes. Care in asthma, emphysema and '
-                   'smokers. Avoid in epilepsy. Safety level Low.',
+                   'smokers. Avoid in epilepsy. Safety label Caution.',
             fact='The thousand-year sacred tree of the Shinto shrine, the kapur '
                  'of the Hindu puja flame, Taiwan’s gunpowder raw material, '
                  'Turkey’s "mint-camphor" lotion — and the first sentence of '

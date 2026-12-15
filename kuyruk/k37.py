@@ -37,14 +37,12 @@ Q = [
              'Mısır kökenli olan bu tür, Mısır halk hekimliğinde vitiligo için '
              'yüzyıllardır kullanılıyordu; modern PUVA tedavisi 1940’larda '
              'Mısır’da bu gelenekten çıktı.'],
-            ['Mısır’dan dermatoloji kliniğine', 'DSÖ monografı doz olarak '
-             'günde 0,02–0,04 g meyve ya da kilo başına 0,25–0,7 mg ksantotoksin '
-             'veriyor ve ekliyor: **klinik tedavi bir sağlık uzmanının '
+            ['Mısır’dan dermatoloji kliniğine', 'DSÖ monografı fotokemoterapi dozunu '
+             'verirken ekliyor: **klinik tedavi bir sağlık uzmanının '
              'yönetimini gerektirir.** Bu, kataloğumuzda doğrudan "evde '
              'kullanılmaz" anlamına gelen tek monograf cümlesi.'],
         ],
         haz='Bu kayıt ev kullanımı için doz vermiyor. DSÖ monografının dozu '
-            '(günde 0,02–0,04 g meyve; ksantotoksin 0,25–0,7 mg/kg) '
             'fotokemoterapi içindir ve monograf tedavinin **hekim yönetiminde** '
             'olmasını şart koşuyor. Losyonlar yalnızca hekim gözetiminde '
             'uygulanır, hastaya verilmez.',
@@ -63,7 +61,7 @@ Q = [
               'bitkinin çayına değil, saflaştırılmış psoralen ve ölçülü '
               'ışık dozuna aittir.',
         kanit='klinik',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Işığa duyarlılık yapan hastalıklarda, kataraktta, invaziv skuamöz '
                'hücreli kanserde, psoralen duyarlılığında ve 12 yaş altında '
                'kontrendike; gebelikte, emzirirken, tüberkülozda, karaciğer ve '
@@ -77,7 +75,7 @@ Q = [
                'kullanım ya da doz aşımı bulantı, baş dönmesi, kabızlık, '
                'uykusuzluk yapabilir. **Tedavi sırasında furanokumarin içeren '
                'gıdalardan (misket limonu, incir, maydanoz, kereviz, havuç, '
-               'hardal) kaçınılmalı.** Güvenlik düzeyi "düşük": bu bir ev bitkisi '
+               'hardal) kaçınılmalı.** Güvenlik etiketi "Toksik / kısıtlı": bu bir ev bitkisi '
                'değil, klinik bir ilaçtır.',
         etk=[
             ['Diğer ışığa duyarlılaştırıcılar',
@@ -95,8 +93,8 @@ Q = [
                'ksantotoksinin saflaştırılmasıyla fotokemoterapinin ilacı oldu. '
                'DSÖ monografı bu bitkiyi "klinik veriyle desteklenen kullanım" '
                'sınıfına koyuyor ve aynı nefeste "tedavi hekim yönetimi '
-               'gerektirir" diyor. Kataloğumuzda klinik kanıt düzeyi ile düşük '
-               'güvenlik düzeyinin bir arada durduğu nadir kayıtlardan: etkili '
+               'gerektirir" diyor. Kataloğumuzda klinik kanıt düzeyi ile "Toksik / kısıtlı" '
+               'güvenlik etiketinin bir arada durduğu nadir kayıtlardan: etkili '
                'olduğu için tehlikeli.',
         ek=dict(
             mevsim='Yazın beyaz şemsiye çiçekler; meyveler yaz sonunda olgunlaşır.',
@@ -143,14 +141,13 @@ Q = [
                  'Egyptian folk medicine for centuries; modern PUVA therapy '
                  'emerged from that tradition in Egypt in the 1940s.'],
                 ['From Egypt to the dermatology clinic', 'The WHO monograph '
-                 'gives a dose of 0.02–0.04 g of fruit a day or 0.25–0.7 mg/kg '
-                 'of xanthotoxin and adds: **clinical treatment requires '
+                 'gives a photochemotherapy dose and adds: **clinical treatment requires '
                  'management by a health-care provider.** The only monograph '
                  'sentence in this catalog that means, outright, "not for home '
                  'use".'],
             ],
             prep='This record gives no dose for home use. The WHO monograph’s '
-                 'dose (0.02–0.04 g of fruit daily; xanthotoxin 0.25–0.7 mg/kg) '
+                 'dose '
                  'is for photochemotherapy, and the monograph requires the '
                  'treatment to be **managed by a physician**. Lotions are '
                  'applied only under direct medical supervision and are not '
@@ -184,7 +181,7 @@ Q = [
                    'Prolonged use or overdose may cause nausea, vertigo, '
                    'constipation and sleeplessness. **Avoid foods containing '
                    'furanocoumarins (limes, figs, parsley, celery, carrots, '
-                   'mustard) during treatment.** Safety level Low: this is not a '
+                   'mustard) during treatment.** Safety label High risk: this is not a '
                    'household plant but a clinical drug.',
             fact='PUVA therapy for vitiligo began not in a laboratory but in an '
                  'Egyptian folk tradition: the hıltan seed eaten for vitiligo '
@@ -194,7 +191,7 @@ Q = [
                  'supported by clinical data" class and in the same breath says '
                  '"treatment requires management by a health-care provider". '
                  'One of the rare records in this catalog where a clinical '
-                 'evidence level and a low safety level stand together: '
+                 'evidence level and a High risk safety label stand together: '
                  'dangerous because it works.',
             season='White umbels in summer; the fruit ripens in late summer.',
             habitat='Native to Egypt; widespread in the Mediterranean, Europe '

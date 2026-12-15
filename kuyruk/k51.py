@@ -276,9 +276,9 @@ Q = [
               'kömür ve antidotların etkisini azalttığını ve ürünün piyasadan '
               'çekildiğini yazıyor. DSÖ monografı (2007) uyarılarında bu '
               'tartışmayı yansıtıyor. Kanıt düzeyi "klinik" — etki için; '
-              'güvenlik "düşük".',
+              'güvenlik etiketi "Toksik / kısıtlı".',
         kanit='klinik',
-        guv='dusuk',
+        guv='yuksek',
         guvNot='**Yalnızca zehir danışma/hekim talimatıyla, yalnızca şurup.** '
                'Sıvı ekstre 14 kat güçlüdür — ölümcül karışıklık (DSÖ). '
                'Kontrendike: aşındırıcı ve petrol türevi zehirler, bilinç '
@@ -289,7 +289,7 @@ Q = [
                'yapar. **Kronik kötüye kullanım (yeme bozukluğu) ölümcül.** '
                'Gebelikte kullanılmaz (geleneksel düşük yapıcı); 6 aydan '
                'küçükte hekim gözetimi. Aspirasyon pnömonisi riski. Güvenlik '
-               'düzeyi "düşük".',
+               'etiketi "Toksik / kısıtlı".',
         etk=[
             ['Aktif kömür',
              'DSÖ: kömürle birlikte ya da kömürden sonra verilirse kusturucu '
@@ -396,7 +396,7 @@ Q = [
                     'charcoal and antidotes, and that the product is '
                     'disappearing from the market. The WHO monograph (2007) '
                     'reflects this debate in its warnings. Evidence level '
-                    'Clinical — for the effect; safety Low.',
+                    'Clinical — for the effect; safety label High risk.',
             safety='**Only on poison-centre/doctor instruction, only as '
                    'syrup.** The fluidextract is 14 times stronger — a fatal '
                    'mix-up (WHO). Contraindicated: corrosive and petroleum '
@@ -408,7 +408,7 @@ Q = [
                    'and cardiomyopathy**. **Chronic misuse (eating disorders) '
                    'is fatal.** Not used in pregnancy (a traditional '
                    'abortifacient); medical supervision under 6 months. Risk of '
-                   'aspiration pneumonia. Safety level Low.',
+                   'aspiration pneumonia. Safety label High risk.',
             fact='The Tupi’s "roadside root that makes you vomit", Louis '
                  'XIV’s dysentery secret, forty years of the American home '
                  'medicine cabinet — and in 2013 the drug toxicologists said to '
