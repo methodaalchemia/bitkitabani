@@ -72,11 +72,14 @@ def block(d, xy, text, fonts, width, max_h, fill, gap=1.38):
     taban boyda da sığmazsa son satırı üç noktayla keser. max_h hiçbir
     koşulda aşılmaz — eski sürüm aday listesi tükenince yine de çiziyordu
     ve taşmaların kaynağı buydu."""
+    # Boşluksuz uzun bir sözcük (ör. bağlantı adresi) satıra bölünemez;
+    # bu yüzden yalnız yükseklik değil, her satırın genişliği de denetlenir.
+    def sigmaz(): return len(lines) * lh > max_h or any(d.textlength(l, font=f) > width for l in lines)
     f = fonts[0]; lines = wrap(d, text, f, width); lh = int(f.size * gap)
     for f in fonts:
         lines = wrap(d, text, f, width); lh = int(f.size * gap)
-        if len(lines) * lh <= max_h: break
-    while len(lines) * lh > max_h and f.size > TABAN_BOY:
+        if not sigmaz(): break
+    while sigmaz() and f.size > TABAN_BOY:
         f = f.font_variant(size=max(TABAN_BOY, f.size - 2))
         lines = wrap(d, text, f, width); lh = int(f.size * gap)
     if len(lines) * lh > max_h:
@@ -433,7 +436,8 @@ def motif_image(mo, seed=None):
         for x, y in (q[0], q[-1]): d.ellipse([x - 11, y - 11, x + 11, y + 11], fill=C['ink'])
     for p in mo['cizim']: d.line([P(*x) for x in wob(p, .9)], fill=C['ink'], width=6)
     d.text((80, 900), up(mo['bolge']), font=mono(28), fill=C['muted'])
-    d.text((80, 945), mo['ad'], font=serif(96), fill=C['ink'])
+    _f, _s = tek(d, mo['ad'], serif(96), W - 160, en_az=56)
+    d.text((80, 945), _s, font=_f, fill=C['ink'])
     block(d, (80, 1070), mo['kisa'], [sans(44), sans(40), sans(36)], W - 160, 150, C['ink'])
     d.line([(80, H - 110), (W - 80, H - 110)], fill=C['rule'], width=2)
     d.text((80, H - 86), 'Semboller', font=serif(34), fill=C['ink'])
@@ -522,7 +526,8 @@ def ek_postlar(data, day, out_root, days=7):
     def photo_slide(pid, eyebrow, title, sub=None):
         im = ig2.photo(imgp(pid), W, H) or Image.new('RGB', (W, H), C['ink'])
         im = ig2.shade(im, 0.08, 0.88); d = ImageDraw.Draw(im)
-        d.text((ig2.PAD, 700), up(eyebrow), font=sans_b(38), fill=(240, 226, 196))
+        _f, _s = tek(d, up(eyebrow), sans_b(38), W - 2 * ig2.PAD, en_az=26)
+        d.text((ig2.PAD, 700), _s, font=_f, fill=(240, 226, 196))
         y = 760 + ig2.wrap_block(d, (ig2.PAD, 760), title, [serif(96, 800), serif(84, 800), serif(72, 800), serif(62, 800)], W - 2 * ig2.PAD, 420, (255, 255, 255), gap=1.06)
         if sub: ig2.wrap_block(d, (ig2.PAD, min(y + 24, H - 250)), sub, [sans(46), sans(40), sans(36)], W - 2 * ig2.PAD, 160, (236, 230, 218))
         d.text((ig2.PAD, H - 92), 'bitkitabani', font=serif(34, 700), fill=(236, 230, 218))
