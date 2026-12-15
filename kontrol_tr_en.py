@@ -1,13 +1,23 @@
 # -*- coding: utf-8 -*-
-"""Türkçe–İngilizce güvenlik eşitliği kontrolü.
+"""Türkçe–İngilizce ve Türkçe–İspanyolca güvenlik eşitliği kontrolü.
 
 Neden var: Türkçe kayıtlara sonradan eklenen bir kısıtlama (yaş sınırı,
 kontrendikasyon, günlük üst sınır) İngilizce kayda yansımazsa İngilizce
 sayfa Türkçeden daha az güvenli hâle gelir ve bu hiçbir yerde hata
 vermez. 24 Kasım 2026'da 45 kaydın 33'ünde bu olmuştu.
 
+15 Aralık 2026: üç dile çıkarıldı (/es önkoşulu). İspanyolca katman
+henüz yok; kurulduğunda aynı denetim kendiliğinden ona da uygulanır.
+İspanyolca metnin beklenen yeri, İngilizcedekinin aynası:
+  es/p*.py           her biri ES = {kayıt_id: {'safety':…, 'prep':…, 'part':…}}
+  kuyruk kaydında    q['es'] = {...}   (q['en'] gibi)
+  es/birebir.py      ES_FIX (isteğe bağlı, build'deki üzerine yazma katmanı)
+  es/misc_es.py      YASAL_ES (extra.YASAL'ın İspanyolcası)
+/es bütün kataloğu değil 15–20 kaydı kapsayacak; denetim yalnız İspanyolcası
+olan kayıtlara bakar. es/ klasörü varsa ama okunamıyorsa bu bir bulgudur.
+
 Kullanım:  python3 kontrol_tr_en.py
-Çıkış kodu 1 ise Türkçede olup İngilizcede karşılığı olmayan kısıtlama var.
+Çıkış kodu 1 ise Türkçede olup çeviride karşılığı olmayan kısıtlama var.
 Bulgular uyarıdır, kesin hüküm değil: kalıp eşleşmesiyle çalışır, elle
 okunması gerekir.
 """
@@ -27,6 +37,25 @@ KURAL = [
     (r'emzir',                    r'breastfeed|nursing|lactat',           'emzirme'),
     (r'günlük (?:üst sınır|toplam)', r'\ba day\b|daily|per day',          'günlük sınır'),
 ]
+
+# Aynı Türkçe kalıplar -> İspanyolcada beklenen karşılık (sıra ve etiketler KURAL ile aynı)
+KURAL_ES = [
+    (r'kontrendike',              r'contraindicad|no debe|no se debe|nunca|no usar',  'kontrendikasyon'),
+    (r'(\d+)\s*aydan küçük',      r'\d+\s*meses',                                   'ay sınırı'),
+    (r'(\d+)\s*yaşından küçük',   r'menores de \d+|\d+\s*años|niños|niñas',         'yaş sınırı'),
+    (r'erkeklerde',               r'\bhombres\b|\bvarones\b|masculin',              'erkek kısıtlaması'),
+    (r'gebeli|hamileli',          r'embaraz|gestaci|aborto',                        'gebelik'),
+    (r'emzir',                    r'lactancia|amamant',                             'emzirme'),
+    (r'günlük (?:üst sınır|toplam)', r'al día|diari[ao]|por día',                   'günlük sınır'),
+]
+
+# Çeviride sayının yazıyla geçmesi: "three times", "dos veces"
+YAZI_EN = {'one': '1', 'once': '1', 'two': '2', 'twice': '2', 'three': '3', 'thrice': '3',
+           'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9',
+           'ten': '10', 'eleven': '11', 'twelve': '12'}
+YAZI_ES = {'un': '1', 'una': '1', 'uno': '1', 'dos': '2', 'tres': '3', 'cuatro': '4',
+           'cinco': '5', 'seis': '6', 'siete': '7', 'ocho': '8', 'nueve': '9', 'diez': '10',
+           'once': '11', 'doce': '12'}
 
 
 def kayitlar():
@@ -64,37 +93,85 @@ def ingilizce():
     return EN
 
 
-def main():
-    EN, bulgu = ingilizce(), []
-    for pid, p in sorted(kayitlar().items()):
-        if pid not in EN:
+ES_DIR = os.path.join(HERE, 'es')
+
+
+def _yukle(yol):
+    """es/ dosyasını kendine özgü adla yükler. es/p1.py ile en/p1.py, es/birebir.py
+    ile en/birebir.py aynı modül adını taşır; import_module önbellekteki İngilizce
+    modülü döndürür ve İspanyolca hiç okunmamış olur."""
+    import importlib.util
+    ad = 'es_' + os.path.basename(yol)[:-3]
+    spec = importlib.util.spec_from_file_location(ad, yol)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def ispanyolca(K):
+    """İspanyolca metinleri döndürür. es/ yoksa None (katman henüz kurulmadı).
+    es/ varsa ama okunamıyorsa hata yükseltir: sessiz atlama yok."""
+    ES = {}
+    var = os.path.isdir(ES_DIR)
+    if var:
+        for f in sorted(glob.glob(os.path.join(ES_DIR, 'p*.py'))):
+            mod = _yukle(f)
+            if not hasattr(mod, 'ES'):
+                raise RuntimeError(f'es/{os.path.basename(f)} içinde ES sözlüğü yok')
+            ES.update(mod.ES)
+    for p in K.values():                    # kuyruk kayıtları İspanyolcasını kendi taşıyabilir
+        if 'es' in p:
+            ES.setdefault(p['id'], p['es'])
+    if not var and not ES:
+        return None
+    if os.path.exists(os.path.join(ES_DIR, 'birebir.py')):
+        ES_FIX = _yukle(os.path.join(ES_DIR, 'birebir.py')).ES_FIX
+        for i, f in ES_FIX.items():
+            if i in ES:
+                ES[i] = {**ES[i], **f}
+    return ES
+
+
+def sayi(t, yazi=None):
+    """Metindeki miktarlar. Ayraçlar yok sayılır: Türkçe 1,5 yazar, İngilizce 1.5 yazar."""
+    t = t or ''
+    out = {x.replace(',', '').replace('.', '') for x in re.findall(r'\d[\d.,]*\d|\d', t)}
+    if yazi:   # çeviri sayıyı yazıyla da yazabilir
+        out |= {yazi[w] for w in re.findall(r'[^\W\d_]+', t.lower()) if w in yazi}
+    return out
+
+
+def karsilastir(K, CEV, kural, yazi, dil):
+    """Türkçe kayıtla çevirisini karşılaştırır; (id, bulgu, ayrıntı) listesi döndürür.
+    dil bulunma hâliyle gelir: "İngilizcede", "İspanyolcada"."""
+    bulgu = []
+    for pid, p in sorted(K.items()):
+        if pid not in CEV:
             continue
+        c = CEV[pid]
         tr = ' '.join(str(p.get(k, '')) for k in ('haz', 'guvNot')).lower()
-        en = ' '.join(str(EN[pid].get(k, '')) for k in ('safety', 'prep', 'part')).lower()
-        for tr_rx, en_rx, ad in KURAL:
+        cv = ' '.join(str(c.get(k, '')) for k in ('safety', 'prep', 'part')).lower()
+        for tr_rx, cv_rx, ad in kural:
             m = re.search(tr_rx, tr)
-            if m and not re.search(en_rx, en):
+            if m and not re.search(cv_rx, cv):
                 detay = m.group(1) if m.groups() and m.group(1) else ''
                 bulgu.append((pid, ad, detay))
-        # Sayı eşitliği: Türkçe hazırlama/güvenlik metnindeki her miktar İngilizcede de geçmeli.
-        # Ayraçlar yok sayılır, çünkü Türkçe 1,5 yazar, İngilizce 1.5 yazar.
-        YAZI = {'one': '1', 'once': '1', 'two': '2', 'twice': '2', 'three': '3', 'thrice': '3',
-                'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9',
-                'ten': '10', 'eleven': '11', 'twelve': '12'}
-        def sayi(t, ing=False):
-            t = t or ''
-            out = {x.replace(',', '').replace('.', '') for x in re.findall(r'\d[\d.,]*\d|\d', t)}
-            if ing:   # İngilizce metin sayıyı yazıyla da yazabilir: "three times", "twice"
-                out |= {YAZI[w] for w in re.findall(r'[a-z]+', t.lower()) if w in YAZI}
-            return out
-        for alan_tr, alan_en in (('haz', 'prep'), ('guvNot', 'safety')):
-            eksik = sayi(str(p.get(alan_tr, ''))) - sayi(str(EN[pid].get(alan_en, '')), ing=True)
+        # Sayı eşitliği: Türkçe hazırlama/güvenlik metnindeki her miktar çeviride de geçmeli.
+        for alan_tr, alan_cv in (('haz', 'prep'), ('guvNot', 'safety')):
+            eksik = sayi(str(p.get(alan_tr, ''))) - sayi(str(c.get(alan_cv, '')), yazi)
             if eksik:
-                bulgu.append((pid, f'{alan_tr}: İngilizcede geçmeyen miktar', ', '.join(sorted(eksik)[:6])))
-        # Uyarı işareti: Türkçedeki ⚠️ sayısı İngilizcede de olmalı.
-        for alan_tr, alan_en in (('haz', 'prep'), ('guvNot', 'safety')):
-            if str(p.get(alan_tr, '')).count('⚠️') > str(EN[pid].get(alan_en, '')).count('⚠️'):
-                bulgu.append((pid, f'{alan_tr}: İngilizcede eksik ⚠️ uyarısı', ''))
+                bulgu.append((pid, f'{alan_tr}: {dil} geçmeyen miktar', ', '.join(sorted(eksik)[:6])))
+        # Uyarı işareti: Türkçedeki ⚠️ sayısı çeviride de olmalı.
+        for alan_tr, alan_cv in (('haz', 'prep'), ('guvNot', 'safety')):
+            if str(p.get(alan_tr, '')).count('⚠️') > str(c.get(alan_cv, '')).count('⚠️'):
+                bulgu.append((pid, f'{alan_tr}: {dil} eksik ⚠️ uyarısı', ''))
+    return bulgu
+
+
+def main():
+    K = kayitlar()
+    EN = ingilizce()
+    bulgu = karsilastir(K, EN, KURAL, YAZI_EN, 'İngilizcede')
     # 27 Kasım 2026: yasal durum eşitliği. extra.YASAL'da olup en/misc_en.py
     # YASAL_EN'de olmayan kayıtta İngilizce sayfada "Legal status" bölümü hiç
     # basılmıyor, rozet görünmüyor ve İngilizce katalog kartı data-durum
@@ -115,16 +192,59 @@ def main():
         # sözdizimi hatası veya döngüsel import denetimi sessizce atlatıyor,
         # betik çıkış kodu 0 veriyor ve kapı yeşil geçiyordu. Denetimin
         # koşamaması da bir bulgudur: fail-loud.
+        _Y_TR = None
         bulgu.append(('(denetim)', 'yasal durum eşitliği KOŞULAMADI — '
                                    f'extra.YASAL / YASAL_EN karşılaştırması yapılmadı: {_e}', ''))
 
-    if not bulgu:
+    # 15 Aralık 2026: İspanyolca. Katman yoksa atlanır ve bu açıkça yazılır;
+    # varsa İngilizceyle aynı denetimden geçer. Okunamaması bulgudur.
+    bulgu_es, es_not = [], ''
+    try:
+        ES = ispanyolca(K)
+    except Exception as _e:
+        ES = None
+        bulgu_es.append(('(denetim)', f'İspanyolca katman OKUNAMADI — es/ var ama yüklenemedi: {_e}', ''))
+    if ES is None and not bulgu_es:
+        es_not = 'İspanyolca katman henüz yok (es/ klasörü ve q["es"] alanı yok); denetlenmedi.'
+    elif ES is not None:
+        bulgu_es += karsilastir(K, ES, KURAL_ES, YAZI_ES, 'İspanyolcada')
+        bilinmeyen = sorted(set(ES) - set(K))
+        for _pid in bilinmeyen:
+            bulgu_es.append((_pid, 'İspanyolca metin var ama yayında böyle bir Türkçe kayıt yok', ''))
+        # Yasal durum: yalnız İspanyolcası olan kayıtlar için (/es bir alt küme)
+        if _Y_TR is not None:
+            gerek = sorted(set(_Y_TR) & set(ES))
+            if gerek:
+                try:
+                    _Y_ES = _yukle(os.path.join(ES_DIR, 'misc_es.py')).YASAL_ES
+                except Exception as _e:
+                    _Y_ES = None
+                    bulgu_es.append(('(denetim)', 'İspanyolca yasal durum eşitliği KOŞULAMADI — '
+                                                  f'es/misc_es.py YASAL_ES okunamadı: {_e}', ''))
+                if _Y_ES is not None:
+                    for _pid in sorted(set(gerek) - set(_Y_ES)):
+                        bulgu_es.append((_pid, 'yasal durum: extra.YASAL\'da var, es/misc_es.py YASAL_ES\'te yok '
+                                               '— İspanyolca sayfada yasal bölüm basılmaz', ''))
+        es_not = f'İspanyolca: {len(ES)} kayıt denetlendi.'
+
+    if not bulgu and not bulgu_es:
         print('Türkçe–İngilizce güvenlik eşitliği: eksik kısıtlama yok.')
+        print('Türkçe–İspanyolca güvenlik eşitliği: ' +
+              (es_not if ES is None else f'eksik kısıtlama yok ({len(ES)} kayıt).'))
         return 0
-    print(f'Türkçede olup İngilizcede karşılığı bulunamayan kısıtlama: {len(bulgu)}\n')
-    for pid, ad, detay in bulgu:
-        print(f'  {pid:18s} {ad}{" " + detay if detay else ""}')
-    print('\nHer biri elle okunmalı; kalıp eşleşmesi yanlış pozitif verebilir.')
+    # İlk satır build.py'de tek başına basılır: iki dilin sayısını birlikte versin.
+    print(f'Türkçede olup çeviride karşılığı bulunamayan kısıtlama: {len(bulgu) + len(bulgu_es)} '
+          f'(İngilizce {len(bulgu)}, İspanyolca {len(bulgu_es)})\n')
+    for baslik, liste in (('İngilizce', bulgu), ('İspanyolca', bulgu_es)):
+        if not liste:
+            continue
+        print(f'{baslik}:')
+        for pid, ad, detay in liste:
+            print(f'  {pid:18s} {ad}{" " + detay if detay else ""}')
+        print()
+    if es_not:
+        print(es_not)
+    print('Her biri elle okunmalı; kalıp eşleşmesi yanlış pozitif verebilir.')
     return 1
 
 
