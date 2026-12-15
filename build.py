@@ -1709,7 +1709,7 @@ home = f'''
   </div>
   <div class="todaybox"><a class="today" id="today" href="/{today_p["id"]}/" data-pool="{e(json.dumps([[p["id"], p["tr"], sade_la(p), 1 if p["id"] in IMG else 0] for p in pool], ensure_ascii=False))}"><img id="todayImg" class="today-ph" src="/img/{today_p["id"]}-500.jpg" alt="" width="500" height="667" decoding="async"{'' if today_p["id"] in IMG else ' hidden'}><span class="today-t"><span class="eyebrow">Bugünün bitkisi</span><b id="todayName">{e(today_p["tr"])}</b><i id="todayLatin">{e(sade_la(today_p))}</i></span></a><a class="cta small" href="/gunun-bitkisi/">Geçmiş günlerin bitkileri →</a><p class="streak" id="streak" hidden></p></div>
 </header>
-<a class="cagri" href="/eczaci-cagrisi/"><span class="cagri-t">{UI.ECZACI_BASLIK}</span><span class="cagri-d">Güvenlik, etkileşim ve kontrendikasyon bölümlerini mesleki gözle değerlendirecek beş eczacıyı davet ediyoruz. Son başvuru 15 Aralık.</span><span class="cagri-c">Ayrıntılar →</span></a>
+<a class="cagri" href="/eczaci-cagrisi/"><span class="cagri-t">{UI.ECZACI_BASLIK}</span><span class="cagri-d">Güvenlik, etkileşim ve kontrendikasyon bölümlerini mesleki gözle değerlendirecek beş eczacıyı davet ediyoruz. Son başvuru 31 Ocak 2027.</span><span class="cagri-c">Ayrıntılar →</span></a>
 {takvim_band()}
 <section class="pillars">
   <a class="pillar" href="/katalog/"><span class="eyebrow">Bitkiler</span><b>{len(P)} bitki, {len(REG_DOLU)} bölge</b><span>Anadolu’dan Amazon’a, fotoğrafı, çizimi ve kaynaklarıyla her bitki.</span></a>
@@ -2530,7 +2530,7 @@ def _yazi_kart(y):
 _cagri_kart = ('<li class="hk uzun" data-etk=""><a href="/eczaci-cagrisi/">'
                + ('<img src="/img/hikaye/cagri-eczaci.jpg" alt="" loading="lazy" width="1200" height="800">' if os.path.exists(os.path.join(HERE, 'img', 'hikaye', 'cagri-eczaci.jpg')) else '')
                + f'<b>{UI.ECZACI_BASLIK}</b>'
-               '<span class="muted-s">Çağrı · güvenlik bölümlerini değerlendirecek beş eczacı, son başvuru 15 Aralık</span></a></li>')
+               '<span class="muted-s">Çağrı · güvenlik bölümlerini değerlendirecek beş eczacı, son başvuru 31 Ocak 2027</span></a></li>')
 def _rehber_kart(k):   # blog=True işaretli uzun rehber yazıları blog listesinde
     _p = next((byId[pid] for pid, _ in k['bitkiler'] if pid in byId and pid in IMG), None)
     img = f'<img src="/img/{_p["id"]}-500.jpg" alt="" loading="lazy" width="500" height="667">' if _p else ''
@@ -2877,11 +2877,11 @@ write('/istatistik/', page('Bitki Tabanı rakamlarla: kapsam, kanıt dağılım�
 # ---------- gözden geçiren eczacı çağrısı ----------
 ECZ_YOL = '/eczaci-cagrisi/'
 ECZ_BAS = UI.ECZACI_BASLIK
-ECZ_OZET = 'Bitki Tabanı’nın güvenlik, etkileşim ve kontrendikasyon bölümlerini mesleki gözle değerlendirecek beş eczacıyı davet ediyoruz. Son başvuru 15 Aralık.'
+ECZ_OZET = 'Bitki Tabanı’nın güvenlik, etkileşim ve kontrendikasyon bölümlerini mesleki gözle değerlendirecek beş eczacıyı davet ediyoruz. Son başvuru 31 Ocak 2027.'
 ECZ_ALAN = ['Fark etmez', 'İlaç etkileşimleri', 'Toksikoloji', 'Fitoterapi', 'Farmakognozi']
 ecz = f'''{crumbs((ECZ_YOL, 'Eczacı çağrısı'))}
 <article class="sheet">
-<header class="page-head"><span class="eyebrow">Çağrı · son başvuru 15 Aralık</span><h1>{ECZ_BAS}</h1>
+<header class="page-head"><span class="eyebrow">Çağrı · son başvuru 31 Ocak 2027</span><h1>{ECZ_BAS}</h1>
 <p>{ECZ_OZET}</p></header>
 <section class="sec"><p>Bitki Tabanı, şifalı ve ritüel bitkilerin açık erişimli bir kaydıdır. Her kayıt kaynağıyla, kanıt düzeyiyle ve gerektiğinde Türkiye’deki yasal durumuyla birlikte yayımlanır. Sitede reklam bulunmaz, herhangi bir ürün satılmaz. İçerik CC BY-SA 4.0 lisanslıdır ve veri setinin DOI’si vardır.</p>
 <p>Kataloğun en hassas bölümü güvenlik katmanıdır. Bir bitkinin hangi ilaçlarla etkileşebileceğini, kimlerin kullanmaması gerektiğini, hangi hazırlanış biçimlerinde risk taşıdığını güvenilir kaynaklara dayanarak yazıyoruz. Mesleğin içinden bakan bir değerlendirmenin bundan farklı bir karşılığı olduğunu biliyoruz.</p>
@@ -2896,10 +2896,10 @@ ecz = f'''{crumbs((ECZ_YOL, 'Eczacı çağrısı'))}
 <li>Kayıtlar ilgi alanınıza göre dağıtılır: ilaç etkileşimleri, toksikoloji, fitoterapi veya farmakognozi.</li>
 </ul>
 <p>Mevzuat gereği eczane adı, adresi ve iletişim bilgisi yayımlanmaz. Sitede yer alan, kişisel mesleki kimliğinizdir.</p></section>
-<section class="sec"><h2>Katkının kapsamı</h2><p>Yüksek riskli olarak sınıflandırdığımız 39 kaydın güvenlik, etkileşim ve kontrendikasyon bölümleri gözden geçirilecek. Kişi başına sekiz kayıt düşmektedir ve değerlendirmeler kasım/aralık ayı içinde, kendi programınıza göre yapılabilir.</p></section>
+<section class="sec"><h2>Katkının kapsamı</h2><p>Yüksek riskli olarak sınıflandırdığımız 39 kaydın güvenlik, etkileşim ve kontrendikasyon bölümleri gözden geçirilecek. Kişi başına sekiz kayıt düşmektedir ve değerlendirmeler şubat ayı içinde, kendi programınıza göre yapılabilir.</p></section>
 <section class="sec"><h2>Değerlendirmenizin sınırı</h2><p>Adınız yalnızca güvenlik, etkileşim ve kontrendikasyon bölümlerinin altında görünür. Kültürel ve etnobotanik içerik, ritüel katmanı, kanıt düzeyi etiketleri ve yasal durum bilgisi değerlendirmenizin kapsamı dışında kalır. Bu ayrım ilgili sayfalarda da açıkça belirtilir.</p></section>
 <section class="sec"><h2>Gönüllülük esası</h2><p>Çalışma gönüllülük esasına dayanır; katkıda bulunanlardan ücret talep edilmez, kendilerine ödeme yapılmaz. Bu çalışmanın hakemli bir yayın katkısı niteliği taşımadığını ve sertifika düzenlenmediğini başvuru öncesinde belirtmek isteriz.</p>
-<p>Başvurularda eczacı odası kaydı teyit edilir. Son başvuru tarihi <b>15 Aralık</b>’tır.</p></section>
+<p>Başvurularda eczacı odası kaydı teyit edilir. Son başvuru tarihi <b>31 Ocak 2027</b>’dir.</p></section>
 <section class="sec" id="basvuru"><h2>Başvuru</h2>
 <form class="katki-form ecz-form" data-ok="Başvurunuz ulaştı, teşekkürler. İlk temasta eczacı odası kaydı teyit edilecek.">
 <input type="hidden" name="tur" value="eczaci">
