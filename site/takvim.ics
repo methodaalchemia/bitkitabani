@@ -1689,6 +1689,18 @@ DESCRIPTION:Küçük\, yeşilimsi çiçekler kış sonu ve ilkbaharda aç
 URL:https://bitkitabani.com/tavsanmemesi/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-trabzonhurmasi@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Trabzon hurması toplama mevsimi
+DESCRIPTION:Ekim–Aralık arasında turuncu meyve\; ilk dondan sonra tat
+ lanır. Yaprak yazın toplanıp kurutulur. https://bitkitabani.com/trabzo
+ nhurmasi/
+URL:https://bitkitabani.com/trabzonhurmasi/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-turunc@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260101

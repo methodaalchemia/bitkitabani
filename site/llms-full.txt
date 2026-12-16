@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 355 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 356 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11320,3 +11320,36 @@ Karıştırma riski: And’ın öteki yumru bitkileriyle birlikte satılır: oca
 
 ### İlginç bilgi
 Monografa göre mashua, And’ın dört yumru bitkisi arasında ekonomik olarak en önemsizidir; oysa düşük girdiyle yüksek verim veriyor ve bilinen ciddi bir zararlısı ya da hastalığı yok. Kolombiya’da patates tarlalarının kenarına sıra hâlinde ekiliyor; monograf bunun zararlıları kovduğuna inanıldığını söylüyor ve doğrulanmış saymıyor, ama bitkinin taşıdığı bileşiklerin komşu ürünleri de koruyabileceğini yazıyor.
+
+## Trabzon hurması (Diospyros kaki L.f.)
+
+URL: https://bitkitabani.com/trabzonhurmasi/
+Familya: Ebenaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Meyvesi (besin); yaprakları (Çin tıbbı, çay); kalisi (meyve sapı çanağı, Çin tıbbı)
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Çin, Japonya, Kore — shi ye yaprak çayı: 2015 derlemesi yaprağın (Çince shi ye) Çin tıbbında iskemik inme, anjina, iç kanama, yüksek tansiyon ve damar sertliği için uzun bir geçmişi olduğunu yazıyor; Japonya ve Kore’de yaprak çayı (kaki no ha cha) sağlık içeceği ve kozmetik hammaddesi. Ana bileşenler flavonoitler ve triterpenler; laboratuvar ve hayvan çalışmaları antioksidan, lipit düşürücü, kan durdurucu ve sinir koruyucu etki gösteriyor. Derlemenin sonucu: klinik çalışma ve güvenlik değerlendirmesi yapılmadan tıbbi pratiğe girmemeli.
+- Anadolu — Karadeniz ve Akdeniz bahçeleri: Ağaç 19. yüzyılda Doğu Asya’dan geldi; adındaki "Trabzon" ilk yaygınlaştığı kıyıyı, "hurma" ise kurutulmuş meyvenin hurmaya benzeyen tatlılığını söylüyor. Bugün Adana, Mersin, Antalya ve Karadeniz’de yetişiyor; meyvesi taze, kurutulmuş ya da "cennet hurması pestili" olarak yeniyor. Halk arasında olgunlaşmamış meyvesinin ağzı buran tadı bilinir — buruk tat tanenden ve tıbbi olarak önemli (aşağıda).
+- Mide taşı — diospirobezoar: Meyvenin, özellikle olgunlaşmamışının, tanenleri mide asidiyle birleşip lif ve çekirdekle sert bir kütle oluşturabilir: tıp literatüründe "diospirobezoar" diye adı olan tek meyve mide taşı bu. 2013 Alimentary Pharmacology & Therapeutics sistematik derlemesi bitkisel mide taşlarının en sık nedeni olarak Trabzon hurmasını sayıyor ve kolalı içecekle çözme tedavisini değerlendiriyor. Mide ameliyatı geçirenler, mide boşalması yavaş olanlar ve çok miktarda yiyenler risk altında.
+
+### Hazırlama
+Meyve olgun ve yumuşakken yenir; buruk çeşitler tam olgunlaşmadan yenmez. Yaprak çayı Japon geleneğinde kurutulmuş yapraktan demlenir; tıbbi doz yok. Kabuğu ve çekirdeği yenmez; bir oturuşta çok sayıda meyve, özellikle aç karnına, yenmez.
+
+### Araştırmalar ne gösteriyor
+Trabzon hurmasının insan çalışması yok denecek kadar az; 2015 derlemesi yaprak için yalnızca Çin kaynaklı klinik gözlemler ve laboratuvar verisi topluyor ve klinik çalışma istiyor. Meyvenin besin değeri (C vitamini, karotenoitler, lif) iyi belgelenmiş. En sağlam tıbbi veri ters yönde: diospirobezoar olguları onlarca yıldır cerrahi ve gastroenteroloji literatüründe, 2013 sistematik derlemesi Trabzon hurmasını bitkisel mide taşının başlıca nedeni olarak kaydediyor. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Mide taşı (bezoar) riski — olgunlaşmamış ya da çok miktarda meyve, özellikle mide ameliyatı geçirmiş, diyabetli (gastroparezi) ya da yaşlı kişilerde tıkanıklığa yol açabilir; karın ağrısı, kusma, şişlik acil değerlendirme gerektirir. Kabuğu ve çekirdeği yenmez. Meyve şekeri yüksek; diyabette ölçülü. Yaprak çayı için güvenlik verisi yok; kan basıncı ve pıhtılaşma üzerine laboratuvar etkisi olduğundan tansiyon ve kan sulandırıcı ilaç kullananlar düzenli içmemeli. Gebelikte meyve sorun değil, yaprak çayı için veri yok. Güvenlik düzeyi "orta" — bezoar nedeniyle.
+
+### İlaç etkileşimleri
+- Antikoagülanlar ve antihipertansifler (yaprak, kuramsal): 2015 derlemesi yaprağın kan durdurucu ve tansiyon düşürücü laboratuvar etkisini aktarıyor; insan verisi yok. Yaprak çayı bu ilaçlarla düzenli içilmemeli.
+- Mide boşalmasını yavaşlatan ilaçlar (meyve): Opioidler, antikolinerjikler ve GLP-1 agonistleri mide boşalmasını yavaşlatır; bezoar riski artar. Monograf değil, klinik akıl yürütme.
+
+### Doğada
+Nerede yetişir: Çin kökenli; Japonya, Kore, Akdeniz ve Karadeniz’de ekiliyor. Türkiye’de Adana, Mersin, Antalya, Hatay ve Doğu Karadeniz.
+Toplama mevsimi: Ekim–Aralık arasında turuncu meyve; ilk dondan sonra tatlanır. Yaprak yazın toplanıp kurutulur.
+Yöresel adlar: Trabzon hurması, cennet hurması, cennet elması, kaki — yaygın adlar; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Hurma (Phoenix dactylifera) ilgisiz bir palmiye; "hurma" adı yalnızca tatlılık benzetmesi. Buruk (astringent) ve buruk olmayan çeşitler ayrı: buruk olan olgunlaşmadan yenmez. Yabani Diospyros lotus (hünnap değil) ayrı tür.
+
+### İlginç bilgi
+Adı üç kere yanıltıyor: hurma değil (abanozgil), Trabzonlu değil (Çinli), "cennet elması" da değil. Türkiye’de yılda otuz altı bin kez aranan bu meyvenin tıpta en iyi bilinen yanı ise kendi adını taşıyan bir hastalık: diospirobezoar, Trabzon hurması mide taşı. Çözümü de tıp literatürüne girmiş — kolalı içecek. Yaprağı ise Japonya’da sağlık çayı, Çin’de inme ilacı adayı; ikisinin de klinik çalışması yok.
