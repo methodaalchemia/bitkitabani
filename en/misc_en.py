@@ -89,6 +89,20 @@ KAT_EN = {'sifa': 'Healing', 'ritual': 'Ritual and shamanic', 'tutsu': 'Incense 
 KANIT_EN = {'klinik': 'Clinical', 'sinirli': 'Limited', 'geleneksel': 'Traditional'}
 # 14 Dec 2026 — 'Generally safe' suspended; see the note in build.py.
 GUV_EN = {'dusuk': 'See safety note', 'orta': 'Caution', 'yuksek': 'High risk'}
+# 16 Dec 2026 — the suspension was half done: the legend strip and the label
+# glossary were hard-coded and still said "Generally safe". Both read from
+# here now, so lifting the suspension stays a one-place change.
+GUV_KISA_EN = {'dusuk': 'label under review, read the note',
+               'orta': 'interaction or dose risks',
+               'yuksek': 'poisonous or serious side effects'}
+GUV_TANIM_EN = {'dusuk': 'This label is suspended: on some entries it contradicted the '
+                         'contraindications in their own safety note. Until the review '
+                         'is finished, the safety note on the page applies.',
+                'orta': 'Risk of drug interactions, dosing problems or harm to certain '
+                        'groups (pregnancy, children, chronic illness).',
+                'yuksek': 'Poisonous plants or plants with serious side effects. They are '
+                          'here for their cultural and historical importance, not as a '
+                          'recommendation.'}
 KAN_AD_EN = {'klinik': 'Clinical evidence', 'sinirli': 'Limited evidence', 'geleneksel': 'Traditional only', 'yok': 'No evidence'}
 BIO_EN = 'Edanaz Tınmazlar is an artist and herbalist. She left a white-collar life in search of healing and found herself trying to understand the singular world of plants. After travelling and living in many countries, she returned to Türkiye, making it her mission to understand her roots and share them.'
 
