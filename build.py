@@ -57,6 +57,25 @@ GUV['yuksek'] = 'Yüksek risk'
 # güvence vermiyor, metne yönlendiriyor. Geri almak bu satırı silmek.
 GUV['dusuk'] = 'Güvenlik notuna bakın'
 
+# 16 Aralık 2026 — askı YARIM KALMIŞTI. Rozet sözlükten geldiği için değişti,
+# ama açıklama şeridi ile etiket sözlüğünün metni ELDE yazılıydı: 883 sayfada
+# "Genelde güvenli" kaldı. maca sayfası aynı anda hem "Güvenlik notuna bakın"
+# hem "Genelde güvenli" diyordu — düzeltme okurun tarafında hiç gerçekleşmemiş,
+# yalnız yer değiştirmişti. Makale hattı ölçüp bildirdi.
+#
+# Artık üçü de tek yerden geliyor: aşağıdaki sözlükler ve yukarıdaki satır
+# silinince rozet, şerit ve sözlük birlikte eski hâline döner.
+GUV_KISA = {'dusuk': 'etiket gözden geçiriliyor, notu okuyun',
+            'orta': 'etkileşim ya da doz riski',
+            'yuksek': 'zehirli ya da ciddi yan etkili'}
+GUV_TANIM = {'dusuk': 'Bu etiket askıya alındı: bir kısmı kendi güvenlik notundaki '
+                      'kontrendikasyonlarla çelişiyordu. Denetim bitene kadar '
+                      'sayfadaki güvenlik notu geçerlidir.',
+             'orta': 'İlaç etkileşimi, doz ya da belirli gruplar (hamileler, çocuklar, '
+                     'kronik hastalar) için risk var.',
+             'yuksek': 'Zehirli ya da ciddi yan etkileri olan bitkiler. Kültürel ve '
+                       'tarihî önemleri için yer alırlar; kullanım önerisi değildir.'}
+
 def guv_aski(p):
     """Etiketin neden güvence vermediğini sayfada yazar. Boş etiket bırakmak,
     okuyana 'söylenecek bir şey yok' dedirtebilir; sebebini yazmak daha dürüst."""
@@ -524,9 +543,8 @@ FOOT = '''<div class="motif indigo" aria-hidden="true"></div>
   </div>
   <div class="legend">
     <h3>Güvenlik</h3>
-    <div><span class="sf dusuk">Genelde güvenli</span> ölçülü kullanımda</div>
-    <div><span class="sf orta">Dikkat</span> etkileşim ya da doz riski</div>
-    <div><span class="sf yuksek">Yüksek risk</span> zehirli ya da ciddi yan etkili</div>
+''' + ''.join(f'    <div><span class="sf {_k}">{GUV[_k]}</span> {GUV_KISA[_k]}</div>\n'
+                for _k in ('dusuk', 'orta', 'yuksek')).rstrip('\n') + '''
     <div><span class="lg yasak">Türkiye’de yasak</span> ayrı bir etiketle gösterilir</div>
   </div>
 </footer>
@@ -1888,9 +1906,8 @@ yt = """
 <div><dt>Geleneksel</dt><dd>Kullanım kültürel olarak belgelenmiş, ama insan çalışması yok ya da çok az. Bu, bitkinin işe yaramadığı anlamına gelmez; yalnızca bilimin henüz bilmediğini söyler.</dd></div>
 </dl></section>
 <section class="sec"><h2>Güvenlik etiketleri</h2><dl class="meta wide">
-<div><dt>Genelde güvenli</dt><dd>Ölçülü ve geleneksel biçimde kullanıldığında ciddi yan etki bildirilmemiş.</dd></div>
-<div><dt>Dikkat</dt><dd>İlaç etkileşimi, doz ya da belirli gruplar (hamileler, çocuklar, kronik hastalar) için risk var.</dd></div>
-<div><dt>Yüksek risk</dt><dd>Zehirli ya da ciddi yan etkileri olan bitkiler. Kültürel ve tarihî önemleri için yer alırlar; kullanım önerisi değildir.</dd></div>
+""" + ''.join(f'<div><dt>{GUV[_k]}</dt><dd>{GUV_TANIM[_k]}</dd></div>'
+                    for _k in ('dusuk', 'orta', 'yuksek')) + """
 </dl><p>Yasal durum, güvenlik etiketinden ayrı gösterilir: bir bitki yasak olmadan zehirli, zehirli olmadan yasak olabilir.</p></section>
 <section class="sec"><h2>Geleneksel bilgiye yaklaşım</h2><p>Geleneksel kullanımlar, onları yaşatan toplulukların adıyla ve bağlamıyla anlatılır; “Amazon yerlileri” gibi genellemeler yerine Shipibo, Huichol gibi somut adlar kullanılır. Kutsal ve törensel kullanımlar bir tavsiye olarak değil, kültürel bir kayıt olarak yazılır.</p></section>
 """ + GZ_HTML + """<section class="sec"><h2>Nasıl doğrulanıyor</h2><p>Her kayıt bir kişi tarafından hazırlanır""" + ('' if GZ_KISI else '; şu an bağımsız bir uzman ya da eczacı kayıtları gözden geçirmiyor') + """. Bu yüzden her iddia, sayfanın altında listelenen kaynağa bağlanır ve okuyan herkes onu kendisi kontrol edebilir. Tıbbi bilgiler resmî değerlendirmelerden (EMA, NCCIH) ve sistematik derlemelerden alınır; kaynağı olmayan sağlık iddiası yazılmaz. Bir eczacı ya da farmakognozi uzmanı gözden geçirmeye katılırsa adı bu sayfada ve ilgili kayıtlarda belirtilecek.</p></section>
