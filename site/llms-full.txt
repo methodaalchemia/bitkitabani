@@ -8219,7 +8219,7 @@ Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - DSÖ monografı (1999): "Klinik veriyle desteklenen kullanım": yok. Farmakopelerde ve geleneksel sistemlerde: amenore, dismenore, göğüs ve karın ağrısında ağrı kesici, iltihap giderici ve spazm çözücü; baş ağrısı, baş dönmesi, baldır krampları, karaciğer hastalığı ve alerjiler. Günlük en çok 6–15 g kök (paeoniflorin için standardize). Gebelikte kontrendike: geleneksel kayıtlar düşük yaptırıcı etkiye işaret ediyor.
-- Avrupa — monograf yok, kamu açıklaması var: Avrupa İlaç Ajansı 2015’te beyaz şakayık kökü için monograf yerine kamu açıklaması yayımladı: AB’de yeterli kullanım geçmişi ve veri olmadığı için monograf kurulamadı. Çin tıbbının en temel droglarından birinin Avrupa’da resmî yeri yok.
+- Avrupa — monograf yok, kamu açıklaması var: Avrupa İlaç Ajansı 2017’de beyaz şakayık kökü için monograf yerine kamu açıklaması yayımladı: AB’de yeterli kullanım geçmişi ve veri olmadığı için monograf kurulamadı. Çin tıbbının en temel droglarından birinin Avrupa’da resmî yeri yok.
 - Çin — temel drog: Beyaz şakayık kökü (báisháo) Çin tıbbının en eski ve en çok kullanılan droglarından; kan ve karaciğer "besleyici" formüllerin bileşeni. Kökün standardize özütü ("total glucosides of paeony", TGP) Çin’de romatoid artrit için ruhsatlı bir ilaç — ve kanıt bölümündeki meta-analiz buna ait.
 
 ### Hazırlama
@@ -8242,7 +8242,7 @@ Yöresel adlar: Şakayık, beyaz şakayık; Çince báisháo.
 Karıştırma riski: ⚠️ Türkiye’de yabani şakayıklar (Paeonia mascula, P. peregrina, P. tenuifolia) ayrı türlerdir ve bazıları korunur; monograf yalnızca P. lactiflora içindir. "Kırmızı şakayık kökü" (chìsháo) aynı türün işlenmemiş kökü ya da P. veitchii’dir ve Çin tıbbında ayrı bir drogdur.
 
 ### İlginç bilgi
-Çin tıbbının en temel droglarından biri, Avrupa’da resmî bir yere sahip değil: Avrupa İlaç Ajansı 2015’te monograf yerine kamu açıklaması yayımladı. Oysa aynı kökün özütü Çin’de romatoid artrit için ruhsatlı ilaç ve 39 çalışmalık bir meta-analizi var. Bir bitkinin "resmî" durumu kıtaya göre değişiyor — ve Türkiye’de bahçelerde süs için yetişen şakayık ile Çin eczanesindeki báisháo aynı cinsten ayrı türler.
+Çin tıbbının en temel droglarından biri, Avrupa’da resmî bir yere sahip değil: Avrupa İlaç Ajansı 2017’de monograf yerine kamu açıklaması yayımladı. Oysa aynı kökün özütü Çin’de romatoid artrit için ruhsatlı ilaç ve 39 çalışmalık bir meta-analizi var. Bir bitkinin "resmî" durumu kıtaya göre değişiyor — ve Türkiye’de bahçelerde süs için yetişen şakayık ile Çin eczanesindeki báisháo aynı cinsten ayrı türler.
 
 ## Yılankökü (Rauvolfia serpentina (L.) Benth. ex Kurz)
 
