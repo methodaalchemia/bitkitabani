@@ -132,6 +132,8 @@ Q = [
              'monograf, Türkçe ad benzerliği nedeniyle Atropa belladonna L. '
              'ile karıştırılmaması gerektiğini yazıyor',
              'https://titck.gov.tr/storage/Archive/2023/dynamicModulesAttachment/ArctiumlappaL._b3576af0-4bbf-4f6b-b241-57f4f5f604f6.pdf'],
+            ['Dünya Sağlık Örgütü Temel İlaçlar Model Listesi — 23. liste (2023), WHO/MHP/HPS/EML/2023.02; atropin 1.3 (ameliyat öncesi ilaçlar) ve 4.2 (zehirlenmelerde kullanılan özgül maddeler) başlıklarında listeli, 14.1 Oftalmik ilaçlarda tropikamidin tedavi alternatifi olarak geçiyor',
+ 'https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.02'],
         ],
         rel=['banotu', 'tatula', 'adamotu', 'yabanyasemini'],
         en=dict(
