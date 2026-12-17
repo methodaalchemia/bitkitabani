@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://bitkitabani.com/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/katalog/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://bitkitabani.com/katalog/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://bitkitabani.com/kultur/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/kopruler/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/gunun-bitkisi/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yeni/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/gunun-bitkisi/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://bitkitabani.com/yeni/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://bitkitabani.com/hakkinda/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/yontem/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/gizlilik/</loc><lastmod>2026-12-16</lastmod></url>
@@ -412,6 +412,7 @@
   <url><loc>https://bitkitabani.com/stevia/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/stevia-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/mashua/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/mashua-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/trabzonhurmasi/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/trabzonhurmasi-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/kahve/</loc><lastmod>2026-12-17</lastmod><image:image><image:loc>https://bitkitabani.com/img/kahve-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/rehber/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/blog/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/kavram/</loc><lastmod>2026-12-16</lastmod></url>
@@ -836,30 +837,30 @@
   <url><loc>https://bitkitabani.com/hikaye/britanya-alic-cicegi-asla-eve-sokulmazdi/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/hikaye/rusya-ukrayna-belarus-estonya-letonya-litvanya/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/yoreler/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/agri/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/sirnak/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/balikesir/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/manisa/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/hatay/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/bingol/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/tunceli/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/erzurum/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/konya/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/van/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/afyonkarahisar/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/kayseri/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/mersin/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/mersin-1280.jpg</image:loc></image:image></url>
-  <url><loc>https://bitkitabani.com/yore/sanliurfa/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/yore/karaman/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/nigde/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/yore/kirklareli/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/yore/isparta/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/sanliurfa/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/sirnak/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/kayseri/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/bingol/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/manisa/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/balikesir/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/afyonkarahisar/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/erzurum/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/mersin/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/mersin-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/yore/kirklareli/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/agri/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/hatay/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/tunceli/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/konya/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/yore/zonguldak/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/yore/canakkale/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/van/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/yore/nigde/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/toplama-takvimi/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/kurs/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/bulten/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://bitkitabani.com/en/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/en/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://bitkitabani.com/en/about/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://bitkitabani.com/en/abuta/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/abuta-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/acai/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/acai-1280.jpg</image:loc></image:image></url>
@@ -956,7 +957,7 @@
   <url><loc>https://bitkitabani.com/en/camalonga/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/camalonga-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/camucamu/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/camucamu-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/carkifelekmeyvesi/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/carkifelekmeyvesi-1280.jpg</image:loc></image:image></url>
-  <url><loc>https://bitkitabani.com/en/catalog/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://bitkitabani.com/en/catalog/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://bitkitabani.com/en/cay/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/cay-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/cayagaci/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/cayagaci-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/cayirkralicesi/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/cayirkralicesi-1280.jpg</image:loc></image:image></url>
@@ -1224,6 +1225,7 @@
   <url><loc>https://bitkitabani.com/en/javazerdecali/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/javazerdecali-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/kabakcekirdegi/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/kabakcekirdegi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/kagitcicegi/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/kagitcicegi-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/en/kahve/</loc><lastmod>2026-12-17</lastmod><image:image><image:loc>https://bitkitabani.com/img/kahve-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/kakaduerigi/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/kakaduerigi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/kakao/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/kakao-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/kakule/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://bitkitabani.com/img/kakule-1280.jpg</image:loc></image:image></url>

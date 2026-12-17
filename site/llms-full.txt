@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 356 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 357 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11353,3 +11353,39 @@ Karıştırma riski: Hurma (Phoenix dactylifera) ilgisiz bir palmiye; "hurma" ad
 
 ### İlginç bilgi
 Adı üç kere yanıltıyor: hurma değil (abanozgil), Trabzonlu değil (Çinli), "cennet elması" da değil. Türkiye’de yılda otuz altı bin kez aranan bu meyvenin tıpta en iyi bilinen yanı ise kendi adını taşıyan bir hastalık: diospirobezoar, Trabzon hurması mide taşı. Çözümü de tıp literatürüne girmiş — kolalı içecek. Yaprağı ise Japonya’da sağlık çayı, Çin’de inme ilacı adayı; ikisinin de klinik çalışması yok.
+
+## Kahve (Coffea arabica L.)
+
+URL: https://bitkitabani.com/kahve/
+Familya: Rubiaceae · Bölge: Afrika, Anadolu ve Akdeniz, Asya ve Sibirya, Kuzey Amerika · Kullanılan kısım: Kavrulmuş tohumları ("çekirdek"); yeşil (kavrulmamış) tohum özütü takviyelerde
+Bilimsel kanıt: Klinik · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Etiyopya ve Yemen — Sufi gecesi: Coffea arabica Etiyopya’nın güneybatı ormanlarına yerlidir; meyvesi önce yenmiş, 15. yüzyılda Yemen’de Sufi tarikatlarının gece zikirlerinde uyanık kalmak için içecek olarak hazırlanmış. Etiyopya’da kahve töreni (buna) bugün de misafirliğin ve topluluğun ritüeli: çekirdek konuğun önünde kavrulur, üç fincan sırayla sunulur.
+- Osmanlı — kahvehane ve fal: Kahve 16. yüzyılda Yemen’den İstanbul’a geldi; ilk kahvehane 1550’lerde açıldı, ulema tartıştı, yasaklandı, geri geldi ve Osmanlı’nın kamusal alanını kurdu. Türk kahvesi 2013’te UNESCO somut olmayan kültürel miras listesine girdi. Fincan dibindeki telveden fal bakma Anadolu’nun gündelik kehanet ritüeli; "kırk yıl hatırı" deyimi kahvenin toplumsal sözleşmesini söyler.
+- Modern tıp — EFSA ve şemsiye derleme: EFSA 2015 görüşü sağlıklı erişkin için günde 400 mg kafeini (yaklaşık dört fincan filtre kahve), gebelikte 200 mg’ı güvenli üst sınır olarak belirledi; tek seferde 200 mg uyku ve kaygı için eşik. 2017 BMJ şemsiye derlemesi 201 meta-analizi topladı: günde 3–4 fincan tüm nedenlere bağlı ölüm, kalp-damar hastalığı, tip 2 diyabet, karaciğer hastalığı ve bazı kanserlerde düşük riskle ilişkili; zarar gebelikte (düşük doğum ağırlığı, erken doğum, düşük) ve kadınlarda kırık riskinde.
+
+### Hazırlama
+Türk kahvesi: ince öğütülmüş kahve cezvede suyla ısıtılır, kaynatılmadan köpürtülür, telvesiyle servis edilir. Bir fincan Türk kahvesi yaklaşık 50–60 mg, bir büyük filtre kahve 100–150 mg kafein içerir. EFSA üst sınırı: erişkinde günde 400 mg, gebelikte 200 mg. Filtresiz (Türk, French press, cezve) kahve kolesterol yükselten kahveol ve kafestol içerir; kolesterolü yüksek olanlar filtre tercih etmeli.
+
+### Araştırmalar ne gösteriyor
+Kahve, kataloğumuzun en geniş insan verisine sahip bitkisi: 2017 BMJ şemsiye derlemesi 67 sağlık sonlanımında 201 gözlemsel ve 17 girişimsel meta-analizi topladı ve kahvenin "zarardan çok yarar" ile ilişkili olduğunu, en büyük risk düşüşünün günde 3–4 fincanda görüldüğünü bildirdi (tüm nedenlere bağlı ölüm için göreli risk 0,83). Ama derleme açıkça yazıyor: bu ilişkiler gözlemsel, sigara düzeltmesi sonuçları değiştiriyor ve nedensellik için randomize çalışma gerekiyor. EFSA 2015 görüşü kafeinin güvenlik eşiklerini kurdu. Kanıt düzeyi "klinik" — kafeinin farmakolojisi ve güvenlik sınırları yerleşik; kahvenin hastalık önlediği iddiası ise gözlemsel. İkisini ayırıyoruz.
+
+### Güvenlik
+Erişkinde günde 400 mg kafeine kadar (EFSA) güvenli; üstünde çarpıntı, kaygı, uykusuzluk, titreme. Gebelikte günde 200 mg’ı geçmemeli — BMJ derlemesi yüksek tüketimi düşük doğum ağırlığı, erken doğum ve düşükle ilişkilendiriyor. Emzirmede ölçülü. Çocuk ve ergende EFSA günde 3 mg/kg sınırı veriyor. Reflü, mide ülseri, aritmi, panik bozukluğu ve kontrolsüz tansiyonda dikkat. Kemik erimesi riski olan kadınlarda kırık ilişkisi var. Filtresiz kahve LDL kolesterolü yükseltir. Kafein bağımlılık yapar; ani kesmede baş ağrısı ve yorgunluk. Yeşil kahve özütü takviyeleri için bu kayıt kanıt görmüyor. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- CYP1A2 ile etkileşen ilaçlar (siprofloksasin, fluvoksamin, oral kontraseptifler): Bu ilaçlar kafeinin yıkımını yavaşlatır, etkisi ve yan etkisi uzar. Sigara ise tersine hızlandırır.
+- Klozapin, teofilin, lityum: Kafein klozapin ve teofilin düzeyini etkileyebilir; lityum atılımını artırır — kafein alımındaki ani değişiklik lityum düzeyini oynatır.
+- Uyarıcılar ve efedrin: Kafeinle birlikte kalp hızı ve tansiyon yükselir; enerji içecekleri ve sporcu takviyeleriyle üst üste binme riski.
+- Demir preparatları: Kahve demir emilimini azaltır; demir ilacıyla arası en az bir saat olmalı.
+- Levotiroksin: Kahve levotiroksinin emilimini azaltır; ilaç aç karnına, kahve en az yarım saat sonra.
+
+### Doğada
+Nerede yetişir: Etiyopya ve Güney Sudan kökenli; "kahve kuşağı" tropiklerde 600–2000 m. Brezilya, Vietnam, Kolombiya, Etiyopya başlıca üreticiler. Türkiye’de yetişmez.
+Toplama mevsimi: Çalı yılda bir-iki kez beyaz, yasemin kokulu çiçek açar; kırmızı meyveler ("kiraz") 7–9 ayda olgunlaşır; tohum çıkarılıp kurutulur, kavrulur.
+Yöresel adlar: Kahve; Osmanlı’da kahve-i Yemenî. Yöresel ad yok.
+Karıştırma riski: Robusta (C. canephora) daha fazla kafein, daha az aroma. "Kahve" adıyla satılan menengiç kahvesi ve arpa kahvesi kafeinsizdir ve ayrı bitkilerdir. Yeşil kahve özütü takviyeleri kavrulmuş kahveyle aynı şey değildir.
+
+### İlginç bilgi
+Yemen’de Sufilerin gece ibadeti için içtiği, İstanbul’da yasaklanıp kahvehaneyi kuran, UNESCO’nun miras listesine giren içecek — bilimin en çok veri topladığı bitki: 201 meta-analiz, 67 sonlanım, ve hemen hepsi lehine. Ama derleme dürüst: hepsi gözlemsel, kahve içenlerin başka neleri farklı yaptığını kimse tam bilmiyor. Fincanın dibindeki telveden bakılan fal ile epidemiyolojinin ortak yanı, ikisinin de nedenselliği değil örüntüyü okuması.
