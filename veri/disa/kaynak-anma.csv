@@ -1,13 +1,13 @@
 id,bitki,anilan_kaynak,durum,kanit_cumlesi
 isirgan,Isırgan,TİTCK,VAR,TİTCK monografı kalp ya da böbrek yetmezliğine bağlı sıvı tutulumu varsa kullanılmamasını yazıyor; hamilelikte ve emzirirken kullanılmamalı.
 isirgan,Isırgan,EMA,VAR,"EMA yaprağını eklem ağrısı ve idrar söktürücü olarak, kökünü iyi huylu prostat büyümesine bağlı idrar şikâyetleri için geleneksel kullanımda tanır."
-kekik,Kekik,TİTCK,VAR,"TİTCK monografı geniş deri yaralanmalarında, açık yaralarda, yüksek ateşte, dolaşım bozukluklarında, hormona duyarlı kanser türlerinde, endometriyoziste, kanama"
+kekik,Kekik,TİTCK,VAR,"TİTCK monografı geniş deri yaralanmalarında, açık yaralarda, yüksek ateşte, dolaşım bozukluklarında, hormona duyarlı kanser türlerinde,…"
 kekik,Kekik,EMA,VAR,"EMA, kekiği (Thymus vulgaris) balgamlı öksürük için geleneksel bitkisel ilaç olarak tanır."
 adacayi,Adaçayı,TİTCK,VAR,TİTCK monografı 18 yaşından küçüklerde kullanılmasını önermiyor; kan şekerini düşürdüğü için şeker ilacı kullananlarda ilaç dozunun yeniden ayarlanması gerekir.
 adacayi,Adaçayı,EMA,VAR,"EMA, adaçayını (Salvia officinalis) ağız ve boğaz iltihabı ile aşırı terleme için geleneksel kullanımda tanır."
 ihlamur,Ihlamur,TİTCK,VAR,TİTCK monografı lityumla etkileşim bildiriyor.
-ihlamur,Ihlamur,EMA,VAR,"EMA monografisi gebelikte ve emzirirken yeterli veri olmadığı için önermiyor, dört yaşın altındaki çocuklarda soğuk algınlığı için, on iki yaşın altında ise ger"
-papatya,Papatya,TİTCK,VAR,TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini ve yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor; bö
+ihlamur,Ihlamur,EMA,VAR,"EMA monografisi gebelikte ve emzirirken yeterli veri olmadığı için önermiyor, dört yaşın altındaki çocuklarda soğuk algınlığı için, on iki yaşın altında ise gerginlik için kullanılmıyor."
+papatya,Papatya,TİTCK,VAR,TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini ve yeterli veri olmadığı için bu dönemlerde kullanılmasının ö…
 papatya,Papatya,EMA,VAR,"EMA, papatyayı hafif sindirim şikâyetleri, ağız-boğaz iltihabı ve cilt tahrişi için tanır."
 kantaron,Sarı kantaron,TİTCK,VAR,"TİTCK monografı 12 yaşından küçüklerde cilt üzerine, 18 yaşından küçüklerde ağızdan kullanımını önermiyor; gebelikte ve emzirirken kullanılmamalı."
 ebegumeci,Ebegümeci,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
@@ -15,29 +15,29 @@ ebegumeci,Ebegümeci,EMA,VAR,"EMA, ebegümecini ağız-boğaz tahrişi ve kuru �
 melisa,Melisa,TİTCK,VAR,"TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; alkol, yatıştırıcı ilaçlar, şeker ilaçları ve tiroit ilaçlarıyla etkileşir."
 melisa,Melisa,EMA,VAR,"EMA, hafif stres, uyku sorunları ve hafif sindirim şikâyetleri için geleneksel kullanımda tanır."
 biberiye,Biberiye,EMA,VAR,"EMA, biberiyeyi hafif sindirim şikâyetleri ve haricen kas-eklem ağrısı için geleneksel kullanımda tanır."
-lavanta,Lavanta,TİTCK,VAR,TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; aspirin ve varfarin gibi kan sulandırıcılarla ve antiplatelet ilaçlarla birlikte alınmaması 
+lavanta,Lavanta,TİTCK,VAR,TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; aspirin ve varfarin gibi kan sulandırıcılarla ve antiplatelet ilaçl…
 lavanta,Lavanta,EMA,VAR,"EMA, hafif stres ve uyku için geleneksel kullanımda tanır."
-corekotu,Çörek otu,TİTCK,VAR,"TİTCK monografı karaciğer ve böbrek yetmezliğinde kullanılmamasını, altı yaşından küçüklerde önerilmediğini, hamilelikte kullanılmamasını ve emzirirken önerilme"
-kusburnu,Kuşburnu,TİTCK,VAR,"TİTCK monografı diyabet, G6PD eksikliği, hemokromatoz, talasemi ve anemi gibi demir metabolizması bozukluğu olanlarla kalp krizi, orak hücre hastalığı, inme, de"
+corekotu,Çörek otu,TİTCK,VAR,"TİTCK monografı karaciğer ve böbrek yetmezliğinde kullanılmamasını, altı yaşından küçüklerde önerilmediğini, hamilelikte kullanılmaması…"
+kusburnu,Kuşburnu,TİTCK,VAR,"TİTCK monografı diyabet, G6PD eksikliği, hemokromatoz, talasemi ve anemi gibi demir metabolizması bozukluğu olanlarla kalp krizi, orak…"
 kusburnu,Kuşburnu,EMA,YOKLUK BEYANI,"⚠️ Kuşburnu meyvesi için EMA monografı yoktur: elimizdeki tek gül monografı (rosae-flos) Rosa centifolia, R."
-alic,Alıç,TİTCK,VAR,"TİTCK monografı ameliyattan iki hafta önce bırakılmasını yazıyor; yüksek miktarda kullanıldığında uyuşukluk, aritmi, titreme, nefes darlığı ve tansiyon düşüklüğ"
+alic,Alıç,TİTCK,VAR,"TİTCK monografı ameliyattan iki hafta önce bırakılmasını yazıyor; yüksek miktarda kullanıldığında uyuşukluk, aritmi, titreme, nefes darlığı ve tansiyon düşüklüğü yapabilir."
 alic,Alıç,EMA,VAR,"EMA, alıç yaprağı ve çiçeğini geçici, sinirsel kalp şikâyetleri için geleneksel kullanımda tanır."
-meyan,Meyan kökü,TİTCK,VAR,"TİTCK monografı hipertansiyon, böbrek rahatsızlıkları, karaciğer hastalıkları, kalp-damar bozuklukları ve kanda potasyum düşüklüğü durumlarında kullanılmasını ö"
+meyan,Meyan kökü,TİTCK,VAR,"TİTCK monografı hipertansiyon, böbrek rahatsızlıkları, karaciğer hastalıkları, kalp-damar bozuklukları ve kanda potasyum düşüklüğü durumlarında kullanılmasını önermiyor."
 meyan,Meyan kökü,EMA,VAR,"EMA, öksürük ve hafif mide şikâyetleri için geleneksel kullanımda tanır."
 rezene,Rezene,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için emzirirken kullanılmasını önermiyor.
 rezene,Rezene,EMA,VAR,"Estragol içerdiği için EMA, küçük çocuklarda ve gebelikte uzun süreli kullanımı önermez."
 murver,Mürver,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 murver,Mürver,EMA,VAR,"EMA, mürver çiçeğini soğuk algınlığının erken belirtileri için geleneksel kullanımda tanır."
-karahindiba,Karahindiba,TİTCK,VAR,"TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazıyor; karaciğer üzerinde z"
+karahindiba,Karahindiba,TİTCK,VAR,"TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazı…"
 karahindiba,Karahindiba,EMA,VAR,"EMA, yaprağını hafif idrar söktürücü, kökünü hafif sindirim şikâyetleri için geleneksel kullanımda tanır."
 hayit,Hayıt,TİTCK,VAR,TİTCK monografı östrojene duyarlı kanser geçirmiş ya da geçirmekte olanların hekime danışmadan kullanmamasını yazıyor.
 hayit,Hayıt,EMA,VAR,EMA bu kullanımı “iyi yerleşmiş” kabul eder.
 sakiz,Sakız ağacı,TİTCK,VAR,"TİTCK monografı 18 yaşından küçüklerde ağızdan, 12 yaşından küçüklerde cilt üzerine kullanılmamasını; hamilelikte ve emzirirken kullanılmamasını yazıyor."
 sakiz,Sakız ağacı,EMA,VAR,"EMA, damla sakızını hafif hazımsızlık ve küçük yaraların iyileşmesi için geleneksel kullanımda tanır."
 ardic,Ardıç,EMA,VAR,"EMA, kozalağını hafif idrar söktürücü ve sindirim için geleneksel kullanımda tanır."
-pelin,Pelin,TİTCK,VAR,"TİTCK monografı safra taşı ve safra salgısı sorunu olanlarda, safra kanalı tıkanıklığında, kolanjitte ve karaciğer hastalıklarında kullanımının kontrendike oldu"
+pelin,Pelin,TİTCK,VAR,"TİTCK monografı safra taşı ve safra salgısı sorunu olanlarda, safra kanalı tıkanıklığında, kolanjitte ve karaciğer hastalıklarında kull…"
 pelin,Pelin,EMA,VAR,"EMA, acı pelini iştahsızlık ve hazımsızlık için geleneksel kullanımda tanır."
-maca,Maca,TİTCK,VAR,"TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı has"
+maca,Maca,TİTCK,VAR,"TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyo…"
 unadegato,Kedi tırnağı,TİTCK,VAR,TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor.
 unadegato,Kedi tırnağı,EMA,VAR,EMA değerlendirme raporu Avrupa için monografi kuramadı; yani ortak kabul görmüş tek bir doz yok.
 unadegato,Kedi tırnağı,DSÖ,VAR,DSÖ monografı kapsül için günde iki–üç kez 300–500 mg veriyor.
@@ -46,16 +46,16 @@ nane,Nane,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikt
 nane,Nane,EMA,VAR,EMA nane yaprağını hazımsızlık ve gaz için geleneksel kullanımda tanır.
 zeytin,Zeytin yaprağı,TİTCK,VAR,TİTCK monografı kalp hastalığı ya da böbrek yetmezliği olanların kullanmamasını yazıyor; hamilelikte ve emzirirken önerilmiyor.
 zeytin,Zeytin yaprağı,EMA,VAR,EMA zeytin yaprağını hafif sistolik hipertansiyonda geleneksel kullanımda tanır.
-nar,Nar,TİTCK,VAR,"TİTCK monografı gövde kabuğu ve kökün alkaloit taşıdığını, yüksek dozda kusma, baş dönmesi, görme bozukluğu ve solunum güçlüğü yapabileceğini yazıyor; geçici gö"
-yarpuz,Yarpuz,EMA,YOKLUK BEYANI,"⚠️ Yarpuz (Mentha pulegium) için EMA monografı yoktur; aynı cinsten olan nanenin (Mentha × piperita) monografı ve dozu bu bitkiye uygulanamaz, çünkü yarpuz pule"
-civanpercemi,Civanperçemi,TİTCK,VAR,"TİTCK monografı ameliyattan iki hafta önce bırakılmasını, hamilelikte ve emzirirken önerilmediğini yazıyor; antiplatelet ilaçlar, kan sulandırıcılar ve lityumla"
+nar,Nar,TİTCK,VAR,"TİTCK monografı gövde kabuğu ve kökün alkaloit taşıdığını, yüksek dozda kusma, baş dönmesi, görme bozukluğu ve solunum güçlüğü yapabileceğini yazıyor; geçici görme kaybı birkaç hafta sürebiliyor."
+yarpuz,Yarpuz,EMA,YOKLUK BEYANI,"⚠️ Yarpuz (Mentha pulegium) için EMA monografı yoktur; aynı cinsten olan nanenin (Mentha × piperita) monografı ve dozu bu bitkiye uygulanamaz, çünkü yarpuz pulegon taşır ve nane taşımaz."
+civanpercemi,Civanperçemi,TİTCK,VAR,"TİTCK monografı ameliyattan iki hafta önce bırakılmasını, hamilelikte ve emzirirken önerilmediğini yazıyor; antiplatelet ilaçlar, kan sulandırıcılar ve lityumla etkileşir."
 civanpercemi,Civanperçemi,EMA,VAR,"EMA, civanperçemini iştahsızlık, hazımsızlık, adet sancısı ve küçük yaralar için geleneksel kullanımda tanır."
 okseotu,Ökse otu,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 okseotu,Ökse otu,EMA,YOKLUK BEYANI,"⚠️ EMA bu tür için monograf kabul etmemiş, yerine bir kamuoyu açıklaması (public statement) yayımlamıştır; dolayısıyla AB düzeyinde tanımlanmış bir doz yoktur."
-hatmi,Hatmi,TİTCK,VAR,"TİTCK monografı hamilelikte ve emzirirken önerilmediğini, ameliyattan iki hafta önce bırakılmasını ve kan pıhtılaşmasını azaltan ilaçlarla etkileştiğini yazıyor"
+hatmi,Hatmi,TİTCK,VAR,"TİTCK monografı hamilelikte ve emzirirken önerilmediğini, ameliyattan iki hafta önce bırakılmasını ve kan pıhtılaşmasını azaltan ilaçlarla etkileştiğini yazıyor."
 hatmi,Hatmi,EMA,VAR,EMA hatmi kökünü ağız-boğaz tahrişi ve kuru öksürük için geleneksel kullanımda tanır.
 sarimsak,Sarımsak,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
-sarimsak,Sarımsak,EMA,VAR,"EMA monografı taze sarımsak için ölçü vermiyor dozlar toz ve ekstre üzerinden: damar sertliğinden korunmada günde 900–1.380 mg toz, 3–5 doza bölünerek; soğuk al"
+sarimsak,Sarımsak,EMA,VAR,"EMA monografı taze sarımsak için ölçü vermiyor dozlar toz ve ekstre üzerinden: damar sertliğinden korunmada günde 900–1.380 mg toz, 3…"
 sarimsak,Sarımsak,NCCIH,VAR,NCCIH bu etkilerin küçük olduğunu belirtir.
 cemen,Çemen otu,EMA,VAR,EMA tohumunu iştahsızlık ve hafif cilt iltihabı için geleneksel kullanımda tanır.
 cemen,Çemen otu,NCCIH,VAR,Bazı çalışmalarda kan şekerinde düşüş görülmüştür; NCCIH kanıtın kesin olmadığını belirtir.
@@ -69,22 +69,22 @@ altinkok,Altın kök,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için
 altinkok,Altın kök,EMA,VAR,"EMA monografında çay yok ölçü kuru ekstre üzerinden: tek doz 144–200 mg (DER 1,5–5:1), günde 1–2 kez, günlük toplam 144–400 mg."
 altinkok,Altın kök,NCCIH,VAR,Yorgunluk ve hafif depresyon üzerine küçük kontrollü çalışmalar vardır; NCCIH kanıtın yetersiz olduğunu belirtir.
 kenevir,Kenevir,EMA,YOKLUK BEYANI,"⚠️ EMA bu tür için monograf kabul etmemiş, yerine bir kamuoyu açıklaması (public statement) yayımlamıştır; dolayısıyla AB düzeyinde tanımlanmış bir doz yoktur."
-cay,Çay,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar bozukluklarında, hipertiroidide, böbrek iltihabında, uykusuzl"
-cay,Çay,EMA,VAR,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 "
+cay,Çay,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar bozukluklarında, hipertiroidide, böb…"
+cay,Çay,EMA,VAR,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 kez, gerekirse 5 keze kadar."
 isgin,Işgın,EMA,VAR,EMA akrabası Çin raventi (Rheum palmatum) kökünü kısa süreli kabızlık için tanır.
 zerdecal,Zerdeçal,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 zerdecal,Zerdeçal,EMA,VAR,"EMA monografı çay için 0,5–1 g kıyılmış rizomu 150 ml kaynar suda, günde 2–3 kez veriyor."
 zerdecal,Zerdeçal,NCCIH,VAR,Bazı küçük çalışmalarda diz kireçlenmesi ağrısında fayda görülmüştür; NCCIH çoğu iddia için kanıtın zayıf olduğunu belirtir.
-ginseng,Ginseng,TİTCK,VAR,"TİTCK monografı ameliyattan yedi gün önce bırakılmasını yazıyor; yüksek dozda uzun süre kullanıldığında hipertansiyon, uykusuzluk, sinirlilik, çökkünlük, kas se"
+ginseng,Ginseng,TİTCK,VAR,"TİTCK monografı ameliyattan yedi gün önce bırakılmasını yazıyor; yüksek dozda uzun süre kullanıldığında hipertansiyon, uykusuzluk, sinirlilik, çökkünlük, kas sertliği ve ödem görülebilir."
 ginseng,Ginseng,EMA,VAR,"EMA monografı beyaz ginseng için kaynatma veriyor: 1.000–2.000 mg kıyılmış kök 150 ml suda, günde 2–3 kez."
 ginseng,Ginseng,NCCIH,VAR,Bazı çalışmalarda kan şekeri ve bağışıklık üzerinde küçük etkiler bulunmuştur; NCCIH kanıtın sınırlı olduğunu belirtir.
-guarana,Guaraná,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar hastalıklarında ve hipertiroidide kullanılmamasını yazıyor; d"
+guarana,Guaraná,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar hastalıklarında ve hipertiroidide ku…"
 guarana,Guaraná,EMA,VAR,"EMA monografı tek dozu 450 mg toz guaraná tohumu, günde 5 keze kadar veriyor; bu, günde en çok 2.250 mg eder."
 acai,Açaí,NCCIH,VAR,"NCCIH, kilo verme ve diğer sağlık iddiaları için güvenilir kanıt bulunmadığını belirtir."
 ekinezya,Ekinezya,TİTCK,VAR,TİTCK monografı sindirim şikâyetleri ve tansiyon düşüklüğü gibi istenmeyen etkilere yol açabildiğini; hamilelikte ve emzirirken önerilmediğini yazıyor.
 ekinezya,Ekinezya,EMA,VAR,EMA E.
 ekinezya,Ekinezya,NCCIH,VAR,"NCCIH’e göre soğuk algınlığını önlemede ya da kısaltmada küçük bir etkisi olabilir, ama sonuçlar tutarsızdır."
-karayilan,Karayılan otu,TİTCK,VAR,"TİTCK monografı hamilelikte ve emzirirken kullanılmamasını, meme kanseri olanların ancak hekim denetiminde kullanmasını yazıyor; seyrek de olsa karaciğer toksis"
+karayilan,Karayılan otu,TİTCK,VAR,"TİTCK monografı hamilelikte ve emzirirken kullanılmamasını, meme kanseri olanların ancak hekim denetiminde kullanmasını yazıyor; seyrek…"
 karayilan,Karayılan otu,EMA,VAR,"EMA, kök ekstresini sıcak basması gibi menopoz belirtileri için iyi yerleşmiş kullanımda tanır."
 karayilan,Karayılan otu,NCCIH,VAR,NCCIH çalışmaların sonuçlarının tutarsız olduğunu belirtir.
 cucepalmiye,Cüce palmiye,TİTCK,VAR,"TİTCK monografı karaciğer hastalarında kullanılmamasını, ameliyattan iki hafta önce bırakılmasını ve katarakt ameliyatında kullanılmamasını yazıyor."
@@ -96,38 +96,38 @@ kediotu,Kediotu,TİTCK,VAR,"TİTCK monografı hamilelikte ve emzirirken güvenli
 kediotu,Kediotu,EMA,VAR,EMA kediotu kökünü hafif sinirsel gerginlik ve uyku sorunları için iyi yerleşmiş kullanımda tanır.
 ginkgo,Ginkgo,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 ginkgo,Ginkgo,EMA,VAR,EMA standart ginkgo yaprağı ekstresini yaşa bağlı hafif bilişsel gerilemede tanır.
-aloe,Aloe vera,TİTCK,VAR,"TİTCK monografı hamilelikte ve emzirirken kullanılmamasını, 12 yaşından küçüklerde kullanılmamasını yazıyor; böbrek bozukluğu olanlar olası elektrolit dengesizl"
+aloe,Aloe vera,TİTCK,VAR,"TİTCK monografı hamilelikte ve emzirirken kullanılmamasını, 12 yaşından küçüklerde kullanılmamasını yazıyor; böbrek bozukluğu olanlar olası elektrolit dengesizliğine karşı dikkatli olmalı."
 tarcin,Tarçın,TİTCK,VAR,TİTCK monografı ameliyattan iki hafta önce bırakılmasını ve şeker ilaçlarıyla etkileştiğini yazıyor; hamilelikte ve emzirirken önerilmiyor.
 tarcin,Tarçın,EMA,VAR,"EMA monografı çay için 0,5–1 g kıyılmış kabuğu günde 4 keze kadar veriyor; su miktarını belirtmiyor."
-tarcin,Tarçın,NCCIH,VAR,Kan şekeri üzerine çok sayıda küçük çalışma vardır; sonuçlar tutarsızdır ve NCCIH tarçının herhangi bir hastalıkta işe yaradığına dair kanıtın yetersiz olduğunu
-karanfil,Karanfil,TİTCK,VAR,"TİTCK monografı yüksek miktarda kullanımın genotoksik ve kanserojen etki gösterebileceğini; merkezi sinir sistemi baskılanması, idrar yolu bozuklukları, asidoz,"
+tarcin,Tarçın,NCCIH,VAR,Kan şekeri üzerine çok sayıda küçük çalışma vardır; sonuçlar tutarsızdır ve NCCIH tarçının herhangi bir hastalıkta işe yaradığına dair kanıtın yetersiz olduğunu belirtir.
+karanfil,Karanfil,TİTCK,VAR,"TİTCK monografı yüksek miktarda kullanımın genotoksik ve kanserojen etki gösterebileceğini; merkezi sinir sistemi baskılanması, idrar y…"
 karanfil,Karanfil,EMA,VAR,EMA karanfil yağını ağız ve boğaz iltihabı ile diş ağrısında geleneksel kullanımda tanır.
-okaliptus,Okaliptüs,TİTCK,VAR,"TİTCK monografı sindirim yolu ve safra kesesi iltihaplarında ve ciddi karaciğer hastalığında içten kullanılmamasını; hamilelikte, emzirirken ve 12 yaşından küçü"
+okaliptus,Okaliptüs,TİTCK,VAR,"TİTCK monografı sindirim yolu ve safra kesesi iltihaplarında ve ciddi karaciğer hastalığında içten kullanılmamasını; hamilelikte, emzirirken ve 12 yaşından küçüklerde içten kullanılmamasını yazıyor."
 okaliptus,Okaliptüs,EMA,VAR,EMA okaliptüs yağını soğuk algınlığında öksürüğü hafifletmek için geleneksel kullanımda tanır.
 ashwagandha,Ashwagandha,EMA,YOKLUK BEYANI,"⚠️ EMA bu tür için monograf kabul etmemiş, yerine bir kamuoyu açıklaması (public statement) yayımlamıştır; dolayısıyla AB düzeyinde tanımlanmış bir doz yoktur."
 ashwagandha,Ashwagandha,NCCIH,VAR,"NCCIH çalışmaların küçük ve kısa olduğunu, uzun süreli güvenliğin bilinmediğini belirtir."
 keciboynuzu,Keçiboynuzu,TİTCK,VAR,TİTCK monografı yeterli veri bulunmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
-sinameki,Sinameki,TİTCK,VAR,"TİTCK monografı ayrıca şunları yazıyor: bağırsak tıkanıklığında, iltihaplı bağırsak hastalıklarında (Crohn, ülseratif kolit), apandisitte ve elektrolit eksikliğ"
+sinameki,Sinameki,TİTCK,VAR,"TİTCK monografı ayrıca şunları yazıyor: bağırsak tıkanıklığında, iltihaplı bağırsak hastalıklarında (Crohn, ülseratif kolit), apandisit…"
 sinameki,Sinameki,EMA,VAR,EMA sinameki yaprağı ve meyvesini ara sıra görülen kabızlığın kısa süreli tedavisinde iyi yerleşmiş kullanımda tanır.
-mersin,Mersin,TİTCK,VAR,"TİTCK monografı ciddi karaciğer hastalığı, safra kanalı ya da sindirim yolunda iltihabi hastalık varsa içten kullanılmamasını yazıyor; hamilelikte ve emzirirken"
-enginar,Enginar,TİTCK,VAR,"TİTCK monografı safra kanalı tıkanıklığı, kolanjit, safra taşı ve karaciğer hastalığı olanların hekim denetiminde kullanmasını yazıyor; hamilelikte ve emzirirke"
+mersin,Mersin,TİTCK,VAR,"TİTCK monografı ciddi karaciğer hastalığı, safra kanalı ya da sindirim yolunda iltihabi hastalık varsa içten kullanılmamasını yazıyor; hamilelikte ve emzirirken önerilmiyor."
+enginar,Enginar,TİTCK,VAR,"TİTCK monografı safra kanalı tıkanıklığı, kolanjit, safra taşı ve karaciğer hastalığı olanların hekim denetiminde kullanmasını yazıyor; hamilelikte ve emzirirken önerilmiyor."
 enginar,Enginar,EMA,VAR,EMA enginar yaprağını hafif hazımsızlık ve şişkinlikte geleneksel kullanımda tanır.
 devedikeni,Deve dikeni,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 devedikeni,Deve dikeni,EMA,VAR,Tohumdaki silimarin karaciğer üzerine çok çalışılmıştır; EMA hafif hazımsızlıkta geleneksel kullanımda tanır.
-altinmuhur,Altınmühür,TİTCK,VAR,"TİTCK monografı böbrek rahatsızlığında ve midede akut iltihap varken kullanılmamasını; hipertansiyon, glokom, diyabet ve kalp hastalarının kullanmadan önce heki"
+altinmuhur,Altınmühür,TİTCK,VAR,"TİTCK monografı böbrek rahatsızlığında ve midede akut iltihap varken kullanılmamasını; hipertansiyon, glokom, diyabet ve kalp hastalarının kullanmadan önce hekime danışmasını yazıyor."
 altinmuhur,Altınmühür,NCCIH,VAR,Altınmühürün kendisiyle yapılmış insan çalışması çok azdır; NCCIH soğuk algınlığı dahil hiçbir kullanım için güvenilir kanıt olmadığını belirtir.
 ayiuzumu,Ayı üzümü,EMA,VAR,"EMA ayı üzümü yaprağını hafif idrar yolu enfeksiyonu belirtilerinde, hekim enfeksiyonu dışladıktan sonra kısa süreli geleneksel kullanımda tanır."
 kirmizikaraagac,Kırmızı karaağaç,FDA,VAR,"ABD FDA, kaygan karaağacı reçetesiz boğaz yatıştırıcısı olarak kabul eder."
 kankoku,Kan kökü,FDA,VAR,ABD FDA bu ürünlere karşı tüketicileri uyarmıştır.
-dagcayi,Dağ çayı,EMA,VAR,"EMA dağ çayını soğuk algınlığına bağlı öksürüğü ve hafif mide-bağırsak şikâyetlerini rahatlatmada geleneksel kullanımda tanır; bu tanıma klinik çalışmaya değil,"
+dagcayi,Dağ çayı,EMA,VAR,"EMA dağ çayını soğuk algınlığına bağlı öksürüğü ve hafif mide-bağırsak şikâyetlerini rahatlatmada geleneksel kullanımda tanır; bu tanıma klinik çalışmaya değil, uzun kullanım geçmişine dayanır."
 atkestanesi,At kestanesi,EMA,VAR,EMA standart ekstreyi bu kullanımda tanır.
 ceviz,Ceviz,EMA,VAR,Yaprak için kanıt daha zayıftır; EMA ceviz yaprağını yalnızca hafif cilt iltihaplarında ve aşırı terlemede dıştan geleneksel kullanımda tanır.
 anason,Anason,EMA,VAR,"EMA anason meyvesini hafif hazımsızlık, şişkinlik ve gaz ile soğuk algınlığına bağlı öksürükte geleneksel kullanımda tanır."
 sogut,Söğüt,EMA,VAR,EMA kabuğu kısa süreli bel ağrısında tanır.
 pasiflora,Çarkıfelek,EMA,VAR,EMA çarkıfeleği hafif stres belirtileri ve uykuya dalmaya yardım için geleneksel kullanımda tanır.
 gotukola,Gotu kola,EMA,VAR,EMA gotu kolayı küçük yaraların iyileşmesine yardım için dıştan geleneksel kullanımda tanır.
-hamamelis,Cadı fındığı,EMA,VAR,"EMA cadı fındığının yaprağını, kabuğunu ve damıtılmış suyunu hafif cilt iltihapları, küçük yaralar, cilt kuruluğu ve hemoroidin kaşıntı ve yanmasında geleneksel"
-sassafras,Sassafras,FDA,YOK,Safrol hayvanlarda karaciğer kanserine yol açtığı için ABD Gıda ve İlaç Dairesi (FDA) 1960’ta gıdalarda kullanımını yasakladı; bugün kök birası yapay tatlandırı
+hamamelis,Cadı fındığı,EMA,VAR,"EMA cadı fındığının yaprağını, kabuğunu ve damıtılmış suyunu hafif cilt iltihapları, küçük yaralar, cilt kuruluğu ve hemoroidin kaşıntı ve yanmasında geleneksel kullanımda tanır."
+sassafras,Sassafras,FDA,VAR,…anlarda karaciğer kanserine yol açtığı için ABD Gıda ve İlaç Dairesi (FDA) 1960’ta gıdalarda kullanımını yasakladı; bugün kök birası yapay tatlandırıcı ya da safrolü çıkarılmış ekstreyle yapılır.
 mayiselmasi,Mayıs elması,DSÖ,VAR,"Yarı sentetik türevi etoposid, Dünya Sağlık Örgütü’nün temel ilaçlar listesindeki kemoterapi ilaçlarındandır."
 ormangulu,Ormangülü,Baytop,VAR,Baytop’a göre özellikle taze bal zehirlenme yapar; eskimiş ya da kaynatılmış ballarda zehirlenme görülmemiştir.
 baldiran,Baldıran,Baytop,VAR,"Baytop’a göre alkaloit otsu kısımda binde birkaç, meyvede ise yüzde bir kadardır."
@@ -139,198 +139,198 @@ hus,Huş ağacı,EMA,VAR,EMA 12 yaşından küçüklerde kullanılmasını öner
 mese,Meşe,EMA,VAR,"EMA, 18 yaş altında, hamilelikte ve emzirirken kullanılmasını önermez."
 disbudak,Dişbudak,EMA,VAR,"EMA değerlendirme raporuna göre bütün kaynaklar, iddia edilen kullanımlar için etkinliğin belgelenmediğinde birleşir; kullanım yalnızca uzun geleneğe dayanır."
 minecicegi,Mine çiçeği,EMA,YOKLUK BEYANI,EMA monografı yoktur; doz önerisi verilemez.
-ejderkani,Ejder kanı,EMA,YOK,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
-ejderkani,Ejder kanı,NCCIH,YOK,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
-badem,Badem,EMA,YOK,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
-badem,Badem,NCCIH,YOK,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
-antepfistigi,Antep fıstığı,EMA,YOK,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
-antepfistigi,Antep fıstığı,NCCIH,YOK,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
-mercimek,Mercimek,EMA,YOK,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
-mercimek,Mercimek,NCCIH,YOK,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
-arpa,Arpa,EMA,YOK,"Avrupa İlaç Ajansı’nın monografı ve NCCIH sayfası yoktur, ama arpa bu dört bitki arasında düzenleyici onaylı sağlık beyanı olan tek bitkidir."
-arpa,Arpa,NCCIH,YOK,"Avrupa İlaç Ajansı’nın monografı ve NCCIH sayfası yoktur, ama arpa bu dört bitki arasında düzenleyici onaylı sağlık beyanı olan tek bitkidir."
-sarmasik,Sarmaşık,TİTCK,VAR,"Türkiye resmî liste TİTCK Tıbbi Bitki Listesi’nde yaprağıyla yer alıyor; monograf kullanılan kısmı ""yapraklar"" diye veriyor ve güvenlilik uyarılarını ayrı bölüm"
-sarmasik,Sarmaşık,EMA,VAR,"İki yaşın altındaki çocuklarda kullanılmaz: Avrupa İlaç Ajansı monografı bunu kontrendikasyon olarak yazıyor, gerekçe balgam söktürücülerin solunum belirtilerin"
+ejderkani,Ejder kanı,EMA,YOKLUK BEYANI,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
+ejderkani,Ejder kanı,NCCIH,YOKLUK BEYANI,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
+badem,Badem,EMA,YOKLUK BEYANI,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
+badem,Badem,NCCIH,YOKLUK BEYANI,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
+antepfistigi,Antep fıstığı,EMA,YOKLUK BEYANI,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
+antepfistigi,Antep fıstığı,NCCIH,YOKLUK BEYANI,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
+mercimek,Mercimek,EMA,YOKLUK BEYANI,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
+mercimek,Mercimek,NCCIH,YOKLUK BEYANI,Resmî bir hazırlama şekli yoktur: ne Avrupa İlaç Ajansı’nın monografı ne de NCCIH sayfası vardır.
+arpa,Arpa,EMA,YOKLUK BEYANI,"Avrupa İlaç Ajansı’nın monografı ve NCCIH sayfası yoktur, ama arpa bu dört bitki arasında düzenleyici onaylı sağlık beyanı olan tek bitkidir."
+arpa,Arpa,NCCIH,YOKLUK BEYANI,"Avrupa İlaç Ajansı’nın monografı ve NCCIH sayfası yoktur, ama arpa bu dört bitki arasında düzenleyici onaylı sağlık beyanı olan tek bitkidir."
+sarmasik,Sarmaşık,TİTCK,VAR,"Türkiye resmî liste TİTCK Tıbbi Bitki Listesi’nde yaprağıyla yer alıyor; monograf kullanılan kısmı ""yapraklar"" diye veriyor ve güvenlilik uyarılarını ayrı bölümde sıralıyor."
+sarmasik,Sarmaşık,EMA,VAR,"İki yaşın altındaki çocuklarda kullanılmaz: Avrupa İlaç Ajansı monografı bunu kontrendikasyon olarak yazıyor, gerekçe balgam söktürücülerin solunum belirtilerini ağırlaştırma riski."
 karniyarik,Karnıyarık otu,TİTCK,VAR,TİTCK monografı diyabet ve tiroit hastalarının kullanmaması gerektiğini yazıyor.
-karniyarik,Karnıyarık otu,EMA,VAR,Avrupa kabızlıkta onaylı kullanım Avrupa İlaç Ajansı tohumu ve tohum kabuğunu ayrı monograflarla aldı ve her ikisinde de alışkanlık hâline gelmiş kabızlık endik
-asmayapragi,Asma yaprağı,TİTCK,VAR,"TİTCK monografı, tıbbi kullanım sırasında hekime başvurulmasını gerektiren durumları ayrıca sayıyor: ciltte iltihap, tromboflebit ya da deri altı sertleşme, şid"
+karniyarik,Karnıyarık otu,EMA,VAR,"Avrupa kabızlıkta onaylı kullanım Avrupa İlaç Ajansı tohumu ve tohum kabuğunu ayrı monograflarla aldı ve her ikisinde de alışkanlık hâline gelmiş kabızlık endikasyonunu ""iyi bilinen…"
+asmayapragi,Asma yaprağı,TİTCK,VAR,"TİTCK monografı, tıbbi kullanım sırasında hekime başvurulmasını gerektiren durumları ayrıca sayıyor: ciltte iltihap, tromboflebit ya da…"
 asmayapragi,Asma yaprağı,EMA,VAR,Avrupa bacak dolaşımı Avrupa İlaç Ajansı monografı yaprağı iki kategoride birden ele alıyor.
-acibiber,Acı biber,TİTCK,VAR,"TİTCK ayrıca ülser, mide iltihabı ve kronik bağırsak iltihabında kaçınılmasını, bitki tozu ve ekstresinin solunmamasını istiyor; eldiven lateksine alerjisi olan"
-acibiber,Acı biber,EMA,VAR,"Avrupa kas ağrısında deri üstü kullanım Avrupa İlaç Ajansı monografı 2011’de kabul edildi ve endikasyonu ""iyi bilinen kullanım"" başlığına koydu: bel ağrısı gibi"
+acibiber,Acı biber,TİTCK,VAR,"TİTCK ayrıca ülser, mide iltihabı ve kronik bağırsak iltihabında kaçınılmasını, bitki tozu ve ekstresinin solunmamasını istiyor; eldive…"
+acibiber,Acı biber,EMA,VAR,"Avrupa kas ağrısında deri üstü kullanım Avrupa İlaç Ajansı monografı 2011’de kabul edildi ve endikasyonu ""iyi bilinen kullanım"" başlığına koydu: bel ağrısı gibi kas ağrılarının giderilmesi."
 barutagaci,Barut ağacı,TİTCK,VAR,TİTCK ayrıca bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.
 barutagaci,Barut ağacı,EMA,VAR,"EMA barut ağacı kabuğunu ""iyi bilinen kullanım"" sayıyor."
 ravent,Ravent,TİTCK,VAR,TİTCK ayrıca ağızdan uzun süreli yüksek dozda karaciğer toksisitesi bildiriyor.
-ravent,Ravent,EMA,VAR,"Durum barut ağacındakiyle aynı ve aynı nedenle: EMA ravent kökünü ""iyi bilinen kullanım"" sayıyor, ama kronik kabızlıkta reçetesiz ürünleri değerlendiren 2021 ta"
+ravent,Ravent,EMA,VAR,"Durum barut ağacındakiyle aynı ve aynı nedenle: EMA ravent kökünü ""iyi bilinen kullanım"" sayıyor, ama kronik kabızlıkta reçetesiz ürünleri değerlendiren 2021 tarihli sistematik derl…"
 seytanpencesi,Şeytanpençesi,TİTCK,VAR,TİTCK bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.
 seytanpencesi,Şeytanpençesi,EMA,VAR,Şimdiye kadarki örneklerde EMA bağımsız derlemelerden daha cömertti; burada tersi.
 karakafesotu,Karakafesotu,TİTCK,VAR,TİTCK monografının gerekçesi açık: pirolizidin alkaloitleri hepatotoksik etkilidir ve tekrarlanan düşük dozları tümör oluşumunu tetiklemektedir.
 karakafesotu,Karakafesotu,EMA,VAR,EMA da endikasyonu klinik kanıta değil uzun kullanıma dayandırıyor.
-guneyafrikasardunyasi,Güney Afrika sardunyası,TİTCK,VAR,Hem EMA hem TİTCK monografı bunu ayrı bir madde olarak yazıyor: karaciğer toksisitesi belirtileri ortaya çıkarsa kullanım derhal durdurulmalı ve hekime başvurul
-guneyafrikasardunyasi,Güney Afrika sardunyası,EMA,VAR,Hem EMA hem TİTCK monografı bunu ayrı bir madde olarak yazıyor: karaciğer toksisitesi belirtileri ortaya çıkarsa kullanım derhal durdurulmalı ve hekime başvurul
+guneyafrikasardunyasi,Güney Afrika sardunyası,TİTCK,VAR,Hem EMA hem TİTCK monografı bunu ayrı bir madde olarak yazıyor: karaciğer toksisitesi belirtileri ortaya çıkarsa kullanım derhal durdurulmalı ve hekime başvurulmalıdır.
+guneyafrikasardunyasi,Güney Afrika sardunyası,EMA,VAR,Hem EMA hem TİTCK monografı bunu ayrı bir madde olarak yazıyor: karaciğer toksisitesi belirtileri ortaya çıkarsa kullanım derhal durdurulmalı ve hekime başvurulmalıdır.
 gumusdugme,Gümüş düğme,TİTCK,VAR,"TİTCK monografı kullanım sırasında ağız ülserleri ve mide-bağırsak şikâyetleri görülebileceğini yazıyor; ağız ülseri gümüş düğmeye özgü, bilinen bir etkidir."
-gumusdugme,Gümüş düğme,EMA,VAR,"Avrupa migren önleme Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: ciddi durumlar hekim tarafından dış"
-cayagaci,Çay ağacı,TİTCK,VAR,"Hem EMA hem TİTCK monografı bunu açıkça yazıyor: TİTCK ""dahilen veya inhalasyon yoluyla kullanılmamalıdır"" diyor, EMA ağız içi endikasyonunda bile ""yutulmamalı"""
-cayagaci,Çay ağacı,EMA,VAR,"Hem EMA hem TİTCK monografı bunu açıkça yazıyor: TİTCK ""dahilen veya inhalasyon yoluyla kullanılmamalıdır"" diyor, EMA ağız içi endikasyonunda bile ""yutulmamalı"""
-cayagaci,Çay ağacı,Phytotherapy Research,DOĞRULANAMAZ,Phytotherapy Research dergisinde 2026’da yayımlanan sistematik derleme ve meta-analiz yedi klinik çalışmayı (445 hasta) topluyor ve havuzlanmış sonucu şu: çay a
-atkuyrugu,At kuyruğu,TİTCK,VAR,"TİTCK monografı ayrıca yüksek tansiyonu, büyük deri yaraları, nedeni bilinmeyen akut deri yaraları, yüksek ateşi ve enfeksiyöz hastalığı olanların kullanmadan ö"
-atkuyrugu,At kuyruğu,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak i"
+gumusdugme,Gümüş düğme,EMA,VAR,"Avrupa migren önleme Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: ciddi durumlar hekim tarafından dışlandıktan…"
+cayagaci,Çay ağacı,TİTCK,VAR,"Hem EMA hem TİTCK monografı bunu açıkça yazıyor: TİTCK ""dahilen veya inhalasyon yoluyla kullanılmamalıdır"" diyor, EMA ağız içi endikasyonunda bile ""yutulmamalı"" koşulunu koruyor."
+cayagaci,Çay ağacı,EMA,VAR,"Hem EMA hem TİTCK monografı bunu açıkça yazıyor: TİTCK ""dahilen veya inhalasyon yoluyla kullanılmamalıdır"" diyor, EMA ağız içi endikasyonunda bile ""yutulmamalı"" koşulunu koruyor."
+cayagaci,Çay ağacı,Phytotherapy Research,DOĞRULANAMAZ,Phytotherapy Research dergisinde 2026’da yayımlanan sistematik derleme ve meta-analiz yedi klinik çalışmayı (445 hasta) topluyor ve havuzlanmış sonucu…
+atkuyrugu,At kuyruğu,TİTCK,VAR,"TİTCK monografı ayrıca yüksek tansiyonu, büyük deri yaraları, nedeni bilinmeyen akut deri yaraları, yüksek ateşi ve enfeksiyöz hastalığı olanların kullanmadan önce hekime danışmasını istiyor."
+atkuyrugu,At kuyruğu,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak idrar mikta…"
 kabakcekirdegi,Kabak çekirdeği,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı kullanılan kısmı ""tohum, sabit yağı"" diye veriyor."
-kabakcekirdegi,Kabak çekirdeği,EMA,VAR,"Avrupa prostat ve mesane Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: iyi huylu prostat büyümesine ya"
+kabakcekirdegi,Kabak çekirdeği,EMA,VAR,"Avrupa prostat ve mesane Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: iyi huylu prostat büyümesine ya da aşırı akt…"
 arnika,Arnika,TİTCK,VAR,Ağız yoluyla kullanımdan kaçınılmalı TİTCK monografı bunu açıkça yazıyor.
-arnika,Arnika,EMA,VAR,"Avrupa morluk, burkulma, kas ağrısı Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: morlukların, burkulm"
+arnika,Arnika,EMA,VAR,"Avrupa morluk, burkulma, kas ağrısı Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: morlukların, burkulmaların ve bölgesel kas a…"
 yabanmersini,Yaban mersini,TİTCK,VAR,TİTCK monografı yüksek tanen içeriğine bağlı sindirim şikâyetleri ve mide bulantısı görülebileceğini yazıyor bu özellikle kurutulmuş meyvede anlamlı.
-yabanmersini,Yaban mersini,EMA,VAR,"Ama Avrupa İlaç Ajansı’nın yaban mersini için verdiği dört endikasyonun hiçbiri gözle ilgili değil bacak ağırlığı, kılcal kırılganlık, hafif ishal ve ağız içi i"
-yabanmersini,Yaban mersini,Phytotherapy Research,DOĞRULANAMAZ,Kardiyometabolik tarafta ise 2025’te Phytotherapy Research’te yayımlanan sistematik derleme ve meta-analiz 11 randomize çalışmayı (409 kişi) topluyor: açlık kan
+yabanmersini,Yaban mersini,EMA,VAR,"Ama Avrupa İlaç Ajansı’nın yaban mersini için verdiği dört endikasyonun hiçbiri gözle ilgili değil bacak ağırlığı, kılcal kırılganlık, hafif ishal ve ağız içi iltihabı."
+yabanmersini,Yaban mersini,Phytotherapy Research,DOĞRULANAMAZ,"Kardiyometabolik tarafta ise 2025’te Phytotherapy Research’te yayımlanan sistematik derleme ve meta-analiz 11 randomize çalışmayı (409 kişi) topluyor: açlık kan şekerinde, toplam kolestero…"
 aynisefa,Aynısefa,TİTCK,VAR,TİTCK ayrıca kullanılan drogun Avrupa Farmakopesi tanımına uygun olmasını istiyor.
-aynisefa,Aynısefa,EMA,VAR,"Avrupa deri ve ağız içi Avrupa İlaç Ajansı monografı iki endikasyon veriyor, ikisi de ""geleneksel kullanım"" başlığında: (1) hafif deri iltihaplarının güneş yanı"
-aynisefa,Aynısefa,Phytotherapy Research,DOĞRULANAMAZ,Aynı yıl Phytotherapy Research’te yayımlanan ve meme kanseri hastalarına odaklanan sistematik derleme 35 çalışmayı değerlendirip aynı yöne bakıyor: kına merheml
-kirmizikantaron,Kırmızı kantaron,TİTCK,VAR,"Peptik ülseri olanlarda kontrendike hem AB hem TİTCK monografı bunu yazıyor ve gerekçesi doğrudan: bitki acı tadıyla mide salgısını uyararak çalışıyor, açık bir"
-kirmizikantaron,Kırmızı kantaron,EMA,VAR,"Avrupa acı ilke Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif hazımsızlık ve mide-bağırsak şikây"
+aynisefa,Aynısefa,EMA,VAR,"Avrupa deri ve ağız içi Avrupa İlaç Ajansı monografı iki endikasyon veriyor, ikisi de ""geleneksel kullanım"" başlığında: (1) hafif deri iltihaplarının güneş yanığı gibi beli…"
+aynisefa,Aynısefa,Phytotherapy Research,DOĞRULANAMAZ,Aynı yıl Phytotherapy Research’te yayımlanan ve meme kanseri hastalarına odaklanan sistematik derleme 35 çalışmayı değerlendirip aynı yöne bakıyor: kına merheml…
+kirmizikantaron,Kırmızı kantaron,TİTCK,VAR,"Peptik ülseri olanlarda kontrendike hem AB hem TİTCK monografı bunu yazıyor ve gerekçesi doğrudan: bitki acı tadıyla mide salgısını uyararak çalışıyor, açık bir ülsede bu ters yönde bir müdahaledir."
+kirmizikantaron,Kırmızı kantaron,EMA,VAR,"Avrupa acı ilke Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif hazımsızlık ve mide-bağırsak şikâyetle…"
 olmezcicek,Ölmez çiçek,TİTCK,VAR,TİTCK bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.
-olmezcicek,Ölmez çiçek,EMA,VAR,"Avrupa şişkinlik ve dolgunluk Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: dolgunluk ve şişkinlik his"
+olmezcicek,Ölmez çiçek,EMA,VAR,"Avrupa şişkinlik ve dolgunluk Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: dolgunluk ve şişkinlik hissiyle seyreden sin…"
 cobancantasi,Çoban çantası,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı kullanılan kısmı ""toprak üstü kısımları"" diye veriyor."
-cobancantasi,Çoban çantası,EMA,VAR,"Avrupa âdet kanamasının azaltılması Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: düzenli âdet döngüsü"
-sahtere,Şahtere,TİTCK,VAR,"Yüksek miktarda kullanıldığında şiddetli ishale, kas kramplarına ve nefes darlığına neden olur TİTCK monografının bu cümlesi kataloğumuzdaki pek çok bitkiden da"
-sahtere,Şahtere,EMA,VAR,"Avrupa sindirim şikâyetleri Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: dolgunluk hissi, yavaş sindi"
+cobancantasi,Çoban çantası,EMA,VAR,"Avrupa âdet kanamasının azaltılması Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: düzenli âdet döngüsü olan kadınlarda yoğun â…"
+sahtere,Şahtere,TİTCK,VAR,"…ığında şiddetli ishale, kas kramplarına ve nefes darlığına neden olur TİTCK monografının bu cümlesi kataloğumuzdaki pek çok bitkiden daha somut bir doz uyarısıdır ve etiketteki miktarın neden aşılmaması ge…"
+sahtere,Şahtere,EMA,VAR,"Avrupa sindirim şikâyetleri Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: dolgunluk hissi, yavaş sindirim ve gaz gibi…"
 sinirliot,Sinirli ot,TİTCK,VAR,TİTCK monografı ayrıca bitkinin ishale ve düşük kan basıncına neden olabileceğini yazıyor.
-sinirliot,Sinirli ot,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) ağız ve yutak tahrişleri ile buna bağlı kuru ök"
-ahududuyapragi,Ahududu yaprağı,TİTCK,VAR,"Bu, bu kayıttaki en önemli cümle, çünkü bitkinin en yaygın kullanımı tam da gebelikte: AB monografı yeterli veri olmadığı için önermiyor, TİTCK monografı ise do"
-ahududuyapragi,Ahududu yaprağı,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) âdet dönemlerine eşlik eden hafif spazmın belir"
+sinirliot,Sinirli ot,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) ağız ve yutak tahrişleri ile buna bağlı kuru öksürüğün b…"
+ahududuyapragi,Ahududu yaprağı,TİTCK,VAR,"Bu, bu kayıttaki en önemli cümle, çünkü bitkinin en yaygın kullanımı tam da gebelikte: AB monografı yeterli veri olmadığı için önermiyor, TİTCK monografı ise doğrudan ""kullanılmamalıdır"" diyor."
+ahududuyapragi,Ahududu yaprağı,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) âdet dönemlerine eşlik eden hafif spazmın belirtilerinin…"
 tavsanmemesi,Tavşan memesi,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı kullanılan kısmı ""kök ve rizomları"" diye veriyor ve iki endikasyon için ayrı ayrı uyarı listesi koyuyor."
-tavsanmemesi,Tavşan memesi,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) küçük toplardamar dolaşım bozukluklarına bağl"
-tavsanmemesi,Tavşan memesi,Fitoterapia,DOĞRULANAMAZ,2024’te Fitoterapia’da yayımlanan güncel derleme de kronik toplardamar hastalığında yeri olan bitkiler arasında Ruscus’u at kestanesi ve Centella ile birlikte s
+tavsanmemesi,Tavşan memesi,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) küçük toplardamar dolaşım bozukluklarına bağlı bacaklar…"
+tavsanmemesi,Tavşan memesi,Fitoterapia,DOĞRULANAMAZ,2024’te Fitoterapia’da yayımlanan güncel derleme de kronik toplardamar hastalığında yeri olan bitkiler arasında Ruscus’u at kestanesi ve Centella ile birlikte sayıyor.
 yakiotu,Yakıotu,TİTCK,VAR,"18 yaş altı kullanımı TİTCK monografında kontrendike kataloğumuzda bu kadar kesin bir yaş ifadesi az bulunur; çoğu monograf ""önerilmez"" der."
-yakiotu,Yakıotu,EMA,VAR,"Avrupa prostat belirtileri Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: iyi huylu prostat büyümesine "
+yakiotu,Yakıotu,EMA,VAR,"Avrupa prostat belirtileri Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: iyi huylu prostat büyümesine bağlı alt idrar…"
 hindiba,Hindiba,TİTCK,VAR,Safra taşı olanlar kullanmamalı TİTCK monografı bitkinin safra kesesi taşı oluşumunu uyarabileceğini yazıyor.
-hindiba,Hindiba,EMA,VAR,"Avrupa sindirim ve iştah Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif sindirim şikâyetlerine (k"
-centiyan,Centiyan,TİTCK,VAR,Bitki Veratrum album ile karıştırılmamalıdır TİTCK monografı bu uyarıyı güvenlik bölümüne yazmış ve sebebi ciddi: ak çöpleme (Veratrum album) kuvvetli zehirli b
-centiyan,Centiyan,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) geçici iştahsızlık; (2) hafif hazımsızlık ve "
+hindiba,Hindiba,EMA,VAR,"Avrupa sindirim ve iştah Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif sindirim şikâyetlerine (karında dolgun…"
+centiyan,Centiyan,TİTCK,VAR,"Bitki Veratrum album ile karıştırılmamalıdır TİTCK monografı bu uyarıyı güvenlik bölümüne yazmış ve sebebi ciddi: ak çöpleme (Veratrum album) kuvvetli zehirli bir bitkidir, çiçeksi…"
+centiyan,Centiyan,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) geçici iştahsızlık; (2) hafif hazımsızlık ve mide-bağırsak şikâyetleri."
 tuyluladen,Tüylü laden,TİTCK,VAR,"Uçucu yağ ayrı bir şeydir ve TİTCK monografındaki uyarılar ona özgüdür: ağızdan doğrudan kullanılmaz, saf hâlde cilde uygulanmaz, oksitlenmiş yağ kullanılmaz."
-tuyluladen,Tüylü laden,EMA,VAR,"Avrupa soğuk algınlığı öksürüğü Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: soğuk algınlığına eşlik "
-altinbasak,Altınbaşak,TİTCK,VAR,"TİTCK monografının tek bir cümlesi, idrar söktürücü bitkilerin tümü için geçerli bir mantığı özetliyor: ""kullanımı sırasında sıvı alımı artırılmalıdır, ancak ka"
-altinbasak,Altınbaşak,EMA,VAR,"Avrupa idrar miktarını artırmak Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyet"
-kayiskiran,Kayışkıran,TİTCK,VAR,Kalp ya da böbrek yetmezliğine bağlı ödemlerde kullanılmamalı TİTCK monografının bu cümlesi idrar söktürücü bitkilerin ortak kontrendikasyonunu anlatıyor: bitki
-kayiskiran,Kayışkıran,EMA,VAR,"Avrupa idrar yollarının yıkanması Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikây"
-boldo,Boldo,TİTCK,VAR,Askaridol: bitki bu toksik bileşiği içeriyor ve TİTCK monografı ürün içindeki düzeyinin belirlenmesini şart koşuyor; monografa göre askaridol sulu hazırlıklarda
-boldo,Boldo,EMA,VAR,"Avrupa hazımsızlık ve spazm Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hazımsızlığın ve mide-bağırs"
-cayirkralicesi,Çayır kraliçesi,TİTCK,VAR,Salisilat bileşiklerine hassasiyeti olanlar kullanmamalı bu kontrendikasyon hem AB hem TİTCK monografında var ve bitkinin salisilat içeriğinden geliyor; aspirin
-cayirkralicesi,Çayır kraliçesi,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı’nın iki ayrı monografı var (çiçek ve toprak üstü kısmı) ve ikisi de aynı iki endikasyonu ""geleneksel kullanım"" başlığın"
+tuyluladen,Tüylü laden,EMA,VAR,"Avrupa soğuk algınlığı öksürüğü Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: soğuk algınlığına eşlik eden öksürüğün hafifletilmesi."
+altinbasak,Altınbaşak,TİTCK,VAR,"TİTCK monografının tek bir cümlesi, idrar söktürücü bitkilerin tümü için geçerli bir mantığı özetliyor: ""kullanımı sırasında sıvı alımı…"
+altinbasak,Altınbaşak,EMA,VAR,"Avrupa idrar miktarını artırmak Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı ola…"
+kayiskiran,Kayışkıran,TİTCK,VAR,Kalp ya da böbrek yetmezliğine bağlı ödemlerde kullanılmamalı TİTCK monografının bu cümlesi idrar söktürücü bitkilerin ortak kontrendikasyonunu anlatıyor: bitki idrar miktarını artırarak çalışıyor…
+kayiskiran,Kayışkıran,EMA,VAR,"Avrupa idrar yollarının yıkanması Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı ola…"
+boldo,Boldo,TİTCK,VAR,Askaridol: bitki bu toksik bileşiği içeriyor ve TİTCK monografı ürün içindeki düzeyinin belirlenmesini şart koşuyor; monografa göre askaridol sulu hazırlıklarda bulunmuyor ama etanoll…
+boldo,Boldo,EMA,VAR,"Avrupa hazımsızlık ve spazm Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hazımsızlığın ve mide-bağırsak sisteminin ha…"
+cayirkralicesi,Çayır kraliçesi,TİTCK,VAR,…lerine hassasiyeti olanlar kullanmamalı bu kontrendikasyon hem AB hem TİTCK monografında var ve bitkinin salisilat içeriğinden geliyor; aspirin alerjisi olan biri bu bitkiyi de kullanmamalıdır.
+cayirkralicesi,Çayır kraliçesi,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı’nın iki ayrı monografı var (çiçek ve toprak üstü kısmı) ve ikisi de aynı iki endikasyonu ""geleneksel kullanım"" başlığında veriyor…"
 bozotu,Bozotu,TİTCK,VAR,"Bu mekanizma, TİTCK’nin peptik ülser uyarısını da açıklıyor."
-bozotu,Bozotu,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) soğuk algınlığına bağlı öksürükte balgam söktür"
+bozotu,Bozotu,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) soğuk algınlığına bağlı öksürükte balgam söktürücü olara…"
 aslankuyrugu,Aslan kuyruğu,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı kullanılan kısmı ""topraküstü kısımları"" diye veriyor."
-aslankuyrugu,Aslan kuyruğu,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) sinirsel gerginlik belirtilerinin hafifletilm"
-esmersuyosunu,Esmer su yosunu,TİTCK,VAR,"TİTCK monografı şu durumlarda kullanılmamasını yazıyor: hipertiroidizm, Graves ya da Basedow hastalığı, Hashimoto tiroiditi, tiroit bezinin kısmen alınmış olmas"
-esmersuyosunu,Esmer su yosunu,EMA,VAR,"Avrupa kilo verme yardımcısı Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: fazla kilolu yetişkinlerde "
+aslankuyrugu,Aslan kuyruğu,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) sinirsel gerginlik belirtilerinin hafifletilmesi; (2) ç…"
+esmersuyosunu,Esmer su yosunu,TİTCK,VAR,"TİTCK monografı şu durumlarda kullanılmamasını yazıyor: hipertiroidizm, Graves ya da Basedow hastalığı, Hashimoto tiroiditi, tiroit bez…"
+esmersuyosunu,Esmer su yosunu,EMA,VAR,"Avrupa kilo verme yardımcısı Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: fazla kilolu yetişkinlerde kalori kısıtlı bi…"
 izlandalikeni,İzlanda likeni,TİTCK,VAR,Mide ya da bağırsak ülseri olanlar kullanmamalı ; TİTCK monografı likenin sindirim sistemini tahriş edebileceğini yazıyor.
-izlandalikeni,İzlanda likeni,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) ağız ve yutak tahrişi ile buna bağlı kuru öks"
-mate,Mate,TİTCK,VAR,"TİTCK monografı MAO inhibitörleri, sempatomimetikler, yatıştırıcılar, kinolon antibiyotikleri, östrojenler, lityum, kan sulandırıcılar ve antiplatelet ilaçlar d"
-mate,Mate,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) yorgunluk ve halsizlik hissi belirtileri; (2)"
-mate,Mate,IARC,VAR,"İçeceğin sıcaklığı ayrı bir konudur ve bu bitkide özellikle önemli: Uluslararası Kanser Araştırmaları Ajansı (IARC) 2016’da çok sıcak içecek içmeyi ""insanlar iç"
-cuhacicegi,Çuha çiçeği,TİTCK,VAR,"TİTCK bir de ihtiyatlı bir not düşüyor: beş bitkili bir birleşik üründe (Primulae flos, Gentianae radix, Rumicis herba, Sambuci flos, Verbenae herba) anafilakti"
-cuhacicegi,Çuha çiçeği,EMA,VAR,"Avrupa balgam söktürücü Avrupa İlaç Ajansı’nın iki ayrı monografı var (çiçek ve kök) ve ikisi de aynı endikasyonu ""geleneksel kullanım"" başlığında veriyor: soğu"
+izlandalikeni,İzlanda likeni,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) ağız ve yutak tahrişi ile buna bağlı kuru öksürüğün bel…"
+mate,Mate,TİTCK,VAR,"TİTCK monografı MAO inhibitörleri, sempatomimetikler, yatıştırıcılar, kinolon antibiyotikleri, östrojenler, lityum, kan sulandırıcılar…"
+mate,Mate,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) yorgunluk ve halsizlik hissi belirtileri; (2) hafif idr…"
+mate,Mate,IARC,VAR,"İçeceğin sıcaklığı ayrı bir konudur ve bu bitkide özellikle önemli: Uluslararası Kanser Araştırmaları Ajansı (IARC) 2016’da çok sıcak içecek içmeyi ""insanlar için muhtemelen kanserojen"" (Grup 2A) sınıfına aldı ve ""çok sıcak""ı 65 °C…"
+cuhacicegi,Çuha çiçeği,TİTCK,VAR,"TİTCK bir de ihtiyatlı bir not düşüyor: beş bitkili bir birleşik üründe (Primulae flos, Gentianae radix, Rumicis herba, Sambuci flos, V…"
+cuhacicegi,Çuha çiçeği,EMA,VAR,"Avrupa balgam söktürücü Avrupa İlaç Ajansı’nın iki ayrı monografı var (çiçek ve kök) ve ikisi de aynı endikasyonu ""geleneksel kullanım"" başlığında veriyor: soğuk algınlığın…"
 besparmakotu,Beşparmak otu,TİTCK,VAR,"Buradaki asıl gerilim şu: bu kanıt çocuklarda üretildi, oysa hem AB hem TİTCK monografı bitkiyi 18 yaş altında kullanmıyor yeterli veri olmadığı gerekçesiyle."
-besparmakotu,Beşparmak otu,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif ishalin belirtilerinin giderilmesi; (2)"
+besparmakotu,Beşparmak otu,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif ishalin belirtilerinin giderilmesi; (2) ağız içi…"
 koyunotu,Koyunotu,TİTCK,VAR,Bitki materyali olduğu gibi uygulanmamalı ve farmasötik biçimler Avrupa Farmakopesi’ne uygun hazırlanmalı TİTCK bunu ayrıca yazıyor.
-koyunotu,Koyunotu,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif ishalin belirtilerinin giderilmesi (ağızd"
+koyunotu,Koyunotu,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif ishalin belirtilerinin giderilmesi (ağızdan); (2)…"
 kasikotu,Kasık otu,TİTCK,VAR,Adındaki fıtık ilişkisi ise bugün hiçbir monografta yer almıyor: ne AB ne TİTCK böyle bir endikasyon veriyor.
-kasikotu,Kasık otu,EMA,VAR,"Avrupa idrar yollarının yıkanması Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikây"
+kasikotu,Kasık otu,EMA,VAR,"Avrupa idrar yollarının yıkanması Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı ola…"
 dulavratotu,Dulavrat otu,TİTCK,VAR,Anafilaktik şok görülebilir hem AB hem TİTCK monografı bunu bildiriyor; sıklığı bilinmiyor.
-dulavratotu,Dulavrat otu,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif idrar yolu şikâyetlerinde yardımcı olarak"
-ayrikotu,Ayrık otu,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı kullanılan kısmı ""rizomları"" diye veriyor ve yaş sınırını hazırlama biçimine göre ayırıyor: tıbbi çayı 12 yaş, sıvı ekstresi"
-ayrikotu,Ayrık otu,EMA,VAR,"Avrupa idrar yollarının yıkanması Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikây"
-kaliforniyahashasi,Kaliforniya haşhaşı,TİTCK,VAR,Araç ve makine kullanımı: AB monografı bitkinin bu yeteneği bozabileceğini ve etkilenen hastaların araç ya da makine kullanmaması gerektiğini yazıyor; TİTCK de 
-kaliforniyahashasi,Kaliforniya haşhaşı,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif ruhsal gerginlik belirtilerinin hafifle"
-kaliforniyahashasi,Kaliforniya haşhaşı,Planta Medica,DOĞRULANAMAZ,"Bu sonuncusu dikkate değer: 2016’da Planta Medica dergisinde yayımlanan çalışma bitkinin ve alkaloitlerinin CYP enzimlerini, P-glikoproteini ve PXR reseptörünü "
-kokuluyonca,Kokulu yonca,TİTCK,VAR,TİTCK monografının bu iki cümlesi bitkinin kumarin kimyasından geliyor ve birlikte okunmalı: pıhtılaşma etkenleri karaciğerde K vitaminine bağlı olarak üretiliy
-kokuluyonca,Kokulu yonca,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) küçük toplardamar dolaşım bozukluklarına bağl"
-aciyonca,Acı yonca,TİTCK,VAR,Aktif mide ya da oniki parmak bağırsağı ülseri olanlar kullanmamalı hem AB hem TİTCK monografı bunu yazıyor ve gerekçe doğrudan: bitki acı tadıyla mide salgısın
-aciyonca,Acı yonca,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) geçici iştahsızlık; (2) şişkinlik ve gaz gibi h"
+dulavratotu,Dulavrat otu,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif idrar yolu şikâyetlerinde yardımcı olarak idrar mi…"
+ayrikotu,Ayrık otu,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı kullanılan kısmı ""rizomları"" diye veriyor ve yaş sınırını hazırlama biçimine göre ayırıyor: tıbbi çayı 12 yaş, sıvı ekstresi ve tentürü 18 yaş."
+ayrikotu,Ayrık otu,EMA,VAR,"Avrupa idrar yollarının yıkanması Avrupa İlaç Ajansı monografı tek bir endikasyon veriyor ve onu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı ola…"
+kaliforniyahashasi,Kaliforniya haşhaşı,TİTCK,VAR,Araç ve makine kullanımı: AB monografı bitkinin bu yeteneği bozabileceğini ve etkilenen hastaların araç ya da makine kullanmaması gerektiğini yazıyor; TİTCK de aynı uyarıyı veriyor.
+kaliforniyahashasi,Kaliforniya haşhaşı,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif ruhsal gerginlik belirtilerinin hafifletilmesi; (2) uykuya yardımcı olmak."
+kaliforniyahashasi,Kaliforniya haşhaşı,Planta Medica,DOĞRULANAMAZ,"Bu sonuncusu dikkate değer: 2016’da Planta Medica dergisinde yayımlanan çalışma bitkinin ve alkaloitlerinin CYP enzimlerini, P-glikoproteini ve PXR reseptörünü etkileyebildiğini gösteriyor."
+kokuluyonca,Kokulu yonca,TİTCK,VAR,TİTCK monografının bu iki cümlesi bitkinin kumarin kimyasından geliyor ve birlikte okunmalı: pıhtılaşma etkenleri karaciğerde K vitaminine bağlı olarak üretiliyor.
+kokuluyonca,Kokulu yonca,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) küçük toplardamar dolaşım bozukluklarına bağlı bacaklar…"
+aciyonca,Acı yonca,TİTCK,VAR,Aktif mide ya da oniki parmak bağırsağı ülseri olanlar kullanmamalı hem AB hem TİTCK monografı bunu yazıyor ve gerekçe doğrudan: bitki acı tadıyla mide salgısını uyararak çalışıyor.
+aciyonca,Acı yonca,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) geçici iştahsızlık; (2) şişkinlik ve gaz gibi hafif sind…"
 yulaf,Yulaf,TİTCK,VAR,Çölyak hastalığı olanlar kullanmamalı TİTCK monografının açık hükmü.
 yulaf,Yulaf,EMA,VAR,"Avrupa iki drog, iki ayrı endikasyon Avrupa İlaç Ajansı yulaf için iki monograf yayımlamış ve ikisi de ""geleneksel kullanım"" başlığında."
 frenkkimyonu,Frenk kimyonu,TİTCK,VAR,Uçucu yağı ağızdan doğrudan kullanılmamalı TİTCK monografının açık hükmü; uçucu yağlar seyreltilerek ve ölçülü dozda kullanılır.
-frenkkimyonu,Frenk kimyonu,EMA,VAR,"Avrupa iki drog, tek endikasyon Avrupa İlaç Ajansı frenk kimyonu için iki monograf yayımlamış meyveleri ve uçucu yağı ve ikisinde de endikasyon aynı, ikisi de """
-romenpapatyasi,Romen papatyası,TİTCK,VAR,"TİTCK monografının etkileşim bölümü üç ilaç grubu için ""birlikte kullanılmamalıdır"" diyor (aşağıda ayrıntılı); bu, kataloğumuzdaki pek çok bitkinin uyarısından "
-romenpapatyasi,Romen papatyası,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: şişkinlik ve gaz dahil hafif, spazmlı mide-bağırsak "
-kola,Kola,TİTCK,VAR,"Mide ve oniki parmak bağırsağı ülseri, hipertansiyon ve aritmi gibi kalp-damar hastalıkları ve hipertiroidizmde kullanılmamalı hem AB hem TİTCK monografı bunu y"
+frenkkimyonu,Frenk kimyonu,EMA,VAR,"Avrupa iki drog, tek endikasyon Avrupa İlaç Ajansı frenk kimyonu için iki monograf yayımlamış meyveleri ve uçucu yağı ve ikisinde de endikasyon aynı, ikisi de ""geleneksel kullanım""…"
+romenpapatyasi,Romen papatyası,TİTCK,VAR,"TİTCK monografının etkileşim bölümü üç ilaç grubu için ""birlikte kullanılmamalıdır"" diyor (aşağıda ayrıntılı); bu, kataloğumuzdaki pek…"
+romenpapatyasi,Romen papatyası,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: şişkinlik ve gaz dahil hafif, spazmlı mide-bağırsak şikâyetlerinin belirtilerinin tedavisi."
+kola,Kola,TİTCK,VAR,"Mide ve oniki parmak bağırsağı ülseri, hipertansiyon ve aritmi gibi kalp-damar hastalıkları ve hipertiroidizmde kullanılmamalı hem AB hem TİTCK monografı bunu yazıyor; üçünün de gerekçesi kafeindir."
 kola,Kola,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: geçici yorgunluk ve halsizlik hissi belirtileri."
 javazerdecali,Java zerdeçalı,TİTCK,VAR,Mide ülseri ve mide asidi fazlalığı olanlar kullanmamalı (TİTCK).
-javazerdecali,Java zerdeçalı,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: dolgunluk hissi, yavaş sindirim ve gaz gibi sindirim"
-sibiryaginsengi,Sibirya ginsengi,TİTCK,VAR,"Uykusuzluk, baş ağrısı, çarpıntı ve taşikardi TİTCK monografı bunları olabilecek etkiler değil, bitkinin neden olduğu etkiler olarak yazıyor; AB monografı da ay"
+javazerdecali,Java zerdeçalı,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: dolgunluk hissi, yavaş sindirim ve gaz gibi sindirim bozuklukl…"
+sibiryaginsengi,Sibirya ginsengi,TİTCK,VAR,"Uykusuzluk, baş ağrısı, çarpıntı ve taşikardi TİTCK monografı bunları olabilecek etkiler değil, bitkinin neden olduğu etkiler olarak yazıyor; AB monografı da aynı dördünü sıklığı bi…"
 sibiryaginsengi,Sibirya ginsengi,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: yorgunluk ve halsizlik gibi asteni belirtileri."
 yabanicilek,Yabani çilek,TİTCK,VAR,TİTCK ayrıca cerrahi operasyondan iki hafta önce kullanımın kesilmesini istiyor.
-yabanicilek,Yabani çilek,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) idrar miktarını artırmak için yeterli sıvı al"
+yabanicilek,Yabani çilek,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) idrar miktarını artırmak için yeterli sıvı alımı öneris…"
 soya,Soya fasulyesi,TİTCK,VAR,Prostat kanseri olan erkeklerde ve östrojen reseptör-pozitif tümörü olan kadınlarda hekim önermedikçe kullanılmamalı (TİTCK).
 soya,Soya fasulyesi,EMA,VAR,"Avrupa iki ayrı drog, iki ayrı endikasyon Avrupa İlaç Ajansı soya için iki monograf yayımlamış ve ikisi de ""geleneksel kullanım"" başlığında."
-fasulye,Fasulye,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı aynı drogu listeliyor ve bir ek uyarı getiriyor: bitkisel drog arjinin, silisik asit ve krom tuzları içerdiğinden, diyabet h"
-fasulye,Fasulye,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak, idr"
+fasulye,Fasulye,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı aynı drogu listeliyor ve bir ek uyarı getiriyor: bitkisel drog arjinin, silisik asit ve krom tuzları içerdiğinden, diya…"
+fasulye,Fasulye,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak, idrar yolları…"
 grindelya,Grindelya,TİTCK,VAR,"TİTCK listesindeki Türkçe adı bir çeviri bile değil, Latince cins adının Türkçe okunuşu: grindelya."
 grindelya,Grindelya,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: soğuk algınlığına bağlı öksürüğün hafifletilmesi."
 kayaegreltisi,Kaya eğreltisi,TİTCK,VAR,Türkiye resmî liste TİTCK monografı rizomları listeliyor ve AB monografında bulunmayan bir cümle ekliyor: Polypodium leucotomos Hieron.
-kayaegreltisi,Kaya eğreltisi,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (a) öksürük ve soğuk algınlığında balgam söktürüc"
+kayaegreltisi,Kaya eğreltisi,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (a) öksürük ve soğuk algınlığında balgam söktürücü; (b) ara…"
 ergelenhardali,Ergelen hardalı,TİTCK,VAR,"Yüksek dozlarda Digitalis benzeri etkiler bulantı, kusma, ishal, baş ağrısı ve kalp ritim bozuklukları görülebilir (TİTCK)."
-ergelenhardali,Ergelen hardalı,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: ses kısıklığı ve kuru öksürük gibi boğaz tahrişi bel"
+ergelenhardali,Ergelen hardalı,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: ses kısıklığı ve kuru öksürük gibi boğaz tahrişi belirtilerinin hafifletilmesi."
 selamotu,Selam otu,TİTCK,VAR,Ödem ve tansiyon sorunu olanlar kullanmamalı (TİTCK; sodyum tutulumu gerekçesiyle).
-selamotu,Selam otu,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak, idr"
+selamotu,Selam otu,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak, idrar yolları…"
 frenkuzumu,Siyah frenk üzümü,TİTCK,VAR,"18 yaş altında önerilmiyor; gebelikte ve emzirirken kullanılmamalı (TİTCK, kesin dille)."
-frenkuzumu,Siyah frenk üzümü,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif eklem ağrısının hafifletilmesi; (2) haf"
-esekotu,Eşek otu,TİTCK,VAR,Epilepsi hastaları kullanmamalı (TİTCK) eşek otu yağının nöbet eşiğini düşürebileceğine dair eski bir kaygı vardır; monograf bunu kesin kontrendikasyon olarak y
-esekotu,Eşek otu,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: akut ve kronik kuru deri durumlarında kaşıntının haf"
-giritkekigi,Girit kekiği,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı AB’yi aynen izliyor: ballıbabagillere aşırı duyarlılık; 18 yaş altında ağızdan, 12 yaş altında cilt üstü önerilmiyor; nefes "
-giritkekigi,Girit kekiği,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) soğuk algınlığına bağlı öksürüğün hafifletilmes"
-giritkekigi,Girit kekiği,Journal of Ethnopharmacology,DOĞRULANAMAZ,AB monografı üç endikasyonu da uzun kullanıma dayandırıyor ve bu uzun kullanım gerçekten belgeli: 2015’te Journal of Ethnopharmacology dergisinde yayımlanan tar
-cobandegnegi,Çobandeğneği,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı AB’yi izliyor: sıvı alımının azaltılması önerilen ciddi kalp hastalığında kullanılmamalı; ateş, dizüri, spazm ya da idrarda "
-cobandegnegi,Çobandeğneği,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) soğuk algınlığı belirtilerinin hafifletilmesi ("
+frenkuzumu,Siyah frenk üzümü,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif eklem ağrısının hafifletilmesi; (2) hafif idrar y…"
+esekotu,Eşek otu,TİTCK,VAR,Epilepsi hastaları kullanmamalı (TİTCK) eşek otu yağının nöbet eşiğini düşürebileceğine dair eski bir kaygı vardır; monograf bunu kesin kontrendikasyon olarak yazıyor.
+esekotu,Eşek otu,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: akut ve kronik kuru deri durumlarında kaşıntının hafifletilmesi ağızdan, günde 4–6 g yağ."
+giritkekigi,Girit kekiği,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı AB’yi aynen izliyor: ballıbabagillere aşırı duyarlılık; 18 yaş altında ağızdan, 12 yaş altında cilt üstü önerilmiyor; n…"
+giritkekigi,Girit kekiği,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) soğuk algınlığına bağlı öksürüğün hafifletilmesi; (2) ha…"
+giritkekigi,Girit kekiği,Journal of Ethnopharmacology,DOĞRULANAMAZ,"…kullanıma dayandırıyor ve bu uzun kullanım gerçekten belgeli: 2015’te Journal of Ethnopharmacology dergisinde yayımlanan tarihsel ve etnofarmakolojik çözümleme, ""dictamnus"" adıyla anılan bitkilerin MÖ 4."
+cobandegnegi,Çobandeğneği,TİTCK,VAR,"Türkiye resmî liste TİTCK monografı AB’yi izliyor: sıvı alımının azaltılması önerilen ciddi kalp hastalığında kullanılmamalı; ateş, dizüri, spazm ya da idr…"
+cobandegnegi,Çobandeğneği,EMA,VAR,"Avrupa üç endikasyon Avrupa İlaç Ajansı monografı üç endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) soğuk algınlığı belirtilerinin hafifletilmesi (çay); (2)…"
 mercankosk,Mercanköşk,TİTCK,VAR,Türkiye TİTCK Tıbbi Bitki Listesi’nde mercanköşk için ayrı bir monograf yok.
-mercankosk,Mercanköşk,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) şişkinlik ve gaz gibi hafif spazmlı mide-bağı"
+mercankosk,Mercanköşk,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) şişkinlik ve gaz gibi hafif spazmlı mide-bağırsak şikây…"
 mur,Mür,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde mür için ayrı monograf yok.
-mur,Mür,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) ağızdaki küçük yaralar ve iltihaplar (stomati"
-mur,Mür,Journal of Ethnopharmacology,DOĞRULANAMAZ,"2021’de Journal of Ethnopharmacology dergisinde yayımlanan üç kollu çalışma, normal doğum yapmış 90 kadını epizyotomi yarası için mür özütü oturma banyosu, akgü"
+mur,Mür,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) ağızdaki küçük yaralar ve iltihaplar (stomatit, gingivi…"
+mur,Mür,Journal of Ethnopharmacology,DOĞRULANAMAZ,"2021’de Journal of Ethnopharmacology dergisinde yayımlanan üç kollu çalışma, normal doğum yapmış 90 kadını epizyotomi yarası için mür özütü oturma banyosu, akgünlük ö…"
 limonverbena,Limon verbena,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde limon verbena için monograf yok.
-limonverbena,Limon verbena,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif ruhsal gerginlik belirtilerinin hafifle"
+limonverbena,Limon verbena,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) hafif ruhsal gerginlik belirtilerinin hafifletilmesi ve…"
 hercaimenekse,Hercai menekşe,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde hercai menekşe için monograf yok.
-hercaimenekse,Hercai menekşe,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif seboreik deri durumlarının belirtilerinin teda"
+hercaimenekse,Hercai menekşe,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif seboreik deri durumlarının belirtilerinin tedavisi ağızd…"
 javacayi,Java çayı,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde Java çayı için monograf yok.
-javacayi,Java çayı,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak, idr"
+javacayi,Java çayı,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif idrar yolu şikâyetlerinde yardımcı olarak, idrar yolları…"
 tuylusahinotu,Tüylü şahinotu,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde bu bitki için monograf yok.
-tuylusahinotu,Tüylü şahinotu,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: yeterli sıvı alımı önerisine ek olarak , hafif idrar"
+tuylusahinotu,Tüylü şahinotu,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: yeterli sıvı alımı önerisine ek olarak , hafif idrar yolu şikâ…"
 yabanyasemini,Yaban yasemini,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde yaban yasemini için monograf yok.
-yabanyasemini,Yaban yasemini,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif yineleyen egzamanın belirtilerinin hafifletilm"
-yabanyasemini,Yaban yasemini,Planta Medica,DOĞRULANAMAZ,2026 Planta Medica derlemesine göre yaban yasemini ve köpek üzümü zehirlenmeleri çoğunlukla meyve yenmesinden kaynaklanıyor ve antikolinerjik sendrom (ağız kuru
+yabanyasemini,Yaban yasemini,EMA,VAR,"Avrupa tek endikasyon Avrupa İlaç Ajansı monografı tek endikasyonu ""geleneksel kullanım"" başlığına koyuyor: hafif yineleyen egzamanın belirtilerinin hafifletilmesi yalnız…"
+yabanyasemini,Yaban yasemini,Planta Medica,DOĞRULANAMAZ,2026 Planta Medica derlemesine göre yaban yasemini ve köpek üzümü zehirlenmeleri çoğunlukla meyve yenmesinden kaynaklanıyor ve antikolinerjik sendro…
 hintyagi,Hintyağı bitkisi,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde hintyağı için monograf yok.
-hintyagi,Hintyağı bitkisi,EMA,VAR,"Avrupa iyi bilinen kullanım Avrupa İlaç Ajansı monografı hintyağını kataloğumuzda nadir görülen ""iyi bilinen kullanım"" kategorisine koyuyor: ara sıra görülen ka"
+hintyagi,Hintyağı bitkisi,EMA,VAR,"Avrupa iyi bilinen kullanım Avrupa İlaç Ajansı monografı hintyağını kataloğumuzda nadir görülen ""iyi bilinen kullanım"" kategorisine koyuyor: ara sıra görülen kabızlıkta kısa süreli laksatif."
 kutsaldevedikeni,Kutsal devedikeni,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde bu bitki için monograf yok.
-kutsaldevedikeni,Kutsal devedikeni,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı (2021) iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) geçici iştahsızlık yemekten önce; (2) "
-kirlangicotu,Kırlangıçotu,TİTCK,YOK,Bu kayıt doz vermiyor: Avrupa İlaç Ajansı ağızdan kullanımın yarar-zarar dengesini olumsuz bulduğu ve TİTCK monografı olmadığı için kataloğumuzda onaylı bir haz
-kirlangicotu,Kırlangıçotu,EMA,VAR,Avrupa İlaç Ajansı ağızdan kullanımın yarar-zarar dengesini olumsuz buldu; literatür kırlangıçotu hepatotoksisitesini bitkiye bağlı karaciğer hasarının ayrı bir
-kirlangicotu,Kırlangıçotu,DSÖ,YOKLUK BEYANI,"Avrupa monograf yok, kamu açıklaması var Avrupa İlaç Ajansı’nın Bitkisel Tıbbi Ürünler Komitesi (HMPC) 13 Eylül 2011’de şu sonuca vardı: ""ağızdan kullanımın yar"
+kutsaldevedikeni,Kutsal devedikeni,EMA,VAR,"Avrupa iki endikasyon Avrupa İlaç Ajansı monografı (2021) iki endikasyonu da ""geleneksel kullanım"" başlığına koyuyor: (1) geçici iştahsızlık yemekten önce; (2) dispepsi v…"
+kirlangicotu,Kırlangıçotu,TİTCK,YOKLUK BEYANI,Bu kayıt doz vermiyor: Avrupa İlaç Ajansı ağızdan kullanımın yarar-zarar dengesini olumsuz bulduğu ve TİTCK monografı olmadığı için kataloğumuzda onaylı bir hazırlayış yoktur.
+kirlangicotu,Kırlangıçotu,EMA,VAR,Avrupa İlaç Ajansı ağızdan kullanımın yarar-zarar dengesini olumsuz buldu; literatür kırlangıçotu hepatotoksisitesini bitkiye bağlı karaciğer hasarı…
+kirlangicotu,Kırlangıçotu,DSÖ,YOK,"…kasyonda daha güvenli bitkisel ürünler mevcuttur."" Gerekçe karaciğer: WHO veritabanında 56 olgu bildirimi, 124 karaciğer ve safra yolu istenmeyen etkisi (çoğu Almanya’dan); bazı ülkelerde ruhsatlar karac…"
 demirdikeni,Demirdikeni,TİTCK,VAR,Bu kayıt doz vermiyor: ne AB ne TİTCK monografı var.
-demirdikeni,Demirdikeni,EMA,VAR,"Bu, belirtiye dayalı bir ölçekte orta büyüklükte bir etki; ama dahil edilen çalışmalar küçük, özütler farklı ve Avrupa İlaç Ajansı aynı literatürü tarayıp ""kabu"
+demirdikeni,Demirdikeni,EMA,VAR,"…klükte bir etki; ama dahil edilen çalışmalar küçük, özütler farklı ve Avrupa İlaç Ajansı aynı literatürü tarayıp ""kabul edilebilir güvenlik ve tanınmış etkinlik verisi yayımlanmış değil"" sonucuna vardı."
 andrographis,Andrographis,TİTCK,YOKLUK BEYANI,Bu kayıt doz vermiyor: ne AB ne TİTCK monografı var.
 andrographis,Andrographis,EMA,VAR,"Avrupa İlaç Ajansı’nın ""veri bekliyoruz"" demesi ile meta-analizin ""umut verici ama kalite düşük"" demesi aynı şeyin iki ifadesi."
-geven,Geven,TİTCK,VAR,"⚠️ Çin geveni aynı bitki değil Piyasada ""astragalus"" diye satılan takviyelerin bitkisi, Çin tıbbının *Astragalus membranaceus*’u kurutulmuş kök, bağışıklık iddi"
-ucgul,Üçgül,TİTCK,VAR,"TİTCK kontrendikasyonları net: hormonal hastalık, östrojen bağımlı kanser ya da ailede bu kanser öyküsü varsa kullanılmaz ; protein S eksikliğinde kullanılmaz; "
-ucgul,Üçgül,DSÖ,VAR,"DSÖ monografı bir efsaneyi de düzeltiyor: çayır üçgülü kumarin içermez , dolayısıyla kan pıhtılaşmasına dair kaygılar temelsizdir (kokulu yonca ile karıştırmada"
-ballibaba,Ak ballıbaba,TİTCK,YOKLUK BEYANI,"Ak ballıbabanın kanıt tarafı boş ve bunu olduğu gibi yazmak gerekiyor: insanda yapılmış bir çalışma yok , bir düzenleyici monografı da yok ne TİTCK, ne AB, ne D"
-ballibaba,Ak ballıbaba,DSÖ,YOKLUK BEYANI,"Ak ballıbabanın kanıt tarafı boş ve bunu olduğu gibi yazmak gerekiyor: insanda yapılmış bir çalışma yok , bir düzenleyici monografı da yok ne TİTCK, ne AB, ne D"
-sogan,Soğan,TİTCK,YOK,"Monografın güvenlik cümlesi kataloğumuzdaki en kısa olanı: ""güvenlik düzeyi, dünya çapında sebze olarak tüketilmesiyle yansıtılmaktadır."" Türkiye TİTCK Tıbbi Bi"
-sogan,Soğan,DSÖ,VAR,DSÖ monografı kontrendikasyon olarak yalnızca soğan alerjisini veriyor ve uyarı bildirmiyor; istenmeyen etki olarak alerjik rinokonjunktivit ve kontakt dermatit
+geven,Geven,TİTCK,VAR,"…membranaceus*’u kurutulmuş kök, bağışıklık iddialarıyla satılıyor ve TİTCK listesinde Türkçe adı yine ""geven"" olarak geçiyor."
+ucgul,Üçgül,TİTCK,VAR,"TİTCK kontrendikasyonları net: hormonal hastalık, östrojen bağımlı kanser ya da ailede bu kanser öyküsü varsa kullanılmaz ; protein S e…"
+ucgul,Üçgül,DSÖ,VAR,"DSÖ monografı bir efsaneyi de düzeltiyor: çayır üçgülü kumarin içermez , dolayısıyla kan pıhtılaşmasına dair kaygılar temelsizdir (kokulu yonca ile karıştırmadan kaynaklanan bir yanılgı)."
+ballibaba,Ak ballıbaba,TİTCK,YOKLUK BEYANI,"Ak ballıbabanın kanıt tarafı boş ve bunu olduğu gibi yazmak gerekiyor: insanda yapılmış bir çalışma yok , bir düzenleyici monografı da yok ne TİTCK, ne AB, ne DSÖ."
+ballibaba,Ak ballıbaba,DSÖ,YOKLUK BEYANI,"Ak ballıbabanın kanıt tarafı boş ve bunu olduğu gibi yazmak gerekiyor: insanda yapılmış bir çalışma yok , bir düzenleyici monografı da yok ne TİTCK, ne AB, ne DSÖ."
+sogan,Soğan,TİTCK,YOKLUK BEYANI,"…dünya çapında sebze olarak tüketilmesiyle yansıtılmaktadır."" Türkiye TİTCK Tıbbi Bitki Listesi’nde soğan için monograf yok bir sebze olarak listeye gerek de görülmemiş."
+sogan,Soğan,DSÖ,VAR,DSÖ monografı kontrendikasyon olarak yalnızca soğan alerjisini veriyor ve uyarı bildirmiyor; istenmeyen etki olarak alerjik rinokonju…
 sakayik,Şakayık,EMA,VAR,"Çin tıbbının en temel droglarından biri, Avrupa’da resmî bir yere sahip değil: Avrupa İlaç Ajansı 2017’de monograf yerine kamu açıklaması yayımladı."
 sakayik,Şakayık,DSÖ,VAR,Gebelikte kontrendike DSÖ monografı geleneksel kayıtlara dayanarak düşük yaptırıcı etkiden söz ediyor.
 yilankoku,Yılankökü,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde yılankökü yok; Türkiye’de yetişmiyor ve aktarlarda bulunmaz.
-yilankoku,Yılankökü,DSÖ,VAR,Depresyona yol açabilir DSÖ monografının en ağır uyarısı: ilaç kaynaklı depresyon kesildikten sonra aylarca sürebilir ve intiharla sonuçlanacak kadar ağır olabi
+yilankoku,Yılankökü,DSÖ,VAR,Depresyona yol açabilir DSÖ monografının en ağır uyarısı: ilaç kaynaklı depresyon kesildikten sonra aylarca sürebilir ve intiharla sonuçlanacak kadar ağır ol…
 cingeveni,Çin geveni,TİTCK,VAR,TİTCK monografı asiklovir ve siklofosfamit gibi bağışıklığı baskılayan ilaçlarla ve kan sulandırıcılarla etkileştiğini yazıyor.
 cingeveni,Çin geveni,DSÖ,VAR,"DSÖ monografı kontrendikasyon, uyarı ve istenmeyen etki için ""bilgi yok"" yazıyor bu, güvenli olduğu değil, 1999’da verinin bulunmadığı anlamına gelir."
 tavsankulagi,Tavşankulağı,TİTCK,YOKLUK BEYANI,TİTCK listesinde yok; aktarlarda bulunmaz.
-tavsankulagi,Tavşankulağı,DSÖ,VAR,"DSÖ monografı: yüksek dozda sedasyon , araç ve makine kullanımında dikkat; alkol ve öteki merkezi sinir sistemi depresanlarıyla sedasyon artabilir; halsizlik ve"
+tavsankulagi,Tavşankulağı,DSÖ,VAR,"DSÖ monografı: yüksek dozda sedasyon , araç ve makine kullanımında dikkat; alkol ve öteki merkezi sinir sistemi depresanlarıyla sedas…"
 baloncicegi,Balon çiçeği,TİTCK,YOKLUK BEYANI,"Türkiye TİTCK listesinde yok; Türkiye’de süs bitkisi olarak bahçelerde yetiştiriliyor, tıbbi kullanımı yok."
-baloncicegi,Balon çiçeği,DSÖ,VAR,Enjeksiyonla verilmemeli DSÖ monografının tek uyarısı: özütleri belirgin hemolitik etkilidir (alyuvarları parçalar); ağızdan alındığında saponinler emilmediği i
+baloncicegi,Balon çiçeği,DSÖ,VAR,Enjeksiyonla verilmemeli DSÖ monografının tek uyarısı: özütleri belirgin hemolitik etkilidir (alyuvarları parçalar); ağızdan alındığında saponinler emilmediği için bu sorun olmuyor.
 karamuk,Karamuk,TİTCK,VAR,Türkiye TİTCK Tıbbi Bitki Listesi’nde karamuk için monograf yok.
-karamuk,Karamuk,DSÖ,VAR,"Yüksek tansiyon, diyabet, glokom ve kalp-damar hastalığı öyküsü olanlar dikkatli kullanmalı DSÖ monografının genel uyarısı; berberinin kan basıncı ve kan şekeri"
+karamuk,Karamuk,DSÖ,VAR,"Yüksek tansiyon, diyabet, glokom ve kalp-damar hastalığı öyküsü olanlar dikkatli kullanmalı DSÖ monografının genel uyarısı; berberinin kan basıncı ve kan şekeri üzerindeki etkileri ilaçla çakışabilir."
 dereotu,Dereotu,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde dereotu için monograf yok.
-dereotu,Dereotu,DSÖ,VAR,Gebelikte ve emzirirken kullanılmamalı DSÖ monografı bunu kesin kontrendikasyon olarak yazıyor: meyve özütleri geleneksel olarak gebeliği önlemek ve doğumu başl
+dereotu,Dereotu,DSÖ,VAR,Gebelikte ve emzirirken kullanılmamalı DSÖ monografı bunu kesin kontrendikasyon olarak yazıyor: meyve özütleri geleneksel olarak gebeliği önlemek ve doğumu başlatmak için k…
 sater,Sater,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
 sater,Sater,EMA,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
-sater,Sater,Journal of Ethnopharmacology,DOĞRULANAMAZ,"2003 tarihli bir Journal of Ethnopharmacology makalesi, bitkinin Doğu Anadolu’da çeşitli enfeksiyon hastalıkları ve rahatsızlıklar için halk ilacı olarak kullan"
+sater,Sater,Journal of Ethnopharmacology,DOĞRULANAMAZ,"2003 tarihli bir Journal of Ethnopharmacology makalesi, bitkinin Doğu Anadolu’da çeşitli enfeksiyon hastalıkları ve rahatsızlıklar için halk ilacı olarak kullanıldığını kaydeder."
 dagsateri,Dağ sateri,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
 dagsateri,Dağ sateri,EMA,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
 dagsateri,Dağ sateri,Planta Medica,DOĞRULANAMAZ,"Aynı türün yağı, toplandığı yere göre iki ayrı kimyasal tipte çıkar: Türkiye’den 19 örneğin 11’i karvakrol, 8’i timol tipindeydi (Planta Medica, 1998)."
@@ -340,35 +340,35 @@ suriyekekigi,Suriye kekiği,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK lis
 suriyekekigi,Suriye kekiği,EMA,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından tıbbi kullanım için kabul edilmiş bir doz yoktur .
 suriyekekigi,Suriye kekiği,DSÖ,YOK,FAO–DSÖ Codex Alimentarius’un 2017 tarihli za‘tar standardına göre “geniş yapraklı ham za‘tar” en az yüzde 75 oranında Origanum syriacum içermelidir.
 tasnanesi,Taş nanesi,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
-tasnanesi,Taş nanesi,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşı
+tasnanesi,Taş nanesi,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yük…
 tasnanesi,Taş nanesi,IARC,VAR,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
 dagreyhani,Dağ reyhanı,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
-dagreyhani,Dağ reyhanı,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşı
+dagreyhani,Dağ reyhanı,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yük…
 dagreyhani,Dağ reyhanı,IARC,VAR,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
 filiskin,Nane ruhu,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
-filiskin,Nane ruhu,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşı
+filiskin,Nane ruhu,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yük…
 filiskin,Nane ruhu,IARC,VAR,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
-filiskin,Nane ruhu,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Ürdün öksürük ve karın ağrısı Journal of Ethnopharmacology’deki 2016 tarihli bir makaleye göre bitki Ürdün’de mikrop öldürücü, balgam söktürücü ve yara iyileşti"
+filiskin,Nane ruhu,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Ürdün öksürük ve karın ağrısı Journal of Ethnopharmacology’deki 2016 tarihli bir makaleye göre bitki Ürdün’de mikrop öldürücü, balgam söktürücü ve yara iyileştirici halk karışımlarına gire…"
 peygambersupurgesi,Peygamber süpürgesi,TİTCK,YOKLUK BEYANI,"Kabul edilmiş bir doz yoktur; AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
-peygambersupurgesi,Peygamber süpürgesi,DSÖ,VAR,"DSÖ’nün 2019 değerlendirmesine göre bitkisel ürünlerdeki artemisinin miktarı çoğu zaman paraziti kandan tümüyle temizlemeye yetmiyor, yaygın kullanım artemisini"
-peygambersupurgesi,Peygamber süpürgesi,Journal of Ethnopharmacology,DOĞRULANAMAZ,2013 tarihli bir derleme (*Journal of Ethnopharmacology*) geleneksel hazırlama üzerine çok az araştırma olduğunu ve eldeki yayınların birbiriyle çeliştiğini sap
+peygambersupurgesi,Peygamber süpürgesi,DSÖ,VAR,"DSÖ’nün 2019 değerlendirmesine göre bitkisel ürünlerdeki artemisinin miktarı çoğu zaman paraziti kandan tümüyle temizlemeye yetmiyor,…"
+peygambersupurgesi,Peygamber süpürgesi,Journal of Ethnopharmacology,DOĞRULANAMAZ,2013 tarihli bir derleme (*Journal of Ethnopharmacology*) geleneksel hazırlama üzerine çok az araştırma olduğunu ve eldeki yayınların birbiriyle çeliştiğini saptıyor.
 karabugday,Karabuğday,TİTCK,YOKLUK BEYANI,"Tıbbi kullanım için kabul edilmiş bir doz yoktur; AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
 karabugday,Karabuğday,DSÖ,YOKLUK BEYANI,"Tıbbi kullanım için kabul edilmiş bir doz yoktur; AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
-ispanak,Ispanak,EFSA,VAR,Bebekler ve küçük çocuklar: 3 aylıktan küçük bebekler nitrat ve nitrite bağlı methemoglobinemiye özellikle duyarlıdır; EFSA’ya göre bir günde 200 gramdan fazla 
-egirkoku,Eğir kökü,EMA,VAR,Beta-asaron kemirgenlerde genotoksik ve karaciğerde kanser yapıcı bulunmuştur; Avrupa İlaç Ajansı bitkisel ilaçlardaki asaron miktarının olabildiğince azaltılma
+ispanak,Ispanak,EFSA,VAR,…kler nitrat ve nitrite bağlı methemoglobinemiye özellikle duyarlıdır; EFSA’ya göre bir günde 200 gramdan fazla ıspanak yiyen 1–3 yaşındaki çocuklarda risk dışlanamaz ve bakteriyel mide-bağırsak enfeksiyon…
+egirkoku,Eğir kökü,EMA,VAR,Beta-asaron kemirgenlerde genotoksik ve karaciğerde kanser yapıcı bulunmuştur; Avrupa İlaç Ajansı bitkisel ilaçlardaki asaron miktarının olabildiğince azaltılmasını istiyor.
 egirkoku,Eğir kökü,Baytop,VAR,"Baytop’un Türkiye’den incelediği örnekler triploit idi ve rizomları yüzde 2,4–2,7 uçucu yağ taşıyordu."
 seftali,Şeftali,TİTCK,YOKLUK BEYANI,"AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
 seftali,Şeftali,DSÖ,YOKLUK BEYANI,"AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
-seftali,Şeftali,Journal of Ethnopharmacology,DOĞRULANAMAZ,"2020 tarihli bir derleme (*Journal of Ethnopharmacology*) amigdalin üzerine 110 hücre ve hayvan çalışmasını inceledi; tümör, fibroz ve iltihap karşıtı etkiler b"
+seftali,Şeftali,Journal of Ethnopharmacology,DOĞRULANAMAZ,"2020 tarihli bir derleme (*Journal of Ethnopharmacology*) amigdalin üzerine 110 hücre ve hayvan çalışmasını inceledi; tümör, fibroz ve iltihap karşıtı etkiler bildirildi, ancak bunlar i…"
 yenidunya,Yenidünya,TİTCK,YOKLUK BEYANI,"Yaprak için kabul edilmiş bir doz yoktur; AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
 yenidunya,Yenidünya,DSÖ,YOKLUK BEYANI,"Yaprak için kabul edilmiş bir doz yoktur; AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
-yenidunya,Yenidünya,Journal of Ethnopharmacology,DOĞRULANAMAZ,"2022 tarihli bir derleme (*Journal of Ethnopharmacology*) geleneksel kullanım alanlarını şöyle sayıyor: akciğer iltihabına bağlı öksürük, astım ve öksürüğe bağl"
+yenidunya,Yenidünya,Journal of Ethnopharmacology,DOĞRULANAMAZ,"2022 tarihli bir derleme (*Journal of Ethnopharmacology*) geleneksel kullanım alanlarını şöyle sayıyor: akciğer iltihabına bağlı öksürük, astım ve öksürüğe bağlı nefes darlığı, mide rah…"
 limon,Limon,TİTCK,YOKLUK BEYANI,"AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
 limon,Limon,DSÖ,YOKLUK BEYANI,"AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
 portakal,Portakal,TİTCK,YOKLUK BEYANI,"AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
 portakal,Portakal,DSÖ,YOKLUK BEYANI,"AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
 yabanikekik,Yabani kekik,EMA,YOKLUK BEYANI,EMA’nın bitkisel ürünler komitesinin (HMPC) yabani kekik için bir monografı yoktur; bu nedenle resmî bir monografla kabul edilmiş bir doz yoktur .
-yabanikekik,Yabani kekik,DSÖ,YOKLUK BEYANI,"2024 tarihli sistematik derleme bilinen bir kontrendikasyon, yan etki ya da ilaç etkileşimi bulunmadığını; DSÖ’nün yan etki veritabanında yalnızca bir bildirim "
+yabanikekik,Yabani kekik,DSÖ,YOKLUK BEYANI,"…en bir kontrendikasyon, yan etki ya da ilaç etkileşimi bulunmadığını; DSÖ’nün yan etki veritabanında yalnızca bir bildirim (2011, 75 yaş üstü bir kadında akut böbrek hasarı) olduğunu yazar."
 sunanesi,Su nanesi,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için kabul edilmiş bir doz yoktur ."
 sunanesi,Su nanesi,EMA,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için kabul edilmiş bir doz yoktur ."
 sunanesi,Su nanesi,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için kabul edilmiş bir doz yoktur ."
@@ -387,104 +387,104 @@ gelinotu,Gelin otu,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı yoktur;
 karayerpirasasi,Kara yer pırasası,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı yoktur; ESCOP monografı doz bilgisi içerir, ancak bu bilgi açık erişimli özetinde yer almaz."
 karayerpirasasi,Kara yer pırasası,EMA,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı yoktur; ESCOP monografı doz bilgisi içerir, ancak bu bilgi açık erişimli özetinde yer almaz."
 karayerpirasasi,Kara yer pırasası,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı yoktur; ESCOP monografı doz bilgisi içerir, ancak bu bilgi açık erişimli özetinde yer almaz."
-karayerpirasasi,Kara yer pırasası,ESCOP,VAR,"İnsanlarda güvenliği sistemli biçimde incelenmemiştir; ESCOP monografı kontrendikasyon, etkileşim ve yan etki başlıklarını ele alır, ancak ayrıntılar açık erişi"
+karayerpirasasi,Kara yer pırasası,ESCOP,VAR,"İnsanlarda güvenliği sistemli biçimde incelenmemiştir; ESCOP monografı kontrendikasyon, etkileşim ve yan etki başlıklarını ele alır, ancak ayrıntılar açık erişimli özetinde yoktur."
 kurtayagi,Kurt ayağı,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
 kurtayagi,Kurt ayağı,EMA,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
 kurtayagi,Kurt ayağı,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunmadığı için bu sayfada kabul edilmiş bir doz verilmiyor ."
-chia,Chia,EFSA,VAR,EFSA 2019 görüşünde chia tohumunu değerlendirilen kullanım koşullarında güvenli bulmuştur; günde 50 g’ın 12 hafta verildiği 76 kişilik çalışmada tohuma bağlı is
+chia,Chia,EFSA,VAR,EFSA 2019 görüşünde chia tohumunu değerlendirilen kullanım koşullarında güvenli bulmuştur; günde 50 g’ın 12 hafta verildiği 76 kişilik çalışmada tohuma bağlı istenmeyen etki bildirilmemiştir.
 amerikankasidesi,Amerikan kasidesi,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 amerikankasidesi,Amerikan kasidesi,EMA,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 amerikankasidesi,Amerikan kasidesi,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
-amerikankasidesi,Amerikan kasidesi,Phytomedicine,DOĞRULANAMAZ,Phytomedicine’deki 2003 tarihli hayvan çalışmasında ağızdan verilen özüt sıçanlarda açık alan ve yükseltilmiş artı labirent testlerinde kaygıyı azaltan davranış
-amerikankasidesi,Amerikan kasidesi,Phytotherapy Research,DOĞRULANAMAZ,"2014’te Phytotherapy Research’te yayımlanan çapraz çalışmada 43 sağlıklı gönüllüde kaygı ölçeğinde plasebodan anlamlı fark bulunmamış (p = 0,191), yalnızca gene"
+amerikankasidesi,Amerikan kasidesi,Phytomedicine,DOĞRULANAMAZ,Phytomedicine’deki 2003 tarihli hayvan çalışmasında ağızdan verilen özüt sıçanlarda açık alan ve yükseltilmiş artı labirent testlerinde kaygıyı azaltan davranış değişiklikleri yapmıştır.
+amerikankasidesi,Amerikan kasidesi,Phytotherapy Research,DOĞRULANAMAZ,"2014’te Phytotherapy Research’te yayımlanan çapraz çalışmada 43 sağlıklı gönüllüde kaygı ölçeğinde plasebodan anlamlı fark bulunmamış (p = 0,191), yalnızca gen…"
 ananaspapatyasi,Ananas papatyası,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
-ananaspapatyasi,Ananas papatyası,EMA,VAR,"EMA’nın tıbbi papatya monografı, papatyagillere aşırı duyarlılığı olanlarda kullanımı kontrendike sayar; bu uyarı yakın akraba olan bu tür için de akılda tutulm"
+ananaspapatyasi,Ananas papatyası,EMA,VAR,"EMA’nın tıbbi papatya monografı, papatyagillere aşırı duyarlılığı olanlarda kullanımı kontrendike sayar; bu uyarı yakın akraba olan bu tür için de akılda tutulmalıdır."
 ananaspapatyasi,Ananas papatyası,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 mahonya,Mahonya,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 mahonya,Mahonya,EMA,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 mahonya,Mahonya,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
-mahonya,Mahonya,NCCIH,VAR,NCCIH’ye göre berberin gebelikte ve emzirmede güvenli olmayabilir ve bebekler için büyük olasılıkla güvensizdir ; bebeklerde beyin hasarına yol açabilen bilirub
+mahonya,Mahonya,NCCIH,VAR,NCCIH’ye göre berberin gebelikte ve emzirmede güvenli olmayabilir ve bebekler için büyük olasılıkla güvensizdir ; bebeklerde beyin hasarına yol açabilen bilirubin birikimiyle ilişkilendirilmiştir.
 yalanciakasya,Yalancı akasya,TİTCK,YOKLUK BEYANI,"Kabul edilmiş bir doz yoktur; EMA, DSÖ ya da TİTCK monografı bulunamadı."
 yalanciakasya,Yalancı akasya,EMA,YOKLUK BEYANI,"Kabul edilmiş bir doz yoktur; EMA, DSÖ ya da TİTCK monografı bulunamadı."
 yalanciakasya,Yalancı akasya,DSÖ,YOKLUK BEYANI,"Kabul edilmiş bir doz yoktur; EMA, DSÖ ya da TİTCK monografı bulunamadı."
-greyfurt,Greyfurt,FDA,VAR,"FDA’ya göre greyfurt suyu birçok ilacın kandaki miktarını artırır; örneğin statin düzeyinin yükselmesi karaciğer ve kas hasarı, bunun sonucunda böbrek yetmezliğ"
+greyfurt,Greyfurt,FDA,VAR,"FDA’ya göre greyfurt suyu birçok ilacın kandaki miktarını artırır; örneğin statin düzeyinin yükselmesi karaciğer ve kas hasarı, bunun sonucunda böbrek yetmezliği riskini büyütür."
 baykaltakkesi,Baykal takke otu,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde bu bitki için monograf yok; Türkiye’de yetişmiyor.
 baykaltakkesi,Baykal takke otu,DSÖ,VAR,"Gebelikte, emzirirken ve 12 yaş altında kontrendike DSÖ monografı olası teratojen ve mutajen etkiler ile veri yokluğu nedeniyle."
-beyazpelin,Beyaz pelin,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Fas ve Cezayir şeker hastalığı Journal of Ethnopharmacology’de 2019’da yayımlanan derleme, Cezayir’de şeker hastalığında kullanılan bitkileri taramış ve Artemis"
-firavuninciri,Firavun inciri,Frontiers in Pharmacology,DOĞRULANAMAZ,"Etiyopya çok amaçlı ağaç Frontiers in Pharmacology’de 2025’te yayımlanan saha çalışması, kuzeybatı Etiyopya’nın Metema ilçesinde 110 kaynak kişiyle yapılmış ve "
+beyazpelin,Beyaz pelin,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Fas ve Cezayir şeker hastalığı Journal of Ethnopharmacology’de 2019’da yayımlanan derleme, Cezayir’de şeker hastalığında kullanılan bitkileri taramış ve Artemisia herba-alba’yı en sık adı g…"
+firavuninciri,Firavun inciri,Frontiers in Pharmacology,DOĞRULANAMAZ,"Etiyopya çok amaçlı ağaç Frontiers in Pharmacology’de 2025’te yayımlanan saha çalışması, kuzeybatı Etiyopya’nın Metema ilçesinde 110 kaynak kişiyle yapılmış ve firavun incirini yör…"
 bestatmeyvesi,Beş tat meyvesi,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde bu bitki için monograf yok; Türkiye’de yetişmiyor.
 bestatmeyvesi,Beş tat meyvesi,DSÖ,VAR,"Doz aşımında huzursuzluk, uykusuzluk ve nefes darlığı DSÖ monografının uyarısı."
-yerfistigi,Yer fıstığı,EMA,VAR,"Avrupa İlaç Ajansı’nın ürün sayfasına göre Palforzia (yağı alınmış Arachis hypogaea L., semen tozu) 21 Aralık 2020’de Avrupa Birliği’nde ruhsatlandırılmıştır; 1"
-yerfistigi,Yer fıstığı,DSÖ,VAR,"Dünya Sağlık Örgütü’nün ""Mycotoxins"" bilgi notu, yer fıstığı dahil kabuklu yemişlerin düzenli olarak aflatoksinle bulaştığını yazar; küf izi aranarak gözden geç"
-habanero,Habanero,EMA,VAR,Avrupa İlaç Ajansı’nın Capsici fructus monografı (4.4) haricî biber hazırlığının göz çevresine ve mukozalara uygulanmaması gerektiğini yazar; monograf bu türe a
-habanero,Habanero,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Kuzeydoğu Hindistan naga biberi Journal of Ethnopharmacology’deki derleme, aynı türün Hindistan’ın kuzeydoğusuna özgü ""naga biberi"" ya da ""bhut jolokia"" çeşidin"
-prontoalivio,Pronto alivio,Phytomedicine,DOĞRULANAMAZ,"Phytomedicine’de yayımlanan iki çalışma migrende hidroalkolik özütü denemiştir: ilki ikinci evre, kontrolsüz bir kohort çalışmasıdır ve hastaların %80’inden faz"
-prontoalivio,Pronto alivio,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Journal of Ethnopharmacology’deki derleme yatıştırıcı ve kaygı giderici etkiler için kısmî ve olumlu sonuçlar bulunduğunu, ama türün birçok endikasyonu için iyi"
+yerfistigi,Yer fıstığı,EMA,VAR,"Avrupa İlaç Ajansı’nın ürün sayfasına göre Palforzia (yağı alınmış Arachis hypogaea L., semen tozu) 21 Aralık 2020’de Avrupa Birliği’nde ruhsatlandı…"
+yerfistigi,Yer fıstığı,DSÖ,VAR,"Dünya Sağlık Örgütü’nün ""Mycotoxins"" bilgi notu, yer fıstığı dahil kabuklu yemişlerin düzenli olarak aflatoksinle bulaştığını yazar; küf izi aranarak…"
+habanero,Habanero,EMA,VAR,Avrupa İlaç Ajansı’nın Capsici fructus monografı (4.4) haricî biber hazırlığının göz çevresine ve mukozalara uygulanmaması gerektiğini yazar; monogr…
+habanero,Habanero,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Kuzeydoğu Hindistan naga biberi Journal of Ethnopharmacology’deki derleme, aynı türün Hindistan’ın kuzeydoğusuna özgü ""naga biberi"" ya da ""bhut jolokia"" çeşidinin bölge halkları tarafından ç…"
+prontoalivio,Pronto alivio,Phytomedicine,DOĞRULANAMAZ,"Phytomedicine’de yayımlanan iki çalışma migrende hidroalkolik özütü denemiştir: ilki ikinci evre, kontrolsüz bir kohort çalışmasıdır ve hastala…"
+prontoalivio,Pronto alivio,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Journal of Ethnopharmacology’deki derleme yatıştırıcı ve kaygı giderici etkiler için kısmî ve olumlu sonuçlar bulunduğunu, ama türün birçok endikasyonu için i…"
 kuasya,Kuasya,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Üstelik farede sıtmaya karşı etki bildiren çalışma (Ajaiyeoba ve ark., 1999, Journal of Ethnopharmacology) Q."
-carkifelekmeyvesi,Çarkıfelek meyvesi,EMA,YOK,Çarkıfelek çayı diye satılan ürün genellikle bu tür değildir: yatıştırıcı kullanımı olan ve Avrupa İlaç Ajansı monografı bulunan bitki Passiflora incarnata’dır;
-carkifelekmeyvesi,Çarkıfelek meyvesi,Frontiers in Pharmacology,DOĞRULANAMAZ,"Frontiers in Pharmacology’deki derleme, olağan dozlarda günlük tüketimin zehirli olmadığını yazar ve bitkinin geniş bir etki yelpazesi için araştırıldığını özet"
+carkifelekmeyvesi,Çarkıfelek meyvesi,EMA,ÇAPRAZ ATIF,"…atılan ürün genellikle bu tür değildir: yatıştırıcı kullanımı olan ve Avrupa İlaç Ajansı monografı bulunan bitki Passiflora incarnata’dır; bu kayıttaki bulgular ona uygulanmaz, onunkiler de buraya."
+carkifelekmeyvesi,Çarkıfelek meyvesi,Frontiers in Pharmacology,DOĞRULANAMAZ,"Frontiers in Pharmacology’deki derleme, olağan dozlarda günlük tüketimin zehirli olmadığını yazar ve bitkinin geniş bir etki yelpazesi için araştırıldığını özetler."
 cinyuksukotu,Çin yüksükotu,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde bu bitki için monograf yok; Türkiye’de yetişmiyor ve Türk takviye pazarında da nadirdir.
 cinyuksukotu,Çin yüksükotu,DSÖ,VAR,Kronik karaciğer ve mide-bağırsak hastalığında ve ishalde kontrendike DSÖ monografı Çin farmakopesinden aktarıyor.
-patates,Patates,EFSA,VAR,O tek ölümün atfını zayıflatan bir ayrıntıyı da yazmak gerekiyor: EFSA 2020 aynı olgu için otopside ölüm nedeninin bağırsak boğulması olduğunu ve bunun aşırı ku
-domates,Domates,EFSA,VAR,"EFSA, yeşil domates yemekten ötürü insanda akut toksisite bildirimi bulunmadığını aktarır, ama domates glikoalkaloitleri için veri yetersizliğinden risk nitelen"
-balkabagi,Bal kabağı,EMA,VAR,"Kültür kabakları kukurbitasinsiz olacak şekilde ıslah edilmiştir; EMA’nın kendi değerlendirme raporu ""geri mutasyonlar rastgele olur ve bu, zehirli ve acı meyve"
+patates,Patates,EFSA,VAR,O tek ölümün atfını zayıflatan bir ayrıntıyı da yazmak gerekiyor: EFSA 2020 aynı olgu için otopside ölüm nedeninin bağırsak boğulması olduğunu ve bunun aşırı kusma çabasının sonucu sayıldığını aktarır…
+domates,Domates,EFSA,VAR,"EFSA, yeşil domates yemekten ötürü insanda akut toksisite bildirimi bulunmadığını aktarır, ama domates glikoalkaloitleri için veri yet…"
+balkabagi,Bal kabağı,EMA,VAR,"Kültür kabakları kukurbitasinsiz olacak şekilde ıslah edilmiştir; EMA’nın kendi değerlendirme raporu ""geri mutasyonlar rastgele olur ve bu, zehirli ve acı meyveli bitkilere yol açabilir"" diye yazar."
 limafasulyesi,Lima fasulyesi,DSÖ,VAR,"Ama bu ""zehirlenme olmamış"" demek değildir: Dünya Sağlık Örgütü’nün Gıda Katkı Maddeleri Dizisi 65 ’inde (siyanojenik glikozitler, 74."
 limafasulyesi,Lima fasulyesi,EFSA,VAR,"EFSA insanda akut siyanür için öldürücü ağızdan dozu kilogram başına 0,5–3,5 mg olarak bildirir ve akut referans dozu kilogram başına 20 mikrogramdır."
-huacatay,Huacatay,TİTCK,VAR,"Fototoksisiteden ayrı, aile düzeyinde bir aşırı duyarlılık uyarısı da var: TİTCK’in Asteraceae monografları *Tagetes* cinsini aşırı duyarlılık gerekçesiyle adıy"
-huacatay,Huacatay,Journal of Ethnopharmacology,DOĞRULANAMAZ,"And mutfağı huacatay Journal of Ethnopharmacology’de 2021’de yayımlanan çalışma türü şöyle tanıtır: ""*Tagetes minuta* ‘Huacatay’ Güney Amerika’ya özgü bir türdü"
+huacatay,Huacatay,TİTCK,VAR,"Fototoksisiteden ayrı, aile düzeyinde bir aşırı duyarlılık uyarısı da var: TİTCK’in Asteraceae monografları *Tagetes* cinsini aşırı duyarlılık gerekçesiyle adıyla sayar."
+huacatay,Huacatay,Journal of Ethnopharmacology,DOĞRULANAMAZ,"And mutfağı huacatay Journal of Ethnopharmacology’de 2021’de yayımlanan çalışma türü şöyle tanıtır: ""*Tagetes minuta* ‘Huacatay’ Güney Amerika’ya özgü bir türdür ve geleneksel tıp…"
 cerimoya,Çerimoya,EFSA,VAR,"EFSA’nın bitkiler külliyatı ise cins düzeyinde bir ""Annona spp."" girişi taşır ve çerimoyayı adıyla anar."
-kirmizimelekborazani,Kırmızı melek borazanı,EFSA,VAR,"Buna karşılık EFSA’nın belirlediği grup akut referans dozu, hiyosiyamin ile skopolamin toplamı için kilogram vücut ağırlığı başına yalnızca 0,016 mikrogramdır v"
+kirmizimelekborazani,Kırmızı melek borazanı,EFSA,VAR,"Buna karşılık EFSA’nın belirlediği grup akut referans dozu, hiyosiyamin ile skopolamin toplamı için kilogram vücut ağırlığı başına yalnızca 0,016 mikrogramdır ve kalp hızındaki düşüşe dayanır."
 buyukhiltan,Büyük hıltan,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde hıltan için monograf yok.
-buyukhiltan,Büyük hıltan,DSÖ,VAR,"Işığa duyarlılık yapan hastalıklarda, kataraktta, invaziv skuamöz hücreli kanserde, psoralen duyarlılığında ve 12 yaş altında kontrendike; gebelikte, emzirirken"
-limonokaliptusu,Limon okaliptüsü,EMA,VAR,"Ölçülen bileşimde 1,8-sineol baskın değildir, bu yüzden sineol taşıyan okaliptüs yağları için yazılmış bebek kontrendikasyonu Avrupa İlaç Ajansı monografı 24 ay"
-daryaprakliokaliptus,Dar yapraklı okaliptüs,TİTCK,VAR,"TİTCK’nin *Eucalyptus globulus* monografı aynı kuralı daha da ileri götürür: ""Uçucu yağı laringospazma neden olabileceğinden 30 ayın altındaki bebeklerde kesinl"
+buyukhiltan,Büyük hıltan,DSÖ,VAR,"…ve böbrek hastalığında, HIV ve otoimmün hastalıklarda da kontrendike DSÖ monografı."
+limonokaliptusu,Limon okaliptüsü,EMA,VAR,…sineol taşıyan okaliptüs yağları için yazılmış bebek kontrendikasyonu Avrupa İlaç Ajansı monografı 24 aydan küçük çocuklarda kullanımı laringospazm riski nedeniyle kontrendike sayar doğrudan bu türe ait değildir; yine…
+daryaprakliokaliptus,Dar yapraklı okaliptüs,TİTCK,VAR,"TİTCK’nin *Eucalyptus globulus* monografı aynı kuralı daha da ileri götürür: ""Uçucu yağı laringospazma neden olabileceğinden 30 ayın al…"
 daryaprakliokaliptus,Dar yapraklı okaliptüs,EMA,VAR,"Okaliptüs yağı için yazılmış kısıtlamalar bu türe ait değildir: Avrupa İlaç Ajansı’nın okaliptüs yağı monografı *Eucalyptus globulus*, *E."
-niaouli,Niaouli,EMA,VAR,"Çay ağacı yağı için yazılmış monograf ve kısıtlamalar bu türe ait değildir, ama gerekçesi dikkatle yazılmalıdır: Avrupa İlaç Ajansı’nın *Melaleucae aetheroleum*"
-niaouli,Niaouli,DSÖ,YOK,"Sivrisinek denetiminde Küba’da yapılan ölçüm Asian Pacific Journal of Tropical Medicine’da 2016’da yayımlanan çalışma, türün uçucu yağını Dünya Sağlık Örgütü’nü"
-limonmersini,Limon mersini,Journal of Ethnopharmacology,DOĞRULANAMAZ,Journal of Ethnopharmacology’de 2023’te yayımlanan çalışma yağın HepG2 hücrelerinde hücre döngüsünü S evresinde durdurduğunu ve apoptozu başlattığını bildirir b
-anasonmersini,Anason mersini,EMA,VAR,Karanfil (*Syzygium aromaticum*) için yazılmış monograf ve kısıtlamalar bu türe ait değildir: Avrupa İlaç Ajansı’nın *Caryophylli floris aetheroleum* monografı 
+niaouli,Niaouli,EMA,VAR,"…sıtlamalar bu türe ait değildir, ama gerekçesi dikkatle yazılmalıdır: Avrupa İlaç Ajansı’nın *Melaleucae aetheroleum* monografı (EMA/HMPC/320930/2012) adında yalnız *Melaleuca alternifolia*’yı değil, *M."
+niaouli,Niaouli,DSÖ,YOK,"…f Tropical Medicine’da 2016’da yayımlanan çalışma, türün uçucu yağını Dünya Sağlık Örgütü’nün standart yöntemiyle üç sivrisinek türünün larvalarına karşı sınamıştır."
+limonmersini,Limon mersini,Journal of Ethnopharmacology,DOĞRULANAMAZ,Journal of Ethnopharmacology’de 2023’te yayımlanan çalışma yağın HepG2 hücrelerinde hücre döngüsünü S evresinde durdurduğunu ve apoptozu başlattığını bildirir…
+anasonmersini,Anason mersini,EMA,VAR,Karanfil (*Syzygium aromaticum*) için yazılmış monograf ve kısıtlamalar bu türe ait değildir: Avrupa İlaç Ajansı’nın *Caryophylli floris aetheroleum* monografı yalnız karanfili kapsar.
 anasonmersini,Anason mersini,DSÖ,VAR,Anetolün kendisi için bir toksikoloji değerlendirmesi vardır: FAO/WHO Gıda Katkı Maddeleri Ortak Uzman Komitesi (JECFA) 51.
-dagbiberi,Dağ biberi,Journal of Ethnopharmacology,DOĞRULANAMAZ,Journal of Ethnopharmacology’de 2021’de yayımlanan derleme türü seçilmiş Avustralya bitkileri arasında antioksidan ve olası tedavi değeri açısından anar; derlem
-kakaduerigi,Kakadu eriği,Journal of Ethnopharmacology,DOĞRULANAMAZ,Journal of Ethnopharmacology’de 2021’de yayımlanan derleme türü seçilmiş Avustralya bitkileri arasında antioksidan ve olası tedavi değeri açısından anar; derlem
+dagbiberi,Dağ biberi,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Journal of Ethnopharmacology’de 2021’de yayımlanan derleme türü seçilmiş Avustralya bitkileri arasında antioksidan ve olası tedavi değeri açısından anar; derlemedir, kendi başına bir ölçüm değildir."
+kakaduerigi,Kakadu eriği,Journal of Ethnopharmacology,DOĞRULANAMAZ,Journal of Ethnopharmacology’de 2021’de yayımlanan derleme türü seçilmiş Avustralya bitkileri arasında antioksidan ve olası tedavi değeri açısından anar; derlemedir.
 aciyavsan,Acı yavşan,Phytomedicine,DOĞRULANAMAZ,"Avicenna Journal of Phytomedicine’daki 2022 derlemesi, *T."
-dagcayistachys,Dağ çayı (tüylü),Phytotherapy Research,DOĞRULANAMAZ,"Phytotherapy Research’te 2013’te yayımlanan Jalilian denemesi, polikistik overe bağlı anormal rahim kanaması olan 66 kadında türün toprak üstü kısmını (günde üç"
-calba,Çalba,Journal of Ethnopharmacology,DOĞRULANAMAZ,Halk hekimliğinde Muğla’dan bir saha kaydı Journal of Ethnopharmacology’de 2013’te yayımlanan Gürdal çalışması Marmaris (Muğla) yöresinin tıbbi bitkileri üzerin
-miskadacayi,Misk adaçayı,EMA,YOK,Katalogdaki adaçayı kayıtlarının güvenlik kuralları bu türe ait değildir: adaçayı için yazılan tuyon kısıtlamaları *Salvia officinalis* yaprağının EMA monografı
+dagcayistachys,Dağ çayı (tüylü),Phytotherapy Research,DOĞRULANAMAZ,"Phytotherapy Research’te 2013’te yayımlanan Jalilian denemesi, polikistik overe bağlı anormal rahim kanaması olan 66 kadında türün toprak üstü kısmını…"
+calba,Çalba,Journal of Ethnopharmacology,DOĞRULANAMAZ,Halk hekimliğinde Muğla’dan bir saha kaydı Journal of Ethnopharmacology’de 2013’te yayımlanan Gürdal çalışması Marmaris (Muğla) yöresinin tıbbi bitkileri üzerine bir etnobotanik araştırmadır ve türü bu…
+miskadacayi,Misk adaçayı,EMA,ÇAPRAZ ATIF,"Katalogdaki adaçayı kayıtlarının güvenlik kuralları bu türe ait değildir: adaçayı için yazılan tuyon kısıtlamaları *Salvia officinalis* yaprağının EMA monografı ile, *S."
 miskadacayi,Misk adaçayı,Frontiers in Pharmacology,DOĞRULANAMAZ,Frontiers in Pharmacology’de 2022’de yayımlanan Zhou derlemesi sklareolün biyoetkinliklerini derler.
 kurtreyhani,Kürt reyhanı,Fitoterapia,DOĞRULANAMAZ,Fitoterapia’da 2018’de yayımlanan Hegazy çalışması abietan diterpenoitlerin çok ilaca dirençli hücre hatlarına karşı sitotoksikliğini ölçmüştür.
 mayasilotu,Mayasıl otu,Fitoterapia,DOĞRULANAMAZ,"Fitoterapia’da 2016’da yayımlanan Venditti çalışması türün fitokimyasını, mikromorfolojisini ve biyoetkinliklerini inceler."
-dagnanesi,Dağ nanesi,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organları karaciğer ve böbrektir kaydın tek hayvan çalışmasının ö
-dagnanesi,Dağ nanesi,IARC,YOK,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organları karaciğer ve böbrektir kaydın tek hayvan çalışmasının ö
+dagnanesi,Dağ nanesi,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organları karaciğer ve böbrektir kaydı…
+dagnanesi,Dağ nanesi,IARC,YOK,…öbrektir kaydın tek hayvan çalışmasının ölçtüğü hasar da böbrektedir; Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır ve EMA bitkisel ilaçlarda pulegon ile mentofuran topla…
 disotu,Dişotu,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde dişotu için monograf yok.
 disotu,Dişotu,DSÖ,VAR,DSÖ monografı 2007’de endikasyonları farmakope ve gelenekle sınırlı tutuyor.
 aspir,Aspir,TİTCK,YOKLUK BEYANI,Türkiye yağ bitkisi TİTCK Tıbbi Bitki Listesi’nde aspir için monograf yok.
 aspir,Aspir,DSÖ,VAR,Gebelikte kullanılmamalı DSÖ monografı: geleneksel adet söktürücü kullanımı ve rahmi uyarıcı etkisi var; farelerde sulu özüt embriyo kaybına yol açmış.
-aspir,Aspir,Journal of Ethnopharmacology,DOĞRULANAMAZ,"(1) Tohum yağı: 2022’de Journal of Ethnopharmacology dergisinde yayımlanan plasebo kontrollü çalışma metabolik sendromlu hastalarda aspir yağının bel çevresini,"
+aspir,Aspir,Journal of Ethnopharmacology,DOĞRULANAMAZ,"(1) Tohum yağı: 2022’de Journal of Ethnopharmacology dergisinde yayımlanan plasebo kontrollü çalışma metabolik sendromlu hastalarda aspir yağının bel çevresini, sistolik tansiyonu ve…"
 guzelavratotu,Güzelavrat otu,TİTCK,VAR,Kataloğumuza 265 bitkiden sonra girmesi bir ihmaldi: TİTCK’nin dulavrat otu monografı onu ölümcül karışma olarak yıllardır sayıyordu.
-guzelavratotu,Güzelavrat otu,DSÖ,VAR,"Modern tıp atropin ve skopolamin Bitkinin tropan alkaloitleri atropin, hiyosiyamin, skopolamin modern farmakolojinin temel ilaçlarıdır: atropin göz muayenesinde"
-guzelavratotu,Güzelavrat otu,Planta Medica,DOĞRULANAMAZ,"Bitkinin kendisi için ise tablo tersine: 2026’da Planta Medica dergisinde yayımlanan kapsamlı toksikoloji derlemesi, Avrupa, Kuzey Afrika ve Batı Asya’nın üç pa"
-kisnis,Kişniş,TİTCK,VAR,"Güneşe karşı duyarlılığı artırabilir TİTCK monografı açık tenlilerde güneş yanığı ve deri kanseri riskinin artabileceğini, güneşten kaçınılması ve koruyucu giyi"
-kisnis,Kişniş,EMA,VAR,"Avrupa Avrupa İlaç Ajansı kişniş meyvesi ve uçucu yağı için ""geleneksel kullanım"" monografları yayımlamış: hafif sindirim şikâyetleri (şişkinlik, gaz) ve iştah "
+guzelavratotu,Güzelavrat otu,DSÖ,VAR,"…cek ilacı, sinir gazı) zehirlenmesini tedavi etmek için kullanılır ve Dünya Sağlık Örgütü temel ilaç listesindedir; skopolamin yol tutmasına karşı bantta."
+guzelavratotu,Güzelavrat otu,Planta Medica,DOĞRULANAMAZ,"Bitkinin kendisi için ise tablo tersine: 2026’da Planta Medica dergisinde yayımlanan kapsamlı toksikoloji derlemesi, Avrupa, Kuzey Afrika ve Batı Asya’nın üç patlıcangil türünü birlikte inceli…"
+kisnis,Kişniş,TİTCK,VAR,"Güneşe karşı duyarlılığı artırabilir TİTCK monografı açık tenlilerde güneş yanığı ve deri kanseri riskinin artabileceğini, güneşten kaçınılması ve koruyucu giyilmesi gerekt…"
+kisnis,Kişniş,EMA,VAR,"Avrupa Avrupa İlaç Ajansı kişniş meyvesi ve uçucu yağı için ""geleneksel kullanım"" monografları yayımlamış: hafif sindirim şikâyetleri (şişkinlik, gaz) ve iştah kaybı."
 gilaburu,Gilaburu,TİTCK,VAR,Olgunlaşmamış meyve hafif zehirlenme yapar TİTCK.
 avokado,Avokado,TİTCK,VAR,"Lateks alerjisi olanlar dikkatli olmalı TİTCK monografı muz, kestane ve lateksle çapraz tepkiyi, anafilaksi dahil bildiriyor (""lateks-meyve sendromu"")."
-peygambercicegi,Peygamber çiçeği,TİTCK,YOK,Bu tür için resmî bir güvenlilik değerlendirmesi yoktur ne EMA’nın ne TİTCK’nin monografı var ve dayanak alınan kaynaklarda insanda yapılmış bir güvenlilik çalı
-peygambercicegi,Peygamber çiçeği,EMA,YOK,Bu tür için resmî bir güvenlilik değerlendirmesi yoktur ne EMA’nın ne TİTCK’nin monografı var ve dayanak alınan kaynaklarda insanda yapılmış bir güvenlilik çalı
+peygambercicegi,Peygamber çiçeği,TİTCK,YOKLUK BEYANI,Bu tür için resmî bir güvenlilik değerlendirmesi yoktur ne EMA’nın ne TİTCK’nin monografı var ve dayanak alınan kaynaklarda insanda yapılmış bir güvenlilik çalışması bulunamadı.
+peygambercicegi,Peygamber çiçeği,EMA,YOKLUK BEYANI,Bu tür için resmî bir güvenlilik değerlendirmesi yoktur ne EMA’nın ne TİTCK’nin monografı var ve dayanak alınan kaynaklarda insanda yapılmış bir güvenlilik çalışması bulunamadı.
 demirhindi,Demirhindi,TİTCK,VAR,Kan şekerini düşürebilir TİTCK monografı diyabet hastalarında kullanılmamasını yazıyor; diyabet ilacıyla birlikte hipoglisemi riski.
-haritaki,Haritaki (kara helile),DSÖ,VAR,"DSÖ monografı tek kontrendikasyon veriyor: bitkiye aşırı duyarlılık; yan etki, uyarı ve etkileşim başlıklarında ""bilgi bulunamadı"" yazıyor bu güvenli olduğu anl"
-haritaki,Haritaki (kara helile),Phytotherapy Research,DOĞRULANAMAZ,"Monograftan sonra yapılmış randomize çalışmalar var ama küçük ve tek merkezli: 2020’de Phytotherapy Research dergisinde yayımlanan Hindistan çalışması, 60 tip 2"
-zahter,Zahter,TİTCK,YOKLUK BEYANI,"Türkiye’de yılda yirmi sekiz bin kez aranan, Hatay sofrasında her gün yenen bir bitkinin tek bir resmî monografı yok: TİTCK listesi kekiği, mercanköşkü ve Girit"
-zahter,Zahter,EMA,YOK,Her iki çalışma da ana etken olarak karvakrolü gösteriyor kekik ve mercanköşkle aynı molekül; kataloğumuzdaki kekik kaydının klinik verisi (EMA monografı) zahte
-kopekuzumu,Köpek üzümü,Planta Medica,DOĞRULANAMAZ,Toksikoloji daha net: 2026 Planta Medica derlemesi olgunlaşmamış meyvenin glikoalkaloit (solanin) yükünü ve zehirlenme tablosunu (mide-bağırsak + sinir sistemi)
-kopekuzumu,Köpek üzümü,Frontiers in Pharmacology,DOĞRULANAMAZ,"Çin long kui 2022 Frontiers in Pharmacology derlemesi Çin tıbbındaki geleneksel kullanımları sıralıyor: çeşitli kanserler, akut nefrit, üretrit, boğaz ağrısı, d"
+haritaki,Haritaki (kara helile),DSÖ,VAR,"DSÖ monografı tek kontrendikasyon veriyor: bitkiye aşırı duyarlılık; yan etki, uyarı ve etkileşim başlıklarında ""bilgi bulunamadı"" ya…"
+haritaki,Haritaki (kara helile),Phytotherapy Research,DOĞRULANAMAZ,"…yapılmış randomize çalışmalar var ama küçük ve tek merkezli: 2020’de Phytotherapy Research dergisinde yayımlanan Hindistan çalışması, 60 tip 2 diyabet hastasında 12 hafta günde iki kez 250 ya da 500 mg sulu özütün endote…"
+zahter,Zahter,TİTCK,YOKLUK BEYANI,"Türkiye’de yılda yirmi sekiz bin kez aranan, Hatay sofrasında her gün yenen bir bitkinin tek bir resmî monografı yok: TİTCK listesi kekiği, mercanköşkü ve Girit kekiğini saymış, zahteri saymamış."
+zahter,Zahter,EMA,YOK,"…canköşkle aynı molekül; kataloğumuzdaki kekik kaydının klinik verisi (EMA monografı) zahtere doğrudan aktarılamaz, çünkü tür farklı ve oran farklı."
+kopekuzumu,Köpek üzümü,Frontiers in Pharmacology,DOĞRULANAMAZ,"Çin long kui 2022 Frontiers in Pharmacology derlemesi Çin tıbbındaki geleneksel kullanımları sıralıyor: çeşitli kanserler, akut nefrit, üretrit, boğaz ağrısı, diş ağrısı, dermatit, egzama, çıban."
+kopekuzumu,Köpek üzümü,Planta Medica,DOĞRULANAMAZ,Toksikoloji daha net: 2026 Planta Medica derlemesi olgunlaşmamış meyvenin glikoalkaloit (solanin) yükünü ve zehirlenme tablosunu (mide-bağırsak + sinir sistemi) belgeliyor ve S.
 papaya,Papaya,TİTCK,YOKLUK BEYANI,"""Papaya yaprağı çayı"" ve ""papaya enzimi"" kapsülleri aktarlarda satılıyor; TİTCK listesinde olmadığı için resmî bir uyarı metni yok."
 guava,Guava,DSÖ,VAR,DSÖ monografı tek yan etki bildiriyor: yaprak çayının deriye sürülmesinden sonra bir alerjik dermatit olgusu.
-karabiber,Karabiber,TİTCK,VAR,2019’da Critical Reviews in Food Science and Nutrition dergisinde yayımlanan sistematik derleme (TİTCK’nin de kaynağı) halk kullanımlarından farmakolojiye kadar
-karabiber,Karabiber,Planta Medica,DOĞRULANAMAZ,1991’de European Journal of Clinical Pharmacology dergisinde sağlıklı gönüllülerde piperinin propranolol ve teofilin kan düzeylerini yükselttiği gösterildi; 199
+karabiber,Karabiber,TİTCK,VAR,…Food Science and Nutrition dergisinde yayımlanan sistematik derleme (TİTCK’nin de kaynağı) halk kullanımlarından farmakolojiye kadar literatürü topluyor ve karabiberin kendisine ait randomize klinik sonla…
+karabiber,Karabiber,Planta Medica,DOĞRULANAMAZ,"…opranolol ve teofilin kan düzeylerini yükselttiği gösterildi; 1998’de Planta Medica’da piperinin kürkümin biyoyararlanımını insanda yaklaşık yirmi kat artırdığı bildirildi bugün her ""zerdeçal + karabiber"" ürününün…"
 tutun,Tütün,DSÖ,VAR,"Tütün bağımlılık yapar ve öldürür DSÖ’ye göre yılda 7 milyondan fazla insan: akciğer kanseri, KOAH, kalp-damar hastalığı, inme, birçok kanser türü."
 kava,Kava,DSÖ,VAR,Endojen depresyonda kontrendike (DSÖ).
 stevia,Stevia (şeker otu),TİTCK,VAR,Yaprak için TİTCK: tansiyon ve diyabet ilacı kullananlar hekim kontrolünde kan basıncı ve kan şekeri etkisi ilaçla üst üste binebilir.
 stevia,Stevia (şeker otu),EFSA,VAR,Saflaştırılmış steviol glikozitleri JECFA ve EFSA tarafından kabul edilebilir alım düzeyinde güvenli bulunmuş.
 mashua,Mashua,TİTCK,YOKLUK BEYANI,Tıbbi kullanım için kabul edilmiş bir doz yoktur: EMA’nın bitkisel monograf listesinde ve TİTCK Tıbbi Bitki Monografları listesinde bu türe ait monograf yok.
 mashua,Mashua,EMA,YOKLUK BEYANI,Tıbbi kullanım için kabul edilmiş bir doz yoktur: EMA’nın bitkisel monograf listesinde ve TİTCK Tıbbi Bitki Monografları listesinde bu türe ait monograf yok.
-mashua,Mashua,Journal of Ethnopharmacology,DOĞRULANAMAZ,Johns ve arkadaşlarının 1982’de Journal of Ethnopharmacology’de yayımladığı çalışmada mashua yumrusu yedirilen erkek sıçanların kan testosteron/dihidrotestoster
+mashua,Mashua,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Johns ve arkadaşlarının 1982’de Journal of Ethnopharmacology’de yayımladığı çalışmada mashua yumrusu yedirilen erkek sıçanların kan testosteron/dihidrotestosteron düzeyi %45 düşmüş , ama den…"
 kahve,Kahve,EFSA,VAR,"Erişkinde günde 400 mg kafeine kadar (EFSA) güvenli; üstünde çarpıntı, kaygı, uykusuzluk, titreme."
