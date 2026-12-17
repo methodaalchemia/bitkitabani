@@ -340,8 +340,19 @@ def titck_kontrol(p, uyari):
         if not f.endswith('.txt'): continue
         m = open(os.path.join(TITCK, f), encoding='utf-8', errors='replace').read().lower()
         if cins_kalip.search(m) and tur.lower() not in m:
+            # 17 Aralık 2026: uyarı hangi TÜRÜ bulduğunu söylemiyordu ve bu
+            # yüzden "monograf eşleşmesi çaprazlanmış" gibi okunuyordu. Kayıt
+            # hattı `isgin` için öyle bildirdi. Oysa eşleşme doğru: sakayik
+            # (Paeonia lactiflora) monografı gerçekten *Rheum officinale*'yi
+            # kombinasyon kontrendikasyonu olarak anıyor, ravent monografı da
+            # *Rheum palmatum*. İkisi de aynı cins, başka tür — uyarının
+            # söylemek istediği tam buydu. Bulunan tür artık yazılıyor.
+            _bulunan = sorted({re.sub(r'\s+', ' ', _m.group(0)) for _m in
+                               re.finditer(cins_kalip.pattern + r'\s+[a-zçğıöşü\-]{3,}', m)})
+            _ek = (' · monografta geçen: ' + ', '.join(x.capitalize() for x in _bulunan[:3])) \
+                if _bulunan else ''
             uyari.append(f'{p["id"]}: TİTCK "{f[:-4]}" monografında yalnız CİNS geçiyor, tür geçmiyor — '
-                         f'o monografın kısıtlamaları bu türe uygulanamaz')
+                         f'o monografın kısıtlamaları bu türe uygulanamaz{_ek}')
 
 
 def kaynak_kontrol(p, hata):
