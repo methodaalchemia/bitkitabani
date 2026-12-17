@@ -574,6 +574,13 @@ Q = [
              'Systematic Review and Meta-Analysis of Randomized Controlled '
              'Trials”, Nutrients 11(9), 2019',
              'https://pubmed.ncbi.nlm.nih.gov/31438580/'],
+            ['Steviol glikozitleri (INS 960) — FAO/DSÖ Ortak Gıda Katkı Maddeleri Uzman Komitesi (JECFA) veri tabanı; kabul edilebilir günlük alım 0–4 mg/kg vücut ağırlığı, steviol cinsinden',
+ 'https://apps.who.int/food-additives-contaminants-jecfa-database/chemical.aspx?chemID=267'],
+            ['Scientific Opinion on the safety of steviol glycosides for the proposed '
+             'uses as a food additive, EFSA Journal 2010;8(4):1537 — en az %95 '
+             'steviosit ve/veya rebaudiosit A içeren karışımlar için günde '
+             '4 mg/kg vücut ağırlığı kabul edilebilir alım; JECFA ile aynı değer',
+             'https://efsa.europa.eu/en/efsajournal/pub/1537'],
         ],
         rel=['meyan', 'papatya', 'cay'],
         en=dict(

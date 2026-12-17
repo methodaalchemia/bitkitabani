@@ -71,7 +71,7 @@ altinkok,Altın kök,NCCIH,VAR,Yorgunluk ve hafif depresyon üzerine küçük ko
 kenevir,Kenevir,EMA,YOKLUK BEYANI,"⚠️ EMA bu tür için monograf kabul etmemiş, yerine bir kamuoyu açıklaması (public statement) yayımlamıştır; dolayısıyla AB düzeyinde tanımlanmış bir doz yoktur."
 cay,Çay,TİTCK,VAR,"TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar bozukluklarında, hipertiroidide, böbrek iltihabında, uykusuzl"
 cay,Çay,EMA,VAR,"EMA monografı yeşil çay (fermente olmamış yaprak) için 1,8–2,2 g yaprağı 100–150 ml kaynar suda, günde 3–5 kez veriyor; toz biçimi için tek doz 390 mg, günde 3 "
-isgin,Işgın,EMA,YOK,EMA akrabası Çin raventi (Rheum palmatum) kökünü kısa süreli kabızlık için tanır.
+isgin,Işgın,EMA,VAR,EMA akrabası Çin raventi (Rheum palmatum) kökünü kısa süreli kabızlık için tanır.
 zerdecal,Zerdeçal,TİTCK,VAR,TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.
 zerdecal,Zerdeçal,EMA,VAR,"EMA monografı çay için 0,5–1 g kıyılmış rizomu 150 ml kaynar suda, günde 2–3 kez veriyor."
 zerdecal,Zerdeçal,NCCIH,VAR,Bazı küçük çalışmalarda diz kireçlenmesi ağrısında fayda görülmüştür; NCCIH çoğu iddia için kanıtın zayıf olduğunu belirtir.
@@ -117,8 +117,8 @@ devedikeni,Deve dikeni,EMA,VAR,Tohumdaki silimarin karaciğer üzerine çok çal
 altinmuhur,Altınmühür,TİTCK,VAR,"TİTCK monografı böbrek rahatsızlığında ve midede akut iltihap varken kullanılmamasını; hipertansiyon, glokom, diyabet ve kalp hastalarının kullanmadan önce heki"
 altinmuhur,Altınmühür,NCCIH,VAR,Altınmühürün kendisiyle yapılmış insan çalışması çok azdır; NCCIH soğuk algınlığı dahil hiçbir kullanım için güvenilir kanıt olmadığını belirtir.
 ayiuzumu,Ayı üzümü,EMA,VAR,"EMA ayı üzümü yaprağını hafif idrar yolu enfeksiyonu belirtilerinde, hekim enfeksiyonu dışladıktan sonra kısa süreli geleneksel kullanımda tanır."
-kirmizikaraagac,Kırmızı karaağaç,FDA,YOK,"ABD FDA, kaygan karaağacı reçetesiz boğaz yatıştırıcısı olarak kabul eder."
-kankoku,Kan kökü,FDA,YOK,ABD FDA bu ürünlere karşı tüketicileri uyarmıştır.
+kirmizikaraagac,Kırmızı karaağaç,FDA,VAR,"ABD FDA, kaygan karaağacı reçetesiz boğaz yatıştırıcısı olarak kabul eder."
+kankoku,Kan kökü,FDA,VAR,ABD FDA bu ürünlere karşı tüketicileri uyarmıştır.
 dagcayi,Dağ çayı,EMA,VAR,"EMA dağ çayını soğuk algınlığına bağlı öksürüğü ve hafif mide-bağırsak şikâyetlerini rahatlatmada geleneksel kullanımda tanır; bu tanıma klinik çalışmaya değil,"
 atkestanesi,At kestanesi,EMA,VAR,EMA standart ekstreyi bu kullanımda tanır.
 ceviz,Ceviz,EMA,VAR,Yaprak için kanıt daha zayıftır; EMA ceviz yaprağını yalnızca hafif cilt iltihaplarında ve aşırı terlemede dıştan geleneksel kullanımda tanır.
@@ -128,11 +128,11 @@ pasiflora,Çarkıfelek,EMA,VAR,EMA çarkıfeleği hafif stres belirtileri ve uyk
 gotukola,Gotu kola,EMA,VAR,EMA gotu kolayı küçük yaraların iyileşmesine yardım için dıştan geleneksel kullanımda tanır.
 hamamelis,Cadı fındığı,EMA,VAR,"EMA cadı fındığının yaprağını, kabuğunu ve damıtılmış suyunu hafif cilt iltihapları, küçük yaralar, cilt kuruluğu ve hemoroidin kaşıntı ve yanmasında geleneksel"
 sassafras,Sassafras,FDA,YOK,Safrol hayvanlarda karaciğer kanserine yol açtığı için ABD Gıda ve İlaç Dairesi (FDA) 1960’ta gıdalarda kullanımını yasakladı; bugün kök birası yapay tatlandırı
-mayiselmasi,Mayıs elması,DSÖ,YOK,"Yarı sentetik türevi etoposid, Dünya Sağlık Örgütü’nün temel ilaçlar listesindeki kemoterapi ilaçlarındandır."
+mayiselmasi,Mayıs elması,DSÖ,VAR,"Yarı sentetik türevi etoposid, Dünya Sağlık Örgütü’nün temel ilaçlar listesindeki kemoterapi ilaçlarındandır."
 ormangulu,Ormangülü,Baytop,VAR,Baytop’a göre özellikle taze bal zehirlenme yapar; eskimiş ya da kaynatılmış ballarda zehirlenme görülmemiştir.
 baldiran,Baldıran,Baytop,VAR,"Baytop’a göre alkaloit otsu kısımda binde birkaç, meyvede ise yüzde bir kadardır."
 gul,Gül,EMA,VAR,"EMA, yeterli veri olmadığı için 12 yaşından küçüklerde kullanılmasını önermez; hamilelikte ve emzirirken de güvenliği bilinmemektedir."
-misir,Mısır,EMA,YOK,Avrupa İlaç Ajansı’nın mısır püskülü değerlendirmesi henüz taslak aşamasındadır.
+misir,Mısır,EMA,VAR,Avrupa İlaç Ajansı’nın mısır püskülü değerlendirmesi henüz taslak aşamasındadır.
 serbetciotu,Şerbetçiotu,EMA,VAR,EMA 12 yaşından küçüklerde kullanılmasını önermez; hamilelikte ve emzirirken güvenliği yeterince bilinmemektedir.
 akgunluk,Akgünlük,NCCIH,VAR,NCCIH’ye göre ağızdan kullanım muhtemelen güvenlidir; çalışmalarda günde 1.000 mg’a kadar dozlar 6 aya kadar kullanılmıştır.
 hus,Huş ağacı,EMA,VAR,EMA 12 yaşından küçüklerde kullanılmasını önermez; hamilelikte ve emzirirken yeterli veri yoktur.
@@ -314,7 +314,7 @@ ballibaba,Ak ballıbaba,TİTCK,YOKLUK BEYANI,"Ak ballıbabanın kanıt tarafı b
 ballibaba,Ak ballıbaba,DSÖ,YOKLUK BEYANI,"Ak ballıbabanın kanıt tarafı boş ve bunu olduğu gibi yazmak gerekiyor: insanda yapılmış bir çalışma yok , bir düzenleyici monografı da yok ne TİTCK, ne AB, ne D"
 sogan,Soğan,TİTCK,YOK,"Monografın güvenlik cümlesi kataloğumuzdaki en kısa olanı: ""güvenlik düzeyi, dünya çapında sebze olarak tüketilmesiyle yansıtılmaktadır."" Türkiye TİTCK Tıbbi Bi"
 sogan,Soğan,DSÖ,VAR,DSÖ monografı kontrendikasyon olarak yalnızca soğan alerjisini veriyor ve uyarı bildirmiyor; istenmeyen etki olarak alerjik rinokonjunktivit ve kontakt dermatit
-sakayik,Şakayık,EMA,YOK,"Çin tıbbının en temel droglarından biri, Avrupa’da resmî bir yere sahip değil: Avrupa İlaç Ajansı 2015’te monograf yerine kamu açıklaması yayımladı."
+sakayik,Şakayık,EMA,VAR,"Çin tıbbının en temel droglarından biri, Avrupa’da resmî bir yere sahip değil: Avrupa İlaç Ajansı 2017’de monograf yerine kamu açıklaması yayımladı."
 sakayik,Şakayık,DSÖ,VAR,Gebelikte kontrendike DSÖ monografı geleneksel kayıtlara dayanarak düşük yaptırıcı etkiden söz ediyor.
 yilankoku,Yılankökü,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde yılankökü yok; Türkiye’de yetişmiyor ve aktarlarda bulunmaz.
 yilankoku,Yılankökü,DSÖ,VAR,Depresyona yol açabilir DSÖ monografının en ağır uyarısı: ilaç kaynaklı depresyon kesildikten sonra aylarca sürebilir ve intiharla sonuçlanacak kadar ağır olabi
@@ -341,13 +341,13 @@ suriyekekigi,Suriye kekiği,EMA,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listel
 suriyekekigi,Suriye kekiği,DSÖ,YOK,FAO–DSÖ Codex Alimentarius’un 2017 tarihli za‘tar standardına göre “geniş yapraklı ham za‘tar” en az yüzde 75 oranında Origanum syriacum içermelidir.
 tasnanesi,Taş nanesi,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
 tasnanesi,Taş nanesi,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşı
-tasnanesi,Taş nanesi,IARC,YOK,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
+tasnanesi,Taş nanesi,IARC,VAR,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
 dagreyhani,Dağ reyhanı,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
 dagreyhani,Dağ reyhanı,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşı
-dagreyhani,Dağ reyhanı,IARC,YOK,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
+dagreyhani,Dağ reyhanı,IARC,VAR,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
 filiskin,Nane ruhu,TİTCK,YOKLUK BEYANI,Bu tür için EMA ve TİTCK listelerinde monograf bulunmadığından kabul edilmiş bir doz yoktur .
 filiskin,Nane ruhu,EMA,VAR,EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşı
-filiskin,Nane ruhu,IARC,YOK,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
+filiskin,Nane ruhu,IARC,VAR,Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır.
 filiskin,Nane ruhu,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Ürdün öksürük ve karın ağrısı Journal of Ethnopharmacology’deki 2016 tarihli bir makaleye göre bitki Ürdün’de mikrop öldürücü, balgam söktürücü ve yara iyileşti"
 peygambersupurgesi,Peygamber süpürgesi,TİTCK,YOKLUK BEYANI,"Kabul edilmiş bir doz yoktur; AB, DSÖ ya da TİTCK monografı bu sayfanın dayandığı kaynaklar arasında bulunamadı."
 peygambersupurgesi,Peygamber süpürgesi,DSÖ,VAR,"DSÖ’nün 2019 değerlendirmesine göre bitkisel ürünlerdeki artemisinin miktarı çoğu zaman paraziti kandan tümüyle temizlemeye yetmiyor, yaygın kullanım artemisini"
@@ -433,7 +433,7 @@ limafasulyesi,Lima fasulyesi,EFSA,VAR,"EFSA insanda akut siyanür için öldür�
 huacatay,Huacatay,TİTCK,VAR,"Fototoksisiteden ayrı, aile düzeyinde bir aşırı duyarlılık uyarısı da var: TİTCK’in Asteraceae monografları *Tagetes* cinsini aşırı duyarlılık gerekçesiyle adıy"
 huacatay,Huacatay,Journal of Ethnopharmacology,DOĞRULANAMAZ,"And mutfağı huacatay Journal of Ethnopharmacology’de 2021’de yayımlanan çalışma türü şöyle tanıtır: ""*Tagetes minuta* ‘Huacatay’ Güney Amerika’ya özgü bir türdü"
 cerimoya,Çerimoya,EFSA,VAR,"EFSA’nın bitkiler külliyatı ise cins düzeyinde bir ""Annona spp."" girişi taşır ve çerimoyayı adıyla anar."
-kirmizimelekborazani,Kırmızı melek borazanı,EFSA,YOK,"Buna karşılık EFSA’nın belirlediği grup akut referans dozu, hiyosiyamin ile skopolamin toplamı için kilogram vücut ağırlığı başına yalnızca 0,016 mikrogramdır v"
+kirmizimelekborazani,Kırmızı melek borazanı,EFSA,VAR,"Buna karşılık EFSA’nın belirlediği grup akut referans dozu, hiyosiyamin ile skopolamin toplamı için kilogram vücut ağırlığı başına yalnızca 0,016 mikrogramdır v"
 buyukhiltan,Büyük hıltan,TİTCK,YOKLUK BEYANI,Türkiye TİTCK Tıbbi Bitki Listesi’nde hıltan için monograf yok.
 buyukhiltan,Büyük hıltan,DSÖ,VAR,"Işığa duyarlılık yapan hastalıklarda, kataraktta, invaziv skuamöz hücreli kanserde, psoralen duyarlılığında ve 12 yaş altında kontrendike; gebelikte, emzirirken"
 limonokaliptusu,Limon okaliptüsü,EMA,VAR,"Ölçülen bileşimde 1,8-sineol baskın değildir, bu yüzden sineol taşıyan okaliptüs yağları için yazılmış bebek kontrendikasyonu Avrupa İlaç Ajansı monografı 24 ay"
@@ -460,8 +460,8 @@ disotu,Dişotu,DSÖ,VAR,DSÖ monografı 2007’de endikasyonları farmakope ve g
 aspir,Aspir,TİTCK,YOKLUK BEYANI,Türkiye yağ bitkisi TİTCK Tıbbi Bitki Listesi’nde aspir için monograf yok.
 aspir,Aspir,DSÖ,VAR,Gebelikte kullanılmamalı DSÖ monografı: geleneksel adet söktürücü kullanımı ve rahmi uyarıcı etkisi var; farelerde sulu özüt embriyo kaybına yol açmış.
 aspir,Aspir,Journal of Ethnopharmacology,DOĞRULANAMAZ,"(1) Tohum yağı: 2022’de Journal of Ethnopharmacology dergisinde yayımlanan plasebo kontrollü çalışma metabolik sendromlu hastalarda aspir yağının bel çevresini,"
-guzelavratotu,Güzelavrat otu,TİTCK,YOK,Kataloğumuza 265 bitkiden sonra girmesi bir ihmaldi: TİTCK’nin dulavrat otu monografı onu ölümcül karışma olarak yıllardır sayıyordu.
-guzelavratotu,Güzelavrat otu,DSÖ,YOK,"Modern tıp atropin ve skopolamin Bitkinin tropan alkaloitleri atropin, hiyosiyamin, skopolamin modern farmakolojinin temel ilaçlarıdır: atropin göz muayenesinde"
+guzelavratotu,Güzelavrat otu,TİTCK,VAR,Kataloğumuza 265 bitkiden sonra girmesi bir ihmaldi: TİTCK’nin dulavrat otu monografı onu ölümcül karışma olarak yıllardır sayıyordu.
+guzelavratotu,Güzelavrat otu,DSÖ,VAR,"Modern tıp atropin ve skopolamin Bitkinin tropan alkaloitleri atropin, hiyosiyamin, skopolamin modern farmakolojinin temel ilaçlarıdır: atropin göz muayenesinde"
 guzelavratotu,Güzelavrat otu,Planta Medica,DOĞRULANAMAZ,"Bitkinin kendisi için ise tablo tersine: 2026’da Planta Medica dergisinde yayımlanan kapsamlı toksikoloji derlemesi, Avrupa, Kuzey Afrika ve Batı Asya’nın üç pa"
 kisnis,Kişniş,TİTCK,VAR,"Güneşe karşı duyarlılığı artırabilir TİTCK monografı açık tenlilerde güneş yanığı ve deri kanseri riskinin artabileceğini, güneşten kaçınılması ve koruyucu giyi"
 kisnis,Kişniş,EMA,VAR,"Avrupa Avrupa İlaç Ajansı kişniş meyvesi ve uçucu yağı için ""geleneksel kullanım"" monografları yayımlamış: hafif sindirim şikâyetleri (şişkinlik, gaz) ve iştah "
@@ -483,7 +483,7 @@ karabiber,Karabiber,Planta Medica,DOĞRULANAMAZ,1991’de European Journal of Cl
 tutun,Tütün,DSÖ,VAR,"Tütün bağımlılık yapar ve öldürür DSÖ’ye göre yılda 7 milyondan fazla insan: akciğer kanseri, KOAH, kalp-damar hastalığı, inme, birçok kanser türü."
 kava,Kava,DSÖ,VAR,Endojen depresyonda kontrendike (DSÖ).
 stevia,Stevia (şeker otu),TİTCK,VAR,Yaprak için TİTCK: tansiyon ve diyabet ilacı kullananlar hekim kontrolünde kan basıncı ve kan şekeri etkisi ilaçla üst üste binebilir.
-stevia,Stevia (şeker otu),EFSA,YOK,Saflaştırılmış steviol glikozitleri JECFA ve EFSA tarafından kabul edilebilir alım düzeyinde güvenli bulunmuş.
+stevia,Stevia (şeker otu),EFSA,VAR,Saflaştırılmış steviol glikozitleri JECFA ve EFSA tarafından kabul edilebilir alım düzeyinde güvenli bulunmuş.
 mashua,Mashua,TİTCK,YOKLUK BEYANI,Tıbbi kullanım için kabul edilmiş bir doz yoktur: EMA’nın bitkisel monograf listesinde ve TİTCK Tıbbi Bitki Monografları listesinde bu türe ait monograf yok.
 mashua,Mashua,EMA,YOKLUK BEYANI,Tıbbi kullanım için kabul edilmiş bir doz yoktur: EMA’nın bitkisel monograf listesinde ve TİTCK Tıbbi Bitki Monografları listesinde bu türe ait monograf yok.
 mashua,Mashua,Journal of Ethnopharmacology,DOĞRULANAMAZ,Johns ve arkadaşlarının 1982’de Journal of Ethnopharmacology’de yayımladığı çalışmada mashua yumrusu yedirilen erkek sıçanların kan testosteron/dihidrotestoster

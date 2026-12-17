@@ -334,3 +334,46 @@ for _k, _v in {
 OTHER.setdefault('unadegato', []).append(
     ('WHO monographs on selected medicinal plants, cilt 3: Cortex Uncariae (Dünya Sağlık Örgütü, 2007)',
      'https://iris.who.int/handle/10665/42052'))
+
+# Köse değerlendirmesi, kaynak anmaları — 17 Aralık 2026.
+# Metinde adıyla anılıp kaynakçada görünmeyen belgeler. Her monografın
+# kapsadığı TÜR, kaydın türüyle karşılaştırıldı (yerel EMA önbelleğinden).
+EMA.update({
+    # Zea mays L. — kayıtla birebir. Kayıt "değerlendirme henüz taslak
+    # aşamasında" diyor; sayfa o değerlendirmenin kendi sayfası.
+    'misir': [('Maydis stigma',
+               'https://www.ema.europa.eu/en/medicines/herbal/maydis-stigma')],
+    # Paeonia lactiflora Pallas — kayıtla birebir. Kayıt "monograf yerine
+    # kamu açıklaması yayımlandı" diyor; sayfa o açıklamanın sayfası.
+    'sakayik': [('Paeoniae radix alba',
+                 'https://www.ema.europa.eu/en/medicines/herbal/paeoniae-radix-alba')],
+})
+# ışgın = Rheum ribes. Kayıtta anılan EMA monografı AKRABA türün:
+# Rhei radix, Rheum palmatum L. ve Rheum officinale Baillon. Bu yüzden
+# `ema` alanına DEĞİL, kaynakçaya konuyor — yoksa monograf yanlış türe
+# atfedilmiş olurdu (beyaz pelin dersi).
+OTHER.setdefault('isgin', []).append(
+    ('Rhei radix (Rheum palmatum L. ve Rheum officinale Baillon) EMA monografı '
+     '— kayıttaki ışgının akrabası, ışgının kendisi değil',
+     'https://www.ema.europa.eu/en/medicines/herbal/rhei-radix'))
+
+# Köse değerlendirmesi, kaynak anmaları — 17 Aralık 2026, ikinci parti.
+# data.json kayıtlarının kaynak alanı yok; metinde anılan belgeler buraya.
+OTHER.setdefault('kirmizikaraagac', []).append(
+    ("ABD Gıda ve İlaç Dairesi, reçetesiz ağız sağlığı ürünleri nihai idari emri "
+     "OTC000028 (M022) — karaağaç kabuğu § M022.18(a) uyarınca yatıştırıcı (demulcent) "
+     "etken madde; yalnız katı dozaj biçiminde, yüzde 10–15 oranında, endikasyonu "
+     "\u201cağız ve boğaz yarasında hafif rahatsızlığın geçici olarak giderilmesi ve "
+     "tahriş olmuş bölgenin korunması\u201d. Emir türü adlandırmıyor, yalnız "
+     "\u201celm bark\u201d (karaağaç kabuğu) yazıyor",
+     "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/Order/Final%20Administrative%20"
+     "Order%20OTC000028_M022-Oral%20Healthcare%20Products%20for%20OTC%20Human%20Use.pdf"))
+OTHER.setdefault('kankoku', []).append(
+    ("ABD Gıda ve İlaç Dairesi, \u201cFraudulent Drugs: You\u2019re Taking What?\u201d "
+     "(FDA Drug Topics; Onaylanmamış İlaçlar ve Etiketleme Uyum Ofisi) — siyah merhemleri "
+     "kanser, çıban, ben ve deri etiketini tedavi ya da şifa iddiasıyla satılan aşındırıcı "
+     "ürünler olarak sayıyor; içerik olarak Sanguinaria canadensis, kan kökü ve çinko "
+     "klorürü adıyla anıyor; deriyi tahrip ettiğini, kalıcı şekil bozukluğu, doku nekrozu "
+     "ve enfeksiyona yol açtığını, deri kanseri gibi ciddi durumlarda tanıyı geciktirip "
+     "kanserin ilerlemesine yol açabileceğini yazıyor",
+     "https://www.fda.gov/media/178784/download"))

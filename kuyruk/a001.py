@@ -782,6 +782,10 @@ Q = [
              'https://dergipark.org.tr/en/pub/jfhs/article/1842194'],
             ['Committee on Herbal Medicinal Products (HMPC), “Public statement on the use of herbal medicinal products containing pulegone and menthofuran”, EMA/HMPC/138386/2005 Rev. 1, European Medicines Agency, 12 Temmuz 2016',
              'https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-pulegone-and-menthofuran-revision-1_en.pdf'],
+            ['Pulegon, 2B grubu (insanlar için olası kanserojen), IARC Monographs '
+             'cilt 108 (2016) — Uluslararası Kanser Araştırmaları Ajansı '
+             'sınıflandırma listesi',
+             'https://monographs.iarc.who.int/agents-classified-by-the-iarc/'],
         ],
         rel=['yarpuz', 'nane', 'kekik'],
         en={
@@ -962,6 +966,10 @@ Q = [
              'https://pubmed.ncbi.nlm.nih.gov/41571365/'],
             ['Committee on Herbal Medicinal Products (HMPC), “Public statement on the use of herbal medicinal products containing pulegone and menthofuran”, EMA/HMPC/138386/2005 Rev. 1, European Medicines Agency, 12 Temmuz 2016',
              'https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-pulegone-and-menthofuran-revision-1_en.pdf'],
+            ['Pulegon, 2B grubu (insanlar için olası kanserojen), IARC Monographs '
+             'cilt 108 (2016) — Uluslararası Kanser Araştırmaları Ajansı '
+             'sınıflandırma listesi',
+             'https://monographs.iarc.who.int/agents-classified-by-the-iarc/'],
         ],
         rel=['yarpuz', 'nane', 'kekik', 'feslegen'],
         en={
@@ -1161,6 +1169,10 @@ Q = [
              'https://pubmed.ncbi.nlm.nih.gov/37631161/'],
             ['Committee on Herbal Medicinal Products (HMPC), “Public statement on the use of herbal medicinal products containing pulegone and menthofuran”, EMA/HMPC/138386/2005 Rev. 1, European Medicines Agency, 12 Temmuz 2016',
              'https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-pulegone-and-menthofuran-revision-1_en.pdf'],
+            ['Pulegon, 2B grubu (insanlar için olası kanserojen), IARC Monographs '
+             'cilt 108 (2016) — Uluslararası Kanser Araştırmaları Ajansı '
+             'sınıflandırma listesi',
+             'https://monographs.iarc.who.int/agents-classified-by-the-iarc/'],
         ],
         rel=['yarpuz', 'nane', 'kekik'],
         en={

@@ -219,7 +219,7 @@ Q = [
         diger='Türkçe şakayık, beyaz şakayık; Çince báisháo (beyaz şakayık '
               'kökü), İngilizce white peony root. DSÖ monografı droğu "Radix '
               'Paeoniae" — kurutulmuş kök — diye tanımlıyor. TİTCK monografı '
-              'yok; AB için 2015’te monograf yerine kamu açıklaması yayımlandı. '
+              'yok; AB için 2017’de monograf yerine kamu açıklaması yayımlandı. '
               'Türkiye’deki yabani şakayıklar (P. mascula, P. peregrina) başka '
               'türlerdir.',
         bolge=['asya'],
@@ -235,7 +235,7 @@ Q = [
              'kök (paeoniflorin için standardize). **Gebelikte kontrendike:** '
              'geleneksel kayıtlar düşük yaptırıcı etkiye işaret ediyor.'],
             ['Avrupa — monograf yok, kamu açıklaması var', 'Avrupa İlaç Ajansı '
-             '2015’te beyaz şakayık kökü için monograf yerine kamu açıklaması '
+             '2017’de beyaz şakayık kökü için monograf yerine kamu açıklaması '
              'yayımladı: AB’de yeterli kullanım geçmişi ve veri olmadığı için '
              'monograf kurulamadı. Çin tıbbının en temel droglarından birinin '
              'Avrupa’da resmî yeri yok.'],
@@ -285,7 +285,7 @@ Q = [
              'üst üste binme notu.'],
         ],
         ilginc='Çin tıbbının en temel droglarından biri, Avrupa’da resmî bir '
-               'yere sahip değil: Avrupa İlaç Ajansı 2015’te monograf yerine '
+               'yere sahip değil: Avrupa İlaç Ajansı 2017’de monograf yerine '
                'kamu açıklaması yayımladı. Oysa aynı kökün özütü Çin’de '
                'romatoid artrit için ruhsatlı ilaç ve 39 çalışmalık bir '
                'meta-analizi var. Bir bitkinin "resmî" durumu kıtaya göre '
@@ -319,7 +319,7 @@ Q = [
             other='Turkish şakayık, beyaz şakayık; Chinese báisháo (white peony '
                   'root), English white peony root. The WHO monograph defines '
                   'the drug as "Radix Paeoniae" — the dried root. No Turkish '
-                  'monograph; for the EU a public statement was issued in 2015 '
+                  'monograph; for the EU a public statement was issued in 2017 '
                   'instead of a monograph. The wild peonies of Turkey (P. '
                   'mascula, P. peregrina) are different species.',
             part='The dried root',
@@ -332,7 +332,7 @@ Q = [
                  'Maximum daily dose 6–15 g of root (standardised for '
                  'paeoniflorin). **Contraindicated in pregnancy:** traditional '
                  'reports point to abortifacient activity.'],
-                ['Europe — no monograph, a public statement', 'In 2015 the '
+                ['Europe — no monograph, a public statement', 'In 2017 the '
                  'European Medicines Agency issued a public statement instead '
                  'of a monograph for white peony root: with insufficient '
                  'history of use and data in the EU, no monograph could be '
@@ -376,7 +376,7 @@ Q = [
                    'Turkey are not covered by this monograph and their roots '
                    'should not be dug from the wild.',
             fact='One of Chinese medicine’s most basic drugs has no '
-                 'official place in Europe: in 2015 the European Medicines '
+                 'official place in Europe: in 2017 the European Medicines '
                  'Agency issued a public statement instead of a monograph. Yet '
                  'an extract of the same root is a licensed rheumatoid '
                  'arthritis drug in China with a 39-study meta-analysis. A '

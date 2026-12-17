@@ -2686,6 +2686,8 @@ Q = [
              'https://www.titck.gov.tr/dinamikmodul/112'),
             ('Tarım ve Orman Bakanlığı, “Zehirli Bitki Listesi”',
              'https://www.tarimorman.gov.tr/konu/956/zehirli-bitki-listesi'),
+            ['Tropane alkaloids in food and feed, EFSA Journal 2013;11(10):3386 — grup ARfD değerini kuran birincil görüş; Gıda Zinciri Bulaşanları Paneli, (-)-hiyosiyamin ile (-)-skopolamin toplamı için kilogram vücut ağırlığı başına 0,016 µg grup akut referans dozu belirledi; dayanağı insan gönüllü çalışmasındaki kalp hızı düşüşü',
+ 'https://efsa.europa.eu/en/efsajournal/pub/3386'],
         ],
         rel=['toe', 'sanpedro'],
         en=dict(
