@@ -187,7 +187,7 @@
    "haz": "Yaprak haşlanınca yakıcılığını kaybeder. Kuru yaprak çay olarak demlenir. EMA monografı tek dozu 2–4 g kıyılmış yaprak, günde 3–6 kez veriyor (günde toplam 8–12 g); su miktarını belirtmiyor. 12 yaşından küçüklerde önerilmiyor. Eklem ağrısında en çok 4 hafta, idrar şikâyetlerinde 2–4 hafta kullanılır.",
    "bilim": "EMA yaprağını eklem ağrısı ve idrar söktürücü olarak, kökünü iyi huylu prostat büyümesine bağlı idrar şikâyetleri için geleneksel kullanımda tanır. Kök için yapılmış klinik çalışmaların sonuçları orta düzeydedir.",
    "kanit": "sinirli",
-   "guv": "dusuk",
+   "guv": "orta",
    "guvNot": "Taze bitki ciltte kaşıntı ve kabarıklık yapar. İdrar söktürücü etkisi nedeniyle tansiyon ve şeker ilacı kullananlar dikkatli olmalı. TİTCK monografı kalp ya da böbrek yetmezliğine bağlı sıvı tutulumu varsa kullanılmamasını yazıyor; hamilelikte ve emzirirken kullanılmamalı. Demir, lityum, diklofenak, şeker, kan sulandırıcı ve tansiyon ilaçları, merkezi sinir sistemi baskılayıcıları ve idrar söktürücülerle etkileşir.",
    "ilginc": "Isırganla vurma (ürtikasyon) Antik Roma’dan beri bilinen bir tedavi. Aynı yöntem Anadolu’da ve And’larda birbirinden habersiz kullanılıyor."
   },
@@ -250,7 +250,7 @@
    "haz": "Çay olarak demlenir, buharı solunur, yemeğe katılır. EMA monografı Thymus vulgaris ve T. zygis için 1–2 g kıyılmış bitkiyi 150 ml kaynar suda, günde 3–4 kez veriyor; 12 yaşından küçüklerde çay önerilmiyor ve şikâyet bir haftadan uzun sürerse hekime. ⚠️ Türkiye'de “kekik” adı Thymus, Origanum, Thymbra ve Satureja cinslerini birden kapsar; etikette hangi tür olduğu yazmıyorsa bu ölçü doğrudan uygulanamaz.",
    "bilim": "Timol ve karvakrol içerir; bu maddelerin güçlü antimikrobiyal etkisi laboratuvarda gösterilmiştir. EMA, kekiği (Thymus vulgaris) balgamlı öksürük için geleneksel bitkisel ilaç olarak tanır.",
    "kanit": "sinirli",
-   "guv": "dusuk",
+   "guv": "orta",
    "guvNot": "Mutfak miktarında güvenlidir. Saf kekik yağı yakıcıdır; seyreltilmeden cilde sürülmemeli ve yutulmamalıdır. TİTCK monografı geniş deri yaralanmalarında, açık yaralarda, yüksek ateşte, dolaşım bozukluklarında, hormona duyarlı kanser türlerinde, endometriyoziste, kanamalı ağır enfeksiyonlarda ve kalp yetmezliğinde kullanılmamasını yazıyor; uçucu yağıyla tam banyo yüksek tansiyonu olanlara önerilmiyor. Ameliyattan iki hafta önce bırakılmalı. Hamilelikte ve emzirirken kullanılmamalı; kan sulandırıcılarla etkileşir.",
    "ilginc": "Türkiye dünyanın en büyük kekik (Origanum) ihracatçısıdır."
   },
@@ -733,7 +733,7 @@
    "haz": "Yaprak taze yenir; kök kurutulup demlenir ya da kavrulup kahve gibi içilir. EMA monografı yaprak için tek dozu 4–10 g, günde 3 kez veriyor; su miktarını belirtmiyor. 12 yaşından küçüklerde önerilmiyor; şikâyet iki haftadan uzun sürerse hekime.",
    "bilim": "EMA, yaprağını hafif idrar söktürücü, kökünü hafif sindirim şikâyetleri için geleneksel kullanımda tanır. İnsan çalışmaları çok azdır.",
    "kanit": "geleneksel",
-   "guv": "dusuk",
+   "guv": "orta",
    "guvNot": "Safra yolu tıkanıklığında ve papatyagil alerjisinde kullanılmamalı; idrar söktürücü ilaçların etkisini artırabilir. TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazıyor; karaciğer üzerinde zararlı etki ve bazı ilaçların yarılanma süresinde uzama beklenebilir. Hamilelikte ve emzirirken kullanılmamalı. Lityum, potasyum, tiazid grubu idrar söktürücüler ve kinolon antibiyotiklerle etkileşir.",
    "ilginc": "Fransızca adı “pissenlit” (yatağı ıslatan), idrar söktürücü etkisinden gelir."
   },
@@ -1143,7 +1143,7 @@
    "haz": "Kök kurutulur, kaynatılarak ya da toz hâlinde yenir. Gelenekte çiğ yenmez.",
    "bilim": "Küçük klinik çalışmalarda cinsel istek ve menopoz belirtilerinde hafif iyileşme görülmüştür. Çalışmalar küçük ve bir kısmı üretici destekli.",
    "kanit": "sinirli",
-   "guv": "dusuk",
+   "guv": "orta",
    "guvNot": "Çiğ ya da çok yüksek miktarda tüketim mideyi rahatsız edebilir. Tiroit sorunu olanlar dikkatli olmalı. TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmaz. Hipertansiyonda kullanılmaz. 12 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. TİTCK monografı ayrıca kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla, doğum kontrol haplarıyla ve kan basıncını yükselten ya da hormonal etkili takviyelerle etkileştiğini yazıyor.",
    "ilginc": "2010’larda Çin’de maca talebi patlayınca Peru’dan yasa dışı tohum ve kök çıkışı arttı; yerel fiyatlar önce katlandı, sonra çöktü."
   },
@@ -3158,7 +3158,7 @@
    "haz": "Çay olarak hazırlanmaz: etkiden sorumlu tutulan bileşikler yağda çözünür, suya geçmez. EMA değerlendirmesinde kabul edilen biçimler yumuşak ekstre — günde iki kez 160 mg (heksanla çekilmiş), ya da günde bir kez 320 mg (etanolle çekilmiş). Yalnız yetişkinler için; ateş, kramp ya da idrarda kan varsa ürün değil hekim gerekir, çünkü bu belirtiler prostat büyümesinin değil başka bir şeyin işareti olabilir.",
    "bilim": "Büyük ve iyi tasarlanmış çalışmalar, cüce palmiye ekstresinin prostat büyümesine bağlı idrar belirtilerinde plasebodan üstün olmadığını göstermiştir. EMA bazı ekstreler için bu kullanımı tanır.",
    "kanit": "sinirli",
-   "guv": "dusuk",
+   "guv": "orta",
    "guvNot": "Mide şikâyetleri yapabilir. TİTCK monografı karaciğer hastalarında kullanılmamasını, ameliyattan iki hafta önce bırakılmasını ve katarakt ameliyatında kullanılmamasını yazıyor. 18 yaşından küçüklerde, hamilelikte ve emzirirken kullanılmamalı. Ateş, spazm, idrarda kan, ağrılı idrara çıkma ya da idrar yapamama olursa hekime başvurulmalı. TİTCK monografı iki aydan uzun kullanılmamasını yazıyor.",
    "ilginc": "Ürünlerin çoğu Florida’da yabandan toplanan meyvelerden yapılır; toplama izne tabidir."
   },
@@ -3219,7 +3219,7 @@
    "haz": "Kurutulmuş kök soğuk ya da ılık suda bekletilir; kokusu güçlüdür. EMA monografı 0,3–3 g kıyılmış kökü 150 ml kaynar suda veriyor: gerginlikte günde 3 keze kadar, uyku için yatmadan yarım ila bir saat önce tek doz. 12 yaşından küçüklerde önerilmiyor.",
    "bilim": "EMA kediotu kökünü hafif sinirsel gerginlik ve uyku sorunları için iyi yerleşmiş kullanımda tanır. Uyku üzerine çalışmaların sonuçları karışıktır; bazıları uykuya dalmada küçük bir iyileşme bulur, bazıları plasebodan fark bulmaz.",
    "kanit": "sinirli",
-   "guv": "dusuk",
+   "guv": "orta",
    "guvNot": "Sabah sersemliği ve baş ağrısı yapabilir. Alkol, uyku ilaçları ve yatıştırıcılarla birlikte kullanılmamalı. Nadir karaciğer hasarı vakaları bildirilmiştir. Araç kullanmadan önce alınmamalıdır. TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini, yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor.",
    "ilginc": "Kökün kokusu kedileri kedi nanesi kadar heyecanlandırır; adı buradan gelir."
   },
