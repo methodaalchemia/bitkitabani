@@ -390,7 +390,7 @@ Bugünün iddiası daha sıkıcı: tarçının kan şekerini düşürdüğü sö
 
 bitkitabani.com/tarcin"""),
 
-dict(yayin='2026-12-20', yuva='soru', bitki='sigla',
+dict(yayin='2026-12-20', yuva='ogle', bitki='sigla',
  metin="""Dünyada yalnızca iki yerde doğal yetişen bir ağacımız var.
 
 Sığla ağacı. Türkiye'nin güneybatısı ve Rodos — başka hiçbir yerde doğal olarak bulunmuyor. Muğla Köyceğiz çevresinde kabuğu kazınarak reçinesi toplanıyor.
@@ -410,7 +410,7 @@ Laboratuvarda antimikrobiyal etki görülmüş, insan çalışması az.
 
 bitkitabani.com/sigla"""),
 
-dict(yayin='2026-12-21', yuva='soru', bitki='kinin',
+dict(yayin='2026-12-21', yuva='ogle', bitki='kinin',
  metin="""Bir ülkenin armasında ağaç varsa, o ağacın hikâyesi büyüktür.
 
 Peru'nun armasında kınakına ağacı duruyor. Kabuğundaki kinin yüzyıllarca sıtmanın temel ilacıydı — tropik kuşakta yaşamayı mümkün kılan madde buydu.
@@ -474,7 +474,7 @@ Taze kuşburnu C vitamini bakımından çok zengin. Ama kurutma ve kaynatma bu v
 
 bitkitabani.com/kusburnu"""),
 
-dict(yayin='2026-12-27', yuva='soru', bitki='kudretnari',
+dict(yayin='2026-12-27', yuva='ogle', bitki='kudretnari',
  metin="""Aynı bitki Anadolu'da ülser ilacı, Amazon'da sıtma çayı.
 
 Kudret narı. Anadolu'da olgun meyvesi zeytinyağında bekletiliyor; o yağ mide ülseri ve yaralar için sürülüyor. Peru Amazonu'nda sorosi adıyla yaprakları ateş ve sıtma için demleniyor.
@@ -492,7 +492,7 @@ Kan şekerini düşürdüğüne dair küçük çalışmalar var ama derlemeler k
 
 bitkitabani.com/kudretnari"""),
 
-dict(yayin='2026-12-28', yuva='soru', bitki='efedra',
+dict(yayin='2026-12-28', yuva='ogle', bitki='efedra',
  metin="""Soğuk algınlığı ilacınızın içindeki madde 2.000 yıllık bir Çin bitkisinden geliyor.
 
 Efedra. Çin tıbbında ma huang adıyla en az iki bin yıldır astım, öksürük ve soğuk algınlığında kullanılıyor. 1885'te Japon kimyager Nagai Nagayoshi efedrini bu bitkiden saflaştırdı; bugün hâlâ soğuk algınlığı ilaçlarında bulunuyor.
@@ -563,7 +563,7 @@ Takviye düşünüyorsanız eczacınıza danışın.
 
 bitkitabani.com/sarimsak"""),
 
-dict(yayin='2026-12-18', yuva='soru', bitki='melisa',
+dict(yayin='2026-12-18', yuva='ogle', bitki='melisa',
  metin="""Melisa çayı masum görünür. Tiroit ilacı kullanıyorsanız o kadar değil.
 
 Adı Yunanca bal arısı demek: arıcılar kovanları bu otla ovarak arı oğulunu çekiyordu, adı oradan geliyor. Çayı Anadolu'da uyku ve sinir için içilir. EMA da hafif stres, uyku sorunları ve hafif sindirim şikâyetleri için geleneksel kullanımda tanıyor; küçük klinik çalışmalarda kaygı ve uykuda iyileşme bildirilmiş.
@@ -609,7 +609,7 @@ Soru zararlı mı değil; ne kadar süre ve kime.
 
 bitkitabani.com/rezene"""),
 
-dict(yayin='2026-12-24', yuva='soru', bitki='cemen',
+dict(yayin='2026-12-24', yuva='ogle', bitki='cemen',
  metin="""Çemen yiyenlerin terine ve idrarına akçaağaç şurubu gibi tatlı bir koku geçer.
 
 Pastırmayı saran çemenin temeli, çemen otunun öğütülmüş tohumu. Anadolu'da emziren annelerde süt ve şeker için kullanılır; Ayurveda'da sindirim ve şeker için.
