@@ -1496,7 +1496,7 @@ Tohumlar ezilerek toz yapılır ya da sıcak yağda bekletilerek rengi yağa al�
 Boyası (biksin) E160b koduyla dünyada yaygın bir gıda boyasıdır; peynir ve tereyağına turuncu renk verir. Tıbbi kullanımlar için insan çalışması azdır.
 
 ### Güvenlik
-Gıda olarak güvenlidir; nadiren alerji yapabilir.
+Gıda olarak tüketilen miktarlarda ciddi yan etki bildirilmemiştir; nadiren alerji yapabilir.
 
 ### Doğada
 Nerede yetişir: Tropik Amerika; Amazon köylerinin bahçeleri.
@@ -1524,7 +1524,7 @@ Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 Flavanol ve teobromin içerir. Yüksek flavanollü kakao kontrollü çalışmalarda tansiyonda küçük düşüş ve damar işlevinde iyileşme göstermiştir; bu etki şekerli çikolatada büyük ölçüde kaybolur.
 
 ### Güvenlik
-Gıda olarak güvenlidir. Teobromin kediler ve köpekler için zehirlidir. Yoğun “tören kakaosu” çarpıntı yapabilir.
+Gıda olarak tüketilen miktarlarda ciddi yan etki bildirilmemiştir. Teobromin kediler ve köpekler için zehirlidir. Yoğun “tören kakaosu” çarpıntı yapabilir.
 
 ### Doğada
 Nerede yetişir: Amazon ve diğer tropik bölgelerde büyük ağaçların gölgesinde.
@@ -2597,7 +2597,7 @@ Ham meyve rendelenir ve suyu sıkılır; suyla çizilen desen birkaç saatte koy
 Rengini genipin adlı maddeden alır; genipin derideki proteinlerle tepkimeye girerek mavi-siyah renk oluşturur. Bugün gıda boyası olarak da kullanılıyor.
 
 ### Güvenlik
-Genelde güvenlidir; nadiren alerji yapabilir.
+Ölçülü ve geleneksel kullanımda ciddi yan etki bildirilmemiştir; nadiren alerji yapabilir.
 
 ### Doğada
 Nerede yetişir: Amazon havzası ve tropik Amerika’nın nemli ormanları.
@@ -3715,7 +3715,7 @@ Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
 İç kabuk, suyla jöle kıvamına gelen müsilaj bakımından zengindir; boğaz ve mide yüzeyini kaplar. ABD FDA, kaygan karaağacı reçetesiz boğaz yatıştırıcısı olarak kabul eder. Sindirim şikâyetleri için yapılan çalışmalar bitkiyi tek başına değil, birkaç bitkiden oluşan karışımların içinde denemiştir; bu yüzden gözlenen iyileşmenin ne kadarının kaygan karaağaçtan geldiği bilinmiyor.
 
 ### Güvenlik
-Genelde güvenlidir. Müsilaj ilaçların emilimini geciktirebilir; ilaçlardan bir iki saat ayrı alınmalıdır.
+Ölçülü ve geleneksel kullanımda ciddi yan etki bildirilmemiştir. Müsilaj ilaçların emilimini geciktirebilir; ilaçlardan bir iki saat ayrı alınmalıdır.
 
 ### Doğada
 Nerede yetişir: ABD’nin doğusu ve Kanada’nın güneyindeki ormanlar.
@@ -4584,7 +4584,7 @@ Tohum yıkanıp üç katı suda 20 dakika pişirilir; kavrulup patlatılarak da 
 Kiwicha glütensizdir; proteini ve özellikle lizin amino asidi bakımından buğday ve mısırdan zengindir. Kolesterol ve kan şekeri üzerine olumlu etkileri daha çok hayvan çalışmalarında görülmüştür. Bir ilaç bitkisinden çok besleyici bir tahıldır.
 
 ### Güvenlik
-Besin olarak güvenlidir. Yaprakları ıspanak gibi okzalat ve nitrat içerir; böbrek taşı olanlar çok miktarda yememelidir. Çölyak hastaları için glütensiz bir seçenektir, ama paketli ürünlerde bulaşma olabilir.
+Besin olarak tüketilen miktarlarda ciddi yan etki bildirilmemiştir. Yaprakları ıspanak gibi okzalat ve nitrat içerir; böbrek taşı olanlar çok miktarda yememelidir. Çölyak hastaları için glütensiz bir seçenektir, ama paketli ürünlerde bulaşma olabilir.
 
 ### Doğada
 Nerede yetişir: Peru, Bolivya ve Ekvador’da And vadilerinde yetiştirilir; Türkiye’de süs bitkisi olarak bahçelerde görülür.
