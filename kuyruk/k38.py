@@ -128,6 +128,10 @@ Q = [
              'subdural hematoma”, Human & Experimental Toxicology 30(12), '
              '2011',
              'https://pubmed.ncbi.nlm.nih.gov/21540312/'],
+            ['TİTCK Tıbbi Bitki Monografı — Arctium lappa L. (dulavrat otu); '
+             'monograf, Türkçe ad benzerliği nedeniyle Atropa belladonna L. '
+             'ile karıştırılmaması gerektiğini yazıyor',
+             'https://titck.gov.tr/storage/Archive/2023/dynamicModulesAttachment/ArctiumlappaL._b3576af0-4bbf-4f6b-b241-57f4f5f604f6.pdf'],
         ],
         rel=['banotu', 'tatula', 'adamotu', 'yabanyasemini'],
         en=dict(

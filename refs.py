@@ -334,3 +334,25 @@ for _k, _v in {
 OTHER.setdefault('unadegato', []).append(
     ('WHO monographs on selected medicinal plants, cilt 3: Cortex Uncariae (Dünya Sağlık Örgütü, 2007)',
      'https://iris.who.int/handle/10665/42052'))
+
+# Köse değerlendirmesi, kaynak anmaları — 17 Aralık 2026.
+# Metinde adıyla anılıp kaynakçada görünmeyen belgeler. Her monografın
+# kapsadığı TÜR, kaydın türüyle karşılaştırıldı (yerel EMA önbelleğinden).
+EMA.update({
+    # Zea mays L. — kayıtla birebir. Kayıt "değerlendirme henüz taslak
+    # aşamasında" diyor; sayfa o değerlendirmenin kendi sayfası.
+    'misir': [('Maydis stigma',
+               'https://www.ema.europa.eu/en/medicines/herbal/maydis-stigma')],
+    # Paeonia lactiflora Pallas — kayıtla birebir. Kayıt "monograf yerine
+    # kamu açıklaması yayımlandı" diyor; sayfa o açıklamanın sayfası.
+    'sakayik': [('Paeoniae radix alba',
+                 'https://www.ema.europa.eu/en/medicines/herbal/paeoniae-radix-alba')],
+})
+# ışgın = Rheum ribes. Kayıtta anılan EMA monografı AKRABA türün:
+# Rhei radix, Rheum palmatum L. ve Rheum officinale Baillon. Bu yüzden
+# `ema` alanına DEĞİL, kaynakçaya konuyor — yoksa monograf yanlış türe
+# atfedilmiş olurdu (beyaz pelin dersi).
+OTHER.setdefault('isgin', []).append(
+    ('Rhei radix (Rheum palmatum L. ve Rheum officinale Baillon) EMA monografı '
+     '— kayıttaki ışgının akrabası, ışgının kendisi değil',
+     'https://www.ema.europa.eu/en/medicines/herbal/rhei-radix'))
