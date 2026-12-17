@@ -1436,7 +1436,7 @@ Q = [
               'etkilerin ise hücre ve hayvan düzeyinde gösterildiğini '
               'aktarır.',
         kanit='sinirli',
-        guv='dusuk',
+        guv='orta',
         guvNot='Pan ve arkadaşlarının derlemesine göre bitki zehirli '
                'sayılmaz ve yan etki bildirimi azdır; bir temas dermatiti '
                'vakası kayıtlıdır. Aynı derleme aşırı kullanımın mide ve '

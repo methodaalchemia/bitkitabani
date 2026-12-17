@@ -142,3 +142,44 @@ ETK = {
 
 # ---- 101–119 ----
 ETK.update({'ginkgo': [('Kan sulandırıcılar ve kan pulcuğu ilaçları (varfarin, aspirin, klopidogrel)', 'Kanama riskini artırabilir.'), ('Nöbet ilaçları', 'Tohumdaki ginkgotoksin nöbet eşiğini düşürebilir.'), ('Efavirenz ve bazı HIV ilaçları', 'İlaç düzeyini düşürdüğü bildirilmiştir.')], 'aloe': [('İdrar söktürücüler, kortizon, meyan kökü', 'Yaprak özsuyu potasyum kaybını artırır.'), ('Digoksin ve kalp ritmi ilaçları', 'Düşük potasyum zehirlenme riskini artırır.'), ('Şeker ilaçları', 'Ağızdan alınan aloe kan şekerini düşürebilir.')], 'tarcin': [('Şeker ilaçları ve insülin', 'Kan şekerini düşürebilir.'), ('Karaciğere yük getiren ilaçlar (parasetamol, statinler)', 'Kasya tarçınındaki kumarin karaciğerde ek yük oluşturur.')], 'karanfil': [('Kan sulandırıcılar', 'Öjenol kan pulcuklarını etkileyerek kanama riskini artırabilir.')], 'okaliptus': [('Karaciğerde yıkılan ilaçlar', 'Sineol karaciğer enzimlerini hızlandırarak bazı ilaçların düzeyini düşürebilir.'), ('Şeker ilaçları', 'Kan şekerini düşürebilir.')], 'ashwagandha': [('Tiroit ilaçları', 'Tiroit hormonlarını artırabilir.'), ('Yatıştırıcılar ve uyku ilaçları', 'Uyuşukluğu artırabilir.'), ('Bağışıklığı baskılayan ilaçlar', 'Bağışıklığı uyarabileceği için etkileşebilir.'), ('Şeker ve tansiyon ilaçları', 'Kan şekeri ve tansiyonu düşürebilir.')], 'sinameki': [('İdrar söktürücüler, kortizon, meyan kökü', 'Potasyum kaybını artırır.'), ('Digoksin ve kalp ritmi ilaçları', 'Düşük potasyum zehirlenme riskini artırır.'), ('Ağızdan alınan ilaçlar', 'Hızlanan bağırsak geçişi emilimi azaltabilir.')], 'altinmuhur': [('CYP2D6 ve CYP3A4 ile yıkılan ilaçlar (bazı antidepresanlar, kalp ilaçları, statinler, midazolam)', 'İlaç düzeyini yükseltebilir.'), ('Metformin', 'Etkiyi değiştirebileceği bildirilmiştir.')], 'ayiuzumu': [('İdrarı asitleştiren ilaç ve besinler (C vitamini takviyesi, kızılcık suyu)', 'Arbutinin etkisini azaltabilir.'), ('Karaciğere yük getiren ilaçlar', 'Hidrokinon karaciğerde ek yük oluşturur.')], 'kankoku': [('Ağızdan ya da cilde kullanım önerilmez', 'Etkileşim verisi sınırlıdır; asıl risk dokuyu yakmasıdır.')]})
+
+# ---- AÇIK kademesi kararı, 17 Aralık 2026 ----
+# `guv` dusuk → orta yapılan kayıtların etkileşimleri. Kaynak: her kaydın
+# kendi TİTCK Tıbbi Bitki Monografı (sayfanın kaynakçasında zaten var),
+# "İLAÇ ETKİLEŞİMLERİ VE DİĞER ETKİLEŞİMLER" bölümünden birebir alındı.
+# Monograf ilaç grubunu sayıyor ama çoğunda MEKANİZMA vermiyor; verilmeyen
+# yerde mekanizma yazılmadı — kaydın kendi metninde gerekçe varsa o kullanıldı.
+ETK.update({
+ 'isirgan': [('Demir takviyeleri', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+             ('Lityum', 'TİTCK monografı etkileşim bildiriyor. Kaydın idrar söktürücü etkisi lityum düzeyini değiştirebilir.'),
+             ('Diklofenak', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+             ('Şeker ilaçları (antidiyabetikler)', 'TİTCK monografı etkileşim bildiriyor; kaydın kendi notu şeker ilacı kullananların dikkatli olmasını yazıyor.'),
+             ('Kan sulandırıcılar (antikoagülanlar)', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+             ('Tansiyon ilaçları (antihipertansifler)', 'TİTCK monografı etkileşim bildiriyor; kaydın idrar söktürücü etkisi tansiyon ilacının etkisini değiştirebilir.'),
+             ('Merkezi sinir sistemini baskılayan ilaçlar', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+             ('Sentetik idrar söktürücüler', 'TİTCK monografı etkileşim bildiriyor; iki idrar söktürücü etki üst üste binebilir.')],
+ 'kekik': [('Kan sulandırıcı ve kan pulcuğu ilaçları (antikoagülan/antiplatelet)', 'TİTCK monografı etkileşim bildiriyor. Kaydın kendi notu ameliyattan iki hafta önce bırakılmasını da yazıyor.')],
+ 'karahindiba': [('Tiazid grubu ve diğer bazı idrar söktürücüler', 'TİTCK monografı etkileşim bildiriyor; kaydın kendi notu karahindibanın idrar söktürücü ilaçların etkisini artırabileceğini yazıyor.'),
+                 ('Spironolakton ve potasyum takviyeleri', 'TİTCK monografı etkileşim bildiriyor; bitki potasyum bakımından zengindir.'),
+                 ('Lityum', 'TİTCK monografı etkileşim bildiriyor; idrar söktürücü etki lityum düzeyini değiştirebilir.'),
+                 ('Kinolon grubu antibiyotikler', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+                 ('Amaroid (acı madde) içeren ilaçlar', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+                 ('Karaciğerde yıkılan ilaçlar', 'Kaydın kendi notu bazı ilaçların yarılanma süresinde uzama beklenebileceğini yazıyor.')],
+ 'maca': [('Kan sulandırıcı ve kan pulcuğu ilaçları (antikoagülan/antiplatelet)', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+          ('Steroit olmayan iltihap giderici ilaçlar (NSAİİ)', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+          ('Doğum kontrol hapları (oral kontraseptifler)', 'TİTCK monografı etkileşim bildiriyor. Monograf ayrıca hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmamasını yazıyor.'),
+          ('Kan basıncını yükselten bitki, gıda ve takviyeler', 'TİTCK monografı etkileşim bildiriyor; monograf hipertansiyonda kullanılmamasını da yazıyor.'),
+          ('Hormonal etkili bitki, gıda ve takviyeler', 'TİTCK monografı etkileşim bildiriyor; monograf tiroit rahatsızlığında kullanılmamasını da yazıyor.')],
+ 'cucepalmiye': [('Doğum kontrol hapları ve östrojen', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+                 ('Kan sulandırıcılar', 'TİTCK monografı INR değerlerinde artışa yol açabileceğini yazıyor; monograf ayrıca cerrahi operasyondan iki hafta önce kesilmesini istiyor.'),
+                 ('Alfa blokerler ve prostat ilaçları', 'TİTCK monografı bitkinin α-adrenerjik reseptörleri bloke edebileceğini yazıyor.')],
+ 'kediotu': [('Alkol, uyku ilaçları ve yatıştırıcılar (kuramsal)', 'Belgelenmiş bir etkileşim değil: TİTCK monografının etkileşim bölümü boş ("-") ve EMA monografı literatürde başka ilaçlarla etkileşim tarif edilmediğini yazıyor. Temkin bitkinin kendi yatıştırıcı etkisinden geliyor.'),
+             ('Araç ve makine kullanımı', 'EMA monografı kediotu kullanırken araç ve makine kullanılmamasını yazıyor; TİTCK monografı da bu beceriyi bozabileceğini belirtiyor.')],
+ 'pasiflora': [('Benzodiazepinler (lorazepam gibi) ve barbitüratlar', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+               ('Fenelzin (MAO inhibitörü)', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+               ('Yatıştırıcı ilaçlar ve merkezi sinir sistemi baskılayıcıları', 'TİTCK monografı EMA monografına dayanarak etkileşim bildiriyor; kaydın kendi notu alkol, uyku ilaçları ve sakinleştiricilerle etkinin artabileceğini yazıyor.')],
+ 'hus': [('İdrar söktürücü ilaçlar', 'TİTCK monografı etkileşim bildiriyor; iki idrar söktürücü etki üst üste binebilir. Kaydın kendi notu kalp ya da böbrek hastalığına bağlı ödemde kullanılmamasını yazıyor.')],
+ 'disbudak': [('Şeker ilaçları (antidiyabetikler)', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.'),
+              ('Tansiyon ilaçları (antihipertansifler)', 'TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.')],
+ 'misir': [('Bilinen ilaç etkileşimi verisi yok', 'Bu tür için TİTCK Tıbbi Bitki Monografları listesinde ve EMA bitkisel monograf listesinde monograf yok, bu yüzden aktarılacak kurumsal etkileşim verisi bulunmuyor. Kaydın kendi notu, idrar söktürücü etkisi nedeniyle sıvı kısıtlaması gereken durumlarda kullanılmamasını yazıyor — bu bir ilaç etkileşimi değil, duruma bağlı kontrendikasyon.')],
+})

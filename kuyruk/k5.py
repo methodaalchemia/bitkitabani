@@ -223,7 +223,7 @@ Q = [
  'haz': 'EMA monografına göre kurutulmuş yapraktan çay yapılır; idrar yolu şikâyetinde bol sıvıyla birlikte içilir.',
  'bilim': 'EMA değerlendirme raporuna göre bütün kaynaklar, iddia edilen kullanımlar için etkinliğin belgelenmediğinde birleşir; kullanım yalnızca uzun geleneğe dayanır.',
  'kanit': 'geleneksel',
- 'guv': 'dusuk',
+ 'guv': 'orta',
  'guvNot': 'Ağır kalp ya da böbrek hastalığı gibi sıvı alımının kısıtlanması gereken durumlarda kullanılmaz. 18 yaş altında güvenliği belirlenmemiştir. İdrar yolu şikâyeti ateş, kanlı idrar ya da '
            'kramplarla birlikteyse ya da sürüyorsa hekime gidilmeli.',
  'ilginc': 'Gilbert White 1789’da, fıtık tedavisi için içinden çocuk geçirilen ve yarığı kaynamış dişbudakların Selborne’da hâlâ ayakta olduğunu yazar.',

@@ -4,7 +4,7 @@ toplam kayıt (katalog): 357
 toplam satır (dosya)  : 357
 kolon                 : 30
 
-kaynak hesabı imzası  : 931f9f9508f3697c
+kaynak hesabı imzası  : 07e44b43f1c09c5b
 
 alan doluluk:
   kayit_no                    357/357  %100.0
