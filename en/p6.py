@@ -87,7 +87,7 @@ EN = {
  uses=[('Amazon','Juice from the unripe fruit is painted on the body; within hours it turns blue-black and lasts two weeks. Patterns are drawn for ceremonies, hunting and protection.'),('Amazon','The ripe fruit is eaten and made into drinks and liqueur.')],
  prep='The unripe fruit is grated and squeezed; designs drawn with the juice darken in a few hours.',
  science='Its colour comes from genipin, which reacts with skin proteins to form a blue-black colour. It is now also used as a food colouring.',
- safety='Generally safe; can rarely cause allergy.',
+ safety='No serious side effects are reported with moderate, traditional use; can rarely cause allergy.',
  fact='Henna in Anatolia, huito in the Amazon: on two continents, temporarily colouring the body is part of the ceremony.',
  season='Fruit ripens all year, mostly in the rainy season.', habitat='Humid forests of the Amazon basin and tropical America.', local='No Turkish folk name. Local names: huito, jagua, genipapo', confusion='“Jagua tattoo” products on sale sometimes contain synthetic dyes such as PPD, which can cause allergy.'),
 'guarana': dict(name='Guaraná', other='Warana', part='Seeds',
