@@ -39,14 +39,20 @@ KURUM = [
     # fasulyesinin EFSA görüşü kaynakçada doi.org/10.2903/... olarak duruyor;
     # araç 'EFSA yok' diyordu. Makale hattının bulgusu, haklı.
     ('DSÖ', r'\bDSÖ\b|Dünya Sağlık Örgütü|\bWHO\b',
-     ('who.int', 'inchem.org', 'dünya sağlık örgütü', 'fao/who', 'jecfa')),
+     ('who.int', 'inchem.org', 'dünya sağlık örgütü', 'fao/who', 'jecfa',
+      'who/cds', 'who/mhp', 'whopes', 'cxs ', 'codex')),
     ('NCCIH', r'\bNCCIH\b', ('nccih.nih.gov',)),
-    ('FDA', r'\bFDA\b', ('fda.gov',)),
+    # 17 Aralık 2026, kayıt hattının 4. kalıbı: künye düzenlemeyi ADIYLA anıyor,
+    # onu çıkaran kurumu değil. sassafras'ın kaynakçasında 'ABD 21 CFR 189.180:
+    # Safrole' zaten duruyordu; araç 'FDA' dizgesini aradığı için göremedi.
+    ('FDA', r'\bFDA\b', ('fda.gov', '21 cfr', '21 c.f.r', 'ecfr.gov', 'federal register',
+                        'federal düzenlemeler', 'accessdata')),
     ('UNODC', r'\bUNODC\b', ('unodc.org',)),
     ('IARC', r'\bIARC\b|Uluslararası Kanser Araştırmaları',
-     ('iarc.who.int', 'publications.iarc')),
+     ('iarc.who.int', 'publications.iarc', 'iarc monographs')),
     ('Resmî Gazete', r'Resmî Gazete|Resmi Gazete', ('resmigazete.gov.tr',)),
-    ('EFSA', r'\bEFSA\b', ('efsa.europa.eu', '10.2903/', 'efsa gıda', 'efsa panel')),
+    ('EFSA', r'\bEFSA\b', ('efsa.europa.eu', '10.2903/', 'efsa gıda', 'efsa panel',
+                            'efsa journal')),
     ('ESCOP', r'\bESCOP\b', ('escop.com',)),
     ('Baytop', r'Baytop', ('',)),   # kitap: adressiz künye olarak geçer
 ]
@@ -71,16 +77,40 @@ KIMLIK = re.compile(r'\b(PMID[: ]?\d{6,9}|PMC\d{6,9}|10\.\d{4,9}/\S+)\b', re.I)
 # ölçümde 134 eksikten büyük kısmı buydu. Aynı yanlış pozitif şeftali kaydında
 # da görülmüştü: olmayan bir kısıtlamayı anmak, kısıtlama koymak değil.
 YOKLUK = re.compile(
-    r'monograf[ıi]?\s*(yok|bulunmuyor|mevcut değil)|monograf\w*\s*kabul etme|'
+    r'monograf[ıi]?\s*(yok\w*|bulunmuyor\w*|mevcut değil)|monograf\w*\s*kabul etme|'
     # 15 Aralık 2026: 26 TİTCK 'eksiği'nin neredeyse hepsi aslında yokluk
     # beyanıymış — 'monograf bulunmadığından', 'bulunamadı', 'yer almıyor'.
     # Desen bu kalıpları tanımıyordu, dürüst kayıtlar eksik sayılıyordu.
     r'bulunma(dığ|yan|mas)\w*|bulunamad\w*|yer almıyor|rastlanmad\w*|'
     r'arasında (yok|bulunmuyor)|listele\w*\s*(de|da|nde|nda)[^.]{0,40}bulunma|'
+    # 17 Aralık 2026, kayıt hattının 1. kalıbı: "ne X'in monografı ne de Y
+    # sayfası vardır" cümlesinde X ve Y anılmış kaynak sayılıyordu. Cümle tam
+    # tersini söylüyor — üstelik yönergenin 2. yazım kuralının istediği biçim,
+    # yani doğru yazılmış kayıt cezalandırılıyordu. Dar desen yalnız
+    # "ne … ne … monografı var" kalıbını tanıyordu; genel biçim gerekiyor.
+    r'\bne\b[^.]{0,160}?\bne de\b|'
     r'ne\s+\w+\s+ne\s+\w+\s+monograf\w*\s+var|'
-    r'(yok|bulunmuyor|kabul etmemiş|yayımlamamış|tanımıyor|değerlendirmemiş)\b', re.I)
+    r'(yok|bulunmuyor|kabul etmemiş|yayımlamamış|tanımıyor|değerlendirmemiş)\w*', re.I)
 
 ALANLAR = ('guvNot', 'bilim', 'haz', 'ilginc')
+
+# 17 Aralık 2026, kayıt hattının 2. kalıbı: kayıt monografın BAŞKA TÜRE ait
+# olduğunu açıkça yazıyor (çarkıfelek meyvesi → Passiflora incarnata, misk
+# adaçayı → Salvia officinalis, zahter → kekiğin EMA verisi). Projenin istediği
+# davranış tam bu; beyaz pelin dersinin kurumsallaşmış hâli. Eksik sayılamaz.
+IKILI = re.compile(r'\b([A-Z][a-z]{2,})\s+([a-z]{3,})\b')
+
+
+def _capraz(cumle, kendi_la):
+    """Cümlede kaydın kendi türünden FARKLI bir ikili ad geçiyor mu."""
+    kendi = ' '.join(str(kendi_la or '').split()[:2]).lower()
+    for cins, ep in IKILI.findall(cumle or ''):
+        ad = f'{cins} {ep}'.lower()
+        if kendi and ad != kendi and not kendi.startswith(cins.lower() + ' '):
+            return ad
+        if kendi and ad != kendi and kendi.startswith(cins.lower() + ' '):
+            return ad          # aynı cins, başka tür: asıl tuzak bu
+    return ''
 
 
 def _duz(s):
@@ -95,9 +125,24 @@ def metin(q):
 
 
 def _cumle(t, desen):
+    """Kurumun geçtiği cümle — bağlam EŞLEŞMENİN ÇEVRESİNDEN kesilir.
+
+    17 Aralık 2026: eski sürüm cümlenin ilk 160 karakterini veriyordu. Uzun
+    bileşik cümlede kurum adı 160'tan sonra kalınca çıktı "EMA cümlesi IARC
+    diye sayılmış" gibi görünüyordu; kayıt hattı bunu 3. kalıp diye bildirdi.
+    Oysa dağ nanesi kaydı gerçekten IARC'ı anıyor ("Uluslararası Kanser
+    Araştırmaları Ajansı pulegonu 2B grubunda sınıflandırır"); yanıltan şey
+    denetçinin kendi çıktısıydı. Bağlam artık eşleşmeyi ortalıyor.
+    """
     for c in re.split(r'(?<=[.!?])\s+', t):
-        if re.search(desen, c):
-            return c.strip()[:160]
+        m = re.search(desen, c)
+        if m:
+            c = c.strip()
+            if len(c) <= 200:
+                return c
+            bas = max(0, m.start() - 70)
+            son = min(len(c), m.end() + 130)
+            return ('…' if bas else '') + c[bas:son].strip() + ('…' if son < len(c) else '')
     return ''
 
 
@@ -136,6 +181,8 @@ def main():
                 durum = 'VAR'
             elif YOKLUK.search(c):
                 durum = 'YOKLUK BEYANI'   # kayıt kaynağın olmadığını söylüyor
+            elif _capraz(c, p.get('la')):
+                durum = 'ÇAPRAZ ATIF'     # kaynak açıkça başka türe atfedilmiş
             else:
                 durum = 'YOK'
             satir.append([p['id'], p.get('tr', ''), ad, durum, c])
@@ -150,7 +197,7 @@ def main():
     for r in satir:
         say[r[3]] = say.get(r[3], 0) + 1
     print('kayıt: %d · anma: %d' % (len(build.P), len(satir)))
-    for k in ('VAR', 'YOKLUK BEYANI', 'YOK', 'DOĞRULANAMAZ'):
+    for k in ('VAR', 'YOKLUK BEYANI', 'ÇAPRAZ ATIF', 'YOK', 'DOĞRULANAMAZ'):
         print('  %-14s %4d' % (k, say.get(k, 0)))
     eksik = {}
     for r in satir:
