@@ -113,7 +113,32 @@ def sade(t):
 def kayitlar():
     import kuyruk as K
     d = json.load(open(os.path.join(KOK, 'data.json'), encoding='utf-8'))
-    return {p['id']: p for p in d['P'] + K.Q}
+    kayit = {p['id']: p for p in d['P'] + K.Q}
+    _refs_ile_zenginlestir(kayit)
+    return kayit
+
+
+# 17 Aralık 2026 — denetim, kaydın TAŞIMADIĞI bir alanı okuyordu.
+# `data.json` kayıtlarında `ema`, `nccih`, `kaynak` alanları yok; bu bağlantılar
+# `refs.py`den geliyor ve sayfaya orada ekleniyor. Alanlara bakan kollar bu
+# yüzden 119 data.json kaydında sessizce yanlış sonuç veriyordu: karahindiba
+# "monograf yok" uyarısı alıyordu, oysa hem EMA hem TİTCK monografı var.
+# Körlük yanlış "temiz"den de kötüdür: denetim koştu sanılıyor.
+def _refs_ile_zenginlestir(kayit):
+    try:
+        import refs
+    except Exception as hata_:
+        print(f'⚠ refs.py okunamadı ({hata_}); EMA/kaynak kolları eksik koşacak')
+        return
+    for pid, p in kayit.items():
+        if not p.get('ema') and refs.EMA.get(pid):
+            p['ema'] = refs.EMA[pid]
+        if not p.get('nccih') and refs.NCCIH.get(pid):
+            p['nccih'] = refs.NCCIH[pid]
+        ek = refs.OTHER.get(pid)
+        if ek:
+            mevcut = {u for _a, u in (p.get('kaynak') or [])}
+            p['kaynak'] = list(p.get('kaynak') or []) + [t for t in ek if t[1] not in mevcut]
 
 
 def yeni_idler():
