@@ -107,7 +107,7 @@ Dünyada doğal olarak yalnızca Türkiye’nin güneybatısında ve Rodos’ta 
 
 URL: https://bitkitabani.com/isirgan/
 Familya: Urticaceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Yaprak, kök, tohum
-Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Anadolu: Baharda körpe yaprakları çorba, börek ve kavurma olarak yenir. Halk hekimliğinde kan yapıcı ve romatizma için kullanılır; ağrıyan eklemlere taze dalla vurulur.
@@ -123,6 +123,16 @@ EMA yaprağını eklem ağrısı ve idrar söktürücü olarak, kökünü iyi hu
 
 ### Güvenlik
 Taze bitki ciltte kaşıntı ve kabarıklık yapar. İdrar söktürücü etkisi nedeniyle tansiyon ve şeker ilacı kullananlar dikkatli olmalı. TİTCK monografı kalp ya da böbrek yetmezliğine bağlı sıvı tutulumu varsa kullanılmamasını yazıyor; hamilelikte ve emzirirken kullanılmamalı. Demir, lityum, diklofenak, şeker, kan sulandırıcı ve tansiyon ilaçları, merkezi sinir sistemi baskılayıcıları ve idrar söktürücülerle etkileşir.
+
+### İlaç etkileşimleri
+- Demir takviyeleri: TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Lityum: TİTCK monografı etkileşim bildiriyor. Kaydın idrar söktürücü etkisi lityum düzeyini değiştirebilir.
+- Diklofenak: TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Şeker ilaçları (antidiyabetikler): TİTCK monografı etkileşim bildiriyor; kaydın kendi notu şeker ilacı kullananların dikkatli olmasını yazıyor.
+- Kan sulandırıcılar (antikoagülanlar): TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Tansiyon ilaçları (antihipertansifler): TİTCK monografı etkileşim bildiriyor; kaydın idrar söktürücü etkisi tansiyon ilacının etkisini değiştirebilir.
+- Merkezi sinir sistemini baskılayan ilaçlar: TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Sentetik idrar söktürücüler: TİTCK monografı etkileşim bildiriyor; iki idrar söktürücü etki üst üste binebilir.
 
 ### İddialar ve kanıt
 - Prostat büyümesine bağlı idrar şikâyetlerini hafifletir (kök): Sınırlı kanıt. Bazı kontrollü çalışmalarda orta düzeyde fayda; EMA geleneksel kullanımda tanır. Prostat kanseri olasılığı önce hekimce dışlanmalı.
@@ -172,7 +182,7 @@ Bir kilogram salep için 1.000 ile 4.000 arasında orkide yumrusu gerekir.
 
 URL: https://bitkitabani.com/kekik/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçekli toprak üstü kısım
-Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Anadolu: Türkçede kekik tek bir bitki değil, benzer kokulu onlarca türün ortak adıdır. Soğuk algınlığı ve mide için çayı içilir; kekik yağı ve kekik suyu halk ilacıdır. Güneydoğu’da zahter kahvaltının parçasıdır.
@@ -186,6 +196,9 @@ Timol ve karvakrol içerir; bu maddelerin güçlü antimikrobiyal etkisi laborat
 
 ### Güvenlik
 Mutfak miktarında güvenlidir. Saf kekik yağı yakıcıdır; seyreltilmeden cilde sürülmemeli ve yutulmamalıdır. TİTCK monografı geniş deri yaralanmalarında, açık yaralarda, yüksek ateşte, dolaşım bozukluklarında, hormona duyarlı kanser türlerinde, endometriyoziste, kanamalı ağır enfeksiyonlarda ve kalp yetmezliğinde kullanılmamasını yazıyor; uçucu yağıyla tam banyo yüksek tansiyonu olanlara önerilmiyor. Ameliyattan iki hafta önce bırakılmalı. Hamilelikte ve emzirirken kullanılmamalı; kan sulandırıcılarla etkileşir.
+
+### İlaç etkileşimleri
+- Kan sulandırıcı ve kan pulcuğu ilaçları (antikoagülan/antiplatelet): TİTCK monografı etkileşim bildiriyor. Kaydın kendi notu ameliyattan iki hafta önce bırakılmasını da yazıyor.
 
 ### İddialar ve kanıt
 - Balgamlı öksürükte yararlıdır: Sınırlı kanıt. EMA geleneksel kullanımda tanır; sarmaşıkla birlikte kullanıldığı bir çalışmada öksürük süresi kısalmıştır.
@@ -727,7 +740,7 @@ Avrupa folklorunda mürver ağacında bir peri yaşadığına, izinsiz kesenin b
 
 URL: https://bitkitabani.com/karahindiba/
 Familya: Asteraceae · Bölge: Anadolu ve Akdeniz, And Dağları · Kullanılan kısım: Yaprak, kök
-Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Anadolu: Baharda yaprakları salata ve kavurma olarak yenir. Halk hekimliğinde idrar söktürücü ve karaciğer temizleyici olarak bilinir.
@@ -741,6 +754,14 @@ EMA, yaprağını hafif idrar söktürücü, kökünü hafif sindirim şikâyetl
 
 ### Güvenlik
 Safra yolu tıkanıklığında ve papatyagil alerjisinde kullanılmamalı; idrar söktürücü ilaçların etkisini artırabilir. TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazıyor; karaciğer üzerinde zararlı etki ve bazı ilaçların yarılanma süresinde uzama beklenebilir. Hamilelikte ve emzirirken kullanılmamalı. Lityum, potasyum, tiazid grubu idrar söktürücüler ve kinolon antibiyotiklerle etkileşir.
+
+### İlaç etkileşimleri
+- Tiazid grubu ve diğer bazı idrar söktürücüler: TİTCK monografı etkileşim bildiriyor; kaydın kendi notu karahindibanın idrar söktürücü ilaçların etkisini artırabileceğini yazıyor.
+- Spironolakton ve potasyum takviyeleri: TİTCK monografı etkileşim bildiriyor; bitki potasyum bakımından zengindir.
+- Lityum: TİTCK monografı etkileşim bildiriyor; idrar söktürücü etki lityum düzeyini değiştirebilir.
+- Kinolon grubu antibiyotikler: TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Amaroid (acı madde) içeren ilaçlar: TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Karaciğerde yıkılan ilaçlar: Kaydın kendi notu bazı ilaçların yarılanma süresinde uzama beklenebileceğini yazıyor.
 
 ### İddialar ve kanıt
 - Hafif idrar söktürür (yaprak): Yalnızca geleneksel. EMA geleneksel kullanımda tanır; tek bir küçük insan çalışması var.
@@ -1152,7 +1173,7 @@ Bolivya, yaprak çiğnemeye getirilen yasağa itiraz ederek 2011’de BM sözle�
 
 URL: https://bitkitabani.com/maca/
 Familya: Brassicaceae · Bölge: And Dağları · Kullanılan kısım: Kök (yumru)
-Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - And: Peru’nun Junín platosunda, 4.000 metrenin üzerinde başka ürünlerin zor yetiştiği yerlerde yetiştirilir. Kurutulup kaynatılır, un ya da içecek yapılır. Doğurganlık ve güç için yenir; İnka askerlerine verildiği anlatılır.
@@ -1165,6 +1186,13 @@ Küçük klinik çalışmalarda cinsel istek ve menopoz belirtilerinde hafif iyi
 
 ### Güvenlik
 Çiğ ya da çok yüksek miktarda tüketim mideyi rahatsız edebilir. Tiroit sorunu olanlar dikkatli olmalı. TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmaz. Hipertansiyonda kullanılmaz. 12 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor. TİTCK monografı ayrıca kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla, doğum kontrol haplarıyla ve kan basıncını yükselten ya da hormonal etkili takviyelerle etkileştiğini yazıyor.
+
+### İlaç etkileşimleri
+- Kan sulandırıcı ve kan pulcuğu ilaçları (antikoagülan/antiplatelet): TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Steroit olmayan iltihap giderici ilaçlar (NSAİİ): TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Doğum kontrol hapları (oral kontraseptifler): TİTCK monografı etkileşim bildiriyor. Monograf ayrıca hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmamasını yazıyor.
+- Kan basıncını yükselten bitki, gıda ve takviyeler: TİTCK monografı etkileşim bildiriyor; monograf hipertansiyonda kullanılmamasını da yazıyor.
+- Hormonal etkili bitki, gıda ve takviyeler: TİTCK monografı etkileşim bildiriyor; monograf tiroit rahatsızlığında kullanılmamasını da yazıyor.
 
 ### Doğada
 Nerede yetişir: Peru’nun Junín platosunda 3.800–4.500 metre yükseklikte.
@@ -3156,7 +3184,7 @@ Kokusu böcekleri uzaklaştırdığı için eski Latince adı Cimicifuga, “tah
 
 URL: https://bitkitabani.com/cucepalmiye/
 Familya: Arecaceae · Bölge: Kuzey Amerika · Kullanılan kısım: Meyve
-Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Florida’daki Seminole halkı meyvesini besin olarak yerdi.
@@ -3170,6 +3198,11 @@ Büyük ve iyi tasarlanmış çalışmalar, cüce palmiye ekstresinin prostat b�
 
 ### Güvenlik
 Mide şikâyetleri yapabilir. TİTCK monografı karaciğer hastalarında kullanılmamasını, ameliyattan iki hafta önce bırakılmasını ve katarakt ameliyatında kullanılmamasını yazıyor. 18 yaşından küçüklerde, hamilelikte ve emzirirken kullanılmamalı. Ateş, spazm, idrarda kan, ağrılı idrara çıkma ya da idrar yapamama olursa hekime başvurulmalı. TİTCK monografı iki aydan uzun kullanılmamasını yazıyor.
+
+### İlaç etkileşimleri
+- Doğum kontrol hapları ve östrojen: TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Kan sulandırıcılar: TİTCK monografı INR değerlerinde artışa yol açabileceğini yazıyor; monograf ayrıca cerrahi operasyondan iki hafta önce kesilmesini istiyor.
+- Alfa blokerler ve prostat ilaçları: TİTCK monografı bitkinin α-adrenerjik reseptörleri bloke edebileceğini yazıyor.
 
 ### Doğada
 Nerede yetişir: ABD’nin güneydoğusu, özellikle Florida’nın kumlu çam ormanları.
@@ -3212,7 +3245,7 @@ Zencefil yabanda bilinmez; binlerce yıldır yalnızca insan eliyle, rizom parç
 
 URL: https://bitkitabani.com/kediotu/
 Familya: Caprifoliaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Kök ve rizom
-Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Anadolu: Kökü uykusuzluk ve sinirlilik için demlenir.
@@ -3226,6 +3259,10 @@ EMA kediotu kökünü hafif sinirsel gerginlik ve uyku sorunları için iyi yerl
 
 ### Güvenlik
 Sabah sersemliği ve baş ağrısı yapabilir. Alkol, uyku ilaçları ve yatıştırıcılarla birlikte kullanılmamalı. Nadir karaciğer hasarı vakaları bildirilmiştir. Araç kullanmadan önce alınmamalıdır. TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini, yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor.
+
+### İlaç etkileşimleri
+- Alkol, uyku ilaçları ve yatıştırıcılar (kuramsal): Belgelenmiş bir etkileşim değil: TİTCK monografının etkileşim bölümü boş ("-") ve EMA monografı literatürde başka ilaçlarla etkileşim tarif edilmediğini yazıyor. Temkin bitkinin kendi yatıştırıcı etkisinden geliyor.
+- Araç ve makine kullanımı: EMA monografı kediotu kullanırken araç ve makine kullanılmamasını yazıyor; TİTCK monografı da bu beceriyi bozabileceğini belirtiyor.
 
 ### Doğada
 Nerede yetişir: Kuzey ve Doğu Anadolu’nun nemli çayırları ve dere kenarları.
@@ -4185,7 +4222,7 @@ Karıştırma riski: Salkım söğüt tıbbi olarak kullanılmaz. Kavaklarla kar
 
 URL: https://bitkitabani.com/pasiflora/
 Familya: Passifloraceae · Bölge: Kuzey Amerika · Kullanılan kısım: Toprak üstü kısımlar
-Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Kuzey Amerika: Güneydoğu ABD’nin yerli halkları (Cherokee gibi) meyvesini yer, kökünü ve yapraklarını yara ve şişlikte kullanırdı. Bölgede “maypop” diye bilinir.
@@ -4199,6 +4236,11 @@ EMA çarkıfeleği hafif stres belirtileri ve uykuya dalmaya yardım için gelen
 
 ### Güvenlik
 Uyku hâli ve baş dönmesi yapabilir, araç kullanmadan önce alınmamalıdır. Hamilelikte kullanılmamalıdır. Alkol, uyku ilaçları ve sakinleştiricilerle birlikte etkisi artabilir.
+
+### İlaç etkileşimleri
+- Benzodiazepinler (lorazepam gibi) ve barbitüratlar: TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Fenelzin (MAO inhibitörü): TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Yatıştırıcı ilaçlar ve merkezi sinir sistemi baskılayıcıları: TİTCK monografı EMA monografına dayanarak etkileşim bildiriyor; kaydın kendi notu alkol, uyku ilaçları ve sakinleştiricilerle etkinin artabileceğini yazıyor.
 
 ### Doğada
 Nerede yetişir: Güneydoğu ABD’nin açık ormanlık alanlarında yetişir; Türkiye’de süs bitkisi olarak çitlerde ve pergolelerde yaygındır (çoğu başka türlerdir).
@@ -4977,7 +5019,7 @@ Bir kilogram gül yağı için tonlarca gül yaprağı gerekir; bu yüzden gül 
 
 URL: https://bitkitabani.com/misir/
 Familya: Poaceae · Bölge: Kuzey Amerika, And Dağları · Kullanılan kısım: Püskül (dişicik telleri), tane
-Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Mezoamerika ve And Dağları: Mısır yaklaşık 9.000 yıl önce Meksika’da yabani teosinteden evcilleştirildi ve Amerika’nın temel besini oldu. Maya anlatısı Popol Vuh’a göre tanrılar insanı mısır hamurundan yarattı. And’larda mısırdan chicha adlı mayalı içecek yapılır ve Pachamama’ya sunulur.
@@ -4991,6 +5033,9 @@ Derlemeler mısır püskülünün geleneksel olarak idrar söktürücü olarak v
 
 ### Güvenlik
 Çay olarak genelde güvenli kabul edilir. İdrar söktürücü etkisi nedeniyle kalp ya da böbrek yetmezliği gibi sıvı kısıtlaması gereken durumlarda kullanılmamalıdır. Sıçanlarda yüksek dozun erken gebeliği etkileyebildiği görüldüğünden hamilelikte kullanılmamalıdır. İdrar yolu enfeksiyonu belirtilerinde (ateş, kanlı idrar, yanma) çayla yetinmeyip hekime başvurulmalıdır.
+
+### İlaç etkileşimleri
+- Bilinen ilaç etkileşimi verisi yok: Bu tür için TİTCK Tıbbi Bitki Monografları listesinde ve EMA bitkisel monograf listesinde monograf yok, bu yüzden aktarılacak kurumsal etkileşim verisi bulunmuyor. Kaydın kendi notu, idrar söktürücü etkisi nedeniyle sıvı kısıtlaması gereken durumlarda kullanılmamasını yazıyor — bu bir ilaç etkileşimi değil, duruma bağlı kontrendikasyon.
 
 ### Doğada
 Nerede yetişir: Dünyanın her yerinde tarımı yapılır; Türkiye’de en çok Karadeniz’de, Çukurova’da ve Güneydoğu’da yetiştirilir.
@@ -5093,7 +5138,7 @@ Umman’daki tütsü ağaçları, eski liman ve kervan şehirleri “Tütsü Diy
 
 URL: https://bitkitabani.com/hus/
 Familya: Betulaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Yaprak, kabuk, özsu
-Bilimsel kanıt: Klinik · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Klinik · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Sibirya ve Orta Asya: Altay ve Sibirya halklarında huş kutsal bir ağaçtır. Kam davulunun çerçevesi kayın ya da sedir ağacından yapılır; Altaylı kamların göğe yolculuğu anlatılırken çentikli bir huş direğine tırmandıkları aktarılır.
@@ -5107,6 +5152,9 @@ EMA huş yaprağını, hafif idrar yolu şikâyetlerinde idrar miktarını artı
 
 ### Güvenlik
 Yaprak çayı genelde güvenlidir; nadiren mide şikâyeti ve alerji yapar. Kalp ya da böbrek hastalığına bağlı ödemde ve az sıvı alınması gereken durumlarda kullanılmamalıdır. EMA 12 yaşından küçüklerde kullanılmasını önermez; hamilelikte ve emzirirken yeterli veri yoktur. Huş poleni bahar alerjisinin önemli bir nedenidir; polen alerjisi olanlarda bazı meyvelere çapraz alerji görülebilir.
+
+### İlaç etkileşimleri
+- İdrar söktürücü ilaçlar: TİTCK monografı etkileşim bildiriyor; iki idrar söktürücü etki üst üste binebilir. Kaydın kendi notu kalp ya da böbrek hastalığına bağlı ödemde kullanılmamasını yazıyor.
 
 ### Doğada
 Nerede yetişir: Avrupa’dan Sibirya’ya kadar ılıman ve soğuk ormanlarda; Türkiye’de Kuzeydoğu Anadolu’nun yüksek ormanlarında doğal olarak yetişir, şehirlerde süs ağacı olarak dikilir.
@@ -5245,7 +5293,7 @@ Gıda koruyucusu sorbik asit (E200) adını bu ağaçtan alır: A. W. Hofmann on
 
 URL: https://bitkitabani.com/disbudak/
 Familya: Oleaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Yaprak
-Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - İskandinav mitolojisi: Şiirsel Edda’daki Völuspá’ya göre dünyayı taşıyan ağaç Yggdrasil bir dişbudaktır: Urd kuyusunun başında hep yeşil durur, vadilere düşen çiğ ondan gelir. Bir geyik tepesini kemirir, gövdesi çürür, ejder Nidhogg köklerini kemirir. Odin dokuz gece “rüzgârlı ağaçta” asılı kalarak runları öğrenir; bu ağaç Yggdrasil’dir, adı da “Odin’in atı” anlamına gelir.
@@ -5261,6 +5309,10 @@ EMA değerlendirme raporuna göre bütün kaynaklar, iddia edilen kullanımlar i
 
 ### Güvenlik
 Ağır kalp ya da böbrek hastalığı gibi sıvı alımının kısıtlanması gereken durumlarda kullanılmaz. 18 yaş altında güvenliği belirlenmemiştir. İdrar yolu şikâyeti ateş, kanlı idrar ya da kramplarla birlikteyse ya da sürüyorsa hekime gidilmeli.
+
+### İlaç etkileşimleri
+- Şeker ilaçları (antidiyabetikler): TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
+- Tansiyon ilaçları (antihipertansifler): TİTCK monografı etkileşim bildiriyor; mekanizma monografta verilmiyor.
 
 ### Doğada
 Nerede yetişir: Türkiye’de doğal olarak üç dişbudak yetişir: sivri meyveli dişbudak (F. angustifolia), adi dişbudak (F. excelsior) ve çiçekli dişbudak (F. ornus). Adi dişbudak Trakya’da, Kocaeli’de ve Karadeniz’de, kayın-gürgen ve köknar-ladin ormanlarının nemli vadilerinde ve dere kenarlarında bulunur (Atay 1984).
@@ -9021,7 +9073,7 @@ Letonya’da yapılan çalışma bu yabani otun organik tarımda yetiştirilebil
 
 URL: https://bitkitabani.com/gelinotu/
 Familya: Lamiaceae · Bölge: Avrupa, Anadolu ve Akdeniz, Asya ve Sibirya, Kuzey Amerika · Kullanılan kısım: Çin tıbbında kurutulmuş meyveli başak; Avrupa’da çiçekli toprak üstü kısımları
-Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Çin tıbbı — xiakucao: 2022 tarihli bir derleme (Pan ve ark.), bitkinin ilk kez Doğu Han dönemine (MS 25–220) tarihlenen Shennong materia medica’sında anıldığını ve sıraca, guatr ile baş yaraları için önerildiğini aktarır. Çin Farmakopesi’nin 2020 baskısı drogu göz kızarıklığı ve ağrısı, baş ağrısı ve baş dönmesi, meme apsesi, sıraca ve yüksek tansiyon için sayar. Bunlar geleneksel Çin tıbbının kendi kavramlarına dayanan kullanımlardır.
