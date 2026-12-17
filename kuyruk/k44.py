@@ -59,15 +59,15 @@ Q = [
               'ise şeker yükü yüksek bir meyve için tersine dikkat gerektirir. '
               'Kanıt düzeyi "sınırlı".',
         kanit='sinirli',
-        guv='yuksek',
-        guvNot='Besin olarak güvenli; gebelikte ve emzirirken geleneksel ve '
+        guv='orta',
+        guvNot='Besin olarak tüketilen miktarlarda ciddi yan etki bildirilmemiştir; gebelikte ve emzirirken geleneksel ve '
                'çalışılmış gıda. **Şeker yükü yüksek** — diyabette porsiyon '
                'ölçülü, kan şekeri izlenmeli; "doğal şeker" diye sınırsız '
                'yenmez. Kükürt dioksitle kurutulmuş hurma sülfit '
                'duyarlılığında tepki verebilir. Çekirdek ve sap yutulmaz; '
                'küçük çocuklarda bütün hurma boğulma riski. Potasyumu yüksek '
                'olduğundan ileri böbrek yetmezliğinde dikkat. Güvenlik '
-               'düzeyi "yüksek".',
+               'düzeyi "orta".',
         etk=[
             ['Antidiyabetikler',
              'Monograf etkileşimi yok; şeker yükü nedeniyle kan şekeri '
@@ -155,14 +155,14 @@ Q = [
                     'composition is well documented; claims of the "lowers '
                     'blood sugar" kind call for the opposite caution in a fruit '
                     'with so high a sugar load. Evidence level Limited.',
-            safety='Safe as food; a traditional and studied food in pregnancy '
+            safety='No serious side effects are reported at the amounts eaten as food; a traditional and studied food in pregnancy '
                    'and lactation. **High sugar load** — in diabetes portions in '
                    'moderation and blood sugar monitored; not eaten without '
                    'limit as "natural sugar". Dates dried with sulphur dioxide '
                    'may provoke reactions in sulphite sensitivity. Seed and stalk '
                    'are not swallowed; whole dates are a choking risk in small '
                    'children. Being high in potassium, care in advanced kidney '
-                   'failure. Safety level High.',
+                   'failure. Safety level Medium.',
             fact='In the Qur’an Mary shakes the date palm in the pains of '
                  'labour; fourteen centuries later midwives in Iran and Jordan '
                  'put the same fruit into randomised trials and found it '

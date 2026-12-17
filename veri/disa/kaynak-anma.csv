@@ -395,8 +395,8 @@ chia,Chia,EFSA,VAR,EFSA 2019 görüşünde chia tohumunu değerlendirilen kullan
 amerikankasidesi,Amerikan kasidesi,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 amerikankasidesi,Amerikan kasidesi,EMA,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 amerikankasidesi,Amerikan kasidesi,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
-amerikankasidesi,Amerikan kasidesi,Phytotherapy Research,DOĞRULANAMAZ,"2014’te Phytotherapy Research’te yayımlanan çapraz çalışmada 43 sağlıklı gönüllüde kaygı ölçeğinde plasebodan anlamlı fark bulunmamış (p = 0,191), yalnızca gene"
 amerikankasidesi,Amerikan kasidesi,Phytomedicine,DOĞRULANAMAZ,Phytomedicine’deki 2003 tarihli hayvan çalışmasında ağızdan verilen özüt sıçanlarda açık alan ve yükseltilmiş artı labirent testlerinde kaygıyı azaltan davranış
+amerikankasidesi,Amerikan kasidesi,Phytotherapy Research,DOĞRULANAMAZ,"2014’te Phytotherapy Research’te yayımlanan çapraz çalışmada 43 sağlıklı gönüllüde kaygı ölçeğinde plasebodan anlamlı fark bulunmamış (p = 0,191), yalnızca gene"
 ananaspapatyasi,Ananas papatyası,TİTCK,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
 ananaspapatyasi,Ananas papatyası,EMA,VAR,"EMA’nın tıbbi papatya monografı, papatyagillere aşırı duyarlılığı olanlarda kullanımı kontrendike sayar; bu uyarı yakın akraba olan bu tür için de akılda tutulm"
 ananaspapatyasi,Ananas papatyası,DSÖ,YOKLUK BEYANI,"EMA, DSÖ ya da TİTCK monografı bulunamadı; kabul edilmiş bir doz yoktur."
@@ -418,8 +418,8 @@ yerfistigi,Yer fıstığı,EMA,VAR,"Avrupa İlaç Ajansı’nın ürün sayfası
 yerfistigi,Yer fıstığı,DSÖ,VAR,"Dünya Sağlık Örgütü’nün ""Mycotoxins"" bilgi notu, yer fıstığı dahil kabuklu yemişlerin düzenli olarak aflatoksinle bulaştığını yazar; küf izi aranarak gözden geç"
 habanero,Habanero,EMA,VAR,Avrupa İlaç Ajansı’nın Capsici fructus monografı (4.4) haricî biber hazırlığının göz çevresine ve mukozalara uygulanmaması gerektiğini yazar; monograf bu türe a
 habanero,Habanero,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Kuzeydoğu Hindistan naga biberi Journal of Ethnopharmacology’deki derleme, aynı türün Hindistan’ın kuzeydoğusuna özgü ""naga biberi"" ya da ""bhut jolokia"" çeşidin"
-prontoalivio,Pronto alivio,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Journal of Ethnopharmacology’deki derleme yatıştırıcı ve kaygı giderici etkiler için kısmî ve olumlu sonuçlar bulunduğunu, ama türün birçok endikasyonu için iyi"
 prontoalivio,Pronto alivio,Phytomedicine,DOĞRULANAMAZ,"Phytomedicine’de yayımlanan iki çalışma migrende hidroalkolik özütü denemiştir: ilki ikinci evre, kontrolsüz bir kohort çalışmasıdır ve hastaların %80’inden faz"
+prontoalivio,Pronto alivio,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Journal of Ethnopharmacology’deki derleme yatıştırıcı ve kaygı giderici etkiler için kısmî ve olumlu sonuçlar bulunduğunu, ama türün birçok endikasyonu için iyi"
 kuasya,Kuasya,Journal of Ethnopharmacology,DOĞRULANAMAZ,"Üstelik farede sıtmaya karşı etki bildiren çalışma (Ajaiyeoba ve ark., 1999, Journal of Ethnopharmacology) Q."
 carkifelekmeyvesi,Çarkıfelek meyvesi,EMA,YOK,Çarkıfelek çayı diye satılan ürün genellikle bu tür değildir: yatıştırıcı kullanımı olan ve Avrupa İlaç Ajansı monografı bulunan bitki Passiflora incarnata’dır;
 carkifelekmeyvesi,Çarkıfelek meyvesi,Frontiers in Pharmacology,DOĞRULANAMAZ,"Frontiers in Pharmacology’deki derleme, olağan dozlarda günlük tüketimin zehirli olmadığını yazar ve bitkinin geniş bir etki yelpazesi için araştırıldığını özet"
@@ -487,3 +487,4 @@ stevia,Stevia (şeker otu),EFSA,YOK,Saflaştırılmış steviol glikozitleri JEC
 mashua,Mashua,TİTCK,YOKLUK BEYANI,Tıbbi kullanım için kabul edilmiş bir doz yoktur: EMA’nın bitkisel monograf listesinde ve TİTCK Tıbbi Bitki Monografları listesinde bu türe ait monograf yok.
 mashua,Mashua,EMA,YOKLUK BEYANI,Tıbbi kullanım için kabul edilmiş bir doz yoktur: EMA’nın bitkisel monograf listesinde ve TİTCK Tıbbi Bitki Monografları listesinde bu türe ait monograf yok.
 mashua,Mashua,Journal of Ethnopharmacology,DOĞRULANAMAZ,Johns ve arkadaşlarının 1982’de Journal of Ethnopharmacology’de yayımladığı çalışmada mashua yumrusu yedirilen erkek sıçanların kan testosteron/dihidrotestoster
+kahve,Kahve,EFSA,VAR,"Erişkinde günde 400 mg kafeine kadar (EFSA) güvenli; üstünde çarpıntı, kaygı, uykusuzluk, titreme."
