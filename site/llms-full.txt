@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 357 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 358 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11441,3 +11441,35 @@ Karıştırma riski: Robusta (C. canephora) daha fazla kafein, daha az aroma. "K
 
 ### İlginç bilgi
 Yemen’de Sufilerin gece ibadeti için içtiği, İstanbul’da yasaklanıp kahvehaneyi kuran, UNESCO’nun miras listesine giren içecek — bilimin en çok veri topladığı bitki: 201 meta-analiz, 67 sonlanım, ve hemen hepsi lehine. Ama derleme dürüst: hepsi gözlemsel, kahve içenlerin başka neleri farklı yaptığını kimse tam bilmiyor. Fincanın dibindeki telveden bakılan fal ile epidemiyolojinin ortak yanı, ikisinin de nedenselliği değil örüntüyü okuması.
+
+## Fındık (Corylus avellana L.)
+
+URL: https://bitkitabani.com/findik/
+Familya: Betulaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Tohumu (fındık içi); yağı; yaprağı (Avrupa halk hekimliği)
+Bilimsel kanıt: Sınırlı · Güvenlik: Yüksek risk
+
+### Geleneksel kullanım
+- Karadeniz — Türkiye’nin bitkisi: Fındık Doğu Karadeniz’in (Ordu, Giresun, Trabzon, Samsun) iki bin yıllık tarımı; Türkiye dünya üretiminin yaklaşık üçte ikisini sağlıyor. Hasat Ağustos’ta bütün köyün işi; "fındık toplama" türküleri, imeceleri ve kavgaları Karadeniz kültürünün omurgası. Halk hekimliğinde fındık yağı saç ve deriye, fındık içi "beyin için" yenir — ikincisi omega ve E vitamini içeriğiyle bugün besin biliminin de söylediği şey.
+- Avrupa — kutsal ağaç ve yaprak çayı: Kelt ve Germen geleneğinde fındık ağacı bilgelik ve kehanetin ağacı: çatallı fındık dalı su ve maden aramada çubuk ("dowsing") olarak kullanıldı; İrlanda mitinde bilgelik fındıkları somon balığını bilge kıldı. Avrupa halk hekimliğinde yaprak çayı varis ve bacak şişliği için içildi — Fransız Farmakopesi’nde yaprak kaydı var, AB monografı yok.
+- Modern beslenme — kalp sağlığı: Fındık tekli doymamış yağ (oleik asit), E vitamini, lif ve fitosterol bakımından zengin; kuruyemişlerin kalp-damar yararı üzerine büyük kohortlar ve PREDIMED gibi çalışmalar var. Fındığa özgü randomize veriler aşağıda.
+
+### Hazırlama
+Günde bir avuç (yaklaşık 30 g) çiğ ya da kavrulmuş fındık içi; meta-analizlerdeki dozlar 29–69 g/gün. Fındık yağı mutfakta ve deriye. Yaprak çayı: 1 tatlı kaşığı kuru yaprak bir fincan kaynar suda (halk ölçüsü; monograf yok). Tuzlu ve şekerli kaplamalar yararı azaltır.
+
+### Araştırmalar ne gösteriyor
+Fındığın randomize insan verisi kan yağları üzerinde yoğunlaşıyor. 2016’da Nutrients dergisinde yayımlanan sistematik derleme ve Bayes meta-analizi (9 çalışma, 425 kişi, 28–84 gün, 29–69 g/gün) fındıkla zenginleştirilmiş diyetin LDL kolesterolü anlamlı (yaklaşık 0,15 mmol/L) düşürdüğünü, toplam kolesterolde düşüş eğilimi gösterdiğini, HDL, trigliserit ve vücut kitle indeksinin değişmediğini buldu — yani fındık yemek kilo aldırmıyor. 2020 American Journal of Clinical Nutrition ağ meta-analizi farklı kuruyemişleri karşılaştırdı; fındık LDL düşürücü etkide öteki kuruyemişlerle aynı sınıfta. Kanıt düzeyi "sınırlı": randomize ama küçük ve kısa çalışmalar, çoğu lipit değişimi ölçüyor, klinik sonlanım (kalp krizi) ölçmüyor.
+
+### Güvenlik
+Fındık alerjisi yaygın ve ciddi olabilir — anafilaksi dahil; huş poleni alerjisi olanlarda çapraz tepki (ağız alerji sendromu) sık. Alerjisi olanlar fındık içeren her ürünü ve fındık yağını (rafine edilmemişse) kaçınmalı. Küçük çocuklarda bütün fındık boğulma riski. Kalori yoğun; porsiyon ölçülü. Küflü fındıkta aflatoksin riski — doğru saklanmalı. Gebelik ve emzirmede besin olarak güvenli; yaprak çayı için veri yok. Güvenlik düzeyi "yüksek" — alerji dışında.
+
+### İlaç etkileşimleri
+- Bilinen ilaç etkileşimi yok: Monograf ve klinik etkileşim verisi yok. E vitamini yüksek olduğundan çok yüksek dozlarda (takviye düzeyinde) antikoagülan etkileşimi kuramsal; bir avuç fındık için geçerli değil.
+
+### Doğada
+Nerede yetişir: Avrupa ve Batı Asya’nın ılıman, nemli ormanları; Türkiye’de Doğu Karadeniz kıyı kuşağı dünya üretiminin merkezi.
+Toplama mevsimi: Şubat–Mart’ta yapraktan önce sarı erkek kedicikler; meyve Ağustos’ta olgunlaşır ve toplanır. Yaprak yazın.
+Yöresel adlar: Fındık; Karadeniz’de çeşit adları (tombul, çakıldak, sivri) yetiştirici terimleri — yöresel bitki adı değil.
+Karıştırma riski: Türk fındığı (Corylus colurna) ağaç formlu ayrı tür; tıbbi ve besin kaydı bu yabani çalı ve kültür çeşitleri için. "Fındık" adı yer fıstığı (Arachis) ile karıştırılmaz — ayrı familya, ayrı alerjen.
+
+### İlginç bilgi
+Dünya fındığının üçte ikisi Karadeniz’in yamaçlarından; Kelt mitinde bilgelik fındıkla gelir, Karadeniz’de geçim. Bilimin söylediği mütevazı ama sağlam: günde bir avuç fındık LDL’yi biraz düşürüyor ve kilo aldırmıyor. "Beyin için" diyen halk bilgisiyle "LDL için" diyen meta-analiz aynı avucu gösteriyor. Kataloğumuzda Türkiye’nin ihracat bitkisinin 283. sırada gelmesi, listenin baharat ve ilaçtan sofraya genişlemesinin işareti.
