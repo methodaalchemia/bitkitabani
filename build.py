@@ -48,6 +48,30 @@ shutil.rmtree(OUT, ignore_errors=True)   # her derleme temiz başlar: kaldırıl
 D = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
 REG, KAT, KANIT, GUV, P, BR, EXTRA = D['REG'], D['KAT'], D['KANIT'], D['GUV'], D['P'], D['BR'], D['EXTRA']
 for i, p in enumerate(P): p['no'] = i + 1
+
+# ---------- veri makalesi alanları: neden_burada + kabul edilen ad ----------
+# 18 Aralık 2026, makale hattının onayıyla. Alanlar kayıt kaynaklarına
+# dağıtılmıyor; türetilmiş veri `ad_veri.py`de tek dosyada duruyor (refs.OTHER
+# ve titck.TITCK ile aynı desen). Kayıt kendi alanını taşıyorsa o kazanır.
+try:
+    import ad_veri as _AV
+    NEDEN_EN = {}
+    for _p in P:
+        _nd = _AV.NEDEN.get(_p['id'])
+        if _nd:
+            _p.setdefault('neden', _nd[0])
+            NEDEN_EN[_p['id']] = _nd[1]
+        _ad = _AV.ADLAR.get(_p['id'])
+        if _ad:
+            _kad, _yzr, _syn, _trh = _ad
+            _p.setdefault('kabul_ad', _kad)
+            if _yzr: _p.setdefault('yazar', _yzr)
+            if _syn: _p.setdefault('sinonim', _syn)
+            _p.setdefault('otorite', _AV.OTORITE)
+            _p.setdefault('otorite_tarih', _trh)
+except ImportError:
+    NEDEN_EN = {}
+    print('⚠ ad_veri.py yok; neden_burada ve kabul edilen ad alanları boş kalacak')
 GUV['yuksek'] = 'Yüksek risk'
 # 14 Aralık 2026 — 'Genelde güvenli' etiketi askıya alındı. Köse değerlendirmesi:
 # maca sayfası bu etiketi taşırken metninde hipertansiyon, hormona bağlı kanser,
@@ -202,6 +226,30 @@ for _q in _K.Q:
     for _k in ('etk', 'etk_en', 'ema', 'nccih', 'kaynak', 'koruma', 'rel', 'yayin', 'foto', 'ig'): _q.pop(_k, None)
     P.append(_q); byId[_id] = _q
 for i, p in enumerate(P): p['no'] = i + 1
+
+# ---------- veri makalesi alanları: neden_burada + kabul edilen ad ----------
+# 18 Aralık 2026, makale hattının onayıyla. Alanlar kayıt kaynaklarına
+# dağıtılmıyor; türetilmiş veri `ad_veri.py`de tek dosyada duruyor (refs.OTHER
+# ve titck.TITCK ile aynı desen). Kayıt kendi alanını taşıyorsa o kazanır.
+try:
+    import ad_veri as _AV
+    NEDEN_EN = {}
+    for _p in P:
+        _nd = _AV.NEDEN.get(_p['id'])
+        if _nd:
+            _p.setdefault('neden', _nd[0])
+            NEDEN_EN[_p['id']] = _nd[1]
+        _ad = _AV.ADLAR.get(_p['id'])
+        if _ad:
+            _kad, _yzr, _syn, _trh = _ad
+            _p.setdefault('kabul_ad', _kad)
+            if _yzr: _p.setdefault('yazar', _yzr)
+            if _syn: _p.setdefault('sinonim', _syn)
+            _p.setdefault('otorite', _AV.OTORITE)
+            _p.setdefault('otorite_tarih', _trh)
+except ImportError:
+    NEDEN_EN = {}
+    print('⚠ ad_veri.py yok; neden_burada ve kabul edilen ad alanları boş kalacak')
 
 # ---------- familya adının normalleştirilmesi ----------
 # Katalogda `fam` alanı iki biçimde yazılmış: "Lamiaceae" ve "Lamiaceae (ballıbabagiller)".

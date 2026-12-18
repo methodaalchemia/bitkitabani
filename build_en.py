@@ -39,6 +39,7 @@ def _apa_en(url, yedek):
 def run(G):
     e, short_la, IMG, BASE, OUT, write = G['e'], G['short_la'], G['IMG'], G['BASE'], G['OUT'], G['write']
     ev, duz = G['ev'], G['duz']   # vurgu ve düz metin yardımcıları (build.py)
+    NEDEN_EN = G.get('NEDEN_EN') or {}   # id -> İngilizce "neden burada" cümlesi
     P, BR, REG, EK, ETK, DERIN, EXTRA = G['P'], G['BR'], G['REG'], G['EK'], G['ETK'], G['DERIN'], G['D'].get('EXTRA', {})
     YASAL, KORUMA = G['YASAL'], G['KORUMA']
     EMA, NCCIH, OTHER, POWO, BAYTOP = G['EMA'], G['NCCIH'], G['OTHER'], G['POWO'], G['BAYTOP']
@@ -306,7 +307,26 @@ def run(G):
         kisa = '<section class="kisaca" aria-label="In short"><span class="eyebrow">In short</span>' + ''.join(f'<div class="qa"><h2 class="q">{e(q)}</h2><p>{e(a)}</p></div>' for q, a in qa) + '</section>'
         uses = ''.join(f'<div class="use"><div class="who">{e(w)}</div><p>{e(t)}</p></div>' for w, t in x['uses'])
         sec = lambda h, inner: f'<section class="sec"><h2>{h}</h2>{inner}</section>'
-        body_s = sec('Traditional use', f'<div class="uses">{uses}</div>')
+        # 18 Aralık 2026: dahil etme kriterinin bu kayıtta nasıl karşılandığı.
+        # Türkçesiyle aynı yerde (geleneksel kullanımdan önce) ve aynı
+        # commit'te; İngilizce cümle İngilizce kaydın kendi başlıklarından
+        # kuruldu, çeviri yapılmadı.
+        _nd_en = (NEDEN_EN.get(pid) or '').strip()
+        body_s = (sec('Why this plant is in the catalogue', f'<p>{e(_nd_en)}</p>')
+                  if _nd_en else '')
+        body_s += sec('Traditional use', f'<div class="uses">{uses}</div>')
+        _ad_en = []
+        if p.get('kabul_ad'):
+            _ad_en.append(('Accepted name', f'<i lang="la">{e(p["kabul_ad"])}</i>'
+                           + (f' {e(p["yazar"])}' if p.get('yazar') else '')))
+        if p.get('sinonim'):
+            _ad_en.append(('Name used in the sources', f'<i lang="la">{e(p["sinonim"])}</i>'))
+        if p.get('otorite'):
+            _ad_en.append(('Authority', e(p['otorite'])
+                           + (f' · checked {e(p["otorite_tarih"])}' if p.get('otorite_tarih') else '')))
+        if _ad_en:
+            body_s += sec('Nomenclature', '<dl class="kv">'
+                          + ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in _ad_en) + '</dl>')
         if ek:
             body_s += sec('In nature', f'<dl class="meta wide"><div><dt>Where it grows</dt><dd>{e(x["habitat"])}</dd></div><div><dt>Harvest season</dt><dd>{e(x["season"])}</dd></div><div><dt>Local names</dt><dd>{e(x["local"])}</dd></div></dl>')
             _cf = (x.get('confusion') or '').strip(); _cb = BKAR_EN.get(pid, '')
