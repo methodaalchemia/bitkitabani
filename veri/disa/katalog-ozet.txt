@@ -10,11 +10,11 @@ alan doluluk:
   kayit_no                    358/358  %100.0
   id                          358/358  %100.0
   bilimsel_ad                 358/358  %100.0
-  kabul_edilen_ad              79/358  %22.1
-  yazar_kisaltmasi             78/358  %21.8
-  sinonim                      79/358  %22.1
-  otorite                      79/358  %22.1
-  otorite_kontrol_tarihi       79/358  %22.1
+  kabul_edilen_ad             317/358  %88.5
+  yazar_kisaltmasi            316/358  %88.3
+  sinonim                      81/358  %22.6
+  otorite                     317/358  %88.5
+  otorite_kontrol_tarihi      317/358  %88.5
   ad_duzeyi                   358/358  %100.0
   aile                        358/358  %100.0
   turkce_ad                   358/358  %100.0

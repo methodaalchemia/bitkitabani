@@ -22,6 +22,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DISA = os.path.join(KOK, 'veri', 'disa')
 COZUM_GUNU = '2026-12-17'      # 73 adın WCVP'den çözüldüğü gün
 POWO_GUNU = '2026-12-18'       # POWO sayfasından tek tek doğrulananlar
+KIMLIK_GUNU = '2026-12-08'     # powo_kimlik.json'un son güncellendiği gün
 
 # Makale hattının 18 Aralık onayında tek tek karara bağlanan beş kayıt.
 # Dördü yazım/çöküş kararı, biri doğrudan POWO sayfasından doğrulandı.
@@ -54,6 +55,15 @@ def main():
             neden[x['id']] = (x['neden_tr'], x['neden_en'])
 
     adlar = {}
+    # 238 EŞLEŞTİ kaydı: kaynak `powo_kimlik.json` (POWO kimlikli).
+    # 18 Aralık'ta 238'inin TAMAMI IPNI'de kimliğiyle doğrulandı: ad ve otör
+    # birebir uydu, cevapsız kalan yok. Hiçbirinde ad değişmiyor — bu parti
+    # yalnız mevcut doğru ada kabul edilen ad, otör ve sinonim ekliyor.
+    for x in _oku('ad-taslak.csv'):
+        if x['durum'] != 'EŞLEŞTİ' or not x['ONERI_kabul_ad']:
+            continue
+        adlar[x['id']] = (x['ONERI_kabul_ad'], x['ONERI_yazar'],
+                          x.get('ONERI_sinonim') or '', KIMLIK_GUNU)
     for x in _oku('ad-powo-tamamlama.csv'):
         if not x['ONERI_kabul_ad']:
             continue
