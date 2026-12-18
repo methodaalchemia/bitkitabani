@@ -4,17 +4,17 @@ toplam kayıt (katalog): 358
 toplam satır (dosya)  : 358
 kolon                 : 30
 
-kaynak hesabı imzası  : 624b142f13656cbd
+kaynak hesabı imzası  : 5668f8687662a3f6
 
 alan doluluk:
   kayit_no                    358/358  %100.0
   id                          358/358  %100.0
   bilimsel_ad                 358/358  %100.0
-  kabul_edilen_ad             317/358  %88.5
-  yazar_kisaltmasi            316/358  %88.3
-  sinonim                      81/358  %22.6
-  otorite                     317/358  %88.5
-  otorite_kontrol_tarihi      317/358  %88.5
+  kabul_edilen_ad             322/358  %89.9
+  yazar_kisaltmasi            321/358  %89.7
+  sinonim                      82/358  %22.9
+  otorite                     322/358  %89.9
+  otorite_kontrol_tarihi      322/358  %89.9
   ad_duzeyi                   358/358  %100.0
   aile                        358/358  %100.0
   turkce_ad                   358/358  %100.0

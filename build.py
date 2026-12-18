@@ -63,11 +63,14 @@ try:
             NEDEN_EN[_p['id']] = _nd[1]
         _ad = _AV.ADLAR.get(_p['id'])
         if _ad:
-            _kad, _yzr, _syn, _trh = _ad
+            # 18 Aralık: beşinci öğe otorite; boşsa POWO. Mantar, liken ve alg
+            # POWO'nun kapsamı dışında ve kendi sicillerine soruldu.
+            _kad, _yzr, _syn, _trh = _ad[:4]
+            _otr = _ad[4] if len(_ad) > 4 and _ad[4] else _AV.OTORITE
             _p.setdefault('kabul_ad', _kad)
             if _yzr: _p.setdefault('yazar', _yzr)
             if _syn: _p.setdefault('sinonim', _syn)
-            _p.setdefault('otorite', _AV.OTORITE)
+            _p.setdefault('otorite', _otr)
             _p.setdefault('otorite_tarih', _trh)
 except ImportError:
     NEDEN_EN = {}
@@ -241,11 +244,14 @@ try:
             NEDEN_EN[_p['id']] = _nd[1]
         _ad = _AV.ADLAR.get(_p['id'])
         if _ad:
-            _kad, _yzr, _syn, _trh = _ad
+            # 18 Aralık: beşinci öğe otorite; boşsa POWO. Mantar, liken ve alg
+            # POWO'nun kapsamı dışında ve kendi sicillerine soruldu.
+            _kad, _yzr, _syn, _trh = _ad[:4]
+            _otr = _ad[4] if len(_ad) > 4 and _ad[4] else _AV.OTORITE
             _p.setdefault('kabul_ad', _kad)
             if _yzr: _p.setdefault('yazar', _yzr)
             if _syn: _p.setdefault('sinonim', _syn)
-            _p.setdefault('otorite', _AV.OTORITE)
+            _p.setdefault('otorite', _otr)
             _p.setdefault('otorite_tarih', _trh)
 except ImportError:
     NEDEN_EN = {}
