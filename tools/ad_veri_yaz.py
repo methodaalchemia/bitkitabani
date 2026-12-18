@@ -24,8 +24,18 @@ COZUM_GUNU = '2026-12-17'      # 73 adın WCVP'den çözüldüğü gün
 POWO_GUNU = '2026-12-18'       # POWO sayfasından tek tek doğrulananlar
 KIMLIK_GUNU = '2026-12-08'     # powo_kimlik.json'un son güncellendiği gün
 
-# Makale hattının 18 Aralık onayında tek tek karara bağlanan beş kayıt.
-# Dördü yazım/çöküş kararı, biri doğrudan POWO sayfasından doğrulandı.
+# Tek tek karara bağlanan kayıtlar. Beşlinin son öğesi OTORİTE: boşsa POWO.
+#
+# 18 Aralık 2026 — üç kayıt POWO'nun kapsamı dışında. POWO damarlı bitkilerin
+# otoritesi; mantar, liken ve alg orada yok. Bu üçüne "POWO (Kew)" yazmak
+# yanlış beyan olurdu. Her biri kendi alanının siciline soruldu ve adı,
+# otörü ve güncel ad olduğu orada doğrulandı:
+#   Amanita muscaria (L.) Lam.   — Index Fungorum kayıt 161267, güncel ad
+#   Cetraria islandica (L.) Ach. — Index Fungorum kayıt 382416, güncel ad
+#   Fucus vesiculosus L.         — WoRMS AphiaID 145548, durum "accepted"
+# (AlgaeBase alg için alışılmış sicil ama sorgulanabilir bir uç nokta
+#  vermiyor; WoRMS atıf verilebilir bir sicil ve alg taksonomisini taşıyor.
+#  Künyede hangisinin yazılacağı makale hattının kararı.)
 ELLE = {
     # WCVP/POWO bu yazımı taşıyor; kayıt 'Atropa belladonna' yazıyordu.
     'guzelavratotu': ('Atropa bella-donna', 'L.', 'Atropa belladonna L.', COZUM_GUNU),
@@ -41,6 +51,18 @@ ELLE = {
     # alt tür adı otör kısaltması taşımaz.
     'enginar': ('Cynara cardunculus subsp. cardunculus', '',
                 'Cynara cardunculus var. scolymus (L.) Benth.', POWO_GUNU),
+    # Turunç kaydın kendi adı zaten bu; portakal ve greyfurt için onaylanan
+    # adla aynı, yani yeni bir taksonomik iddia değil. Üç kayıt aynı kabul
+    # edilen adı paylaşıyor ve bu makalede yazılacak.
+    'turunc': ('Citrus × aurantium', 'L.', '', POWO_GUNU),
+    # POWO sayfasından (77394892-1): 'Rosa × damascena' Herrm. ana takson
+    # sayfası, altında 42 sinonim; yapay melez (R. gallica × R. moschata).
+    # Kayıt melez işaretsiz yazıyordu.
+    'gul': ('Rosa × damascena', 'Herrm.', 'Rosa damascena', POWO_GUNU),
+    # POWO dışı üçlü (gerekçe yukarıda).
+    'sinekmantari': ('Amanita muscaria', '(L.) Lam.', '', POWO_GUNU, 'Index Fungorum'),
+    'izlandalikeni': ('Cetraria islandica', '(L.) Ach.', '', POWO_GUNU, 'Index Fungorum'),
+    'esmersuyosunu': ('Fucus vesiculosus', 'L.', '', POWO_GUNU, 'WoRMS'),
 }
 
 
@@ -63,20 +85,23 @@ def main():
         if x['durum'] != 'EŞLEŞTİ' or not x['ONERI_kabul_ad']:
             continue
         adlar[x['id']] = (x['ONERI_kabul_ad'], x['ONERI_yazar'],
-                          x.get('ONERI_sinonim') or '', KIMLIK_GUNU)
+                          x.get('ONERI_sinonim') or '', KIMLIK_GUNU, '')
     for x in _oku('ad-powo-tamamlama.csv'):
         if not x['ONERI_kabul_ad']:
             continue
         adlar[x['id']] = (x['ONERI_kabul_ad'], x['ONERI_yazar'],
-                          x['ONERI_sinonim'] or x['kayittaki_ad'], COZUM_GUNU)
+                          x['ONERI_sinonim'] or x['kayittaki_ad'], COZUM_GUNU, '')
     cakisma = sorted(set(adlar) & set(ELLE))
-    adlar.update(ELLE)
+    # ELLE girdileri dörtlü de olabilir beşli de; beşliye tamamlanıyor.
+    adlar.update({k: (v + ('',))[:5] if len(v) == 4 else v for k, v in ELLE.items()})
 
     satir = ['# -*- coding: utf-8 -*-',
              '"""Veri makalesi alanları — tools/ad_veri_yaz.py üretir, ELLE DÜZENLENMEZ.',
              '',
              'NEDEN: id -> (tr, en)  · dahil etme kriterinin kayıtta nasıl karşılandığı',
-             'ADLAR: id -> (kabul edilen ad, otör, sinonim, kontrol tarihi)',
+             'ADLAR: id -> (kabul edilen ad, otör, sinonim, kontrol tarihi, otorite)',
+             '       otorite boşsa POWO (Kew). Mantar ve liken Index Fungorum,',
+             '       alg WoRMS: POWO damarlı bitki sicili, bunlar orada yok.',
              '',
              'Otorite her kayıtta POWO (Kew). Adlar POWO\'nun taksonomik omurgası olan',
              'WCVP\'nin 2026-06-04 kopyasından çözüldü; zor vakalar doğrudan POWO',
@@ -96,6 +121,9 @@ def main():
     print(f'yazıldı: ad_veri.py · NEDEN {len(neden)} · ADLAR {len(adlar)}')
     if cakisma:
         print(f'  elle karar CSV önerisini ezdi: {", ".join(cakisma)}')
+    ozel = {k: v[4] for k, v in adlar.items() if len(v) > 4 and v[4]}
+    if ozel:
+        print('  POWO dışı otorite: ' + ', '.join(f'{k} → {v}' for k, v in sorted(ozel.items())))
     bos_yazar = [k for k, v in adlar.items() if not v[1]]
     if bos_yazar:
         print(f'  otörsüz (otonim olabilir): {", ".join(bos_yazar)}')
