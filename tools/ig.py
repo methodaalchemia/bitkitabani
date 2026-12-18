@@ -69,7 +69,87 @@ def wrap(d, text, font, width):
         lines.append(cur)
     return lines
 
-TABAN_BOY = 18   # bunun altına inilmez; buraya kadar sığmayan metin kısaltılır
+TABAN_BOY = 32   # bunun altına inilmez. 18'di: sığıyordu ama telefonda okunmuyordu.
+                 # Buraya kadar sığmayan metin uzun demektir — ozet() ile kısaltılır.
+
+# Slayt gövdesine girecek en çok karakter. 44 puntoda 6 satır ≈ 320 karakter;
+# okunur ve taranabilir bir blok bu. Kaynak metinler bundan uzunsa tamamı sitede.
+GOVDE_BUTCE = 320
+
+# Tek satırlık alanlar (latince ad, künye) için ayrı taban: bir adı kesmektense
+# küçültmek doğru. Gövde yazısının tabanıyla aynı olunca adlar kırpılıyordu.
+TEK_TABAN = 20
+
+# Gövde bütçesi bu puntoya göre hesaplanır: sığan değil, rahat okunan boy.
+HEDEF_BOY = 44
+# Bir kartta en çok bu kadar satır. Sığsa da fazlası okunmuyor.
+EN_COK_SATIR = 8
+
+
+# Kısıtlama ekseni: bir güvenlik notunda asıl iş yapan cümleler bunlar.
+# Düzenleyici tarihçe ("SCF'nin 2 Temmuz 2002 tarihli görüşü…") slayta girmez.
+_ONCE = re.compile(r'gebe|hamile|emzir|çocu|bebe|ameliyat|kan sulandır|etkileş|kontrendike|'
+                   r'zehirli|ölümcül|kullanılmamalı|alınmamalı|önerilmiyor|önermiyor|danış|'
+                   r'aşırı duyarl|alerj|yüksek doz', re.I)
+
+
+def _cumlelere(t):
+    t = re.sub(r'\s+', ' ', str(t or '')).strip()
+    if not t:
+        return []
+    # ; ve : cümle içi: onlardan bölünürse küçük harfle başlayan parça çıkıyor.
+    return [c.strip() for c in re.split(r'(?<=[.!?])\s+', t) if c.strip()]
+
+
+def ozet(metin, butce, kuyruk=None):
+    """Metni cümle sınırında bütçeye indirir.
+
+    Kelime ortasında '…' ile kesmek yerine bütün cümleler seçilir. Kısıtlama
+    cümleleri (gebelik, etkileşim, zehirlilik) seçimde önceliklidir ama sıra
+    bozulmaz: yalnız eleme yapılır, yeniden sıralama yapılmaz — bir güvenlik
+    notunda cümle sırası anlam taşıyabilir."""
+    t = re.sub(r'[ \t]+', ' ', str(metin or '')).strip()
+    if len(t) <= butce:
+        return t
+    cumleler = _cumlelere(t)
+    if not cumleler:
+        return t[:butce]
+    onemli = [i for i, c in enumerate(cumleler) if _ONCE.search(c)]
+    sira = onemli + [i for i in range(len(cumleler)) if i not in onemli]
+    secili, uzunluk = set(), 0
+    for i in sira:
+        ek = len(cumleler[i]) + (1 if secili else 0)
+        if uzunluk + ek > butce:
+            continue
+        secili.add(i); uzunluk += ek
+    if not secili:                      # tek cümle bile sığmıyor: kelime sınırında kes
+        return t[:butce].rsplit(' ', 1)[0].rstrip(' ,;:') + '…'
+    out = ' '.join(cumleler[i] for i in sorted(secili))
+    if out[:1].islower():
+        out = out[0].upper() + out[1:]
+    if kuyruk and len(secili) < len(cumleler):
+        out += '\n\n' + kuyruk
+    return out
+
+
+def alan_butcesi(d, font, width, max_h, gap=1.34):
+    """Bu kutuya rahat okunacak biçimde kaç karakter sığar.
+
+    İki kural:
+      · Bütçe taban puntodan değil HEDEF_BOY'dan hesaplanır. Tabandan
+        hesaplanınca 820 piksellik gövdeye 1.000 karakter sığıyor ve
+        düzeltmeye çalıştığımız duvar geri geliyor.
+      · Satır sayısı EN_COK_SATIR ile sınırlanır. Telefonda kimse tek
+        kartta on dört satır okumuyor; sığması yetmez, taranabilmeli.
+    """
+    f = font.font_variant(size=HEDEF_BOY)
+    satir = max(1, int(max_h // max(1, int(f.size * gap))))
+    satir = min(satir, EN_COK_SATIR)
+    ornek = ('Gebelikte ve emzirirken kullanılmamalı, hekiminize danışın. '
+             'Yüksek doz kan sulandırıcı ilaçların etkisini artırabilir. ') * 6
+    satirlar = wrap(d, ornek, f, width)
+    karakter = len(ornek) / max(1, len(satirlar))
+    return max(60, int(satir * karakter * 0.94))
 
 
 def block(d, xy, text, fonts, width, max_h, fill, gap=1.38):
@@ -96,7 +176,7 @@ def block(d, xy, text, fonts, width, max_h, fill, gap=1.38):
     return y - xy[1]
 
 
-def tek(d, t, font, maxw, en_az=TABAN_BOY):
+def tek(d, t, font, maxw, en_az=TEK_TABAN):
     """Tek satırı genişliğe sığdırır: önce küçültür, yetmezse kısaltır.
 
     (yazı tipi, metin) döndürür. Çizmeden önce buradan geçirilen her satır
@@ -539,6 +619,10 @@ def ek_postlar(data, day, out_root, days=7):
     def paper_slide(p, eyebrow, title, body, n, total, kod=None, alt=None):
         im, d = frame(p, n, total, kod, alt)
         y = heading(d, 190, eyebrow, title)
+        # Kaynak alanları (guvNot ortanca 463, en uzunu 2825 karakter) olduğu gibi
+        # basılınca 18 puntoda 31 satırlık duvar çıkıyordu. Gövde alana göre bütçelenir.
+        body = ozet(body, alan_butcesi(d, sans(38), W - 160, H - y - 230, 1.34),
+                    'Tamamı kaynaklarıyla sitede.')
         block(d, (80, y + 20), body, [sans(62), sans(56), sans(50), sans(44), sans(38)], W - 160, H - y - 230, C['ink'], gap=1.34)
         return im
     def cta_slide(p, n, total):

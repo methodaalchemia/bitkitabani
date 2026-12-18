@@ -157,6 +157,12 @@ PAD = 96
 
 def up(t): return t.replace('i', 'İ').replace('ı', 'I').upper()
 
+# Bu dosyanın kendi tabanı. ig.TABAN_BOY 32'ye çıkarıldı (gövde yazısı telefonda
+# okunsun diye) ama slides2'nin sekiz karesi henüz alana göre bütçelenmedi; ortak
+# tabanı kullansaydı metin küçülmek yerine kesilirdi. Bütçeleme yapılınca burası da 32 olur.
+TABAN = 18
+
+
 def wrap_block(d, xy, text, fonts, width, max_h, fill, gap=1.3, align='left'):
     """Aday boylar tükenince de max_h'ye sığdırır.
 
@@ -166,8 +172,8 @@ def wrap_block(d, xy, text, fonts, width, max_h, fill, gap=1.3, align='left'):
     for f in fonts:
         lines = base.wrap(d, text, f, width); lh = int(f.size * gap)
         if len(lines) * lh <= max_h: break
-    while len(lines) * lh > max_h and f.size > base.TABAN_BOY:
-        f = f.font_variant(size=max(base.TABAN_BOY, f.size - 2))
+    while len(lines) * lh > max_h and f.size > TABAN:
+        f = f.font_variant(size=max(TABAN, f.size - 2))
         lines = base.wrap(d, text, f, width); lh = int(f.size * gap)
     if len(lines) * lh > max_h:
         lines = lines[:max(1, max_h // lh)]
