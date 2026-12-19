@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 358 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 359 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11473,3 +11473,36 @@ Karıştırma riski: Türk fındığı (Corylus colurna) ağaç formlu ayrı tü
 
 ### İlginç bilgi
 Dünya fındığının üçte ikisi Karadeniz’in yamaçlarından; Kelt mitinde bilgelik fındıkla gelir, Karadeniz’de geçim. Bilimin söylediği mütevazı ama sağlam: günde bir avuç fındık LDL’yi biraz düşürüyor ve kilo aldırmıyor. "Beyin için" diyen halk bilgisiyle "LDL için" diyen meta-analiz aynı avucu gösteriyor. Kataloğumuzda Türkiye’nin ihracat bitkisinin 283. sırada gelmesi, listenin baharat ve ilaçtan sofraya genişlemesinin işareti.
+
+## Hurma (Phoenix dactylifera L.)
+
+URL: https://bitkitabani.com/hurma/
+Familya: Arecaceae · Bölge: Asya ve Sibirya, Afrika, Anadolu ve Akdeniz · Kullanılan kısım: Meyvesi (yaş ve kuru); çekirdeği (kahve ikamesi); özsuyu (hurma pekmezi, "dibs")
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Ortadoğu — iftar ve doğum: Hurma Mezopotamya ve Arap Yarımadası’nın altı bin yıllık ağacı; İslam geleneğinde orucu hurmayla açmak sünnettir ve Kur’an’da Meryem’in doğum sancısında hurma ağacını silkelemesi anlatılır (Meryem 19:25) — doğumda hurma geleneğinin dinsel kökü bu. Yahudilikte yedi türden biri, Hristiyanlıkta Palmiye Pazarı’nın dalı. Türkiye’de Ramazan sofrasının değişmez meyvesi; ithal edilir, yetiştirilmez (Akdeniz’de süs palmiyesi olarak meyve verir).
+- Doğumda hurma — randomize kanıt: Gebeliğin son haftalarında günde birkaç hurma yemenin doğumu kolaylaştırdığı inancı İran, Ürdün ve Malezya’da randomize çalışmalarla sınandı. 2020 meta-analizi (8 çalışma) hurma yiyen kadınlarda doğumun aktif evresinin yaklaşık 110 dakika kısaldığını ve Bishop skorunun (rahim ağzı olgunluğu) anlamlı yükseldiğini buldu; sezaryen sıklığında fark yok. Yazarlar çalışmaların kalitesini "düşük–orta" diye niteliyor.
+- Besin ve halk hekimliği: Kuru hurma yüzde 60–70 şeker, lif, potasyum ve magnezyum kaynağı; çöl halklarının taşınabilir enerjisi. Halk hekimliğinde kabızlık, halsizlik ve lohusa beslenmesinde; çekirdeği kavrulup kahve gibi içilir; pekmezi ("dibs") öksürük şurubu tabanı. Bu kullanımların klinik çalışması yok.
+
+### Hazırlama
+Besin olarak günde 3–7 hurma (yaklaşık 20–50 g). Doğum çalışmalarında 36. haftadan itibaren günde 6–7 hurma (yaklaşık 70 g) verilmiş. Şeker yükü yüksek: diyabette ölçülü, tercihen yemekle. Çekirdek yutulmaz.
+
+### Araştırmalar ne gösteriyor
+Hurmanın klinik dosyası tek konuda sağlam: doğum. 2020 BMC Pregnancy and Childbirth meta-analizi sekiz randomize çalışmayı topladı; aktif evre süresi (3 çalışma, 380 kadın) ve Bishop skoru (2 çalışma, 320 kadın) hurma lehine anlamlı, sezaryen oranı ve doğumun birinci-ikinci-üçüncü evre süreleri farksız; heterojenite yüksek (I² yüzde 89), çalışma kalitesi düşük–orta. Yani mekanizma belirsiz, etki ölçülmüş ama kanıt zayıf. Besin bileşimi iyi belgelenmiş; "kan şekerini düşürür" türü iddialar ise şeker yükü yüksek bir meyve için tersine dikkat gerektirir. Kanıt düzeyi "sınırlı".
+
+### Güvenlik
+Besin olarak tüketilen miktarlarda ciddi yan etki bildirilmemiştir; gebelikte ve emzirirken geleneksel ve çalışılmış gıda. Şeker yükü yüksek — diyabette porsiyon ölçülü, kan şekeri izlenmeli; "doğal şeker" diye sınırsız yenmez. Kükürt dioksitle kurutulmuş hurma sülfit duyarlılığında tepki verebilir. Çekirdek ve sap yutulmaz; küçük çocuklarda bütün hurma boğulma riski. Potasyumu yüksek olduğundan ileri böbrek yetmezliğinde dikkat. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Antidiyabetikler: Monograf etkileşimi yok; şeker yükü nedeniyle kan şekeri izlemi. Hipoglisemide ise hızlı şeker kaynağı olarak işe yarar.
+- Potasyum tutucu diüretikler ve ACE inhibitörleri (kuramsal): Yüksek potasyum, böbrek işlevi bozuk hastalarda birikebilir; sağlıklı böbrekte sorun değil.
+
+### Doğada
+Nerede yetişir: Kuzey Afrika ve Ortadoğu’nun vahaları; "ayağı suda, başı ateşte". Mısır, Suudi Arabistan, İran, Irak başlıca üreticiler. Türkiye’de meyve için yetiştirilmiyor.
+Toplama mevsimi: Meyve Ağustos–Kasım arasında olgunlaşır; yaş hurma (rutab) kısa ömürlü, kuru hurma (tamr) yıl boyu.
+Yöresel adlar: Hurma; Arapça tamr, rutab. Çeşit adları (Medine, Deglet Nur, Mecdul) ticari — yöresel bitki adı değil.
+Karıştırma riski: Trabzon hurması (Diospyros kaki) ilgisiz bir ağaç; yalnızca ad benzerliği. Kanarya hurması (Phoenix canariensis) süs palmiyesi, meyvesi yenmez.
+
+### İlginç bilgi
+Kur’an’da Meryem doğum sancısında hurma ağacını silkeler; on dört yüzyıl sonra İran ve Ürdün’de ebeler aynı meyveyi randomize çalışmaya soktu ve doğumun aktif evresini iki saate yakın kısalttığını buldu. Kanıtın kalitesi düşük, ama yön gelenekle aynı. Ramazan’da iftarı açan ilk lokma, kataloğumuzda doğumhaneye giren ilk meyve.
