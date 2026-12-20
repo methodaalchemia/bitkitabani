@@ -35,7 +35,20 @@ import sys
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, KOK)
 
-COK_TUR = re.compile(r'türleri|spp\.|\bsp\.|,| × |ve diğerleri')
+# ad_duzeyi kabul edilen addan türetilir, görünen addan değil (Kayıt, 20 Aralık
+# 2026). Eski regex `la` metnine bakıyordu: " × " yüzünden melezleri (turunc,
+# limon, portakal, greyfurt) çok taksonlu sayıyor, ";" ve "ve diğer türler"
+# kalıplarını hiç tanımadığı için on çok taksonlu kaydı tür sayıyordu.
+# Ölçüt artık tek ve kendi kendini kanıtlıyor: kabul edilen ad ancak tek
+# taksonlu kayda verilebilir.
+TUR_ALTI = re.compile(r'\s(var|subsp|ssp|f)\.\s')
+
+
+def _ad_duzeyi(kabul_ad):
+    kad = str(kabul_ad or '').strip()
+    if not kad:
+        return 'çoklu/cins'
+    return 'tür altı' if TUR_ALTI.search(kad) else 'tür' 
 
 BASLIK = ['kayit_no', 'id', 'bilimsel_ad', 'kabul_edilen_ad', 'yazar_kisaltmasi',
           'sinonim', 'otorite', 'otorite_kontrol_tarihi', 'ad_duzeyi', 'aile',
@@ -178,7 +191,7 @@ def main():
                 q.get('no', ''), q['id'], q.get('la', ''),
                 q.get('kabul_ad', ''), q.get('yazar', ''), q.get('sinonim', ''),
                 q.get('otorite', ''), q.get('otorite_tarih', ''),
-                'çoklu/cins' if COK_TUR.search(str(q.get('la', ''))) else 'tür',
+                _ad_duzeyi(q.get('kabul_ad', '')),
                 q.get('fam', ''), q.get('tr', ''), q.get('diger', ''),
                 ', '.join(q.get('bolge') or []), q.get('kisim', ''),
                 ' | '.join(str(u[1]) for u in kul),
