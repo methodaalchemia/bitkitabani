@@ -51,20 +51,26 @@ _eski_multiline = ImageDraw.ImageDraw.multiline_text
 
 
 def _text(self, xy, text, *a, **k):
-    try:
-        kutu = self.textbbox(xy, text, font=k.get('font'), anchor=k.get('anchor'))
-        _kaydet(kutu, text, tuval_kimlik(getattr(self, '_image', self)))
-    except Exception:
-        pass
+    # ⚠️ tuval_kimlik YALNIZ _ac iken çağrılır. _tuval_ref güçlü referans
+    # tutuyor; kapalıyken de çağrılırsa her tuval sonsuza kadar bellekte
+    # kalır. okunabilirlik.py Izle kullanmadığı için _ac hep False'tu ve
+    # araç 3600 çizimlik tam koşuda çekirdek tarafından öldürülüyordu.
+    if _ac:
+        try:
+            kutu = self.textbbox(xy, text, font=k.get('font'), anchor=k.get('anchor'))
+            _kaydet(kutu, text, tuval_kimlik(getattr(self, '_image', self)))
+        except Exception:
+            pass
     return _eski_text(self, xy, text, *a, **k)
 
 
 def _multiline(self, xy, text, *a, **k):
-    try:
-        kutu = self.multiline_textbbox(xy, text, font=k.get('font'), anchor=k.get('anchor'))
-        _kaydet(kutu, text, tuval_kimlik(getattr(self, '_image', self)))
-    except Exception:
-        pass
+    if _ac:                      # gerekçe: _text'in üstündeki not
+        try:
+            kutu = self.multiline_textbbox(xy, text, font=k.get('font'), anchor=k.get('anchor'))
+            _kaydet(kutu, text, tuval_kimlik(getattr(self, '_image', self)))
+        except Exception:
+            pass
     return _eski_multiline(self, xy, text, *a, **k)
 
 
