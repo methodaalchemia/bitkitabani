@@ -1,19 +1,19 @@
 {
- "tarih": "2026-12-19",
- "bitki": 359,
- "kuyrukta_bekleyen": 44,
+ "tarih": "2026-12-20",
+ "bitki": 360,
+ "kuyrukta_bekleyen": 43,
  "kuyruk_son_tarih": "2027-02-01",
  "sembol": 49,
  "yazi": 14,
  "bolge": 8,
  "kanit": {
   "Klinik": 35,
-  "Sınırlı": 144,
+  "Sınırlı": 145,
   "Geleneksel": 180
  },
  "guvenlik": {
   "Güvenlik notuna bakın": 98,
-  "Dikkat": 208,
+  "Dikkat": 209,
   "Yüksek risk": 53
  },
  "yasal_kisitli": 12

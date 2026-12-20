@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 359 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 360 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11506,3 +11506,38 @@ Karıştırma riski: Trabzon hurması (Diospyros kaki) ilgisiz bir ağaç; yaln�
 
 ### İlginç bilgi
 Kur’an’da Meryem doğum sancısında hurma ağacını silkeler; on dört yüzyıl sonra İran ve Ürdün’de ebeler aynı meyveyi randomize çalışmaya soktu ve doğumun aktif evresini iki saate yakın kısalttığını buldu. Kanıtın kalitesi düşük, ama yön gelenekle aynı. Ramazan’da iftarı açan ilk lokma, kataloğumuzda doğumhaneye giren ilk meyve.
+
+## Beyaz dut (Morus alba L.)
+
+URL: https://bitkitabani.com/beyazdut/
+Familya: Moraceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Yaprakları; meyvesi
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve dut pekmezi: TİTCK monografı yaprak ve meyveyi listeliyor; uyarıları kısa: aşırı duyarlılık, belirtilen süre dışında kullanımda gaz, şişkinlik ve kabızlık; gebelik ve emzirmede önerilmiyor. Etkileşim listesi geniş: antidiyabetikler, kolesterol düşürücüler, benzodiazepinler, barbitüratlar, antidepresanlar ve gut ilaçları. Anadolu’da dut pekmezi, kurutulmuş dut ve dut kurusu-ceviz ("cevizli sucuk" tabanı) besin; Ankara’nın ve Erzincan’ın dut bahçeleri İpek Yolu mirası.
+- Çin — sang ye ve ipek: Beyaz dut Çin kökenli; ipek böceği yalnızca onun yaprağını yer ve beş bin yıllık ipekçilik bu ağaca dayanır. Çin tıbbında yaprak (sang ye) "rüzgâr-ısı" için, kabuk (sang bai pi) öksürük için, meyve (sang shen) kan yapıcı tonik, dal (sang zhi) eklem için — ağacın dört parçası dört ayrı drog. Modern Çin ve Japon araştırması yaprağın 1-deoksinojirimisin (DNJ) maddesine odaklandı: şeker sindiren enzimi engelliyor.
+- Kan şekeri — meta-analiz: 2023 Food & Function meta-analizi (12 randomize çalışma, 615 kişi) dut yaprağı ya da özütünün açlık kan şekerini 0,47 mmol/L, HbA1c’yi 2,9 mmol/mol ve açlık insülinini anlamlı düşürdüğünü buldu; etki sekiz haftadan uzun kullanımda ve kan şekeri yüksek olanlarda daha belirgin. Küçük ama tutarlı — ve TİTCK’nin antidiyabetik etkileşim uyarısının gerekçesi.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Yaprak çayı: 1–2 g kuru yaprak bir fincan kaynar suda, yemekle birlikte (DNJ yemek şekerini etkiler). Çalışmalarda standardize özüt 8–12 hafta. Meyve ve pekmez besin. Diyabet ilacı kullananlar hekime danışmalı; gebelik ve emzirmede yaprak önerilmiyor.
+
+### Araştırmalar ne gösteriyor
+Beyaz dut yaprağı, kataloğumuzda meta-analiz düzeyinde kanıtı olan az sayıda "şeker düşürücü" bitkiden. 2023 Food & Function derlemesi 12 randomize çalışmayı topladı ve açlık şekeri, HbA1c ve insülinde anlamlı düşüş buldu; GRADE kesinliği düşük–orta, çalışmalar küçük ve çoğu Asya kaynaklı. Mekanizma açık: DNJ bağırsakta alfa-glukozidazı engeller, yemek sonrası şeker yükselişini küçültür — akarbozun bitkisel akrabası. Meyve ve kabuk için klinik veri yok. Kanıt düzeyi "sınırlı"; "klinik" değil çünkü sonlanım biyobelirteç, hastalık değil.
+
+### Güvenlik
+Kan şekerini düşürür — diyabet ilacıyla birlikte hipoglisemi riski; TİTCK antidiyabetik etkileşimini sayıyor. Uzun kullanımda gaz, şişkinlik, kabızlık (TİTCK) — DNJ’nin sindirilmemiş şekeri bağırsağa taşımasının sonucu. Gebelik ve emzirmede yaprak önerilmiyor; meyve besin olarak sorun değil. Dutgil (incir, dut) alerjisi olanlar dikkat. Olgunlaşmamış meyve ve beyaz özsu hafif tahriş edicidir. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Antidiyabetikler: TİTCK listesinde; meta-analizle tutarlı. İnsülin ve sülfonilüre kullananlarda hipoglisemi izlenmeli; akarbozla aynı mekanizma üst üste biner.
+- Kolesterol düşürücüler: TİTCK listesinde; yaprağın lipit etkisi için küçük çalışmalar var, klinik önemi belirsiz.
+- Benzodiazepinler, barbitüratlar, antidepresanlar: TİTCK listesinde; gerekçe monografta açıklanmıyor, kaynağı tüketici veritabanı. Sakinleştirici etkinin üst üste binmesi kuramsal.
+- Gut ilaçları: TİTCK listesinde; dut yaprağının ürik asit üzerine hayvan verisi var. Allopurinol kullananlar hekime söylemeli.
+
+### Doğada
+Nerede yetişir: Çin kökenli; ılıman kuşakta her yerde ekiliyor. Türkiye’de İç ve Doğu Anadolu (Erzincan, Malatya, Ankara) dut bahçeleri.
+Toplama mevsimi: Mayıs–Haziran’da beyaz-pembe meyveler; yaprak ilkbahar–yaz boyunca, ipekçilikte taze toplanır.
+Yöresel adlar: Beyaz dut, dut — TİTCK adı. Yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Karadut (M. nigra) ayrı tür, ayrı monograf ve ayrı kayıt; koyu meyveli beyaz dut çeşitleri karadutla karışır. Kâğıt dutu (Broussonetia) ayrı cins.
+
+### İlginç bilgi
+İpek Yolu’nun adı bu ağacın yaprağını yiyen böcekten geliyor; bugün aynı yaprak kan şekeri için meta-analize girmiş durumda. Çin tıbbı ağacın dört parçasına dört ad vermiş; TİTCK ikisini listeye almış; bilim yalnızca yaprağın bir molekülünü (DNJ) doğrulamış. Anadolu’da ise dut pekmezi ve cevizli sucuk — yaprakla değil, meyveyle ilgilenen bir gelenek.

@@ -530,6 +530,18 @@ DESCRIPTION:Mayıs–Eylül arasında dört taçyapraklı sarı çiçekle
 URL:https://bitkitabani.com/besparmakotu/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-beyazdut@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Beyaz dut toplama mevsimi
+DESCRIPTION:Mayıs–Haziran’da beyaz-pembe meyveler\; yaprak ilkbahar
+ –yaz boyunca\, ipekçilikte taze toplanır. https://bitkitabani.com/bey
+ azdut/
+URL:https://bitkitabani.com/beyazdut/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-bozotu@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260501
