@@ -4,17 +4,17 @@ toplam kayıt (katalog): 360
 toplam satır (dosya)  : 360
 kolon                 : 30
 
-kaynak hesabı imzası  : 5668f8687662a3f6
+kaynak hesabı imzası  : 96833b5da3c1f355
 
 alan doluluk:
   kayit_no                    360/360  %100.0
   id                          360/360  %100.0
   bilimsel_ad                 360/360  %100.0
-  kabul_edilen_ad             322/360  %89.4
-  yazar_kisaltmasi            321/360  %89.2
+  kabul_edilen_ad             324/360  %90.0
+  yazar_kisaltmasi            323/360  %89.7
   sinonim                      82/360  %22.8
-  otorite                     322/360  %89.4
-  otorite_kontrol_tarihi      322/360  %89.4
+  otorite                     324/360  %90.0
+  otorite_kontrol_tarihi      324/360  %90.0
   ad_duzeyi                   360/360  %100.0
   aile                        360/360  %100.0
   turkce_ad                   360/360  %100.0
@@ -23,7 +23,7 @@ alan doluluk:
   kullanilan_kisim            360/360  %100.0
   kullanim_metni              360/360  %100.0
   gelenek_basliklari          360/360  %100.0
-  neden_burada                358/360  %99.4
+  neden_burada                360/360  %100.0
   kaynak_sayisi               360/360  %100.0
   kaynak_listesi              360/360  %100.0
   kanit_etiketi               360/360  %100.0
