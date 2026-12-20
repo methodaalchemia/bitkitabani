@@ -22,6 +22,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DISA = os.path.join(KOK, 'veri', 'disa')
 COZUM_GUNU = '2026-12-17'      # 73 adın WCVP'den çözüldüğü gün
 POWO_GUNU = '2026-12-18'       # POWO sayfasından tek tek doğrulananlar
+POWO_GUNU2 = '2026-12-20'      # 19-20 Aralık'ta gelen iki yeni kayıt
 KIMLIK_GUNU = '2026-12-08'     # powo_kimlik.json'un son güncellendiği gün
 
 # Tek tek karara bağlanan kayıtlar. Beşlinin son öğesi OTORİTE: boşsa POWO.
@@ -63,6 +64,12 @@ ELLE = {
     'sinekmantari': ('Amanita muscaria', '(L.) Lam.', '', POWO_GUNU, 'Index Fungorum'),
     'izlandalikeni': ('Cetraria islandica', '(L.) Ach.', '', POWO_GUNU, 'Index Fungorum'),
     'esmersuyosunu': ('Fucus vesiculosus', 'L.', '', POWO_GUNU, 'WoRMS'),
+    # 19-20 Aralık'ta kataloğa giren iki kayıt; POWO'ya tek tek soruldu,
+    # ikisi de kabul edilen ad ve sinonimi yok.
+    # Morus alba L.          — urn:lsid:ipni.org:names:30051955-2, accepted
+    # Phoenix dactylifera L. — urn:lsid:ipni.org:names:668912-1,  accepted
+    'hurma': ('Phoenix dactylifera', 'L.', '', POWO_GUNU2),
+    'beyazdut': ('Morus alba', 'L.', '', POWO_GUNU2),
 }
 
 
