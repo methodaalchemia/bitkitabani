@@ -96,9 +96,10 @@ Q = [
             YALCIN,
             AKSU,
             EKSIK,
-            ('Mohammadifard N ve ark., “The effect of tree nut, peanut, and soy nut consumption on blood '
-             'pressure” / badem ve kardiyovasküler risk etmenleri üzerine randomize çalışmaların '
-             'meta-analizi, Advances in Nutrition, 2019 (PMID 31243439)', P + '31243439/'),
+            ('Lee-Bravatti MA ve ark., “Almond Consumption and Risk Factors for Cardiovascular Disease: '
+             'A Systematic Review and Meta-analysis of Randomized Controlled Trials” / badem ve '
+             'kardiyovasküler risk etmenleri üzerine randomize çalışmaların meta-analizi, '
+             'Advances in Nutrition 10(5): 1076–1088, 2019 (PMID 31243439)', P + '31243439/'),
             ('Asbaghi O ve ark., “The effect of almond intake on lipid profile: a systematic review and '
              'meta-analysis of randomized controlled trials”, Food & Function, 2021 (PMID 33586744)', P + '33586744/'),
             ('Creedon AC ve ark., “The impact of almonds and almond processing on gastrointestinal '
@@ -236,8 +237,8 @@ Q = [
              'No verified interaction study exists for pistachio, and none has been reported at food '
              'amounts. People allergic to cashew should avoid pistachio — that is an allergy risk, not an '
              'interaction.')],
- 'kaynak': [('Jiang S ve ark., “The chromosome-level genome of pistachio (Pistacia vera) and the evolution '
-             'of its ZW sex chromosomes”, Plant Communications 4(3): 100497, 2023 (PMID 36435969)', P + '36435969/'),
+ 'kaynak': [('Kafkas S ve ark., “Pistachio genomes provide insights into nut tree domestication and ZW '
+             'sex chromosome evolution”, Plant Communications 4(3): 100497, 2023 (PMID 36435969)', P + '36435969/'),
             AKSU,
             EKSIK,
             NEEF,

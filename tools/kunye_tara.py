@@ -40,6 +40,13 @@ def _soyad(ad):
     return max(anlamli, key=len) if anlamli else (parcalar[0] if parcalar else '')
 
 
+# Kurumsal yazar (EFSA panelleri, komiteler): NCBI'nin verdiği ad bir soyad
+# değil, kurumun tam İngilizce adı. Künye o kurumu Türkçe adıyla anıyorsa
+# soyad eşleşmesi tutmaz ve araç olmayan bir eksik bildirir. Kayıt hattı,
+# 20 Aralık 2026: barutagaci/ravent ve domates/patates künyeleri doğruydu.
+KURUMSAL = re.compile(r'\b(panel|committee|group|consortium|collaboration|'
+                      r'task force|network|society|agency)\b', re.I)
+
 # Sürekli güncellenen veritabanları: künyede yıl vermemek doğru.
 SUREKLI = re.compile(r'LiverTox|Lactation Database|LactMed|StatPearls|GeneReviews', re.I)
 
@@ -123,7 +130,8 @@ def main():
                                      beklenen='', kunye=ad, baslik=''))
             continue
         yazarlar = k.get('authors') or []
-        yazar = _soyad(yazarlar[0].get('name', '')) if yazarlar else ''
+        ilk = yazarlar[0].get('name', '') if yazarlar else ''
+        yazar = '' if KURUMSAL.search(ilk) else _soyad(ilk)
         yil = (k.get('pubdate') or '')[:4]
         baslik = (k.get('title') or '').rstrip('.')
         for pid, ad in yerler:
