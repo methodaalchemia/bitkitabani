@@ -1,7 +1,7 @@
 {
- "tarih": "2026-12-20",
- "bitki": 360,
- "kuyrukta_bekleyen": 43,
+ "tarih": "2026-12-21",
+ "bitki": 361,
+ "kuyrukta_bekleyen": 42,
  "kuyruk_son_tarih": "2027-02-01",
  "sembol": 49,
  "yazi": 14,
@@ -9,11 +9,11 @@
  "kanit": {
   "Klinik": 35,
   "Sınırlı": 145,
-  "Geleneksel": 180
+  "Geleneksel": 181
  },
  "guvenlik": {
   "Güvenlik notuna bakın": 98,
-  "Dikkat": 209,
+  "Dikkat": 210,
   "Yüksek risk": 53
  },
  "yasal_kisitli": 12

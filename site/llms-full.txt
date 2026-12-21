@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 360 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 361 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11541,3 +11541,36 @@ Karıştırma riski: Karadut (M. nigra) ayrı tür, ayrı monograf ve ayrı kay�
 
 ### İlginç bilgi
 İpek Yolu’nun adı bu ağacın yaprağını yiyen böcekten geliyor; bugün aynı yaprak kan şekeri için meta-analize girmiş durumda. Çin tıbbı ağacın dört parçasına dört ad vermiş; TİTCK ikisini listeye almış; bilim yalnızca yaprağın bir molekülünü (DNJ) doğrulamış. Anadolu’da ise dut pekmezi ve cevizli sucuk — yaprakla değil, meyveyle ilgilenen bir gelenek.
+
+## Kavak (Populus nigra L.)
+
+URL: https://bitkitabani.com/kavak/
+Familya: Salicaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Kabuğu, yaprakları ve tomurcukları
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı kabuk, yaprak ve tomurcuğu listeliyor; uyarıları salisilat ekseninde: salisilat duyarlılığı olanlar kabuk ve yaprağı kullanmamalı; propolis ve Peru balsamına duyarlı olanlar tomurcuğu kullanmamalı; tomurcuğun deriye uygulanmasında nadiren alerjik tepki; mide-bağırsak rahatsızlığı; gebelik ve emzirmede kullanılmaz. Etkileşimler: NSAİİ’ler ve antikoagülanlar. Anadolu’da kavak köylerin su kenarı ağacı, kereste ve gölge; halk hekimliğinde tomurcuk merhemi yara ve basura, kabuk kaynatması ateşe — söğütle aynı kullanım, aynı gerekçe.
+- Avrupa — tomurcuk ve propolis: Karakavak tomurcuğu (Populi gemmae) Avrupa eczacılığında yüzyıllardır merhem tabanı: "kavak merhemi" (unguentum populeum) Orta Çağ’dan 20. yüzyıla kadar farmakopelerde basur ve yara için. 2020 Plants derlemesi tomurcuğun fenolik bileşenlerini (pinosembrin, krisin, kafeik asit türevleri) ve 48’den fazla uçucu bileşeni sayıyor ve bal arılarının propolisi büyük ölçüde bu tomurcuğun reçinesinden yaptığını belgeliyor — propolis kaydının bitkisel kökü.
+- Halkbilimi — ürperen yaprak: Kavağın yaprağı en hafif rüzgârda titrer; Anadolu’da "kavak yelleri" gençlik hevesi, Avrupa’da titrek kavak (P. tremula) "korkudan titreyen" ağaç. Söğüt gibi suyla ve sınırla ilişkilendirilir; bu motifler sözlü gelenekten ve bu kayıtta kaynaksız bırakıldı.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Tomurcuk merhemi (tomurcuk yağda ya da vazelinde ısıtılarak) dış kullanım; kabuk kaynatması halk ölçüsü: 1–2 g kuru kabuk bir fincan suda (söğüt kabuğuyla aynı ilke). Salisilat duyarlılığı olanlar, çocuklar (Reye sendromu riski — söğütle aynı), gebe ve emzirenler kullanmaz.
+
+### Araştırmalar ne gösteriyor
+Kavağın kendisine ait klinik çalışma yok; bilgi iki komşudan geliyor. Birincisi söğüt: salisin ve salisilatlar aynı familyada aynı mekanizma, söğüt kabuğunun AB monografı ve randomize çalışmaları var, kavak için yok. İkincisi propolis: 2020 Plants derlemesi karakavak tomurcuğunun propolisin başlıca bitkisel kaynağı olduğunu ve laboratuvarda antioksidan, antimikrobiyal, antienflamatuvar etki gösterdiğini topluyor — propolis klinik çalışmalarının bir kısmı dolaylı olarak kavak kimyasını sınıyor ama bu aktarım kaynaklarda yapılmıyor, biz de yapmıyoruz. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Salisilat duyarlılığı (aspirin alerjisi, astımlı hastalarda aspirin tetiklemeli hastalık) olanlar kabuk ve yaprağı kullanmamalı — TİTCK. Propolis ve Peru balsamı alerjisi olanlar tomurcuğu kullanmamalı; tomurcuk merhemi temas dermatiti yapabilir. Mide-bağırsak rahatsızlığı. Çocuklarda ateşli hastalıkta salisilat kaynağı olarak kullanılmaz (Reye sendromu — söğüt kuralı). Gebelik ve emzirmede kullanılmaz. Kanama bozukluğu ve mide ülserinde dikkat. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- NSAİİ’ler: TİTCK listesinde. Salisilat yükü aspirin ve diğer antienflamatuvarlarla üst üste biner; mide ve böbrek riski artar.
+- Antikoagülanlar: TİTCK listesinde. Salisilatlar trombosit işlevini etkiler; varfarin ve antiplatelet ilaçlarla kanama eğilimi artar.
+
+### Doğada
+Nerede yetişir: Avrupa, Batı Asya ve Kuzey Afrika’nın dere kenarları ve taşkın ovaları; Türkiye’de her yerde, köylerin su kenarı ağacı ve kavakçılık (Populus × canadensis melezleri).
+Toplama mevsimi: Mart–Nisan’da yapraktan önce kırmızımsı kedicikler; yapışkan reçineli tomurcuklar kış sonu–erken ilkbaharda açılmadan toplanır. Kabuk genç dallardan.
+Yöresel adlar: Kavak, karakavak; titrek kavak (P. tremula), akkavak (P. alba) ayrı türler — TİTCK cinsin tümünü kapsıyor.
+Karıştırma riski: Söğüt (Salix) aynı familya, ayrı kayıt; kabukları karışabilir, ikisi de salisilatlı. Melez kavak plantasyonları (P. × canadensis) tıbbi kullanımda ayrı değerlendirilmez.
+
+### İlginç bilgi
+Arının propolisi kavağın tomurcuğundan, Orta Çağ’ın "kavak merhemi" aynı tomurcuktan, aspirinin atası aynı familyanın söğüdünden. Kavak, kataloğumuzda kendi adına tek klinik çalışması olmayan ama iki komşusu (söğüt ve propolis) üzerinden iyi tanınan ağaç. TİTCK’nin uyarıları da ona değil komşularına ait: salisilat ve propolis alerjisi.

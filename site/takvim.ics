@@ -1142,6 +1142,18 @@ DESCRIPTION:Haziran–Eylül arasında çok küçük\, yeşilimsi çiçek
 URL:https://bitkitabani.com/kasikotu/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-kavak@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Kavak toplama mevsimi
+DESCRIPTION:Mart–Nisan’da yapraktan önce kırmızımsı kedicikler\;
+  yapışkan reçineli tomurcuklar kış sonu–erken ilkbaharda açılmad
+ an toplanır. Kabuk genç dallardan. https://bitkitabani.com/kavak/
+URL:https://bitkitabani.com/kavak/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-kayaegreltisi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260901
