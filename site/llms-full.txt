@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 361 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 362 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11574,3 +11574,36 @@ Karıştırma riski: Söğüt (Salix) aynı familya, ayrı kayıt; kabukları ka
 
 ### İlginç bilgi
 Arının propolisi kavağın tomurcuğundan, Orta Çağ’ın "kavak merhemi" aynı tomurcuktan, aspirinin atası aynı familyanın söğüdünden. Kavak, kataloğumuzda kendi adına tek klinik çalışması olmayan ama iki komşusu (söğüt ve propolis) üzerinden iyi tanınan ağaç. TİTCK’nin uyarıları da ona değil komşularına ait: salisilat ve propolis alerjisi.
+
+## Itır (Pelargonium graveolens L'Hér.)
+
+URL: https://bitkitabani.com/itir/
+Familya: Geraniaceae · Bölge: Afrika, Anadolu ve Akdeniz · Kullanılan kısım: Yapraklarından elde edilen uçucu yağı
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve pencere önü: TİTCK monografı yalnızca uçucu yağı listeliyor; uyarıları: deride kızarıklık, döküntü, yanma; oksitlenmiş yağ kullanılmaz; solunumla yüksek doz ve uzun kullanımda baş dönmesi; saf ve önerilen dozun üstünde deriye sürülmez, mukoza ve gözle temas etmez; tansiyon hastaları dikkatli; epilepside kullanılmaz; gebelik ve emzirmede önerilmiyor. Etkileşim satırı sıra dışı: "homeopatik tıbbi ürünlerle birlikte kullanılmamalıdır" — homeopatide kuvvetli kokuların ilacı "bozduğu" inancının monografa yansıması. Anadolu’da ıtır saksıda yetişir; yaprağı reçele, komposto ve şerbete koku verir, halk arasında bir yaprağı kulağa konur, çayı sakinleştirici sayılır.
+- Güney Afrika — anavatan ve Reunion: Cins Güney Afrika’nın Cape bölgesine yerli; 17. yüzyılda Avrupa’ya, 19. yüzyılda Fransız parfümcüleri için Reunion adasına (Bourbon) ve Cezayir’e taşındı. Gül yağının ucuz ikamesi: sitronellol ve geraniol gül kokusunun ana molekülleri, ıtır yağında da bulunur. Bugün Mısır, Çin ve Reunion başlıca üreticiler.
+- Aromaterapi: Itır yağı aromaterapinin temel yağlarından: sakinleştirici, deri bakımı, böcek kovucu (sitronellol). 2021 Natural Product Research çalışması yağın bileşimini ülkeler arasında karşılaştırıyor: sitronellol–geraniol oranı yaprağın yaşıyla ve coğrafyayla değişiyor, yani iki şişe ıtır yağı aynı yağ olmayabilir. İnsan çalışması aromaterapide küçük ve karışık.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Uçucu yağ deriye taşıyıcı yağda yüzde 1–2 seyreltilerek; buhar ve difüzörde birkaç damla, kısa süre. Ağızdan alınmaz. Oksitlenmiş (eski, açık kalmış) yağ kullanılmaz. Yaprak çayı ve reçel kokusu mutfak geleneği, monografın konusu değil.
+
+### Araştırmalar ne gösteriyor
+Itır yağının insan çalışması azdır ve aromaterapi bağlamında (kaygı, ağrı, uyku) küçük, kontrolsüz ya da karışık yağlarla yapılmıştır; tek başına ıtır için randomize kanıt yok. 2021 bileşim çalışması bilimsel sorunu gösteriyor: yağın ana molekülleri (sitronellol, geraniol, izomenton) ülkeye ve yaprak yaşına göre ters yönde değişiyor — standardize edilmemiş bir yağla klinik çalışma yapmak zor. Laboratuvarda antimikrobiyal ve antienflamatuvar etki belgelenmiş. Kanıt düzeyi "geleneksel". Öksürük için kanıtı olan Pelargonium sidoides köküyle karıştırılmamalı; o kanıt bu bitkiye ait değil.
+
+### Güvenlik
+Epilepside kullanılmaz — TİTCK. Tansiyon hastaları dikkatli. Deriye saf sürülmez: kızarıklık, döküntü, yanma; oksitlenmiş yağ duyarlılaştırıcıdır. Gözle ve mukozayla temas etmez. Yüksek doz solumada baş dönmesi. Gebelik ve emzirmede önerilmiyor. Çocukların ulaşamayacağı yerde — küçük çocukta yutma zehirlenmedir. Ağızdan alınmaz. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Homeopatik ürünler: TİTCK monografının tek etkileşimi; farmakolojik değil, homeopati geleneğinin "kuvvetli koku ilacı bozar" kuralından. Kaydediyoruz, gerekçelendirmiyoruz.
+- Antihipertansifler (kuramsal): Monograf tansiyon uyarısı veriyor; ıtır yağının kan basıncına etkisi üzerine insan verisi yok, hayvan verisi çelişkili.
+
+### Doğada
+Nerede yetişir: Güney Afrika kökenli; Reunion, Mısır, Fas, Çin’de yağ için tarımı. Türkiye’de saksı ve bahçe bitkisi; Akdeniz’de kışı dışarıda geçirir.
+Toplama mevsimi: Yaz boyunca pembe çiçekler; yaprak çiçeklenme öncesi toplandığında yağ verimi en yüksek. Saksıda yıl boyu.
+Yöresel adlar: Itır, ıtır çiçeği, kokulu sardunya — yaygın adlar; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: ⚠️ Güney Afrika sardunyası (P. sidoides) ayrı tür, ayrı monograf, ayrı kanıt — öksürük şurubu "Umckaloabo" ondandır, ıtırdan değil. Sardunya (P. zonale, P. peltatum) süs bitkisi, tıbbi değil. Gerçek turnagagası (Geranium) ayrı cins.
+
+### İlginç bilgi
+Anadolu’nun pencere önünde duran, reçele koku veren ıtır, parfümeride gülün ucuz dublörü: aynı sitronellol, aynı geraniol, onda bir fiyat. TİTCK monografının en ilginç satırı ise "homeopatik ürünlerle kullanılmaz" — resmî bir ilaç listesinde homeopatinin koku tabusu. Bir de ad karmaşası: ıtır (P. graveolens) kokudur, Güney Afrika sardunyası (P. sidoides) öksürük ilacıdır; aktarda ikisi de "sardunya".
