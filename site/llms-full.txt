@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 362 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 363 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11607,3 +11607,36 @@ Karıştırma riski: ⚠️ Güney Afrika sardunyası (P. sidoides) ayrı tür, 
 
 ### İlginç bilgi
 Anadolu’nun pencere önünde duran, reçele koku veren ıtır, parfümeride gülün ucuz dublörü: aynı sitronellol, aynı geraniol, onda bir fiyat. TİTCK monografının en ilginç satırı ise "homeopatik ürünlerle kullanılmaz" — resmî bir ilaç listesinde homeopatinin koku tabusu. Bir de ad karmaşası: ıtır (P. graveolens) kokudur, Güney Afrika sardunyası (P. sidoides) öksürük ilacıdır; aktarda ikisi de "sardunya".
+
+## Susam (Sesamum indicum L.)
+
+URL: https://bitkitabani.com/susam/
+Familya: Pedaliaceae · Bölge: Afrika, Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Tohumu; tohumundan elde edilen sabit yağı
+Bilimsel kanıt: Sınırlı · Güvenlik: Yüksek risk
+
+### Geleneksel kullanım
+- Anadolu — tahin, helva, simit: Susam Anadolu mutfağının omurgası: tahin ve helva, simit ve çörek, susamlı ekmek; Antalya, Muğla ve Güneydoğu’da (küncü) tarımı. Halk hekimliğinde tahin-pekmez lohusaya ve halsize, susam yağı kuru deriye, susam şekeri çocuğa — besinle ilacın ayrılmadığı kullanımlar. "Açıl susam açıl" bu tohumun olgunlaşınca kapsülünün çatlayıp açılmasından.
+- Hindistan — Ayurveda ve yağ çekme: Susam yağı (tila taila) Ayurveda’nın temel yağı: masaj (abhyanga), yağ çekme (gandusha), ilaçların taşıyıcısı. Hindistan ve Myanmar dünya üretiminin başında; Afrika (Sudan, Tanzanya) ikinci kaynak. Susam yağının Hindistan’da güneş yanığı ve deri bakımı geleneği var; "yağ çekme"nin ağız sağlığına etkisi küçük çalışmalarla sınandı, kanıt zayıf.
+- Kalp-damar — meta-analiz: 2022 Critical Reviews in Food Science and Nutrition meta-analizi 16 randomize çalışmayı (908 kişi) topladı: susam ve türevleri (tohum, yağ, tahin, sesamin) toplam kolesterolü, trigliseridi, sistolik ve diyastolik kan basıncını, vücut ağırlığını ve bel çevresini anlamlı düşürdü; sonuçlar duyarlılık analizinde sabit, yayın yanlılığı saptanmadı. GRADE kanıt kalitesi düşük–orta.
+
+### Hazırlama
+Besin olarak günde 1–2 yemek kaşığı tohum ya da tahin (yaklaşık 20–40 g); çalışmalardaki dozlar 25–50 g tohum ya da 30–35 ml yağ. Kavurmak lezzeti artırır, lignan içeriğini değiştirmez. Susam yağı deriye doğrudan sürülür. Alerjisi olanlar hiçbir biçimde kullanmaz.
+
+### Araştırmalar ne gösteriyor
+Susamın randomize verisi kalp-damar risk etkenlerinde yoğunlaşıyor ve kataloğumuzun besin bitkileri arasında en tutarlılarından. 2022 meta-analizi 16 çalışmada kolesterol, trigliserit, kan basıncı ve kiloda anlamlı düşüş buldu; etkiler küçük (birkaç mmHg, birkaç mg/dL) ama tutarlı. Lignanları (sesamin, sesamolin) ve E vitamini (gama-tokoferol) olası mekanizma. Yazarlar büyük ve iyi tasarlanmış çalışma istiyor; klinik sonlanım (kalp krizi, inme) ölçülmemiş. Kanıt düzeyi "sınırlı".
+
+### Güvenlik
+Susam alerjisi giderek yaygın ve ciddi — anafilaksi dahil; AB ve ABD’de etikette zorunlu alerjen. Alerjisi olanlar tahin, helva, simit, susam yağı ve susamlı kozmetiği kaçınmalı. Kalori yoğun; porsiyon ölçülü. Okzalat içeriği yüksek — böbrek taşı öyküsü olanlar aşırıya kaçmamalı. Gebelik ve emzirmede besin olarak güvenli; "düşük yapar" halk inancının kanıtı yok. Güvenlik düzeyi "yüksek" — alerji dışında.
+
+### İlaç etkileşimleri
+- Antihipertansifler ve antidiyabetikler (kuramsal): Meta-analiz kan basıncını düşürdüğünü buldu; ilaçla birlikte etki toplanabilir, klinik önemi küçük. Kan şekeri için veri çelişkili.
+- Tamoksifen (kuramsal): Susam lignanlarının hayvan çalışmasında tamoksifenin etkisini azalttığı bildirilmiş; insan verisi yok, besin dozunda kanıt yok.
+
+### Doğada
+Nerede yetişir: Afrika (Sudan) ve Hindistan kökenli; tropik ve subtropik kuşakta ekiliyor. Türkiye’de Antalya, Muğla, Adana ve Güneydoğu.
+Toplama mevsimi: Yazın beyaz-pembe çan çiçekler; kapsüller Eylül’de olgunlaşıp çatlar — hasat çatlamadan hemen önce.
+Yöresel adlar: Susam, küncü (Güneydoğu); yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Siyah susam aynı türün koyu tohumlu çeşidi. Çörek otu (Nigella) ayrı bitki, simit üstünde yan yana. "Susam yağı" kavrulmuş (koyu, Uzak Doğu) ve çiğ (açık) olarak iki ayrı ürün.
+
+### İlginç bilgi
+Akadcada "yağ bitkisi", Anadolu’da helva ve simit, Hindistan’da masaj yağı; dünyanın en eski yağ tohumu dört bin yıl sonra on altı randomize çalışmayla kan basıncını birkaç mmHg düşürüyor. Mütevazı ama gerçek. Ve susamın en sağlam tıbbi gerçeği tersinden: alerjeni o kadar güçlü ki etikette zorunlu — "açıl susam açıl" bazı insanlar için acil servis kapısıdır.
