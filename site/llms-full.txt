@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 363 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 364 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11640,3 +11640,36 @@ Karıştırma riski: Siyah susam aynı türün koyu tohumlu çeşidi. Çörek ot
 
 ### İlginç bilgi
 Akadcada "yağ bitkisi", Anadolu’da helva ve simit, Hindistan’da masaj yağı; dünyanın en eski yağ tohumu dört bin yıl sonra on altı randomize çalışmayla kan basıncını birkaç mmHg düşürüyor. Mütevazı ama gerçek. Ve susamın en sağlam tıbbi gerçeği tersinden: alerjeni o kadar güçlü ki etikette zorunlu — "açıl susam açıl" bazı insanlar için acil servis kapısıdır.
+
+## Hiltit (şeytantersi) (Ferula assa-foetida L.)
+
+URL: https://bitkitabani.com/hiltit/
+Familya: Apiaceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Kökünden akan reçine (sakız); kurutulmuş kökü
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve çakşır: TİTCK monografı (Ferula sp.) reçine ve kökü listeliyor; uyarıları ağır: yüksek dozda huzursuzluk, baş ağrısı, ishal, gaz, dudakta şişme; duyarlı kişide konvülsiyon; tansiyon hastaları kullanmamalı; dört haftadan uzun kullanım iktidarsızlık ve kısırlığa yol açar (monografın ifadesi); cerrahiden iki hafta önce kesilmeli; 18 yaş altı, gebelik ve emzirmede önerilmiyor. Etkileşimler: antihipertansifler, antikoagülanlar, antiplatelet ilaçlar. Anadolu’da Ferula türleri "çakşır otu" adıyla Doğu ve Güneydoğu’da bahar sebzesi ve halk arasında afrodizyak sayılır (F. elaeochytris, "çakşır"); hiltit reçinesi ise aktarda Hindistan ve İran’dan ithal gelir.
+- İran ve Hindistan — hing: Asafoetida İran ve Afganistan’ın yüksek çöllerine yerli; kökünden akıtılan reçine kurutulup Hint mutfağının (hing) ve İran mutfağının baharatı olur — pişince soğan-sarımsak kokusuna döner, Jain ve Brahman mutfağında soğan-sarımsak yasağının ikamesi. 2011 derlemesi geleneksel kullanımlarını topluyor: astım, sindirim bozukluğu, bağırsak paraziti, kolik, kadın hastalıkları; Ayurveda ve Unani tıbbında temel drog.
+- Antik dünya — silphium’un gölgesi: Roma’nın Kyrene’den getirdiği ve tükettiği efsanevi silphium (bir Ferula türü olduğu düşünülür) kaybolunca, asafoetida onun "Pers silphium’u" olarak yerini aldı; Orta Çağ Avrupa’sında baharat ve ilaç, sonra "şeytan tersi" adıyla hastalık kovucu muska — boyna asılan reçine kesesi salgın zamanının koruyucusu sayıldı. Türkçe adın kaynağı bu kokulu muska geleneği.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Mutfakta bir tutam (bıçak ucu) reçine sıcak yağda eritilir — koku değişir. Tıbbi kullanım için doz verilmiyor; dört haftadan uzun kullanılmaz; tansiyonu olan kullanmaz. Çakşır otu bahar sebzesi olarak pişirilip yenir, kökü ayrı konudur.
+
+### Araştırmalar ne gösteriyor
+Hiltitin insan çalışması yok denecek kadar az; 2011 Journal of Ethnopharmacology derlemesi (Meşhed) kimyasını (kükürtlü bileşikler, seskiterpen kumarinler) ve laboratuvar etkilerini (antifungal, antidiyabetik, antienflamatuvar, antiviral) topluyor; antiviral seskiterpen kumarinler üzerine sonraki araştırmalar hücre düzeyinde kaldı. TİTCK’nin iktidarsızlık ve kısırlık uyarısının kaynağı monografta belirtilmiyor; hayvan verisi olmalı. Kanıt düzeyi "geleneksel"; monografın sert uyarıları nedeniyle güvenlik etiketi "Dikkat".
+
+### Güvenlik
+Tansiyon hastaları kullanmamalı — TİTCK. Dört haftadan uzun kullanım iktidarsızlık ve kısırlığa yol açar (TİTCK ifadesi; kaynağı belirtilmemiş, ihtiyatla aktarılıyor). Duyarlı kişide konvülsiyon; yüksek dozda huzursuzluk, baş ağrısı, ishal, gaz, dudak şişmesi. Cerrahiden iki hafta önce kesilmeli (kanama). 18 yaş altı, gebelik ve emzirmede kullanılmaz — geleneksel olarak düşük yapıcı sayılır ve bebeklerde methemoglobinemi olgusu bildirilmiştir. Mutfak dozunda (bir tutam, pişmiş) baharat olarak yaygın ve tolere edilir. Güvenlik etiketi "Dikkat".
+
+### İlaç etkileşimleri
+- Antihipertansifler: TİTCK listesinde; monografın tansiyon uyarısıyla birlikte okunmalı — yön belirsiz, ihtiyat gerekli.
+- Antikoagülanlar ve antiplatelet ilaçlar: TİTCK listesinde; kumarin türevleri içerdiğinden kanama eğilimi artabilir; cerrahi öncesi iki hafta kuralının gerekçesi.
+
+### Doğada
+Nerede yetişir: İran ve Afganistan’ın kurak yaylaları; Türkiye’de Ferula türleri Doğu ve Güneydoğu Anadolu’nun step ve dağ yamaçlarında.
+Toplama mevsimi: Bitki 4–5 yaşında, çiçeklenmeden önce kökü kesilir ve akan süt reçineye dönüşür; hasat ilkbahar–yaz. Çakşır otu Nisan–Mayıs’ta genç sürgün.
+Yöresel adlar: Hiltit, şeytantersi, şeytan boku; Anadolu Ferula türleri için çakşır, çağşır — TİTCK "çakşırotu".
+Karıştırma riski: ⚠️ Ferula cinsi maydanozgillerden; baldıran ve diğer zehirli şemsiyelilerle genç sürgün karışabilir — bilmeden toplanmaz. Ferula communis (ilkbahar çakşırı) hayvanlarda kumarin zehirlenmesi yapan tür. Hiltit reçinesi tağşişe açıktır (nişasta, zamk).
+
+### İlginç bilgi
+Adı "şeytan tersi" ama Hint mutfağında soğan-sarımsak yasağının kurtarıcısı; Roma’nın yok ettiği silphium’un vekili; Orta Çağ’da boyna asılan salgın muskası. TİTCK monografı ise kataloğumuzun en sert cümlelerinden birini taşıyor: dört haftadan uzun kullanım kısırlık yapar. Kaynağını yazmıyor. Anadolu’nun çakşırı aynı cinsten ve tam tersi ünle — afrodizyak.

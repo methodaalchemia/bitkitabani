@@ -959,6 +959,18 @@ DESCRIPTION:İlkbahardan sonbahara üç renkli (mor-sarı-beyaz) çiçekl
 URL:https://bitkitabani.com/hercaimenekse/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-hiltit@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Hiltit (şeytantersi) toplama mevsimi
+DESCRIPTION:Bitki 4–5 yaşında\, çiçeklenmeden önce kökü kesilir 
+ ve akan süt reçineye dönüşür\; hasat ilkbahar–yaz. Çakşır otu 
+ Nisan–Mayıs’ta genç sürgün. https://bitkitabani.com/hiltit/
+URL:https://bitkitabani.com/hiltit/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-hindiba@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260601
