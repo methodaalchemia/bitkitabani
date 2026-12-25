@@ -1575,6 +1575,18 @@ DESCRIPTION:Çiçekler Ekim–Kasım’da\, sabah erkenden elle toplanır
 URL:https://bitkitabani.com/safran/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-sahilcami@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Sahil çamı toplama mevsimi
+DESCRIPTION:Kabuk yetişkin ağaçlardan sanayi ölçeğinde soyulur\; il
+ kbaharda erkek kozalaklar sarı polen bulutu. https://bitkitabani.com/sah
+ ilcami/
+URL:https://bitkitabani.com/sahilcami/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-sakiz@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260701

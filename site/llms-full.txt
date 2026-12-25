@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 364 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 365 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11673,3 +11673,38 @@ Karıştırma riski: ⚠️ Ferula cinsi maydanozgillerden; baldıran ve diğer 
 
 ### İlginç bilgi
 Adı "şeytan tersi" ama Hint mutfağında soğan-sarımsak yasağının kurtarıcısı; Roma’nın yok ettiği silphium’un vekili; Orta Çağ’da boyna asılan salgın muskası. TİTCK monografı ise kataloğumuzun en sert cümlelerinden birini taşıyor: dört haftadan uzun kullanım kısırlık yapar. Kaynağını yazmıyor. Anadolu’nun çakşırı aynı cinsten ve tam tersi ünle — afrodizyak.
+
+## Sahil çamı (Pinus pinaster Aiton)
+
+URL: https://bitkitabani.com/sahilcami/
+Familya: Pinaceae · Bölge: Avrupa, Anadolu ve Akdeniz · Kullanılan kısım: Kabuğu (standardize özüt)
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı kabuğu listeliyor; uyarıları: baş dönmesi, baş ağrısı, mide rahatsızlığı, ağız ağrısı, solunum sorunu; otoimmün hastalık ve hepatitte kullanılmaz; cerrahiden iki hafta önce kesilmeli; diyabette dikkat; 18 yaş altı, gebelik ve emzirmede önerilmiyor. Etkileşimler: hipoglisemikler, immünsüpresanlar, antikoagülanlar, NSAİİ’ler, ACE inhibitörleri. Türkiye’de sahil çamı Ege ve Marmara kıyılarında orman ağacı (kızılçam ve karaçam yerli; sahil çamı Akdeniz’in batısından); kabuk özütü eczane ve aktarda kapsül.
+- Fransa — Landes ve Pycnogenol: Sahil çamı Fransa’nın güneybatı kıyısındaki Landes ormanlarının, reçine ve kereste için dikilmiş en büyük ekili ormanın ağacı. Kabuğundan 1960’larda Fransa’da standardize edilen proantosiyanidin özütü (Pycnogenol) damar sağlığı, kronik venöz yetmezlik ve antioksidan iddiasıyla pazarlandı; aynı molekül ailesi üzüm çekirdeği özütünde de var. Halk hekimliğinde çam kabuğu ve reçinesi yara ve öksürük için — ama bu kayıt özüt üzerine.
+- Jacques Cartier — iskorbüt: Çam kabuğu ve iğnesi çayı Kuzey Amerika yerli halklarının iskorbüt ilacıydı; 1535’te Cartier’nin tayfasını kurtaran "annedda" ağacının hangi iğne yapraklı olduğu tartışmalı. Pycnogenol anlatısı bu hikâyeye dayanır; tarihsel olarak ilginç, bitkisel olarak kanıtlanmamış.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Çalışmalarda standardize kabuk özütü günde 50–200 mg, 4 hafta–6 ay. Ham kabuk çayı halk ölçüsü, standardize değil. Cerrahiden iki hafta önce kesilmeli; otoimmün hastalıkta kullanılmaz.
+
+### Araştırmalar ne gösteriyor
+Sahil çamı kabuğu kataloğumuzun en çok randomize çalışması olan ve buna rağmen "sonuç yok" damgası taşıyan bitkisi. 2020 Cochrane derlemesi 27 randomize çalışmayı (1641 kişi) on kronik hastalıkta topladı — astım, DEHB, kalp-damar, venöz yetmezlik, diyabet, erektil işlev bozukluğu, osteoartrit, osteopeni, beyin travması — ve her birinde kanıt kesinliğini "çok düşük" buldu: küçük örneklemler, hastalık başına bir-iki çalışma, kötü raporlama. Sonuç: "etkinlik ve güvenlik hakkında kesin sonuç çıkarılamaz." Çalışmaların büyük kısmı üreticiyle bağlantılı. Kanıt düzeyi "sınırlı": çok çalışma var, güven yok.
+
+### Güvenlik
+Otoimmün hastalık (MS, lupus, romatoid artrit) ve hepatitte kullanılmaz — TİTCK; bağışıklığı uyarabileceği gerekçesiyle. Cerrahiden iki hafta önce kesilmeli (kanama). Diyabette kan şekeri düşebilir, ilaçla birlikte dikkat. Yan etkiler: baş dönmesi, baş ağrısı, mide rahatsızlığı, ağız ağrısı. 18 yaş altı, gebelik ve emzirmede önerilmiyor. Çam poleni/reçine alerjisi olanlar dikkat. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Hipoglisemik ilaçlar: TİTCK listesinde; Cochrane’deki diyabet çalışmaları açlık şekerini düşürmüş — ilaçla üst üste binme.
+- İmmünsüpresanlar: TİTCK listesinde; özütün bağışıklık uyarıcı etkisi kuramsal olarak nakil hastalarının ilaçlarına ters çalışır.
+- Antikoagülanlar ve NSAİİ’ler: TİTCK listesinde; trombosit işlevini etkilediğine dair küçük çalışmalar var; cerrahi öncesi kesme kuralının gerekçesi.
+- ACE inhibitörleri: TİTCK listesinde; kan basıncı düşürücü etki (Cochrane: bir çalışmada diyastolik 3 mmHg) ilaçla toplanabilir.
+
+### Doğada
+Nerede yetişir: Batı Akdeniz ve Atlantik kıyıları (Portekiz, İspanya, Fransa, Fas); Türkiye’de Ege ve Marmara’da ağaçlandırma.
+Toplama mevsimi: Kabuk yetişkin ağaçlardan sanayi ölçeğinde soyulur; ilkbaharda erkek kozalaklar sarı polen bulutu.
+Yöresel adlar: Sahil çamı, sahilçamı (TİTCK); yöresel ad yok.
+Karıştırma riski: Kızılçam (P. brutia), karaçam (P. nigra) ve sarıçam (P. sylvestris) Türkiye’nin yerli çamları; kabuk özütü çalışmaları yalnızca P. pinaster için. "Çam kabuğu özütü" etiketinde tür yazmalı.
+
+### İlginç bilgi
+Yirmi yedi randomize çalışma, bin altı yüz kişi, on hastalık — ve Cochrane’in tek cümlelik sonucu: "kesin sonuç çıkarılamaz." Sahil çamı, çok çalışmanın iyi kanıt demek olmadığının kataloğumuzdaki ders kitabı örneği. Fransa’nın reçine ormanının kabuğu, Cartier’nin iskorbüt efsanesiyle pazarlandı; TİTCK’nin uyarıları ise yerinde: otoimmün hastalıkta uzak durun.
