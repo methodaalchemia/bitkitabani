@@ -60,16 +60,36 @@ IL = re.compile(r'^(Ağrı|Mardin|Şırnak|Şanlıurfa|Bingöl|Muş|Muğla|Mersi
 
 
 def oneri(q):
-    """kul başlıklarından gelenek önerileri. Eşleşmeyen başlık atlanır."""
-    out = []
+    """kul başlıklarından gelenek önerileri.
+
+    İki sonuç döner: öneriler ve TANINMAYAN başlıklar.
+
+    26 Aralık 2026 — neden ayrıldı: eski sürüm eşleşmeyen başlığı sessizce
+    atıyordu ve iki ayrı durumu tek şey sayıyordu:
+
+      1. Başlık gelenek DEĞİL (resmî liste, monograf, endikasyon) — atılmalı.
+      2. Başlık sözlükte YOK ("Sivrisinek kovucu", "Halk hekimliğinde — ishal",
+         "Baharat olarak — Avustralya'da yaprak ve meyve") — bu bilinmiyor,
+         bilinmiyor olması gelenek olmadığı anlamına gelmez.
+
+    İkisi birden atılınca 16 kayıtta öneri tamamen boşalıyor ve kayıt
+    "hiçbir gelenekte belgelenmemiş" görünüyor — oysa kaydın kendisi böyle
+    bir şey söylemiyor. ERA'nın dahil etme kriterinin yazıldığı alan bu;
+    boş alan, hakem için yanlış başlıktan daha kötü. Tanınmayan başlık
+    artık ayrı sütunda insana gösteriliyor, sessizce yok sayılmıyor.
+    """
+    out, bilinmeyen = [], []
     for u in (q.get('kul') or []):
-        a = str(u[0]).split('—')[0].strip().rstrip(',')
+        tam = str(u[0]).strip()
+        a = tam.split('—')[0].strip().rstrip(',')
         if KAYNAK.search(a):
-            continue
-        if (IL.match(a) or any(re.search(r'\b' + re.escape(v), a) for v in VOC)) \
-                and a not in out:
-            out.append(a)
-    return out
+            continue                      # gelenek değil: kaynak/kanıt etiketi
+        if (IL.match(a) or any(re.search(r'\b' + re.escape(v), a) for v in VOC)):
+            if a not in out:
+                out.append(a)
+        elif tam not in bilinmeyen:
+            bilinmeyen.append(tam)        # sözlükte yok: insan baksın
+    return out, bilinmeyen
 
 
 def main():
@@ -81,18 +101,24 @@ def main():
     with open(yol, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f)
         w.writerow(['id', 'bitki', 'bilimsel_ad', 'ONERI_gelenek',
-                    'ham_kul_basliklari', 'ONAY', 'duzeltme'])
+                    'TANINMAYAN_baslik', 'ham_kul_basliklari', 'ONAY',
+                    'duzeltme'])
         for q in sorted(P, key=lambda x: x.get('no') or 0):
-            o = oneri(q)
+            o, bilinmeyen = oneri(q)
             if not o:
                 bos += 1
             w.writerow([q['id'], q.get('tr', ''), q.get('la', ''),
                         ' | '.join(o),
+                        ' | '.join(bilinmeyen),
                         ' | '.join(str(u[0]) for u in (q.get('kul') or [])),
                         '', ''])
     print('yazıldı: %s' % yol)
-    print('%d kayıt · öneri çıkan %d · elle bakılacak %d'
+    print('%d kayıt · öneri çıkan %d · ÖNERİSİ BOŞ %d (elle yazılacak)'
           % (len(P), len(P) - bos, bos))
+    if bos:
+        print('⚠️ Önerisi boş kayıt ONAYLANMAZ: gelenek alanı boşalır ve kayıt '
+              '"hiçbir gelenekte belgelenmemiş" görünür. TANINMAYAN_baslik '
+              'sütununa bakıp elle yazın.')
     print()
     print('ONAY sütununa "e" yazılan satır kayda girer. Boş ya da farklı')
     print('bir şey yazılmışsa girmez. `duzeltme` sütunu doluysa öneri')
