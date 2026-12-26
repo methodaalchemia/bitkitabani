@@ -2664,7 +2664,11 @@ _ybody = f'''{crumbs(('/yoreler/', 'Yöreler'))}<header class="page-head"><span 
 <div id="iller"></div>''' + ''.join(f'<section class="sec" id="il-{_ilslug(il)}">' + _il_bolum(il, YORE_IL[il], kunye=il not in YORE_SAYFA, kunye_acik=False) + (f'<p><a class="cta small" href="/yore/{_ilslug(il)}/">{e(il)} sayfası ve kaynakları →</a></p>' if il in YORE_SAYFA else '') + '</section>' for il in _ils)
 write('/yoreler/', page(f'Yöreler: Anadolu’da hangi yörede hangi şifalı bitki? | Bitki Tabanı', f'{len(YORE_IL)} ilde bilimsel saha çalışmalarında kaydedilen şifalı bitkiler haritada, il il ve kaynaklarıyla.', '/yoreler/', _ybody, 'yore', extra=lds(crumb_ld(('/yoreler/', 'Yöreler')))))
 GUIDE_URLS.append('/yoreler/')
-for il in YORE_SAYFA:
+# sorted(): YORE_SAYFA bir küme ve küme sırası koşudan koşuya değişiyor.
+# Sırasız gezilince GUIDE_URLS, dolayısıyla sitemap.xml her derlemede farklı
+# sırada çıkıyordu: içerik birebir aynı, yalnız satır sırası — her derleme
+# gürültü commit'i üretiyordu. (26 Aralık 2026)
+for il in sorted(YORE_SAYFA):
     _p = f'/yore/{_ilslug(il)}/'
     _d = YORE_IL[il]
     _ad3 = ', '.join(byId[q]['tr'].lower() for q in sorted(_d['bitki'], key=lambda q: -len(_d['bitki'][q]))[:3])

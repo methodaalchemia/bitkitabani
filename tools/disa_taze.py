@@ -8,11 +8,18 @@ yeniden üretilmeden commit'lendi. Sayfa doğruydu, veri eskiydi: makale hattı
 CSV'ye bakıp maca'nın kaynağının hâlâ eksik olduğunu bildirdi ve haklıydı.
 Yayındaki sayfayla elimizdeki veri ayrı şeyler söylüyordu.
 
-Ağa çıkmaz, derleme yapmaz, milisaniyede biter. `build.py`, `refs.py` ya da
-`data.json` değiştiyse koş; bayat derse `python3 tools/veri_disa.py` koş ve
-çıktıyı AYNI commit'e koy.
+26 Aralık 2026: imza iki yerde ayrı ayrı hesaplanıyordu ve ikisi de aynı elle
+yazılmış dosya listesini taşıyordu. `kuyruk/k46.py` listede olmadığı için oraya
+eklenen altı kayıt (angelika, hiltit, itir, kavak, sahilcami, susam) imzayı hiç
+değiştirmedi: 366 kayıtlık site, 360 kayıtlık CSV ve bu araç altı gün boyunca
+"taze" dedi. İmza artık tek yerde, `tools/veri_disa.py:_imza()` içinde
+hesaplanıyor ve buraya oradan geliyor — iki kopya ayrışamaz.
+
+Ağa çıkmaz, derleme yapmaz, milisaniyede biter. Kayıt dosyaları
+(`data.json`, `kuyruk/*.py`) ya da `build.py`, `refs.py`, `titck.py`
+değiştiyse koş; bayat derse `python3 tools/veri_disa.py` koş ve çıktıyı
+AYNI commit'e koy.
 """
-import hashlib
 import os
 import re
 import sys
@@ -22,14 +29,10 @@ OZET = os.path.join(KOK, 'veri', 'disa', 'katalog-ozet.txt')
 
 
 def imza():
-    h = hashlib.sha256()
-    # titck.py de kaynakçayı üretiyor: 15 Aralık'ta 29 monograf eklendi ve
-    # imza değişmedi, yani bu gözcü kendi gözetlediği şeyi kaçırmıştı.
-    for ad in ('build.py', 'refs.py', 'data.json', 'titck.py'):
-        yol = os.path.join(KOK, ad)
-        if os.path.exists(yol):
-            h.update(open(yol, 'rb').read())
-    return h.hexdigest()[:16]
+    """Tek kaynak: üreticinin kendi hesabı. Kopya tutulmaz."""
+    sys.path.insert(0, os.path.join(KOK, 'tools'))
+    from veri_disa import _imza
+    return _imza()
 
 
 def main():
