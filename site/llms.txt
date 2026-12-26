@@ -332,10 +332,10 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Çerimoya (Annona cherimola Mill.)](https://bitkitabani.com/cerimoya/): Güvenlik notuna bakın, kanıt: geleneksel
 - [Kırmızı melek borazanı (Brugmansia sanguinea (Ruiz & Pav.) D.Don)](https://bitkitabani.com/kirmizimelekborazani/): Yüksek risk, kanıt: geleneksel
 - [Büyük hıltan (Ammi majus L.)](https://bitkitabani.com/buyukhiltan/): Yüksek risk, kanıt: klinik
-- [Limon okaliptüsü (Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson)](https://bitkitabani.com/limonokaliptusu/): Dikkat, kanıt: geleneksel
-- [Dar yapraklı okaliptüs (Eucalyptus radiata Sieber ex DC.)](https://bitkitabani.com/daryaprakliokaliptus/): Dikkat, kanıt: geleneksel
-- [Niaouli (Melaleuca quinquenervia (Cav.) S.T.Blake)](https://bitkitabani.com/niaouli/): Dikkat, kanıt: geleneksel
-- [Limon çay ağacı (Leptospermum petersonii F.M.Bailey)](https://bitkitabani.com/limoncayagaci/): Dikkat, kanıt: geleneksel
+- [Limon okaliptüsü (Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson)](https://bitkitabani.com/limonokaliptusu/): Dikkat, kanıt: sınırlı
+- [Dar yapraklı okaliptüs (Eucalyptus radiata Sieber ex DC.)](https://bitkitabani.com/daryaprakliokaliptus/): Dikkat, kanıt: sınırlı
+- [Niaouli (Melaleuca quinquenervia (Cav.) S.T.Blake)](https://bitkitabani.com/niaouli/): Dikkat, kanıt: sınırlı
+- [Limon çay ağacı (Leptospermum petersonii F.M.Bailey)](https://bitkitabani.com/limoncayagaci/): Dikkat, kanıt: sınırlı
 - [Limon mersini (Backhousia citriodora F.Muell.)](https://bitkitabani.com/limonmersini/): Dikkat, kanıt: geleneksel
 - [Anason mersini (Syzygium anisatum (Vickery) Craven & Biffin)](https://bitkitabani.com/anasonmersini/): Dikkat, kanıt: geleneksel
 - [Dağ biberi (Tasmannia lanceolata (Poir.) A.C.Sm.)](https://bitkitabani.com/dagbiberi/): Dikkat, kanıt: geleneksel
@@ -344,8 +344,8 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Kısamahmut otu (Teucrium chamaedrys L.)](https://bitkitabani.com/kisamahmutotu/): Yüksek risk, kanıt: geleneksel
 - [Dağ çayı (tüylü) (Stachys lavandulifolia Vahl)](https://bitkitabani.com/dagcayistachys/): Dikkat, kanıt: geleneksel
 - [Çalba (Phlomis grandiflora H.S.Thomps.)](https://bitkitabani.com/calba/): Dikkat, kanıt: geleneksel
-- [Misk adaçayı (Salvia sclarea L.)](https://bitkitabani.com/miskadacayi/): Dikkat, kanıt: geleneksel
-- [Kürt reyhanı (Salvia multicaulis Vahl)](https://bitkitabani.com/kurtreyhani/): Dikkat, kanıt: geleneksel
+- [Misk adaçayı (Salvia sclarea L.)](https://bitkitabani.com/miskadacayi/): Dikkat, kanıt: sınırlı
+- [Kürt reyhanı (Salvia multicaulis Vahl)](https://bitkitabani.com/kurtreyhani/): Dikkat, kanıt: sınırlı
 - [Mayasıl otu (Ajuga chamaepitys (L.) Schreb.)](https://bitkitabani.com/mayasilotu/): Dikkat, kanıt: geleneksel
 - [Dağ nanesi (Cyclotrichium niveum (Boiss.) Manden. & Scheng.)](https://bitkitabani.com/dagnanesi/): Dikkat, kanıt: geleneksel
 - [Dişotu (Ammi visnaga (L.) Lam.)](https://bitkitabani.com/disotu/): Dikkat, kanıt: geleneksel
