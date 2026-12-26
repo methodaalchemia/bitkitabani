@@ -1523,7 +1523,7 @@ Q = [
               'aromaterapiyi ele alır; **derlemedir.** '
               'Geri kalan kaynaklar **tüp içi ve fitokimya** '
               'çalışmalarıdır.',
-        kanit='geleneksel', guv='orta',
+        kanit='sinirli', guv='orta',
         etk=[
             ['Tansiyon düşürücü ilaçlar',
              'Koklatma yoluyla kan basıncını düşürdüğü insanda ölçülmüştür. İlaçla birlikte kullanımı ölçülmemiştir, ama ölçülen etkinin yönü ilacın yönüyle aynıdır; düşük tansiyonu olanlar için de geçerlidir.'],
@@ -1873,7 +1873,7 @@ Q = [
               'iltihap baskılanması ya da sitotoksiklik, '
               'insanda bir etki değildir;** bu kayıtta '
               'bunlardan bir kullanım çıkarılmamıştır.',
-        kanit='geleneksel', guv='orta',
+        kanit='sinirli', guv='orta',
         etk=[
             ['Bilinen bir etkileşim kaydı yok',
              'Dayanak alınan kaynaklarda bu tür için ayrı bir ilaç etkileşimi değerlendirmesi yoktur. Bu, etkileşim olmadığı değil, ölçülmediği anlamına gelir.'],

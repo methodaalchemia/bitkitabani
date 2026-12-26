@@ -10225,7 +10225,7 @@ Vitiligo için PUVA tedavisi bir laboratuvarda değil, Mısır’da bir halk gel
 
 URL: https://bitkitabani.com/limonokaliptusu/
 Familya: Myrtaceae · Bölge: Okyanusya · Kullanılan kısım: Yaprak; yapraktan damıtılan uçucu yağ ve yağdan türetilen PMD
-Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Sivrisinek ve kene kovucu: Therapeutische Umschau’da 2005’te yayımlanan Rudin derlemesi, kovucuların altın ölçütünün yaklaşık altmış yıldır DEET olduğunu yazar; doğal etkin maddeler arasında ise en iyi korumayı *Eucalyptus citriodora* ekstresi içeren ürünlerin sağladığını belirtir — bu derlemede PMD hiç anılmaz. Wilderness & Environmental Medicine’da 2016’da yayımlanan Diaz derlemesi ise kene, tatarcık, kum sineği ve karasinek gibi belirli maruziyetlerde PMD (p-mentan-3,8-diol, "oil of lemon eucalyptus") içeren ürünlerin tek başına DEET’ten daha iyi koruma sağlayabileceğini yazar. Burada üç ayrı şey vardır ve karıştırılmamalıdır: yaprağın ham uçucu yağı, yapraktan çıkarılan ekstre, ve yağın bileşeninden sentezlenen tek madde olan PMD. İkisi de derlemedir; kendi başlarına bir etkililik ölçümü değildir.
@@ -10258,7 +10258,7 @@ Kovucu ürünlerdeki etkin madde yağın kendisi değil, yağın baskın bileşe
 
 URL: https://bitkitabani.com/daryaprakliokaliptus/
 Familya: Myrtaceae · Bölge: Okyanusya · Kullanılan kısım: Yaprak; yapraktan damıtılan uçucu yağ
-Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Okaliptüs yağları arasında — tüp içi karşılaştırmalar: Veterinary Sciences’ta 2023’te yayımlanan çalışma, okaliptüs uçucu yağlarını at yaralarından alınan bakteri izolatlarına karşı klorheksidin glukonat ve povidon-iyot ile karşılaştırmalı olarak tüp içinde sınamıştır. Çalışma yaraya uygulanmış bir tedavi değil, laboratuvarda ölçülmüş bir duyarlılık denemesidir.
@@ -10289,7 +10289,7 @@ Karıştırma riski: Okaliptüs (*Eucalyptus globulus*, *E. camaldulensis*) ile 
 
 URL: https://bitkitabani.com/niaouli/
 Familya: Myrtaceae · Bölge: Okyanusya · Kullanılan kısım: Yaprak; yapraktan damıtılan uçucu yağ (meyve yalnız araştırmada)
-Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Sivrisinek denetiminde — Küba’da yapılan ölçüm: Asian Pacific Journal of Tropical Medicine’da 2016’da yayımlanan çalışma, türün uçucu yağını Dünya Sağlık Örgütü’nün standart yöntemiyle üç sivrisinek türünün larvalarına karşı sınamıştır. Hesaplanan LC50 değerleri *Culex quinquefasciatus* için %0,0021, *Aedes aegypti* için %0,0047 ve *Aedes albopictus* için %0,0049’dur; erişkinlere karşı etki 40 ve 50 mg/mL ile emdirilmiş şişelerde elde edilmiş, ölümcül altı dozlarda larva gelişiminin yavaşladığı görülmüştür. Bunlar laboratuvarda sivrisinek üzerinde yapılmış ölçümlerdir; insan derisine uygulanan bir kovucu denemesi değildir.
@@ -10320,7 +10320,7 @@ Ağaç başka yerde yağı için yetiştirilirken bir ülkenin kurtulmaya çalı
 
 URL: https://bitkitabani.com/limoncayagaci/
 Familya: Myrtaceae · Bölge: Okyanusya · Kullanılan kısım: Yaprak; yapraktan damıtılan uçucu yağ
-Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Bit tedavisinde — çocuklarda randomize çalışma: Australasian Journal of Dermatology’de 2018’de yayımlanan çok merkezli, randomize, değerlendiricinin kör olduğu çalışma, okaliptüs yağı ile bu türün yağını birlikte içeren bir baş biti ürününü piretrin ve piperonil bütoksit içeren nörotoksik bir ürünle karşılaştırmıştır. Protokole uyan katılımcılarda bitten kurtulma oranı %83’e karşı %36 bulunmuş; ikinci bir açık çalışmada tek uygulamanın %100 bit öldürücü olduğu bildirilmiştir. Yan etkiler geçici kaşınma, yanma ve batmayla sınırlı kalmıştır. Denenen şey tek başına bu türün yağı değil, iki yağın karışımıdır, ve çalışma ürünü üreten şirketin araştırmacıları tarafından yürütülmüştür.
@@ -10604,7 +10604,7 @@ Neredeyse yalnız Türkiye’de yetişen bir bitkinin bilimsel izi, insandaki bi
 
 URL: https://bitkitabani.com/miskadacayi/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Çiçekli dallar; çiçekten damıtılan uçucu yağ
-Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Parfümeride — kendi ticareti olan bir hammadde: Advances in Biochemical Engineering/Biotechnology’de 2015’te yayımlanan Zerbe derlemesi, ambroksit ile ilgili diterpenoit koku bileşiklerinin sentetik biyolojisinde kullanılan enzimleri ele alır; bu bileşiklerin çıkış maddesi türün verdiği sklareoldür. Frontiers in Pharmacology’de 2022’de yayımlanan Zhou derlemesi sklareolün biyoetkinliklerini derler. Bu, türü katalogdaki öteki adaçaylarından ayıran kendi ürünü ve kendi ticaretidir; ambroksit parfümeride amber yerine kullanılır.
@@ -10637,7 +10637,7 @@ Bu türün en sağlam izi tıpta değil parfümeride: verdiği sklareol, amberin
 
 URL: https://bitkitabani.com/kurtreyhani/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz · Kullanılan kısım: Kök ve toprak üstü kısım
-Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
 
 ### Geleneksel kullanım
 - Kullanım kaydı — elimizdeki kaynaklarda yok: Dayanak alınan dört künyenin hiçbiri bu türün halk arasındaki kullanımını kaydetmez; dördü de laboratuvar çalışmasıdır. Türkçe adı yerleşik olduğu hâlde, bu kayıt için taranan kaynaklarda adı konmuş bir kullanım bulunamamıştır — bu, böyle bir kullanım olmadığı değil, taranan kaynaklarda (Kew kaydı ve aşağıdaki dört künye) belgelenmediği anlamına gelir.
