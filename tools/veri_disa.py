@@ -79,12 +79,21 @@ def _imza():
     olduğu dosyaların kendisinden — yani yeni bir `kuyruk/*.py` eklenince
     liste güncellenmese de imza değişir. Dosya adları da imzaya giriyor ki
     bir kaynak dosyasının SİLİNMESİ de yakalansın.
+
+    26 Aralık, aynı gün, DÖRDÜNCÜ kez: yukarıdaki düzeltme de elle tutulan bir
+    kuyruk bırakmıştı (`build.py, refs.py, titck.py`). PR #112 `ad_veri.py`'yi
+    değiştirdi — altı kaydın `kabul_edilen_ad` alanı oradan geliyor — ve imza
+    yine değişmedi: CSV'de alanlar boş kaldı, gözcü "taze" dedi.
+
+    Artık liste yok. İmza = `data.json` + `kuyruk/*.py` + **kök dizindeki
+    bütün `*.py`**. Kökteki modüller (ad_veri, refs, titck, build, yore…)
+    dışa aktarımı besleyen modüllerin kendisi; `tools/` betikleri içe
+    aktarılmadığı için dışarıda. Gereksiz BAYAT ucuz (dışa aktarımı yeniden
+    koşarsın); kaçırılan bayatlık pahalı — gözcü yüksek sesle yanılsın.
     """
     h = hashlib.sha256()
-    yollar = list(_kaynaklar())
-    for ad in ('build.py', 'refs.py', 'titck.py'):   # kaynakçayı üretenler
-        if ad not in yollar:
-            yollar.append(ad)
+    yollar = set(_kaynaklar())
+    yollar |= {f for f in os.listdir(KOK) if f.endswith('.py')}
     for ad in sorted(yollar):
         yol = os.path.join(KOK, ad)
         if os.path.exists(yol):
