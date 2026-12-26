@@ -23,6 +23,7 @@ DISA = os.path.join(KOK, 'veri', 'disa')
 COZUM_GUNU = '2026-12-17'      # 73 adın WCVP'den çözüldüğü gün
 POWO_GUNU = '2026-12-18'       # POWO sayfasından tek tek doğrulananlar
 POWO_GUNU2 = '2026-12-20'      # 19-20 Aralık'ta gelen iki yeni kayıt
+POWO_GUNU3 = '2026-12-26'      # 21-26 Aralık'ta gelen altı yeni kayıt
 KIMLIK_GUNU = '2026-12-08'     # powo_kimlik.json'un son güncellendiği gün
 
 # Tek tek karara bağlanan kayıtlar. Beşlinin son öğesi OTORİTE: boşsa POWO.
@@ -70,6 +71,22 @@ ELLE = {
     # Phoenix dactylifera L. — urn:lsid:ipni.org:names:668912-1,  accepted
     'hurma': ('Phoenix dactylifera', 'L.', '', POWO_GUNU2),
     'beyazdut': ('Morus alba', 'L.', '', POWO_GUNU2),
+    # 21-26 Aralık'ta günde bir kayıt girdi; altısı da POWO'ya tek tek
+    # soruldu, altısı da kabul edilen ad ve sinonimi yok.
+    #   Populus nigra L.            urn:lsid:ipni.org:names:776790-1
+    #   Pelargonium graveolens      urn:lsid:ipni.org:names:376259-1
+    #   Sesamum indicum L.          urn:lsid:ipni.org:names:675971-1
+    #   Ferula assa-foetida L.      urn:lsid:ipni.org:names:842190-1
+    #   Pinus pinaster Aiton        urn:lsid:ipni.org:names:263216-1
+    #   Angelica archangelica L.    urn:lsid:ipni.org:names:837560-1
+    # ⚠️ kavak: POWO'da iki Populus nigra var. 'Populus nigra Mill.'
+    # (776791-1) Populus alba sinonimi; kaydın otörü L., yani 776790-1.
+    'kavak': ('Populus nigra', 'L.', '', POWO_GUNU3),
+    'itir': ('Pelargonium graveolens', "L'Hér.", '', POWO_GUNU3),
+    'susam': ('Sesamum indicum', 'L.', '', POWO_GUNU3),
+    'hiltit': ('Ferula assa-foetida', 'L.', '', POWO_GUNU3),
+    'sahilcami': ('Pinus pinaster', 'Aiton', '', POWO_GUNU3),
+    'angelika': ('Angelica archangelica', 'L.', '', POWO_GUNU3),
 }
 
 
