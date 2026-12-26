@@ -350,6 +350,19 @@ DESCRIPTION:Tohumlar Temmuz–Ağustos’ta\, şemsiyeler sararınca hasa
 URL:https://bitkitabani.com/anason/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-angelika@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Angelika (melek otu) toplama mevsimi
+DESCRIPTION:İki yıllık: ikinci yıl Haziran–Temmuz’da yeşil-beyaz
+  dev şemsiye çiçekler\; kök birinci yılın sonbaharında ya da ikinc
+ i ilkbaharda çiçeklenmeden önce sökülür. https://bitkitabani.com/an
+ gelika/
+URL:https://bitkitabani.com/angelika/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-antepfistigi@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260301

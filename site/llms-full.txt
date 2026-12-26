@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 365 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 366 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11708,3 +11708,36 @@ Karıştırma riski: Kızılçam (P. brutia), karaçam (P. nigra) ve sarıçam (
 
 ### İlginç bilgi
 Yirmi yedi randomize çalışma, bin altı yüz kişi, on hastalık — ve Cochrane’in tek cümlelik sonucu: "kesin sonuç çıkarılamaz." Sahil çamı, çok çalışmanın iyi kanıt demek olmadığının kataloğumuzdaki ders kitabı örneği. Fransa’nın reçine ormanının kabuğu, Cartier’nin iskorbüt efsanesiyle pazarlandı; TİTCK’nin uyarıları ise yerinde: otoimmün hastalıkta uzak durun.
+
+## Angelika (melek otu) (Angelica archangelica L.)
+
+URL: https://bitkitabani.com/angelika/
+Familya: Apiaceae · Bölge: Avrupa, Anadolu ve Akdeniz · Kullanılan kısım: Kökü (ve kök gövdesi); tohumu ve sapı (likör, şekerleme)
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı kökü listeliyor; uyarıları: aşırı duyarlılık; kökteki furanokumarinler ışığa duyarlılık ve fototoksisite yapar — UV ile deride iltihap, kullanım sırasında güneş banyosundan kaçınılmalı; iki haftada geçmezse hekim; gebelik ve emzirmede kullanılmaz. Etkileşimler: antikoagülanlar ve antiplatelet ilaçlar. Angelika Türkiye’de yabani yetişmez (Kuzey Avrupa bitkisi); aktarda kök ithaldir, yerli Angelica sylvestris (yabani melek otu) ayrı tür.
+- Kuzey Avrupa — Vikinglerin sebzesi ve veba otu: Angelika İskandinavya, İzlanda ve Alplerin bitkisi; Vikingler sapını sebze olarak yetiştirdi (İzlanda’nın en eski kültür bitkisi), Orta Çağ’da veba salgınlarında "melek otu" ve "Kutsal Ruh kökü" adıyla koruyucu sayıldı — 1665 Londra vebasında kök çiğnemek resmî tavsiyeydi. Benedikten keşişlerinin likörü, Chartreuse ve Bénédictine’in gizli bileşeni; şekerlenmiş sapı pasta süsü.
+- Modern derleme: 2021 Phytotherapy Research derlemesi etnofarmakoloji, kimya (kumarinler, uçucu yağ) ve laboratuvar etkilerini topluyor: kaygı giderici, antikonvülsan, bilişi destekleyici, kolinesteraz inhibitörü, mide koruyucu — hepsi hayvan ve hücre düzeyinde. İnsan çalışması: 2000’lerde İzlanda’da yaprak özütünün gece idrarına etkisi üzerine küçük bir randomize çalışma; o kadar.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Geleneksel çay: 1–2 g kuru kök bir fincan kaynar suda, yemekten önce (iştah ve hazım için). Kullanım sırasında güneşe çıkılmaz. Gebelikte kullanılmaz. Sap ve tohum mutfakta (şekerleme, likör) — tıbbi doz değil.
+
+### Araştırmalar ne gösteriyor
+Angelikanın insan çalışması yok denecek kadar az; 2021 derlemesi laboratuvar verisini topluyor ve klinik çalışma istiyor. Avrupa’da kök, hafif sindirim şikâyetleri ve iştahsızlık için "geleneksel kullanım" statüsünde — otuz yıllık kullanım geçmişi, klinik kanıt aranmıyor. TİTCK’nin fototoksisite uyarısı ise sağlam: furanokumarinler (bergapten, ksantotoksin) deri fotoduyarlılığının iyi bilinen nedeni, aynı moleküller bergamot ve kerevizde. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Fototoksik — kök alırken güneş banyosu ve solaryumdan kaçınılmalı; deriye sürülen preparatlarla güneşte yanık ve leke. Gebelikte kullanılmaz — geleneksel olarak adet söktürücü sayılır. Emzirmede önerilmiyor. Kanama bozukluğu ve antikoagülan kullananlar dikkat (kumarinler). Maydanozgil alerjisi olanlar kaçınmalı. Mutfakta şekerlenmiş sap güvenli. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Antikoagülanlar ve antiplatelet ilaçlar: TİTCK listesinde; kökün kumarinleri kanama eğilimini artırabilir. Varfarin kullananlar kullanmamalı.
+- Fotoduyarlılaştırıcı ilaçlar (kuramsal): Tetrasiklinler, kinolonlar, bazı diüretikler ve retinoidlerle birlikte güneş tepkisi artar; monografta yazmıyor, furanokumarinlerin genel kuralı.
+
+### Doğada
+Nerede yetişir: Kuzey ve Orta Avrupa’nın nemli dere kenarları, İzlanda, Grönland; Fransa ve Almanya’da tarımı. Türkiye’de yabani değil; bahçede yetişir.
+Toplama mevsimi: İki yıllık: ikinci yıl Haziran–Temmuz’da yeşil-beyaz dev şemsiye çiçekler; kök birinci yılın sonbaharında ya da ikinci ilkbaharda çiçeklenmeden önce sökülür.
+Yöresel adlar: Angelika, melek otu, melekotu; yöresel ad yok.
+Karıştırma riski: ⚠️ Su baldıranı (Cicuta) ve baldıran (Conium) aynı familyadan ve ölümcül; yabani şemsiyeli toplanmaz. Yabani melek otu (A. sylvestris) ve Çin melek otu (A. sinensis) ayrı türler, ayrı monograflar.
+
+### İlginç bilgi
+Başmelek Mikail’in vebaya karşı gösterdiği ot, Vikinglerin sebzesi, keşişlerin likör sırrı ve pastacının yeşil şekerlemesi — aynı bitki. TİTCK monografının en önemli satırı ise mistik değil kimyasal: güneşe çıkmayın. Angelika, kataloğumuzda adında melek taşıyıp güneşten kaçan tek bitki.
