@@ -10,11 +10,11 @@ alan doluluk:
   kayit_no                    366/366  %100.0
   id                          366/366  %100.0
   bilimsel_ad                 366/366  %100.0
-  kabul_edilen_ad             324/366  %88.5
-  yazar_kisaltmasi            323/366  %88.3
+  kabul_edilen_ad             330/366  %90.2
+  yazar_kisaltmasi            329/366  %89.9
   sinonim                      82/366  %22.4
-  otorite                     324/366  %88.5
-  otorite_kontrol_tarihi      324/366  %88.5
+  otorite                     330/366  %90.2
+  otorite_kontrol_tarihi      330/366  %90.2
   ad_duzeyi                   366/366  %100.0
   aile                        366/366  %100.0
   turkce_ad                   366/366  %100.0
@@ -23,7 +23,7 @@ alan doluluk:
   kullanilan_kisim            366/366  %100.0
   kullanim_metni              366/366  %100.0
   gelenek_basliklari          366/366  %100.0
-  neden_burada                360/366  %98.4
+  neden_burada                366/366  %100.0
   kaynak_sayisi               366/366  %100.0
   kaynak_listesi              366/366  %100.0
   kanit_etiketi               366/366  %100.0
