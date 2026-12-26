@@ -131,16 +131,38 @@ def kapak_basligi(p):
             return b
     return ("Neye iyi gelir, kimler dikkat etmeli?" if p["guv"] == "dusuk"
             else "Şifa mı, risk mi?")
+def _kanca_disi(aday, kanca, kac):
+    """Adaylardan kancaya benzemeyen ilk `kac` cümle. Kanca çoğu zaman cümlenin
+    başına bitki adı eklenmiş hâli olduğu için kapsama tek başına yetmiyor."""
+    import difflib
+    def _a(t):
+        t = (t or '').replace('İ', 'i').replace('I', 'ı').lower()
+        return re.sub(r'\s+', ' ', re.sub(r'[^a-zçğıöşü0-9 ]', '', t)).strip()
+    k, out = _a(kanca), []
+    for s in aday:
+        if len(out) >= kac: break
+        x = _a(s)
+        if x and k and (x == k or x in k or k in x or difflib.SequenceMatcher(None, x, k).ratio() > 0.75): continue
+        out.append(s)
+    return out
+
 def auto(p):
     """Elle yazılmış metni olmayan bitki için katalog verisinden düzgün cümlelerle bir metin.
     Haftalık görev, sıraya yaklaşan her bitki için ig_metin.py'ye elle metin ekler; bu yalnızca yedektir."""
     k = p['kul'][0]; g = sentences(p['guvNot'])
     kap = kapak_basligi(p)
-    ilk = (kap + ' 🌿') if ':' in kap else (
-        p['tr'] + ': ' + kap[0].lower() + kap[1:] + ' 🌿')
+    # Baştaki harf küçültülürken kısaltma bozuluyordu: "EMA, mürver…" → "eMA, mürver…".
+    # İlk kelimesi tümü büyük harfse (EMA, TİTCK, DMT) olduğu gibi bırakılır.
+    _bas = kap.split()[0].rstrip(',:;') if kap.split() else ''
+    _kucuklu = kap if (len(_bas) > 1 and _bas.isupper()) else kap[0].replace('İ', 'i').replace('I', 'ı').lower() + kap[1:]
+    ilk = (kap + ' 🌿') if ':' in kap else (p['tr'] + ': ' + _kucuklu + ' 🌿')
     return dict(
         ilk=ilk, kapak=kap,
-        aciklama=' '.join(sentences(p['ilginc'])[:1] + sentences(p['bilim'])[:1]),
+        # 26 Aralık 2026: açıklama caption2'de doğrudan kancanın altına yazılıyor ve
+        # otomatik metinde kanca zaten ilginc'in ilk cümlesinden türüyordu; aynı cümle
+        # arka arkaya iki kez okunuyordu (119 kaydın 46'sı). Kancaya benzeyen cümle
+        # atlanıp yerine sıradaki alınır.
+        aciklama=' '.join(_kanca_disi(sentences(p['ilginc']), ilk, 1) + _kanca_disi(sentences(p['bilim']), ilk, 1)),
         kisaca=[('Kökeni', ', '.join(x[0] for x in p['kul'][:2])), ('Geleneksel kullanımı', sentences(k[1])[0][:90]), ('Bilimsel kanıt', KAN.get(p['kanit'], ''))],
         hikaye=('Az bilinen bir gerçek', p['ilginc']),
         gelenek=(k[0], ' '.join(sentences(k[1])[:2])),
