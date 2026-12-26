@@ -109,7 +109,7 @@ Q = [
               'yoktur. Bu iki künye, ait oldukları kayıtta — aynı '
               'partideki dar yapraklı okaliptüs (*Eucalyptus '
               'radiata*) kaydında — listelidir.',
-        kanit='geleneksel',
+        kanit='sinirli',
         guv='orta',
         etk=[
             ['Bilinen bir etkileşim kaydı yok',
@@ -462,7 +462,7 @@ Q = [
               'söylenir; dayanak alınan kaynaklarda bu türün yağının '
               'bileşimini ölçen bir çalışma yoktur ve bu kayıt o '
               'iddiayı doğrulamaz.',
-        kanit='geleneksel',
+        kanit='sinirli',
         guv='orta',
         etk=[
             ['Bilinen bir etkileşim kaydı yok',
@@ -728,7 +728,7 @@ Q = [
               'denetimini konu alır — bunlar bitkiyi konu alan botanik '
               've tarım çalışmalarıdır, bir sağlık iddiasının dayanağı '
               'değildir.',
-        kanit='geleneksel',
+        kanit='sinirli',
         guv='orta',
         etk=[
             ['Bilinen bir etkileşim kaydı yok',
@@ -1037,7 +1037,7 @@ Q = [
               'Yağın bileşiminin kemotipe göre '
               'değiştiği ölçülmüştür; bu, bir çalışmanın sonucunu '
               'başka bir parti yağa taşımayı güçleştirir.',
-        kanit='geleneksel',
+        kanit='sinirli',
         guv='orta',
         etk=[
             ['Bilinen bir etkileşim kaydı yok',
