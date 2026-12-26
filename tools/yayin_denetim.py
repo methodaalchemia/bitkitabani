@@ -477,6 +477,44 @@ def tutarlilik_kontrol(p, hata, uyari):
         uyari.append(ileti + ' — uyarı bitkinin kendisine mi uçucu yağına mı ait?')
 
 
+def kanit_gelenek_kontrol(p, uyari):
+    """`kanit = geleneksel` diyen ama hiç gelenek kaydı olmayan kayıt.
+
+    26 Aralık 2026, ERA hattı: `kurtreyhani` (*Salvia multicaulis*) kaydının
+    `neden_burada` alanı "Kanıt: geleneksel kayıt" yazıyordu. Kaydın KENDİ
+    metni ise "dayanak alınan dört künyenin hiçbiri bu türün halk arasındaki
+    kullanımını kaydetmez" diyor. Alan, kaydın söylediğinin tersini iddia
+    ediyordu. Aynı durumda altı kayıt bulundu: limonokaliptusu,
+    daryaprakliokaliptus, niaouli, limoncayagaci, miskadacayi, kurtreyhani.
+
+    Neden önemli: `geleneksel` rozeti kullanıcıya "Yalnızca geleneksel" diye
+    görünüyor, arama açıklaması da "Kullanımı daha çok geleneğe dayanıyor"
+    diyor. Gelenek kaydı olmayan bir bitki için bu yanlış. ERA'nın dahil etme
+    kriteri de (*en az bir gelenekte, atıf verilebilir kaynakla belgelenmiş
+    kullanım*) bu kayıtları kapsamıyor.
+
+    Neden HATA değil UYARI: sözlük tabanlı, yani kaçırabilir ve yanlış pozitif
+    verebilir — `gelenek_taslak` sözlüğü coğrafyayı başlığın tire öncesinde
+    arıyor, "Halk hekimliğinde — Muğla'dan bir saha kaydı" gibi başlıklarda
+    gelenek tirenin sağında kalıyor. Elle bakılmadan karar verilmez.
+    """
+    if (p.get('kanit') or '') != 'geleneksel':
+        return
+    try:
+        from gelenek_taslak import oneri
+    except ImportError:
+        return
+    bulunan, bilinmeyen = oneri(p)
+    if bulunan:
+        return
+    uyari.append('%s: `kanit` "geleneksel" ama tanınan gelenek başlığı yok — '
+                 'rozet "Yalnızca geleneksel" diyor. Elle bakın: gelenek '
+                 'başlığın tire sağında olabilir (o zaman sözlük eksik), ya da '
+                 'kayıtta gerçekten gelenek kaydı yoktur (o zaman etiket '
+                 'yanlış). Tanınmayan başlıklar: %s'
+                 % (p['id'], ' | '.join(bilinmeyen) or '—'))
+
+
 def etiket_kontrol(p, hata, uyari):
     """Güvence veren etiket + koşula bağlı açık yasak = uyarı.
 
@@ -536,6 +574,7 @@ def main(idler):
         tarif_kontrol(p, hata)
         tutarlilik_kontrol(p, hata, uyari)
         etiket_kontrol(p, hata, uyari)
+        kanit_gelenek_kontrol(p, uyari)
     for u in uyari: print('UYARI  ', u)
     for h in hata: print('HATA   ', h)
     atlanan = list(dict.fromkeys(ATLANDI))   # kayıt başına yinelenmesin
