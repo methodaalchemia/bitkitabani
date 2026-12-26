@@ -66,13 +66,29 @@ def _imza():
     CSV'ye bakıp maca'nın kaynağının hâlâ eksik olduğunu bildirdi — haklıydı.
     İmza, dışa aktarımın hangi kaynak hesabıyla üretildiğini yazar;
     `tools/disa_taze.py` bunu bugünkü hesapla karşılaştırır.
+
+    26 Aralık 2026: aynı gözcü üçüncü kez kendi gözetlediği şeyi kaçırdı ve
+    bu sefer en pahalısıydı. `kuyruk/k46.py` elle yazılmış listede yoktu, yani
+    oraya eklenen altı kayıt (angelika, hiltit, itir, kavak, sahilcami, susam)
+    imzayı hiç değiştirmedi: 360 kayıtlık dışa aktarım, 366 kayıtlık siteyle
+    **aynı imzayı** taşıdı ve `disa_taze.py` altı gün boyunca "taze" dedi.
+    Kayıtlar canlıdaydı, CSV'de yoktu, gözcü sessizdi.
+
+    Ders: elle tutulan dosya listesi her yeni kaynakta yeniden unutulur.
+    İmza artık `_kaynaklar()`dan geliyor — kayıtların gerçekten tanımlı
+    olduğu dosyaların kendisinden — yani yeni bir `kuyruk/*.py` eklenince
+    liste güncellenmese de imza değişir. Dosya adları da imzaya giriyor ki
+    bir kaynak dosyasının SİLİNMESİ de yakalansın.
     """
     h = hashlib.sha256()
-    # titck.py de kaynakçayı üretiyor: 15 Aralık'ta 29 monograf eklendi ve
-    # imza değişmedi, yani bu gözcü kendi gözetlediği şeyi kaçırmıştı.
-    for ad in ('build.py', 'refs.py', 'data.json', 'titck.py'):
+    yollar = list(_kaynaklar())
+    for ad in ('build.py', 'refs.py', 'titck.py'):   # kaynakçayı üretenler
+        if ad not in yollar:
+            yollar.append(ad)
+    for ad in sorted(yollar):
         yol = os.path.join(KOK, ad)
         if os.path.exists(yol):
+            h.update(ad.encode('utf-8'))
             h.update(open(yol, 'rb').read())
     return h.hexdigest()[:16]
 
