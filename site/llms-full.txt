@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 366 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 367 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11741,3 +11741,38 @@ Karıştırma riski: ⚠️ Su baldıranı (Cicuta) ve baldıran (Conium) aynı 
 
 ### İlginç bilgi
 Başmelek Mikail’in vebaya karşı gösterdiği ot, Vikinglerin sebzesi, keşişlerin likör sırrı ve pastacının yeşil şekerlemesi — aynı bitki. TİTCK monografının en önemli satırı ise mistik değil kimyasal: güneşe çıkmayın. Angelika, kataloğumuzda adında melek taşıyıp güneşten kaçan tek bitki.
+
+## Amerikan ginsengi (Panax quinquefolius L.)
+
+URL: https://bitkitabani.com/amerikanginsengi/
+Familya: Araliaceae · Bölge: Kuzey Amerika, Asya ve Sibirya · Kullanılan kısım: Kökü
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste: TİTCK monografı kökü listeliyor; uyarıları: aşırı duyarlılık; hiperglisemide dikkat; cerrahiden yedi gün önce kesilmeli; menopoz öncesi ve sonrası kadınlarda östrojenik yan etkiler; ürtiker, burun kanaması, baş ağrısı, mide şikâyetleri; üç aydan uzun kullanılmaz; yüksek dozda uzun kullanımda tansiyon, uykusuzluk, sinirlilik, depresyon, ödem; 18 yaş altı, gebelik ve emzirmede önerilmiyor. Türkiye’de "ginseng" etiketi çoğunlukla Asya ginsengidir; Amerikan ginsengi ayrı ürün ve ayrı etki profili (gelenekte "serinletici").
+- Kuzey Amerika — yerli ilaç ve Çin ticareti: Amerikan ginsengi Appalaş ormanlarına yerli; Irokua ve Çeroki halkları kökünü kullanmış. 1716’da Kanada’daki bir Cizvit, Çin’deki meslektaşının tarifinden tanıyınca Kuzey Amerika–Çin arasında üç yüz yıllık ginseng ticareti başladı; yabani popülasyon tükenme noktasında, CITES listesinde. Bugün Wisconsin ve Ontario tarımı, pazarı Çin. Çin tıbbında xi yang shen "yin besleyen, serinleten" — Asya ginsenginin "ısıtan" karakterinin tersi.
+- Klinik — soğuk algınlığı ve kanser yorgunluğu: Kanada’da standardize Amerikan ginsengi özütü en çok satan soğuk algınlığı ürünü oldu; 2011 sistematik derlemesi (5 çalışma, 747 kişi) koruyucu kullanımın soğuk algınlığı süresini kısalttığını, sıklığı azaltma kanıtının yetersiz olduğunu buldu. 2013’te Journal of the National Cancer Institute’de yayımlanan 364 hastalık Mayo Clinic çalışması, günde 2000 mg Wisconsin ginsenginin sekiz haftada kanser yorgunluğunu plaseboya göre anlamlı azalttığını ve toksisite farkı olmadığını bildirdi.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Çalışmalarda standardize kök özütü günde 200–400 mg (soğuk algınlığı, 8–16 hafta) ya da 2000 mg kuru kök (kanser yorgunluğu, 8 hafta). Üç aydan uzun kullanılmaz; cerrahiden bir hafta önce kesilir. Sabah alınır (uyku).
+
+### Araştırmalar ne gösteriyor
+Amerikan ginsengi, Asya akrabasından ayrı ve daha dar bir klinik dosyaya sahip. En sağlam veri 2013 JNCI çalışması: 40 merkez, 364 hasta, çift kör, sekiz haftada yorgunluk ölçeğinde anlamlı fark (etkin tedavi görenlerde daha belirgin), toksisite yok — tek büyük çalışma ama iyi tasarlanmış. Soğuk algınlığı derlemesi (2011) beş çalışmada süreyi 6 gün kısaltmış ama sıklık için "kanıt yetersiz" demiş; çalışmalar üreticiyle bağlantılı. Kan şekeri üzerine 2014 meta-analizi Panax cinsini birlikte değerlendiriyor, Amerikan ginsengine özgü sonuç çıkarmıyor. Kanıt düzeyi "sınırlı".
+
+### Güvenlik
+Üç aydan uzun kullanılmaz — TİTCK. Cerrahiden yedi gün önce kesilmeli. Östrojenik yan etkiler (menopoz öncesi ve sonrası kadınlarda); hormona duyarlı kanser öyküsünde kaçınılmalı. Hiperglisemide dikkat — kan şekerini düşürebilir, diyabet ilacıyla birlikte hipoglisemi. Yan etkiler: ürtiker, burun kanaması, baş ağrısı, mide şikâyetleri, uykusuzluk. Yüksek doz uzun kullanımda tansiyon, sinirlilik, ödem. 18 yaş altı, gebelik ve emzirmede kullanılmaz. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Varfarin: TİTCK monografında anılmıyor ama literatürde en iyi belgelenmiş etkileşim: 2004 randomize çalışmada Amerikan ginsengi varfarinin INR’sini düşürdü. Varfarin kullanan kullanmamalı.
+- Antidiyabetikler: Kan şekerini düşürücü etki; insülin ve sülfonilüre ile hipoglisemi izlenmeli.
+- MAO inhibitörleri ve uyarıcılar: Ginseng türleriyle birlikte uykusuzluk, baş ağrısı ve manik belirti olguları; kafeinle etki artar.
+- İmmünsüpresanlar (kuramsal): Bağışıklığı uyardığı için nakil hastalarında ters etki kuramsal.
+
+### Doğada
+Nerede yetişir: Kuzey Amerika’nın doğusunda gölgeli yaprak döken ormanlar; Wisconsin, Ontario ve British Columbia’da gölgelikte tarımı. Türkiye’de yetişmez.
+Toplama mevsimi: Yazın küçük yeşil-beyaz çiçekler, sonbaharda kırmızı meyveler; kök 4–6 yaşında sonbaharda sökülür.
+Yöresel adlar: Amerikan ginsengi, ginseng (TİTCK); Çince xi yang shen.
+Karıştırma riski: ⚠️ Asya ginsengi (P. ginseng) ayrı tür, ayrı kayıt, DSÖ ve AB monografları ona ait. Sibirya ginsengi (Eleutherococcus) ginseng değil. Piyasada "ginseng" etiketi tür belirtmeden kullanılıyor.
+
+### İlginç bilgi
+Çin, kendi ginsengine "ısıtıcı" derken Amerika’nınkine "serinletici" dedi ve üç yüz yıl Appalaş ormanlarından kök ithal etti — yabani Amerikan ginsengi bugün CITES listesinde. Bilim ise ona en sağlam kanıtı beklenmedik yerden verdi: Mayo Clinic’in 364 kanser hastasında ölçtüğü yorgunluk. Aktarda "ginseng" yazan kavanozun hangisi olduğunu sormak gerekir: iki akraba, iki ayrı dosya.

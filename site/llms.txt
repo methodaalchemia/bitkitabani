@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 366 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 367 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 
@@ -378,6 +378,7 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Hiltit (şeytantersi) (Ferula assa-foetida L.)](https://bitkitabani.com/hiltit/): Dikkat, kanıt: geleneksel
 - [Sahil çamı (Pinus pinaster Aiton)](https://bitkitabani.com/sahilcami/): Dikkat, kanıt: sınırlı
 - [Angelika (melek otu) (Angelica archangelica L.)](https://bitkitabani.com/angelika/): Dikkat, kanıt: geleneksel
+- [Amerikan ginsengi (Panax quinquefolius L.)](https://bitkitabani.com/amerikanginsengi/): Dikkat, kanıt: sınırlı
 
 ## Kültür köprüleri
 - [Aynı molekül, iki ayrı ritüel](https://bitkitabani.com/kopruler/uzerlik-ayahuasca/): İkisi de harmin ve harmalin taşır. Anadolu’da bu alkaloitler nazar dumanında yanar; Amazon’da tören içeceğinin omurgasını oluşturur.
