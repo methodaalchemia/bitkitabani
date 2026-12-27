@@ -169,7 +169,12 @@ def block(d, xy, text, fonts, width, max_h, fill, gap=1.38):
     if len(lines) * lh > max_h:
         lines = lines[:max(1, max_h // lh)]
         lines[-1] = lines[-1].rstrip() + '…'
-        _kesildi('ig.sar', t)
+        # 27 Aralık 2026: burada `t` yazıyordu, oysa parametrenin adı `text`.
+        # Bu satır yalnız metin taban boyda bile sığmayınca koşuyor; `ozet()`
+        # onu önlediği için bugüne kadar hiç koşmamıştı. Koşsaydı derleme
+        # kesmek ve bildirmek yerine NameError ile çökerdi. Kusuru, paper_slide
+        # testlere alınınca ortaya çıkan ilk çağrı gösterdi.
+        _kesildi('ig.sar', text)
     x, y = xy
     for ln in lines:
         d.text((x, y), ln, font=f, fill=fill); y += lh
@@ -576,6 +581,32 @@ def _reel_elde_var(n, pid, yayimlanacak, od):
     return True
 
 
+def paper_slide(p, eyebrow, title, body, n, total, kod=None, alt=None):
+    """Metin slaytı: başlık + alana göre bütçelenmiş gövde.
+
+    27 Aralık 2026 — neden `ek_postlar`ın içinden buraya taşındı: PR #97'de
+    Sosyal hattı, bu işlevin `ek_postlar` içinde iç içe tanımlı olduğunu ve
+    görsel testlerin hiçbirinin onu çağırmadığını buldu. Yani silinen bir
+    `ozet()` çağrısı sessizce üretime gidebilirdi: `tasma_testi` ve
+    `okunabilirlik` "temiz" der, üretim taşan bir slayt basardı.
+
+    Testin "temiz" demeye yetkili olması için, testin çağırdığı yol ile
+    üretimin koştuğu yolun AYNI olması gerekiyor. İşlev modül düzeyine
+    alındı ve `tasma_testi.bicimler_ig()` listesine eklendi; kapanışta
+    hiçbir yerel değişkene bağlı değildi (frame, heading, ozet,
+    alan_butcesi, block, sans, W, H, C — hepsi zaten modül düzeyinde),
+    bu yüzden taşıma davranışı değiştirmiyor.
+    """
+    im, d = frame(p, n, total, kod, alt)
+    y = heading(d, 190, eyebrow, title)
+    # Kaynak alanları (guvNot ortanca 463, en uzunu 2825 karakter) olduğu gibi
+    # basılınca 18 puntoda 31 satırlık duvar çıkıyordu. Gövde alana göre bütçelenir.
+    body = ozet(body, alan_butcesi(d, sans(38), W - 160, H - y - 230, 1.34),
+                'Tamamı kaynaklarıyla sitede.')
+    block(d, (80, y + 20), body, [sans(62), sans(56), sans(50), sans(44), sans(38)], W - 160, H - y - 230, C['ink'], gap=1.34)
+    return im
+
+
 def ek_postlar(data, day, out_root, days=7):
     """Haftalık ek postlar (Instagram + Threads, öğlen): Pazartesi 'Doğru mu, efsane mi?', Çarşamba 'Bunu karıştırmayın', Perşembe 'Hangisi?' (karşılaştırma), Cuma 'Bu hangi bitki?'."""
     import ig2, icerik_kapagi as kapak
@@ -615,15 +646,6 @@ def ek_postlar(data, day, out_root, days=7):
         y = 760 + ig2.wrap_block(d, (ig2.PAD, 760), title, [serif(96, 800), serif(84, 800), serif(72, 800), serif(62, 800)], W - 2 * ig2.PAD, 420, (255, 255, 255), gap=1.06)
         if sub: ig2.wrap_block(d, (ig2.PAD, min(y + 24, H - 250)), sub, [sans(46), sans(40), sans(36)], W - 2 * ig2.PAD, 160, (236, 230, 218))
         d.text((ig2.PAD, H - 92), 'bitkitabani', font=serif(34, 700), fill=(236, 230, 218))
-        return im
-    def paper_slide(p, eyebrow, title, body, n, total, kod=None, alt=None):
-        im, d = frame(p, n, total, kod, alt)
-        y = heading(d, 190, eyebrow, title)
-        # Kaynak alanları (guvNot ortanca 463, en uzunu 2825 karakter) olduğu gibi
-        # basılınca 18 puntoda 31 satırlık duvar çıkıyordu. Gövde alana göre bütçelenir.
-        body = ozet(body, alan_butcesi(d, sans(38), W - 160, H - y - 230, 1.34),
-                    'Tamamı kaynaklarıyla sitede.')
-        block(d, (80, y + 20), body, [sans(62), sans(56), sans(50), sans(44), sans(38)], W - 160, H - y - 230, C['ink'], gap=1.34)
         return im
     def cta_slide(p, n, total):
         return paper_slide(p, 'Devamı sitede', f'{p["tr"]} hakkında bilmeniz gerekenler', f'Bilimin söyledikleri, kimlerin dikkat etmesi gerektiği, ilaç etkileşimleri ve kaynaklar: bitkitabani.com/{p["id"]}\n\nKaydedin, lazım olunca bulun. 🔖', n, total)

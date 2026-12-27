@@ -167,6 +167,17 @@ def bicimler_ig():
         ('ig.cover', lambda q: ig.cover(q, None, 6, 'GÜNÜN BİTKİSİ'), ig.W, ig.H),
         ('ig.frame', lambda q: ig.frame(q, 2, 6)[0], ig.W, ig.H),
         ('ig2.slides2', lambda q: ig2.slides2(q, None, 'GÜNÜN BİTKİSİ'), ig.W, ig.H),
+        # 27 Aralık 2026 — paper_slide üretimde kullanılıyordu ama hiçbir test
+        # onu çağırmıyordu (PR #97, Sosyal hattının bulgusu): silinen bir
+        # ozet() çağrısı sessizce üretime gidebilirdi. İşlev ek_postlar'ın
+        # içinden modül düzeyine alındı ve buraya eklendi. Gövde, kayıtların
+        # en uzun metin alanından (guvNot, en uzunu 2825 karakter) besleniyor
+        # ki bütçeleme gerçekten sınanabilsin.
+        ('ig.paper_slide',
+         lambda q: ig.paper_slide(q, 'Güvenlik notu', q['tr'],
+                                  (q.get('guvNot') or q.get('bilim')
+                                   or q.get('ilginc') or q['tr']), 2, 3),
+         ig.W, ig.H),
     ]
 
 
