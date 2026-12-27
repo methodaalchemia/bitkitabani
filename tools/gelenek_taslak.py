@@ -50,13 +50,42 @@ VOC = ['Anadolu', 'Türkiye', 'Avrupa', 'Asya', 'Amazon', 'And', 'Kuzey Amerika'
        'Afganistan', 'Suriye', 'Irak', 'Lübnan', 'Yemen', 'Umman', 'Rusya',
        'Ukrayna', 'Almanya', 'Fransa', 'İtalya', 'İspanya', 'Portekiz',
        'Yunanistan', 'Bulgaristan', 'Macaristan', 'İsviçre', 'Avusturya',
-       'Polonya', 'İskandinav', 'Finlandiya', 'Uzak Doğu']
+       'Polonya', 'İskandinav', 'Finlandiya', 'Uzak Doğu',
+       # 26 Aralık 2026 — Kayıt hattı 149 tanınmayan başlığı tek tek okudu;
+       # bunların hepsi adı konmuş bir yer, halk, kültür ya da belgelenmiş
+       # metin geleneği. Tanınmadıkları için atılıyor ve kayıt "hiçbir
+       # gelenekte belgelenmemiş" görünüyordu.
+       'Iquitos', 'Chazuta', 'Alp bölgesi', 'Toroslar', 'Trakya', 'Marmara',
+       'Güneydoğu', 'Bursa', 'Girit', 'Sokotra', 'Maluku', 'Valensiya',
+       'Barbados', 'Benin', 'Estonya', 'Filistin', 'Ürdün', 'Özbekistan',
+       'Galya', 'Florida', 'Teksas', 'Latin Amerika', 'Levant',
+       'Kuzey Atlantik', 'Pasifik',
+       # Halk ve kültür adları. ⚠️ Teknik'in ilk önerisi "Ardıç: Anadolu |
+       # Orta Asya | Hititler" satırından Hititler'i atmaktı; Kayıt hattı
+       # haklı olarak itiraz etti ve itiraz kabul edildi: ERA'nın kriteri
+       # "en az bir gelenekte BELGELENMİŞ kullanım". Hitit kaydı ya da XIV.
+       # yüzyıl Türkçe tıp metni tam olarak budur ve kaynağı belli olduğu
+       # için "Anadolu"dan daha güçlü bir belgedir. Coğrafya listede diye
+       # kültürü atmak, elimizdeki en iyi kanıtı atmak olur.
+       'Hititler', 'Keltler', 'Çeroki', 'İrokua', 'magi',
+       'Hinduizm', 'Budizm', 'Kutsal metinler',
+       'Ortaçağ İslam tıbbı', 'Türkçe tıp metinleri', 'Orta Çağ', 'Rönesans',
+       'Orta Asya']
 
-IL = re.compile(r'^(Ağrı|Mardin|Şırnak|Şanlıurfa|Bingöl|Muş|Muğla|Mersin|Adana|'
+IL = re.compile(r'(Ağrı|Mardin|Şırnak|Şanlıurfa|Bingöl|Muş|Muğla|Mersin|Adana|'
                 r'Sivas|Gaziantep|Kastamonu|Yozgat|Konya|Kayseri|Erzurum|Hatay|'
                 r'Isparta|Karaman|Balıkesir|Çanakkale|Kırklareli|Afyonkarahisar|'
                 r'Manisa|Bitlis|Van|Tunceli|Elazığ|Diyarbakır|Siirt|Batman|Rize|'
                 r'Trabzon|Artvin)\b')
+
+
+# Tirenin sağındaki parçada bir YER geçebilir ("Baharat olarak — Avustralya'da
+# yaprak ve meyve") ama bir ÇALIŞMA da geçebilir ("Sivrisinek denetiminde —
+# Küba'da yapılan ölçüm"). Birincisi gelenek, ikincisi değil: Küba'da yapılmış
+# bir deney Küba geleneği değildir. Ayıran şey yer adı değil, yanındaki isim.
+CALISMA = re.compile(
+    r'ölçüm|deneme|çalışma|araştırma|analiz|tarama|test|klinik|'
+    r'tüp içi|hücre kültürü|randomize|meta-analiz|derleme|hayvan', re.I)
 
 
 def oneri(q):
@@ -87,7 +116,18 @@ def oneri(q):
         if (IL.match(a) or any(re.search(r'\b' + re.escape(v), a) for v in VOC)):
             if a not in out:
                 out.append(a)
-        elif tam not in bilinmeyen:
+            continue
+        # Başlığın kendisi tanınmadı; tirenin sağına bak.
+        sag = tam.split('—', 1)[1].strip() if '—' in tam else ''
+        if sag and not CALISMA.search(sag):
+            yer = next((v for v in VOC if re.search(r'\b' + re.escape(v), sag)), None)
+            if yer is None and IL.search(sag):
+                yer = IL.search(sag).group(0)
+            if yer:
+                if yer not in out:
+                    out.append(yer)
+                continue
+        if tam not in bilinmeyen:
             bilinmeyen.append(tam)        # sözlükte yok: insan baksın
     return out, bilinmeyen
 
@@ -97,6 +137,19 @@ def main():
     P = build.P
     yol = os.path.join(KOK, 'veri', 'disa', 'gelenek-taslak.csv')
     os.makedirs(os.path.dirname(yol), exist_ok=True)
+
+    # ⚠️ 26 Aralık 2026: araç dosyayı baştan yazıyordu, yani her yeniden
+    # üretim ONAY ve duzeltme sütunlarını siliyordu. 366 satırlık onay turu
+    # başlamadan önce bunun düzelmesi gerekiyordu: sözlüğe tek terim eklemek
+    # bile o güne kadar verilmiş bütün insan kararlarını götürürdü.
+    # İnsanın yazdığı iki sütun korunur; makinenin ürettiği sütunlar yenilenir.
+    onceki = {}
+    if os.path.exists(yol):
+        with open(yol, encoding='utf-8') as f:
+            for satir in csv.DictReader(f):
+                if satir.get('ONAY', '').strip() or satir.get('duzeltme', '').strip():
+                    onceki[satir['id']] = (satir.get('ONAY', ''),
+                                           satir.get('duzeltme', ''))
     bos = 0
     with open(yol, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f)
@@ -111,8 +164,10 @@ def main():
                         ' | '.join(o),
                         ' | '.join(bilinmeyen),
                         ' | '.join(str(u[0]) for u in (q.get('kul') or [])),
-                        '', ''])
+                        *onceki.get(q['id'], ('', ''))])
     print('yazıldı: %s' % yol)
+    if onceki:
+        print('korunan insan kararı: %d satır (ONAY / duzeltme)' % len(onceki))
     print('%d kayıt · öneri çıkan %d · ÖNERİSİ BOŞ %d (elle yazılacak)'
           % (len(P), len(P) - bos, bos))
     if bos:

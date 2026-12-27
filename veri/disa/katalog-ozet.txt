@@ -1,39 +1,39 @@
 Bitki Tabanı — katalog dışa aktarımı
-üretim tarihi: 2026-12-26
-toplam kayıt (katalog): 366
-toplam satır (dosya)  : 366
+üretim tarihi: 2026-12-27
+toplam kayıt (katalog): 367
+toplam satır (dosya)  : 367
 kolon                 : 30
 
 kaynak hesabı imzası  : 4d4b7ad522ea8a14
 
 alan doluluk:
-  kayit_no                    366/366  %100.0
-  id                          366/366  %100.0
-  bilimsel_ad                 366/366  %100.0
-  kabul_edilen_ad             330/366  %90.2
-  yazar_kisaltmasi            329/366  %89.9
-  sinonim                      82/366  %22.4
-  otorite                     330/366  %90.2
-  otorite_kontrol_tarihi      330/366  %90.2
-  ad_duzeyi                   366/366  %100.0
-  aile                        366/366  %100.0
-  turkce_ad                   366/366  %100.0
-  diger_adlar                 366/366  %100.0
-  bolge                       366/366  %100.0
-  kullanilan_kisim            366/366  %100.0
-  kullanim_metni              366/366  %100.0
-  gelenek_basliklari          366/366  %100.0
-  neden_burada                366/366  %100.0
-  kaynak_sayisi               366/366  %100.0
-  kaynak_listesi              366/366  %100.0
-  kanit_etiketi               366/366  %100.0
-  guvenlik                    366/366  %100.0
-  guvenlik_notu               366/366  %100.0
-  yasal_kisit                  15/366  %4.1
-  yayin_tarihi                247/366  %67.5
-  son_degisiklik_dosya        366/366  %100.0
-  kaynak_dosya                366/366  %100.0
-  en_var                      366/366  %100.0
-  durum                       366/366  %100.0
-  url_tr                      366/366  %100.0
-  url_en                      366/366  %100.0
+  kayit_no                    367/367  %100.0
+  id                          367/367  %100.0
+  bilimsel_ad                 367/367  %100.0
+  kabul_edilen_ad             330/367  %89.9
+  yazar_kisaltmasi            329/367  %89.6
+  sinonim                      82/367  %22.3
+  otorite                     330/367  %89.9
+  otorite_kontrol_tarihi      330/367  %89.9
+  ad_duzeyi                   367/367  %100.0
+  aile                        367/367  %100.0
+  turkce_ad                   367/367  %100.0
+  diger_adlar                 367/367  %100.0
+  bolge                       367/367  %100.0
+  kullanilan_kisim            367/367  %100.0
+  kullanim_metni              367/367  %100.0
+  gelenek_basliklari          367/367  %100.0
+  neden_burada                366/367  %99.7
+  kaynak_sayisi               367/367  %100.0
+  kaynak_listesi              367/367  %100.0
+  kanit_etiketi               367/367  %100.0
+  guvenlik                    367/367  %100.0
+  guvenlik_notu               367/367  %100.0
+  yasal_kisit                  15/367  %4.1
+  yayin_tarihi                248/367  %67.6
+  son_degisiklik_dosya        367/367  %100.0
+  kaynak_dosya                367/367  %100.0
+  en_var                      367/367  %100.0
+  durum                       367/367  %100.0
+  url_tr                      367/367  %100.0
+  url_en                      367/367  %100.0
