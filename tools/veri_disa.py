@@ -107,8 +107,37 @@ def _duz(s):
     return re.sub(r'\s+', ' ', re.sub(r'\*\*|—', ' ', str(s or ''))).strip()
 
 
+def _sig_klon_mu():
+    """Sığ klonda `git log -1 -- <dosya>` eski commit'leri göremez."""
+    try:
+        c = subprocess.run(['git', 'rev-parse', '--is-shallow-repository'],
+                           cwd=KOK, capture_output=True, text=True, timeout=30)
+        return c.stdout.strip() == 'true'
+    except Exception:
+        return False
+
+
 def _dosya_tarihleri(yollar):
-    """Her kaynak dosyanın son commit tarihi (ISO)."""
+    """Her kaynak dosyanın son commit tarihi (ISO).
+
+    ⚠️ 27 Aralık 2026 — sığ klon koruması. Bu alan `git log -1 -- <dosya>` ile
+    üretiliyor ve **sığ klonda eski commit'ler görünmüyor**: her dosya klonun
+    taban tarihine çöküyor. 26 Aralık'ta tam bu oldu, 137 kayıt tek bir tarihe
+    (2026-12-08) düştü; gerçek değerler 16 Kasım – 4 Aralık arasına yayılıyordu.
+    Kusuru kimse fark etmedi çünkü çıktı geçerli bir tarih taşıyordu — yalnızca
+    yanlıştı. Bozuk tarih, boş tarihten kötüdür: doğru görünür.
+
+    Araç artık sessizce yanlış üretmek yerine duruyor. `--sig-klon-tamam` ile
+    bilerek geçilebilir (tarihler yanlış olacak, ama CSV'nin öteki alanları
+    doğru üretilir).
+    """
+    if _sig_klon_mu() and '--sig-klon-tamam' not in sys.argv:
+        sys.exit(
+            'DUR: bu bir sığ klon (shallow). `son_degisiklik_dosya` alanı sığ\n'
+            'klonda sessizce bozulur — her dosya klonun taban tarihine çöker ve\n'
+            'çıktı geçerli ama yanlış tarihler taşır (26 Aralık 2026: 137 kayıt).\n'
+            '  çözüm : git fetch --depth=3000 origin main\n'
+            '  ya da : python3 tools/veri_disa.py --sig-klon-tamam  (tarihler yanlış kalır)')
     d = {}
     for yol in yollar:
         try:
@@ -183,6 +212,9 @@ def _en_kayitlari():
 def main():
     a = argparse.ArgumentParser()
     a.add_argument('--cikti', default=os.path.join(KOK, 'veri', 'disa', 'katalog.csv'))
+    a.add_argument('--sig-klon-tamam', action='store_true',
+                   help='Sığ klonda yine de koş. son_degisiklik_dosya alanı '
+                        'yanlış olacak; öteki alanlar doğru üretilir.')
     ns = a.parse_args()
 
     import build
