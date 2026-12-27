@@ -131,6 +131,43 @@ def kapak_basligi(p):
             return b
     return ("Neye iyi gelir, kimler dikkat etmeli?" if p["guv"] == "dusuk"
             else "Şifa mı, risk mi?")
+_OZEL = None
+
+def _ozel_adlar():
+    """Katalog gövdesinden türetilen özel ad sözlüğü: cümle başı OLMAYAN konumda
+    en az iki kez büyük harfle geçen kelimeler (Anadolu, Türkiye, Akdeniz, And…).
+    Elle liste tutmamak için gövdeden okunuyor; okunamazsa boş küme döner ve
+    yalnız kısaltma koruması çalışır."""
+    global _OZEL
+    if _OZEL is None:
+        _OZEL = set()
+        try:
+            import json
+            with open(os.path.join(base.ROOT, 'data.json'), encoding='utf-8') as f:
+                P = json.load(f)['P']
+            say = {}
+            for p in P:
+                for k in ('ilginc', 'bilim', 'kul', 'guvNot', 'tarih', 'yoresel'):
+                    v = p.get(k)
+                    for t in ([v] if isinstance(v, str) else [x for x in (v or []) if isinstance(x, str)]):
+                        for c in sentences(t):
+                            for w in re.findall(r"[A-ZÇĞİÖŞÜ][\w'’]+", c[1:]):
+                                w = re.split(r"['’]", w)[0]
+                                say[w] = say.get(w, 0) + 1
+            _OZEL = {w for w, n in say.items() if n >= 2}
+        except Exception:
+            pass
+    return _OZEL
+
+def _bas_kucult(t):
+    """Kancanın başındaki harfi küçültür, ama kısaltmayı ve özel adı bozmadan.
+    Öncesinde "EMA, mürver…" → "eMA, mürver…" ve "Anadolu'da…" → "anadolu'da…"
+    oluyordu; ikincisi 119 kancanın 57'sinde görünüyordu."""
+    bas = re.split(r"['’]", t.split()[0])[0].rstrip(',:;.') if t.split() else ''
+    if len(bas) > 1 and bas.isupper(): return t
+    if bas in _ozel_adlar(): return t
+    return t[0].replace('İ', 'i').replace('I', 'ı').lower() + t[1:]
+
 def _kanca_disi(aday, kanca, kac):
     """Adaylardan kancaya benzemeyen ilk `kac` cümle. Kanca çoğu zaman cümlenin
     başına bitki adı eklenmiş hâli olduğu için kapsama tek başına yetmiyor."""
@@ -151,11 +188,7 @@ def auto(p):
     Haftalık görev, sıraya yaklaşan her bitki için ig_metin.py'ye elle metin ekler; bu yalnızca yedektir."""
     k = p['kul'][0]; g = sentences(p['guvNot'])
     kap = kapak_basligi(p)
-    # Baştaki harf küçültülürken kısaltma bozuluyordu: "EMA, mürver…" → "eMA, mürver…".
-    # İlk kelimesi tümü büyük harfse (EMA, TİTCK, DMT) olduğu gibi bırakılır.
-    _bas = kap.split()[0].rstrip(',:;') if kap.split() else ''
-    _kucuklu = kap if (len(_bas) > 1 and _bas.isupper()) else kap[0].replace('İ', 'i').replace('I', 'ı').lower() + kap[1:]
-    ilk = (kap + ' 🌿') if ':' in kap else (p['tr'] + ': ' + _kucuklu + ' 🌿')
+    ilk = (kap + ' 🌿') if ':' in kap else (p['tr'] + ': ' + _bas_kucult(kap) + ' 🌿')
     return dict(
         ilk=ilk, kapak=kap,
         # 26 Aralık 2026: açıklama caption2'de doğrudan kancanın altına yazılıyor ve
