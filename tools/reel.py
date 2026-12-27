@@ -18,26 +18,64 @@ if 'Emel' not in VOICE: VOICE = 'tr-TR-EmelNeural'
 SW, SH, FPS, XF = 1080, 1920, 30, 0.45
 GAP = 0.28   # cümleler arası sessizlik (sn)
 
-def _sent(t): return [x.strip() for x in re.split(r'(?<=[.!?])\s+', (t or '').strip()) if x.strip()]
+def _sent(t):
+    """Cümle bölücü. ig2.sentences ile aynı korumayı taşır: "MS 1.", "XI.",
+    "1.000" gibi yerlerde kesmez. Kesince seslendirme cümleyi ortasından
+    bölüyordu ("…efsanesi, MS 1." / "yüzyılda…"; adamotu, pelin, kökboya)."""
+    kor = re.sub(r"(\b(?:MS|MÖ|yy|Dr|vb|bkz)\.)|(\b[IVXLC]+\.)|(\b\d+\.)|(\b[A-ZÇĞİÖŞÜ]\.(?=\s*[a-zçğıöşü]))",
+                 lambda m: m.group(0).replace(".", "\x00"), (t or '').strip())
+    return [x.replace("\x00", ".").strip() for x in re.split(r"(?<=[.!?])\s+", kor) if x.strip()]
 def _clean(t):
     t = re.sub(r'[\U0001F000-\U0001FFFF☀-➿️]', '', t or '')
     return re.sub(r'\s+', ' ', t).strip()
 def _words(t): return len(t.split())
 
+def _anahtar(t):
+    """Karşılaştırma için sadeleştirilmiş cümle: noktalama, emoji ve büyük/küçük
+    farkı atılır. "Ardıç: cin içkisinin…" ile "Cin içkisinin…" aynı sayılsın diye."""
+    t = (t or '').replace('İ', 'i').replace('I', 'ı').lower()
+    return re.sub(r'\s+', ' ', re.sub(r'[^a-zçğıöşü0-9 ]', '', t)).strip()
+
+def _ayni(a, b):
+    """İki cümle kulağa aynı geliyor mu: biri ötekini kapsıyorsa ya da çok
+    benziyorsa. Kanca çoğu zaman gövdedeki cümlenin başına bitki adı eklenmiş
+    hâli olduğu için kapsama tek başına yetmiyor."""
+    a, b = _anahtar(a), _anahtar(b)
+    if not a or not b: return False
+    if a == b or a in b or b in a: return True
+    return difflib.SequenceMatcher(None, a, b).ratio() > 0.75
+
+def _ekle(out, aday, kac):
+    """Adaylardan, zaten söylenmişe benzemeyen ilk `kac` cümleyi ekler.
+    Benzeri atlanır ve yerine sıradaki cümle alınır, böylece sahne sayısı korunur."""
+    n = 0
+    for s in aday:
+        if n >= kac: break
+        if any(_ayni(s, v) for v in out): continue
+        out.append(s); n += 1
+    return n
+
 def script(p, m):
-    """Konuşma metni: soru/kanca, az bilinen gerçek, gelenek, bilim, dikkat, kapanış. ~58 kelimeyi geçmez (~25-28 sn)."""
+    """Konuşma metni: soru/kanca, az bilinen gerçek, gelenek, bilim, dikkat, kapanış. ~58 kelimeyi geçmez (~25-28 sn).
+
+    26 Aralık 2026: kanca, gövdedeki ilk cümlenin bitki adı eklenmiş hâli olduğunda
+    aynı cümle arka arkaya iki kez seslendiriliyordu (canlıdaki ardıç ve enginar
+    videoları). Artık söylenmişe benzeyen cümle atlanıp yerine sıradaki alınıyor."""
     hook = _clean(m.get('ilk') or m.get('kapak') or p['tr'])
     if not hook.lower().startswith(p['tr'].lower().split()[0]): hook = f"{p['tr']}: {hook}"
     parts = [hook]
-    if m.get('hikaye'): parts += _sent(_clean(m['hikaye'][1]))[:2]
-    if m.get('gelenek'): parts += _sent(_clean(m['gelenek'][1]))[:1]
+    if m.get('hikaye'): _ekle(parts, _sent(_clean(m['hikaye'][1])), 2)
+    if m.get('gelenek'): _ekle(parts, _sent(_clean(m['gelenek'][1])), 1)
     if m.get('bilim'):
-        b = _sent(_clean(m['bilim'][1]))[:1]
-        parts += b or [_clean(m['bilim'][0]) + '.']
+        if not _ekle(parts, _sent(_clean(m['bilim'][1])), 1):
+            parts.append(_clean(m['bilim'][0]) + '.')
     dk = [d for d in (m.get('dikkat') or []) if not d.startswith('Bilinen önemli')]
     if dk:
-        dk = [d[0].lower() + d[1:] for d in dk[:2]]
-        parts.append('Dikkat etmesi gerekenler: ' + ' ve '.join(dk).rstrip('.') + '.')
+        # Nokta her maddenin sonundan atılır: birleştirince "…edebilir. ve gebelikte…"
+        # diye okunuyordu (canlıdaki 87 videonun 11'i). İlk harf Türkçe küçültülür:
+        # "İçilmesi".lower() birleşik noktalı "i̇çilmesi" veriyordu.
+        dk = [(d[0].replace('İ', 'i').replace('I', 'ı').lower() + d[1:]).rstrip(' .') for d in dk[:2]]
+        parts.append('Dikkat etmesi gerekenler: ' + ' ve '.join(dk) + '.')
     end = 'Kaynaklarıyla birlikte tamamı Bitki Tabanı’nda.'
     out, n = [], _words(end)
     for s in parts:   # sırayla ekle, sınırı aşan cümleyi atla (kanca her zaman kalır)
