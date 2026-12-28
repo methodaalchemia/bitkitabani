@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 367 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 368 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -11776,3 +11776,36 @@ Karıştırma riski: ⚠️ Asya ginsengi (P. ginseng) ayrı tür, ayrı kayıt,
 
 ### İlginç bilgi
 Çin, kendi ginsengine "ısıtıcı" derken Amerika’nınkine "serinletici" dedi ve üç yüz yıl Appalaş ormanlarından kök ithal etti — yabani Amerikan ginsengi bugün CITES listesinde. Bilim ise ona en sağlam kanıtı beklenmedik yerden verdi: Mayo Clinic’in 364 kanser hastasında ölçtüğü yorgunluk. Aktarda "ginseng" yazan kavanozun hangisi olduğunu sormak gerekir: iki akraba, iki ayrı dosya.
+
+## Karadut (Morus nigra L.)
+
+URL: https://bitkitabani.com/karadut/
+Familya: Moraceae · Bölge: Asya ve Sibirya, Anadolu ve Akdeniz · Kullanılan kısım: Meyvesi; yaprakları; gövde kabuğu
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve karadut şurubu: TİTCK monografı üç kısmı listeliyor; uyarıları: aşırı duyarlılık (monograf Asteraceae alerjisini de sayıyor — dutgil olmadığı için şaşırtıcı, olduğu gibi aktarıyoruz); kan şekerini değiştirebileceğinden cerrahiden iki hafta önce kesilmeli; incir alerjisi olanlar dikkatli (aynı familya); gebelik ve emzirmede önerilmiyor. Etkileşim: oral hipoglisemikler, insülin ve midazolam ile birlikte kullanılmaz. Anadolu’da karadut şurubu ve pekmezi ağız yarası, pamukçuk ve boğaz ağrısı için yüzyıllardır kullanılır — "karadut şurubu" aktarın ve eczanenin ortak ürünü; meyvesi Güneydoğu’da (Antep, Urfa) ve Ege’de yaz meyvesi.
+- İran ve Antik dünya: Karadut Güneybatı Asya (İran, Kafkasya) kökenli; Roma’ya ve Avrupa’ya ipekçilikten önce meyvesi için geldi. Ovidius’un Pyramus ile Thisbe öyküsünde dutun beyaz meyvesi âşıkların kanıyla karaya döner — karadutun Akdeniz mitindeki yeri. İran’da şahtut şurubu Anadolu’dakiyle aynı kullanımda: ağız ve boğaz.
+- Klinik — küçük çalışmalar: TİTCK’nin kaynaklarından biri 2015 İran çalışması: dislipidemili hastalarda karadut meyvesi tüketiminin kan yağları, apolipoproteinler ve CRP üzerine etkisi. 2019 Nutrients derlemesi meyve, yaprak ve kabuğun laboratuvar etkilerini topluyor: antienflamatuvar, antidiyabetik, antihiperlipidemik, melanin baskılayıcı — çoğu hücre ve hayvan.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Karadut şurubu: olgun meyve ezilip süzülür, şekerle kaynatılır; ağız yarasına günde birkaç kez sürülür ya da gargara yapılır — bebek pamukçuğunda eczane ürünü tercih edilmeli. Yaprak çayı: 1–2 g kuru yaprak bir fincan suda. Meyve besin. Cerrahiden iki hafta önce kesilmeli.
+
+### Araştırmalar ne gösteriyor
+Karadutun klinik verisi küçük ve dağınık: 2015 İran çalışması (dislipidemi, meyve), diyabetli ve diyabetsiz kişilerde meyve tüketimi üzerine küçük bir çalışma — ikisi de TİTCK’nin kaynağı, ikisi de tekrarlanmamış. 2019 Nutrients derlemesi geniş bir laboratuvar literatürü topluyor ve "umut vaat eden besin kaynağı" diyor; klinik çalışma istiyor. Ağız yarası ve pamukçuk geleneği için — Anadolu’nun en yaygın karadut kullanımı — hiç klinik çalışma yok. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Kan şekerini değiştirebilir — cerrahiden iki hafta önce kesilmeli; diyabet ilacıyla birlikte hipoglisemi. İncir alerjisi olanlar dikkatli — aynı familya, çapraz tepki. Gebelik ve emzirmede önerilmiyor (meyve besin olarak sorun değil, yaprak ve kabuk için). Meyvenin suyu lekesi kalıcı; yaprak ve gövdenin beyaz özsuyu tahriş edici. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Oral hipoglisemikler ve insülin: TİTCK: birlikte kullanılmaz. Kan şekeri düşürücü etki üst üste biner.
+- Midazolam: TİTCK: birlikte kullanılmaz. Gerekçe monografta açıklanmıyor; kaynağı tüketici veritabanı. CYP3A4 üzerinden sakinleştirici etkiyi artırma olasılığı kuramsal.
+
+### Doğada
+Nerede yetişir: Güneybatı Asya kökenli; Akdeniz ve Ortadoğu’da ekiliyor. Türkiye’de Güneydoğu, Ege ve Akdeniz bahçeleri.
+Toplama mevsimi: Haziran–Temmuz’da koyu mor-siyah, sulu meyveler; taşımaya dayanmaz, yerinde yenir ya da şuruba gider.
+Yöresel adlar: Karadut, şahtut (İran); yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Koyu meyveli beyaz dut çeşitleri (M. alba) karadutla karışır — karadut daha iri, daha ekşi, sapı kısa. Böğürtlen (Rubus) "blackberry" adıyla İngilizcede karışır, ilgisiz.
+
+### İlginç bilgi
+Ovidius’ta âşıkların kanıyla kararan dut, Anadolu’da bebeğin pamukçuğuna sürülen şurup. Beyaz dut yaprağıyla meta-analize girdi; karadut meyvesiyle aktarda kaldı — iki kardeşin iki ayrı bilim dosyası. TİTCK monografındaki Asteraceae alerjisi uyarısı ise bir sır: karadut papatyagil değil. Olduğu gibi aktarıyoruz, nedenini bilmiyoruz.

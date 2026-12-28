@@ -1132,6 +1132,18 @@ DESCRIPTION:Çiçekler Mart–Mayıs’ta açar\; başaklar tam açmadan
 URL:https://bitkitabani.com/karabas/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-karadut@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Karadut toplama mevsimi
+DESCRIPTION:Haziran–Temmuz’da koyu mor-siyah\, sulu meyveler\; taşı
+ maya dayanmaz\, yerinde yenir ya da şuruba gider. https://bitkitabani.co
+ m/karadut/
+URL:https://bitkitabani.com/karadut/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-karahindiba@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260301
