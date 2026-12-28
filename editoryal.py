@@ -633,4 +633,176 @@ Dikkat tam da orada: çemen şeker ve kan sulandırıcı ilaçların etkisini ar
 
 bitkitabani.com/cemen"""),
 
+dict(yayin='2027-01-03', yuva='soru', bitki='okseotu',
+ metin="""Yılbaşında kapıya asılan o yeşil dal, üstünde durduğu ağacın suyunu içiyor.
+
+Ökse otu kendi yaprağıyla fotosentez yapar ama suyunu ve tuzlarını tutunduğu ağaçtan çeker; yarı asalak bir bitkidir.
+
+Adı Anadolu'da bambaşka bir işten geliyor: yapışkan meyvelerinden kuş tutmak için ökse yapılırdı. Romalı yazar Plinius ise Galya druidlerinin meşe üzerindeki ökse otunu altın orakla törenle kestiğini anlatır.
+
+⚠️ Meyveleri ve yüksek dozları zehirlidir, özellikle çocuklar için tehlikelidir. Tansiyonu düşürebilir. Gebelikte ve emzirirken kullanılmamalı.
+
+bitkitabani.com/okseotu""",
+ threads="""Yılbaşında kapıya asılan o yeşil dal, üstünde durduğu ağacın suyunu içiyor.
+
+Ökse otu kendi yaprağıyla fotosentez yapar ama suyunu ve tuzlarını tutunduğu ağaçtan çeker. Yarı asalak.
+
+Adı Anadolu'da kuş tutmaya yarayan yapışkan öksesinden geliyor. Plinius ise Galya druidlerinin meşedeki ökse otunu altın orakla kestiğini anlatır.
+
+⚠️ Meyveleri ve yüksek dozları zehirlidir, özellikle çocuklar için.
+
+bitkitabani.com/okseotu"""),
+
+dict(yayin='2027-01-04', yuva='soru', bitki='akadacayi',
+ metin="""Birbirini hiç görmemiş üç halk, aynı işi dumanla yapıyor.
+
+Anadolu'da ardıç dalı, Orta Asya'da arça, Güney Kaliforniya'da ak adaçayı: ev de beden de dumanla arındırılır. Kumeyaay, Chumash ve Cahuilla halkları için ak adaçayı kutsal bir bitkidir. Demet hâlinde bağlanır, ucu tutuşturulur, alevi söndürülüp tüttürülür.
+
+Son yıllarda o demetler dükkân rafına çıkınca yabandan izinsiz toplama arttı. Yerli topluluklar bitkinin kendi geleneğinden koparılıp satılmasına karşı çıkıyor. Alınacaksa kaynağı sorulmalı, yetiştirme ürün tercih edilmeli.
+
+Kapalı odada dumanı solunum yollarını tahriş eder; astımı olan biri varsa yakılmamalı.
+
+bitkitabani.com/akadacayi""",
+ threads="""Birbirini hiç görmemiş üç halk aynı işi dumanla yapıyor.
+
+Anadolu'da ardıç, Orta Asya'da arça, Güney Kaliforniya'da ak adaçayı: ev de beden de dumanla arındırılır.
+
+Demetler dükkân rafına çıkınca yabandan izinsiz toplama arttı. Yerli topluluklar bitkinin geleneğinden koparılıp satılmasına karşı çıkıyor; alınacaksa kaynağı sorulmalı.
+
+Kapalı odada dumanı solunum yollarını tahriş eder.
+
+bitkitabani.com/akadacayi"""),
+
+dict(yayin='2027-01-11', yuva='soru', bitki='kokboya',
+ metin="""Kök boya yedirilen hayvanların kemikleri pembeleşiyor. 18. yüzyılda kemik büyümesi tam da bu yolla incelendi.
+
+Anadolu halılarının ve kilimlerinin kırmızısı bu kökten gelir. Boya "Türk kırmızısı" adıyla dünyaya yayıldı; 18. yüzyıl Avrupası'nda sırrı çözülmeye çalışılan bir sanayi bilgisiydi.
+
+Amazon'da aynı işi başka bir bitki görür: achiote. Bu sitenin ana rengi de o ortak kırmızı.
+
+Kökün içilmesi önerilmez: lusidin adlı bileşeni genotoksiktir, bu yüzden ilaç olarak kullanılmıyor. İdrarı ve sütü kırmızıya boyar.
+
+bitkitabani.com/kokboya""",
+ threads="""Kök boya yedirilen hayvanların kemikleri pembeleşiyor. 18. yüzyılda kemik büyümesi tam da bu yolla incelendi.
+
+Anadolu halılarının kırmızısı bu kökten gelir; "Türk kırmızısı" adıyla dünyaya yayıldı, Avrupa bir yüzyıl boyunca sırrını çözmeye çalıştı.
+
+Amazon'da aynı işi achiote görür. Bu sitenin ana rengi de o ortak kırmızı.
+
+İçilmesi önerilmez: lusidin genotoksiktir.
+
+bitkitabani.com/kokboya"""),
+
+dict(yayin='2027-01-17', yuva='soru', bitki='banotu',
+ metin="""1516 Alman Bira Saflık Yasası'nın çıkma nedenlerinden birinin bir zehir bitkisi olduğu düşünülüyor.
+
+Banotu biraya katılırdı. Aynı bitki Orta Çağ kayıtlarında "cadı merhemlerinin" bileşeni olarak geçer. Anadolu'da ise tohumu közde yakılıp dumanı diş ağrısı için ağza çekilirdi; buna "diş kurdu düşürmek" denirdi.
+
+Banotu, adamotu ve Amazon'daki toé aynı tropan alkaloitlerini taşır: hiyosiyamin ve skopolamin. Üç ayrı coğrafyada da hem şifa hem büyü bitkisi sayıldılar. Bugün aynı maddeler bulantı, kramp ve göz muayenesi ilaçlarının kaynağı.
+
+⚠️ Bitkinin tamamı zehirlidir. Asıl sorun doz değil, dozun tutturulamaması: alkaloit miktarı bitkiden bitkiye, mevsime ve toplanan kısma göre katlarca değişir. Ağız kuruluğu, ateş, sanrı, çarpıntı ve ölüme yol açabilir; yanlışlıkla toplanıp yenmesiyle zehirlenmeler bildirilmiştir.
+
+bitkitabani.com/banotu""",
+ threads="""1516 Alman Bira Saflık Yasası'nın nedenlerinden birinin bir zehir bitkisi olduğu düşünülüyor.
+
+Banotu biraya katılırdı. Aynı bitki "cadı merhemlerinin" bileşeni olarak geçer; Anadolu'da tohumu diş ağrısı için közde yakılırdı.
+
+Banotu, adamotu ve Amazon'daki toé aynı tropan alkaloitlerini taşır.
+
+⚠️ Bitkinin tamamı zehirlidir; alkaloit miktarı bitkiden bitkiye katlarca değişir, evde güvenli ölçü yoktur.
+
+bitkitabani.com/banotu"""),
+
+dict(yayin='2027-01-06', yuva='ogle', bitki='kantaron',
+ metin="""Depresyonda etkisi en çok çalışılmış bitki, aynı zamanda doğum kontrol hapını işe yaramaz hâle getirebiliyor.
+
+Sarı kantaron. Anadolu'da çiçekleri zeytinyağında güneşte bekletilip yanık, yara ve mide için kırmızı kantaron yağı yapılır. Avrupa'da yaz gündönümüne denk gelen çiçeklenmesi yüzünden kötü ruhları kovan bitki sayılmış, Aziz Yahya Günü'nde toplanırmış.
+
+Kanıt tarafı güçlü: Cochrane derlemesine göre standart ekstreler hafif ve orta depresyonda plaseboya üstün, bazı antidepresanlara yakın etkili. Almanya'da depresyon için ilaç olarak kullanılıyor.
+
+Sorun da tam oradan çıkıyor. Kantaron çok sayıda ilacın etkisini azaltır: doğum kontrol hapı, kan sulandırıcılar, bazı kalp ve organ nakli ilaçları. Antidepresanlarla birlikte serotonin sendromuna yol açabilir. Güneşe duyarlılık yapabilir. TİTCK monografı 18 yaşından küçüklerde ağızdan kullanımını önermiyor; gebelikte ve emzirirken kullanılmamalı.
+
+Düzenli ilaç kullanıyorsanız, kantaron takviyesine başlamadan önce hekiminize ya da eczacınıza danışın.
+
+Kaynaklarıyla: bitkitabani.com/kantaron""",
+ threads="""Depresyonda etkisi en çok çalışılmış bitki, aynı zamanda doğum kontrol hapını işe yaramaz hâle getirebiliyor.
+
+Sarı kantaron. Cochrane derlemesine göre standart ekstreler hafif ve orta depresyonda plaseboya üstün; Almanya'da ilaç olarak kullanılıyor.
+
+Ama çok sayıda ilacın etkisini azaltıyor: doğum kontrol hapı, kan sulandırıcı, bazı kalp ve nakil ilaçları. Antidepresanla serotonin sendromu riski var.
+
+İlaç kullanıyorsanız eczacınıza danışın.
+
+bitkitabani.com/kantaron"""),
+
+dict(yayin='2027-01-08', yuva='ogle', bitki='kediotu',
+ metin="""Kediotu adını kedilerden alıyor: kökün kokusu onları kedi nanesi kadar heyecanlandırır.
+
+İnsanda tam tersi iş görüyor. Anadolu'da kökü uykusuzluk ve sinirlilik için demlenir. Avrupa'da Antik Yunan'dan beri aynı amaçla kullanılıyor; iki dünya savaşında hava saldırılarının yarattığı korkuya karşı verildiği anlatılır.
+
+Kanıt ikiye ayrılıyor. EMA kediotu kökünü hafif sinirsel gerginlik ve uyku sorunlarında iyi yerleşmiş kullanımda tanıyor. Ama uyku çalışmalarının sonuçları karışık: bazıları uykuya dalmada küçük bir iyileşme buluyor, bazıları plasebodan fark bulmuyor.
+
+EMA monografı 0,3–3 g kıyılmış kökü 150 ml kaynar suda veriyor; uyku için yatmadan yarım ila bir saat önce tek doz. 12 yaşından küçüklerde önerilmiyor.
+
+Sabah sersemliği ve baş ağrısı yapabilir, araç kullanmadan önce alınmamalı. Alkol, uyku ilaçları ve yatıştırıcılarla birlikte kullanılmamalı. Nadir karaciğer hasarı vakaları bildirilmiş. Gebelikte ve emzirirken yeterli veri yok.
+
+Uyku ya da sakinleştirici ilaç kullanıyorsanız, kediotu eklemeden önce hekiminize ya da eczacınıza danışın.
+
+Kaynaklarıyla: bitkitabani.com/kediotu""",
+ threads="""Kediotu adını kedilerden alıyor: kökün kokusu onları kedi nanesi kadar heyecanlandırır.
+
+İnsanda tersi iş görüyor. EMA kökü hafif gerginlik ve uyku sorunlarında iyi yerleşmiş kullanımda tanıyor. Ama uyku çalışmaları karışık: bazıları küçük bir iyileşme buluyor, bazıları plasebodan fark bulmuyor.
+
+Sabah sersemliği yapabilir, araç kullanmadan önce alınmamalı. Alkol ve yatıştırıcılarla birlikte kullanılmamalı.
+
+bitkitabani.com/kediotu"""),
+
+dict(yayin='2027-01-13', yuva='ogle', bitki='devedikeni',
+ metin="""Tarlada yabani ot sayılan deve dikeni, Avrupa'da hastanelerde damar yoluyla veriliyor.
+
+Tohumundan saflaştırılan silibinin, ölümcül zehirli mantar zehirlenmesinde kullanılıyor. Bir bitki maddesinin modern acil tıbba girdiği nadir örneklerden.
+
+Bitkinin kendi hikâyesi daha eski. Anadolu'da karaciğer ve sarılık için tohumu öğütülüp yenir, körpe yaprak sapları soyulup yenir. Ortaçağ Avrupası'nda yapraklardaki beyaz damarların Meryem Ana'nın sütünden kaldığına inanılırdı; adı oradan geliyor.
+
+Ağızdan alındığında tablo daha ölçülü: EMA tohumu hafif hazımsızlıkta geleneksel kullanımda tanıyor, karaciğer hastalıklarında kontrollü çalışmaların sonuçları tutarsız. Çayı etken maddeyi az çıkarır; EMA monografı 3–5 g kıyılmış meyveyi 100 ml kaynar suda, yemeklerden önce günde 2–3 kez veriyor.
+
+İshal ve mide şikâyeti yapabilir, papatyagil alerjisi olanlarda alerji yapabilir. Parasetamol, tamoksifen, şeker ilaçları ve bazı başka ilaçlarla etkileşiyor. Gebelikte ve emzirirken kullanılmamalı.
+
+Karaciğer hastalığınız varsa ya da düzenli ilaç kullanıyorsanız, tedavinizi değiştirmeden önce hekiminize ya da eczacınıza danışın.
+
+Kaynaklarıyla: bitkitabani.com/devedikeni""",
+ threads="""Tarlada yabani ot sayılan deve dikeni, Avrupa'da hastanelerde damar yoluyla veriliyor.
+
+Tohumundan saflaştırılan silibinin, ölümcül mantar zehirlenmesinde kullanılıyor.
+
+Ağızdan alındığında tablo daha ölçülü: EMA hafif hazımsızlıkta geleneksel kullanımda tanıyor, karaciğer hastalıklarında sonuçlar tutarsız.
+
+Parasetamol, tamoksifen ve şeker ilaçlarıyla etkileşiyor.
+
+İlaç kullanıyorsanız eczacınıza danışın.
+
+bitkitabani.com/devedikeni"""),
+
+dict(yayin='2027-01-15', yuva='ogle', bitki='maca',
+ metin="""Bir bitkiye dünya talebi binince ne oluyor? 2010'larda Çin'de maca modası patladı: Peru'dan yasa dışı tohum ve kök çıkışı arttı, yerel fiyatlar önce katlandı, sonra çöktü.
+
+Maca, Peru'nun Junín platosunda 4.000 metrenin üzerinde, başka ürünlerin zor tutunduğu yerde yetişen bir yumru. Kurutulup kaynatılır, un ya da içecek yapılır; doğurganlık ve güç için yenir, İnka askerlerine verildiği anlatılır. Gelenekte çiğ yenmez.
+
+Kanıt, iddialardan çok daha küçük: küçük klinik çalışmalarda cinsel istek ve menopoz belirtilerinde hafif iyileşme görülmüş, çalışmaların bir kısmı üretici destekli.
+
+Güvenlik notu uzun. TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmaz. Hipertansiyonda kullanılmaz. Kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla, doğum kontrol haplarıyla etkileşir. 12 yaşından küçüklerde, gebelikte ve emzirirken önerilmiyor.
+
+Takviye olarak düşünüyorsanız önce hekiminize ya da eczacınıza danışın.
+
+Kaynaklarıyla: bitkitabani.com/maca""",
+ threads="""Bir bitkiye dünya talebi binince ne oluyor? 2010'larda Çin'de maca modası patladı: Peru'dan yasa dışı kök çıkışı arttı, yerel fiyatlar önce katlandı, sonra çöktü.
+
+4.000 metrede yetişen bir yumru; doğurganlık ve güç için yenir. Kanıt iddiadan küçük: küçük çalışmalarda hafif etki, bir kısmı üretici destekli.
+
+TİTCK tiroit ve hormona bağlı hastalıklarda kullanılmamasını yazıyor.
+
+Önce eczacınıza danışın.
+
+bitkitabani.com/maca"""),
+
 ]
