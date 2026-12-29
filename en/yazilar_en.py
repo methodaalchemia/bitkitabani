@@ -2,6 +2,103 @@
 # Keys are the Turkish slugs; sources and plant lists come from yazilar.py. Plant links are written {id}.
 
 Y_EN = {
+'otun-en-guclu-oldugu-gun-hidirellez-duanwu-zielna': {
+'slug': 'the-day-herbs-are-strongest-hidirellez-duanwu-zielna',
+'baslik': 'The day herbs are at their strongest: Hıdırellez, Duanwu, Zielna',
+'aciklama': 'At Hıdırellez forty kinds of herbs are boiled and nettle is hung on the door. In China the same thing is done on the fifth day of the fifth '
+            'month, in Poland on 15 August. Three festivals, three herb traditions: which plants are gathered, what is done, what has changed. With sources.',
+'giris': 'The belief that herbs gathered on one single day of the year are stronger than on any other is recorded in three traditions that never knew '
+         'each other: Hıdırellez on 6 May in Anatolia, Duanwu on the fifth day of the fifth lunar month in China, Zielna on 15 August in Poland. This '
+         'article reports from field studies which plants are gathered on that day in each of the three, what is done with them and what has changed '
+         'today. None of it recommends a use; what is described is recorded tradition.',
+'bolumler': [
+ ('Hıdırellez: forty kinds of herbs, nettle on the door',
+  ['Hıdırellez (Hıdrellez) is celebrated on 6 May; in the old Julian calendar it falls on 23 April, the same date as the day of Saint George in '
+   'Eastern Christianity [1]. The old folk calendar splits the year in two with this day: the 186 days from 6 May to 8 November are the “days of '
+   'Hızır”, that is, summer [1]. This article follows not the festival itself but its plants.',
+   'The most widespread plant of the day is the rose ({gul} on this site): wishes are written on paper and left at the foot of a rose bush [1][2]. But the records do not '
+   'end with the rose. Wild flowers are boiled; drinking the water is believed to heal illnesses [1]. Anatolian collections also give a number: '
+   'forty kinds of plants are gathered from the countryside and boiled, and the water is drunk or used for washing [2]. Going out to the fields '
+   'before sunrise and rubbing the dew on the herbs and flowers onto the face is also among the things done for health [2].',
+   'Gathered {isirgan} appears in two separate roles. People strike one another on the back with it; this is believed to bring health and '
+   'youth. The same herb is hung on the door against the evil eye and illness [2]. In interviews with twenty people in the Talas district of '
+   'Kayseri, both hanging nettle on the door and washing with the water of gathered plants were still being described [3]. Among the Turks of '
+   'Macedonia the striking is done with branches of poplar, willow and lemon balm; doors and windows are decorated with green branches, and green '
+   'branches are burned in the yard and jumped over [4].',
+   'On that day the plant is also used for divination: a {labada} leaf picked in the evening is left on a bush, and if it has wilted by morning it '
+   'is read as a sign that there will be a funeral in the house that year [2]. Around Safranbolu and Karabük the mulberry tree is believed to come '
+   'into leaf on that day; the saying goes, “until the mulberry dresses, no one undresses” [2].',
+   'Two points have to be left as the sources leave them. First: none of the studies we read lists which plants the forty are. Second: the same '
+   'collection also records that on that day no harm is done to anything green, and no leaf or branch is picked [2]. The custom of gathering and '
+   'the ban on picking stand on the same page; the source does not separate which holds where.']),
+ ('Duanwu: the market held on the fifth day of the fifth month',
+  ['Duanwu, the Dragon Boat Festival, falls on the fifth day of the fifth month of the Chinese lunar calendar; across the country zongzi is eaten, '
+   'realgar wine is drunk and boat races are held [5]. In the minority regions of southern China, a herb market is also held for that day.',
+   'In Jianghua county of Hunan, the market of the Yao people was counted in 2016 and 2017: 306 plant species from 113 families at 269 stalls [5]. '
+   'Local people regard the festival as the birthday of the “Medicinal Lord” and believe that it is the day on which plants are most effective. '
+   'The most frequent thing done with the plants in the market is not drinking but washing: the medicinal bath is recorded as the most common form '
+   'of use [5].',
+   'In south-western Guizhou, at two markets in the Buyi and Miao autonomous prefecture, 107 vendors and buyers were interviewed in 2019 and 2020; '
+   '141 species were recorded [6]. Here the fifth month is regarded as a “bad month”; people cleanse themselves with herbs to keep illness away. '
+   'Going to the market and breathing in the smell of the herbs is believed to protect a person from illness for a year. The market opens three '
+   'days before the festival and is at its busiest on the day itself [6].',
+   'The two most cited plants are Chinese mugwort (Artemisia argyi) and {egirkoku} (Acorus calamus). Both are hung on the door: they are said to '
+   'drive away evil and illness, and their scent is said to repel mosquitoes [6]. Chinese mugwort is a relative of the {pelin} record on this site '
+   'but a separate species; the record of one does not transfer to the other. Of the plants recorded, 30.5 per cent are used in baths [6].',
+   'A third study, of the market of the Chuanqing people in Nayong county of Guizhou, notes that in China herbs gathered at this festival are '
+   'regarded as being of higher quality than those gathered at other times [7].']),
+ ('Zielna: the bouquet blessed in church',
+  ['In Poland 15 August, the feast of the Assumption of Mary, is popularly called Zielna or Matka Boża Zielna, and it is the day of the year on '
+   'which the most plants are blessed [8]. The bouquet is taken to church, blessed and brought home.',
+   'In the south-east of the country, around Krosno and Jasło, 174 bouquets were photographed and a questionnaire was answered by 133 people with a '
+   'mean age of 69; 193 taxa were identified in total [8]. The bouquets in the photographs held 7.6 species on average. The most frequent were '
+   '{dereotu}, St John’s wort species (Hypericum), {gilaburu}, tansy (Tanacetum vulgare) and {bugday}; further down the list come apple, dahlia, '
+   '{aycicegi}, {yulaf} and {hashas} [8].',
+   'The blessed bouquet does its work for a whole year. Forty-three per cent of respondents said they gave it to cows: for a few days after '
+   'calving, an infusion of the whole bouquet is given to help expel the afterbirth. Twenty-one per cent said they hung it on a wall or in '
+   'buildings for protection against evil, and sometimes used it for smudging. Human health stands at 11 per cent: infusions of St John’s wort and '
+   'mint, and a blessed apple for a sore throat. The bouquet is left among the cabbages against caterpillars, the grain in it is scattered on the '
+   'field at the first sowing, and it is placed under the head of the dead. It is not thrown away; when its work is done it is burned [8].',
+   'In June, the wreaths blessed on the eighth day of the feast of Corpus Christi do the same work more plainly. In the study of 245 wreaths the '
+   'most frequent use was hanging: on the house, the door, the barn; 47 reports against misfortune, 35 against thunder and hail. The wreath is '
+   'burned during a storm and the house is fumigated; animals are fumigated when they fall ill and when they first go out to pasture in spring, '
+   'people for a sore throat, children for “fright” [9]. The author regards these wreaths as the last relic of a medieval custom tied to the summer '
+   'solstice, but presents this not as a proven result but as a hypothesis [9].',
+   'The tradition is not confined to Poland: in Western Ukraine the Hutsuls of Bukovina use 28 plant taxa and the people of Roztochya 58 in seven '
+   'religious festivals; most of them, again, as bouquets [10].']),
+ ('The shared language of the three days: door, water, smoke',
+  ['Set side by side, three shared gestures appear. A herb is hung on the door: nettle in Anatolia, Chinese mugwort and sweet flag in Guizhou, a '
+   'blessed wreath in Poland. People wash with the water of the plant: the water of the forty herbs at Hıdırellez, the bath that is the most common '
+   'use of the market in Jianghua. A herb is burned: smoke against storm and illness in Poland, the fire of green branches that is jumped over in '
+   'Macedonia.',
+   'In all three the reason comes not from the plant itself but from the day: the day Hızır and İlyas meet, the birthday of the Medicinal Lord, the '
+   'blessing in church. What the sources record is a belief, not a measurement; these studies do not measure whether a plant gathered on that day '
+   'differs from one gathered on other days.',
+   'One more thing has to be written plainly: in this search we did not come across a study that compares these three traditions with one another. '
+   'Each source describes only its own region; it is this article that sets them side by side. Similarity does not show a common origin. All it '
+   'shows is that, as the season turns, the same three ways are used to protect the house, the body and the animal: door, water, smoke.']),
+ ('The day stays, the plant changes',
+  ['Around Kraków, between 1894 and 1899 Seweryn Udziela made a herbarium of the bouquets blessed in thirteen places and recorded more than a '
+   'hundred species. In 2009, 482 bouquets were photographed in the same places: 233 taxa, nine species per bouquet on average. Only half of the '
+   'species on Udziela’s list were still being blessed; the share of ornamental plants had risen and the share of wild plants had fallen [11].',
+   'In the south-east, when people were asked about plants that are no longer blessed, opium poppy was named most often; the reason was that its '
+   'cultivation was banned in the 1990s. It is followed by {aynisefa}; wormwood, elecampane, sage, flax and hemp are also among those that have '
+   'dropped out of the bouquet [8]. Their place is taken by garden flowers such as dahlia, zinnia and phlox; the author concludes that many '
+   'bouquets now consist of ornamental plants with no link to folk medicine [8].',
+   'In China the change comes from the opposite direction: the plant is not dropping out of the bouquet, it is being drawn out of the wild. At the '
+   'Guizhou markets common herbs sell for 2–12 yuan a kilo; those above 100 yuan a kilo include Paris polyphylla, Gastrodia elata and Dendrobium '
+   'species. The authors say that wild plants are being over-collected and note that price can give away an endangered species [6]. In Nayong 90 '
+   'per cent of the material sold comes from the wild; nine species are in China’s database of rare and endangered plants. The knowledge is '
+   'concentrated among older men, and the young are leaving for the cities [7].',
+   'At Hıdırellez what has changed is what arrives alongside the plant. A study published in 2025 examined twelve images selected from Hıdırellez '
+   'posts on Instagram [12]: on a {defne} leaf, 520 is written for money and 777 for luck; a wish written with a green pen is buried under the rose '
+   'bush, one written with a red pen is hung on a rose branch. According to the authors, the belief has spread that a wish will come true not '
+   'through the help of Hızır but through stars, numbers and symbols; in some circles these practices have turned into a source of income [12].',
+   'In all three places the day remains where it was. In Poland the bouquet still goes to church, but in it the garden flower is taking the place '
+   'of the medicinal herb. In Guizhou the market is still held, but species that need protection are sold at the stalls. In Anatolia the wish is '
+   'still placed at the foot of the rose bush; as for the names of the forty herbs, none of the sources we read lists them.']),
+],
+},
 'bir-ad-kac-bitki-halk-adlari-ve-tur-karisikligi': {
 'slug': 'one-name-how-many-plants-folk-names-and-species-confusion',
 'baslik': 'One name, how many plants? Why folk names and species do not line up',

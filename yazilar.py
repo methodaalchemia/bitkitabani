@@ -3,6 +3,124 @@
 
 YAZILAR = [
 {
+'slug': 'otun-en-guclu-oldugu-gun-hidirellez-duanwu-zielna',
+'tarih': '2026-12-29',
+'baslik': 'Otun en güçlü olduğu gün: Hıdırellez, Duanwu, Zielna',
+'aciklama': 'Hıdırellez’de kırk çeşit ot kaynatılır, kapıya ısırgan asılır. Çin’de aynı iş beşinci ayın beşinci günü, Polonya’da 15 Ağustos’ta yapılır. '
+            'Üç bayram, üç ot geleneği: hangi bitkiler toplanır, ne yapılır, bugün ne değişti. Kaynaklarıyla.',
+'giris': 'Yılın tek bir gününde toplanan otun öbür günlerdekinden güçlü olduğu inancı, birbirini tanımayan üç gelenekte kayıtlı: Anadolu’da 6 Mayıs '
+         'Hıdırellez, Çin’de ay takviminin beşinci ayının beşinci günü Duanwu, Polonya’da 15 Ağustos Zielna. Bu yazı üçünde de o gün hangi bitkilerin '
+         'toplandığını, onlarla ne yapıldığını ve bugün neyin değiştiğini saha çalışmalarından aktarıyor. Hiçbirinde bir kullanım önerilmiyor; '
+         'anlatılan, kaydedilmiş gelenektir.',
+'bolumler': [
+ ('Hıdırellez: kırk çeşit ot, kapıda ısırgan',
+  ['Hıdırellez (Hıdrellez) 6 Mayıs’ta kutlanır; eski Jülyen takviminde 23 Nisan’a denk gelir ve Doğu Hristiyanlığındaki Aziz Yorgi günüyle aynı '
+   'tarihtir [1]. Eski halk takvimi yılı bu günle ikiye böler: 6 Mayıs’tan 8 Kasım’a kadar süren 186 gün “Hızır günleri”, yani yazdır [1]. '
+   'Bu yazı bayramın kendisini değil, bitkilerini izliyor.',
+   'O günün en yaygın bitkisi {gul}: dilekler kâğıda yazılıp gül fidanının dibine bırakılır [1][2]. Ama kayıtlar gülde bitmiyor. Kır çiçekleri '
+   'kaynatılır; suyunun içilmesinin hastalıklara şifa verdiğine inanılır [1]. Anadolu derlemelerinde sayı da verilir: kırdan kırk çeşit bitki '
+   'toplanır, kaynatılır, suyu içilir ya da o suyla yıkanılır [2]. Güneş doğmadan kıra çıkıp otların ve çiçeklerin üzerindeki çiyi yüze sürmek de '
+   'sağlık için yapılanlar arasındadır [2].',
+   'Toplanan {isirgan} iki ayrı işte görünür. İnsanlar onunla birbirinin sırtına vurur; bunun sağlık ve gençlik getireceğine inanılır. Aynı ot '
+   'kötü göze ve hastalığa karşı kapıya asılır [2]. Kayseri’nin Talas ilçesinde yirmi kişiyle yapılan görüşmelerde kapıya ısırgan asmak da, '
+   'toplanan bitkilerin suyuyla yıkanmak da hâlâ anlatılıyordu [3]. Makedonya Türklerinde vurma işi kavak, söğüt ve oğulotu dallarıyla yapılır; '
+   'kapı ve pencereler yeşil dallarla süslenir, avluda yeşil dal yakılıp üzerinden atlanır [4].',
+   'Bitki o gün fal için de kullanılır: akşam koparılan {labada} yaprağı bir çalının üstüne bırakılır, sabah solmuşsa o yıl evden cenaze '
+   'çıkacağına yorulur [2]. Safranbolu ve Karabük çevresinde dut ağacının o gün yapraklandığına inanılır; “dut giyinmeden kul soyunmaz” denir [2].',
+   'İki noktayı kaynakların bıraktığı gibi bırakmak gerekiyor. Birincisi: kırk bitkinin hangileri olduğunu okuduğumuz çalışmaların hiçbiri '
+   'saymıyor. İkincisi: aynı derleme, o gün yeşile zarar verilmediğini, yaprak ve dal koparılmadığını da kaydeder [2]. Toplama âdeti ile '
+   'koparma yasağı aynı sayfada duruyor; hangisinin nerede geçerli olduğunu kaynak ayırmıyor.']),
+ ('Duanwu: beşinci ayın beşinci günü kurulan pazar',
+  ['Duanwu, Türkçedeki adıyla Ejderha Kayığı Bayramı, Çin ay takviminin beşinci ayının beşinci gününe düşer; ülke genelinde zongzi yenir, '
+   'realgar şarabı içilir, kayık yarışları yapılır [5]. Güney Çin’in azınlık bölgelerinde ise o gün için ot pazarı kurulur.',
+   'Hunan’ın Jianghua ilçesinde Yao halkının pazarı 2016 ve 2017’de sayıldı: 269 tezgâhta 113 familyadan 306 bitki türü [5]. Yöre halkı bayramı '
+   '“İlaç Efendisi”nin doğum günü sayar ve bitkilerin en etkili olduğu günün o gün olduğuna inanır. Pazardaki bitkilerle en sık yapılan şey '
+   'içmek değil, yıkanmaktır: şifalı banyo en yaygın kullanım biçimi olarak kaydedilmiş [5].',
+   'Guizhou’nun güneybatısında, Buyi ve Miao özerk bölgesindeki iki pazarda 2019 ve 2020’de 107 satıcı ve alıcıyla görüşüldü; 141 tür '
+   'kaydedildi [6]. Burada beşinci ay “kötü ay” sayılır; insanlar hastalığı uzak tutmak için otla arınır. Pazara gidip ot kokusunu solumanın '
+   'insanı bir yıl hastalıktan koruduğuna inanılır. Pazar bayramdan üç gün önce açılır, bayram günü en kalabalık hâlini alır [6].',
+   'En çok anılan iki bitki Çin pelini (Artemisia argyi) ile {egirkoku} (Acorus calamus). İkisi de kapıya asılır: kötülüğü ve hastalığı kovduğu, '
+   'kokusunun sivrisineği uzaklaştırdığı söylenir [6]. Çin pelini, bu sitedeki {pelin} kaydının akrabasıdır ama ayrı bir türdür; birinin kaydı '
+   'öbürüne taşınmaz. Kaydedilen bitkilerin yüzde 30,5’i banyoda kullanılıyor [6].',
+   'Guizhou’nun Nayong ilçesinde Chuanqing halkının pazarını inceleyen üçüncü bir çalışma, Çin’de bu bayramda toplanan otların başka zaman '
+   'toplananlardan daha nitelikli sayıldığını not eder [7].']),
+ ('Zielna: kilisede kutsanan demet',
+  ['Polonya’da 15 Ağustos, Meryem’in göğe alınışı yortusu, halk arasında Zielna ya da Matka Boża Zielna adını taşır ve yılın en çok bitki '
+   'kutsanan günüdür [8]. Demet kiliseye götürülür, kutsanır, eve getirilir.',
+   'Ülkenin güneydoğusunda, Krosno ve Jasło çevresinde 174 demet fotoğraflandı, yaş ortalaması 69 olan 133 kişiyle anket yapıldı; toplam 193 '
+   'takson belirlendi [8]. Fotoğraflardaki demetlerde ortalama 7,6 tür vardı. En sık görülenler {dereotu}, kantaron türleri (Hypericum), '
+   '{gilaburu}, solucan otu (Tanacetum vulgare) ve {bugday}; listenin devamında elma, yıldız çiçeği, {aycicegi}, {yulaf} ve {hashas} geliyor [8].',
+   'Kutsanmış demet bir yıl boyunca iş görür. Ankete katılanların yüzde 43’ü onu ineklere verdiğini söyledi: buzağılamadan sonraki birkaç gün, '
+   'sonun atılmasına yardım etsin diye bütün demetin demlemesi içirilir. Yüzde 21’i kötülükten korunmak için duvara ya da yapılara astığını, '
+   'kimi zaman tütsü yaptığını anlattı. İnsan sağlığı yüzde 11’de kalıyor: kantaron ve nane demlemesi, boğaz ağrısına kutsanmış elma. Demet '
+   'lahanaların arasına tırtıla karşı bırakılır, içindeki tahıl ilk ekimde tarlaya serpilir, ölünün başının altına konur. Atılmaz; işi bitince '
+   'yakılır [8].',
+   'Haziranda, Corpus Christi yortusunun sekizinci gününde kutsanan çelenkler aynı işi daha açık yapar. 245 çelenkle yapılan çalışmada en sık '
+   'kullanım asmaktı: eve, kapıya, ahıra; 47 kayıt uğursuzluğa, 35 kayıt yıldırıma ve doluya karşı. Çelenk fırtınada yakılıp ev tütsülenir; '
+   'hayvanlar hastalandığında ve baharda ilk kez otlağa çıkarken, insanlar boğaz ağrısında, çocuklar “korku”da tütsülenir [9]. Yazar bu '
+   'çelenkleri yaz gündönümüne bağlı bir Orta Çağ âdetinin son kalıntısı sayıyor, ama bunu kanıtlanmış bir sonuç olarak değil, bir varsayım '
+   'olarak sunuyor [9].',
+   'Gelenek Polonya’yla sınırlı değil: Batı Ukrayna’da Bukovina Hutsulları yedi dinî bayramda 28, Roztochya halkı 58 bitki taksonu kullanıyor; '
+   'çoğu yine demet olarak [10].']),
+ ('Üç günün ortak dili: kapı, su, duman',
+  ['Yan yana konunca üç ortak hareket görünüyor. Kapıya ot asılır: Anadolu’da ısırgan, Guizhou’da Çin pelini ile eğir kökü, Polonya’da kutsanmış '
+   'çelenk. Bitkinin suyuyla yıkanılır: Hıdırellez’de kırk otun suyu, Jianghua’da pazarın en yaygın kullanımı olan banyo. Ot yakılır: Polonya’da '
+   'fırtınaya ve hastalığa karşı tütsü, Makedonya’da üzerinden atlanan yeşil dal ateşi.',
+   'Üçünde de gerekçe bitkinin kendisinden değil, günden gelir: Hızır ile İlyas’ın buluştuğu gün, İlaç Efendisi’nin doğum günü, kilisedeki '
+   'kutsama. Kaynakların kaydettiği şey bir inançtır, bir ölçüm değil; bu çalışmalar o gün toplanan bitkinin öbür günlerdekinden farklı olup '
+   'olmadığını ölçmüyor.',
+   'Bir şeyi daha açık yazmak gerekiyor: bu üç geleneği birbiriyle karşılaştıran bir çalışmaya bu taramada rastlamadık. Her kaynak yalnız kendi '
+   'yöresini anlatıyor; onları yan yana koyan bu yazıdır. Benzerlik ortak bir kökeni göstermez. Gösterdiği tek şey, mevsim dönerken evi, bedeni '
+   've hayvanı korumak için aynı üç yola başvurulduğudur: kapı, su, duman.']),
+ ('Gün duruyor, bitki değişiyor',
+  ['Kraków çevresinde Seweryn Udziela 1894–1899 arasında on üç yerde kutsanan demetlerin herbaryumunu çıkarmış, yüzden fazla tür kaydetmişti. '
+   '2009’da aynı yerlerde 482 demet fotoğraflandı: 233 takson, demet başına ortalama dokuz tür. Udziela’nın listesindeki türlerin ancak yarısı '
+   'hâlâ kutsanıyordu; süs bitkilerinin payı artmış, yabani bitkilerin payı düşmüştü [11].',
+   'Güneydoğuda artık kutsanmayan bitkiler sorulduğunda en çok haşhaş anıldı; sebep ekiminin 1990’larda yasaklanmasıydı. Onu {aynisefa} izliyor; '
+   'pelin, andız, adaçayı, keten ve kenevir de demetten düşenler arasında [8]. Yerlerini dalya, zinya, floks gibi bahçe çiçekleri alıyor; yazar '
+   'birçok demetin artık halk hekimliğiyle bağı olmayan süs bitkilerinden oluştuğu sonucuna varıyor [8].',
+   'Çin’de değişim ters yönden geliyor: bitki demetten düşmüyor, doğadan çekiliyor. Guizhou pazarlarında yaygın otların kilosu 2–12 yuan; kilosu '
+   '100 yuanı aşanlar arasında Paris polyphylla, Gastrodia elata ve Dendrobium türleri var. Yazarlar yabani bitkilerin aşırı toplandığını söylüyor '
+   've fiyatın, tehlike altındaki türü ele verebileceğini belirtiyor [6]. Nayong’da satılan malzemenin yüzde 90’ı yabandan geliyor; dokuz tür '
+   'Çin’in nadir ve tehlike altındaki bitkiler veritabanında. Bilgi yaşlı erkeklerde toplanmış, gençler kente gidiyor [7].',
+   'Hıdırellez’de değişen, bitkinin yanına gelenler. 2025’te yayımlanan bir çalışma Instagram’daki Hıdırellez paylaşımlarından seçilmiş on iki '
+   'görseli inceledi [12]: {defne} yaprağına para için 520, şans için 777 yazılıyor; yeşil kalemle yazılan dilek gül ağacının altına gömülüyor, '
+   'kırmızı kalemle yazılan gül dalına asılıyor. Yazarlara göre dileğin Hızır’ın yardımıyla değil yıldızlar, sayılar ve semboller aracılığıyla '
+   'gerçekleşeceği inancı yaygınlaşmış; bu uygulamalar bazı çevrelerde kazanç kapısına dönmüş [12].',
+   'Üç yerde de gün yerinde duruyor. Polonya’da demet hâlâ kiliseye gidiyor, ama içinde şifalı otun yerini bahçe çiçeği alıyor. Guizhou’da pazar '
+   'hâlâ kuruluyor, ama tezgâhta korunması gereken türler satılıyor. Anadolu’da dilek hâlâ gül ağacının dibine konuyor; kırk otun adını ise '
+   'okuduğumuz kaynakların hiçbiri saymıyor.']),
+],
+'kaynaklar': [
+ ['Ocak, A. Y. (1998). Hıdrellez. TDV İslâm Ansiklopedisi (C. 17, ss. 313–315). Türkiye Diyanet Vakfı.',
+  'https://islamansiklopedisi.org.tr/hidrellez'],
+ ['Turan, F. A. (2008). Anadolu’daki Hıdırellez kutlamalarına dair inanmalar, ritüeller, yasaklar ve yaptırımlar. Gazi Türkiyat, 1(2), 101–111.',
+  'https://dergipark.org.tr/tr/pub/gaziturkiyat/article/90211'],
+ ['Derdiyok, R., & Eyibinci, F. (2024). Hıdırellez geleneği. International Journal of Humanities and Education, 10(23), 363–376.',
+  'https://dergipark.org.tr/tr/download/article-file/3968977'],
+ ['Erol Çalışkan, Ş. S. (2015). Türklerde Hıdrellez inancı: Makedonya örneği. International Journal of Science Culture and Sport, Special Issue 3, 380–392.',
+  'https://doi.org/10.14486/IJSCS303'],
+ ['Luo, B., Liu, Y., Liu, B., Liu, S., Zhang, B., Zhang, L., Lin, C., Liu, Y., Kennelly, E. J., Guo, Z., & Long, C. (2018). Yao herbal medicinal market during the Dragon Boat Festival in Jianghua County, China. Journal of Ethnobiology and Ethnomedicine, 14, 61.',
+  'https://doi.org/10.1186/s13002-018-0260-5'],
+ ['Gu, W., Hao, X., Wang, Z., Zhang, J., Huang, L., & Pei, S. (2020). Ethnobotanical study on medicinal plants from the Dragon Boat Festival herbal markets of Qianxinan, southwestern Guizhou, China. Plant Diversity, 42(6), 427–433.',
+  'https://doi.org/10.1016/j.pld.2020.12.010'],
+ ['Wang, Q., Zhao, L., Gao, C., Zhao, J., Ren, Z., Shen, Y., Yao, R., & Yin, H. (2021). Ethnobotanical study on herbal market at the Dragon Boat Festival of Chuanqing people in China. Journal of Ethnobiology and Ethnomedicine, 17.',
+  'https://doi.org/10.1186/s13002-021-00447-y'],
+ ['Łuczaj, Ł. (2011). Herbal bouquets blessed on Assumption Day in south-eastern Poland: Freelisting versus photographic inventory. Ethnobotany Research and Applications, 9, 1–25.',
+  'https://ethnobotanyjournal.org/index.php/era/article/view/452'],
+ ['Łuczaj, Ł. J. (2012). A relic of medieval folklore: Corpus Christi Octave herbal wreaths in Poland and their relationship with the local pharmacopoeia. Journal of Ethnopharmacology, 142, 228–240.',
+  'https://doi.org/10.1016/j.jep.2012.04.049'],
+ ['Stryamets, N., Fontefrancesco, M. F., Mattalia, G., Prakofjewa, J., Pieroni, A., Kalle, R., Stryamets, G., & Sõukand, R. (2021). Just beautiful green herbs: Use of plants in cultural practices in Bukovina and Roztochya, Western Ukraine. Journal of Ethnobiology and Ethnomedicine, 17.',
+  'https://doi.org/10.1186/s13002-021-00439-y'],
+ ['Łuczaj, Ł. (2011). Changes in Assumption Day herbal bouquets in Poland: A nineteenth century study revisited. Economic Botany, 65, 66–75.',
+  'https://doi.org/10.1007/s12231-011-9148-1'],
+ ['Yücetürk, S., & Kardaş, C. (2025). Hıdırellez ritüellerinin modern spiritüel uygulamalarla buluşması. Turkish Academic Research Review, 10(4), 951–963.',
+  'https://doi.org/10.30622/tarr.1826853'],
+],
+'bitkiler': ['gul', 'isirgan', 'labada', 'egirkoku', 'pelin', 'dereotu', 'gilaburu', 'bugday', 'aycicegi', 'yulaf', 'hashas', 'aynisefa', 'defne'],
+'semboller': [],
+},
+{
 'slug': 'bir-ad-kac-bitki-halk-adlari-ve-tur-karisikligi',
 'tarih': '2026-12-04',
 'baslik': 'Bir ad, kaç bitki? Halk adları ile türler neden tutmuyor',
