@@ -33,12 +33,12 @@ KAYNAK = re.compile(r'resmî liste|resmi liste|monograf|endikasyon|^Bugün|EMA|D
                     r'Avrupa Birliği|Birleşik Krallık düzenleme|FDA', re.I)
 
 VOC = ['Anadolu', 'Türkiye', 'Avrupa', 'Asya', 'Amazon', 'And', 'Kuzey Amerika',
-       'Güney Amerika', 'Afrika', 'Okyanusya', 'Antik Yunan', 'Antik Akdeniz',
+       'Güney Amerika', 'Amerika', 'Afrika', 'Okyanusya', 'Antik Yunan', 'Antik Akdeniz',
        'Antik Mısır', 'Roma', 'Osmanlı', 'Çin', 'Hint', 'Hindistan', 'İran',
        'Japonya', 'Kore', 'Tibet', 'Meksika', 'Peru', 'Ekvador', 'Brezilya',
        'Avustralya', 'Karayipler', 'Mezoamerika', 'Akdeniz', 'Balkanlar',
        'Kafkasya', 'Sibirya', 'Orta Doğu', 'Arap', 'Endonezya', 'Himalaya',
-       'Mağrip', 'Etiyopya', 'Shipibo', 'Asháninka', 'Mazatek', 'Navajo',
+       'Mağrip', 'Etiyopya', 'Ortadoğu', 'Macaristan', 'Küba', 'Shipibo', 'Asháninka', 'Mazatek', 'Navajo',
        'Lakota', 'Maya', 'Aztek', 'İnka', 'Quechua', 'Göbekli Tepe',
        'Mezopotamya', 'Bereketli Hilal', 'Ayurveda', 'Unani', 'Hipokrat',
        'Dioskorides', 'Karadeniz', 'Ege', 'İngiltere', 'Britanya', 'İskoçya',

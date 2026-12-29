@@ -90,6 +90,19 @@ def _imza():
     dışa aktarımı besleyen modüllerin kendisi; `tools/` betikleri içe
     aktarılmadığı için dışarıda. Gereksiz BAYAT ucuz (dışa aktarımı yeniden
     koşarsın); kaçırılan bayatlık pahalı — gözcü yüksek sesle yanılsın.
+
+    29 Aralık 2026, BEŞİNCİ kez — ve ilk kez sebep dosya değil. `karadut`
+    (yayın 28 Aralık) ile `mazi` (29 Aralık) canlıya çıktı, katalog 367'de
+    kaldı, imza değişmedi, `disa_taze` "taze" dedi. Hiçbir dosya değişmemişti:
+    kuyruk TARİH KAPILI, `build` yalnız `yayin <= bugün` olanları yayımlıyor.
+    Yani yayımlanan kayıt kümesi takvimle büyüyor ve bir içerik özeti
+    takvimi göremez.
+
+    Ders: girdinin baytlarını özetlemek yetmiyor, ÇIKTININ kendisi de imzaya
+    girmeli. İmzaya artık `build.P`'nin kayıt kümesi de katılıyor — sayı ve
+    kimliklerin özeti. Kapı tarihle açıldığında imza kendiliğinden değişir.
+    Tarih kapısı burada yeniden yazılmıyor; `build`in kendisine soruluyor —
+    koşulu ikinci bir yerde taklit etmek bu hata sınıfının kaynağı.
     """
     h = hashlib.sha256()
     yollar = set(_kaynaklar())
@@ -99,6 +112,19 @@ def _imza():
         if os.path.exists(yol):
             h.update(ad.encode('utf-8'))
             h.update(open(yol, 'rb').read())
+    # Yayımlanan kayıt kümesi: tarih kapısı açıldığında dosyalar değişmeden
+    # de imza değişsin diye.
+    try:
+        import build
+        kimlikler = sorted(q['id'] for q in build.P)
+        h.update(b'\x00kayit-kumesi\x00')
+        h.update(str(len(kimlikler)).encode('utf-8'))
+        h.update('\n'.join(kimlikler).encode('utf-8'))
+    except Exception as e:
+        # Küme alınamazsa imza eksik kalmasın: hata da imzaya girer, böylece
+        # sessizce eski hesaba düşmek yerine BAYAT görünür.
+        h.update(b'\x00kayit-kumesi-alinamadi\x00')
+        h.update(repr(e).encode('utf-8'))
     return h.hexdigest()[:16]
 
 
