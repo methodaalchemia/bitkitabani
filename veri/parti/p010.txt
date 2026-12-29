@@ -1,4 +1,9 @@
 # id | Latince ad | önerilen Türkçe ad | bölge | kategori
+# 29 Aralık 2026 — yedi kayıt yazıldı (kuyruk/a010b.py). salkimsogut BEKLETİLDİ:
+# kardeş tür ölçütü (beceri 3. adım). Kendi monografı ve klinik literatürü yok
+# (EMA Salicis cortex S. babylonica'yı adıyla saymıyor), okunabilen kaynaklarda
+# adı konmuş kültürde adı konmuş bir kullanım bulunamadı. Karar Eda'da: söğüt
+# kaydında paragraf mı, kendi kaydı mı. Düşerse sıradaki Asya adayı alınır.
 agackavunu | Citrus medica | Ağaç kavunu | asya | besin,ritual
 mandalina | Citrus reticulata | Mandalina | asya | besin,sifa
 pamuk | Gossypium herbaceum | Pamuk | asya | sifa
