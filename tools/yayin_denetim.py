@@ -515,6 +515,44 @@ def kanit_gelenek_kontrol(p, uyari):
                  % (p['id'], ' | '.join(bilinmeyen) or '—'))
 
 
+def ad_alani_kontrol(p, hata):
+    """Tek tür olduğu hâlde kabul edilen adı boş kayıt.
+
+    29 Aralık 2026. Parti 010 kapıda yakalandı: yedi kaydın yedisi de tek tür
+    (`Datura metel L.`, `Gossypium herbaceum L.`, `Elwendia persica (Boiss.)
+    Pimenov & Kljuykov`…) ama `ad_veri.ADLAR` hiç güncellenmediği için
+    `kabul_edilen_ad` boş geliyordu. Bütün kapı denetimleri temiz geçti —
+    1728 sayfa, kırık bağlantı yok, bu aracın kendisi 0 hata 0 uyarı.
+
+    Neden sessiz kaldığı önemli: `ad_duzeyi` 20 Aralık'ta (#104) bilerek
+    `kabul_edilen_ad`dan türetilir yapıldı — o zamanki hata buydu ve doğru
+    düzeltmeydi. Ama yan etkisi şu: **adı eksik bir tür kaydı, bilerek cins
+    düzeyinde yazılmış bir kayıttan ayırt edilemez.** Katalog o yedi kayıt
+    için "bilerek boş" diyor; oysa unutulmuş. Çoklu/cins 39 → 46 çıkıyor ve
+    veri seti kendi hakkında yanlış bir şey söylüyor.
+
+    Boş tarih ile bozuk tarih arasındaki farkın aynısı: eksik alan sessiz
+    kalırsa doğru görünür. Bu yüzden UYARI değil HATA.
+
+    Ölçüt kaydın kendi `la` alanı: tek binom + otör taşıyorsa tür kaydıdır ve
+    kabul edilen adı olmalıdır. Virgül, `spp.`, `×` ya da cins adı taşıyan
+    kayıtlar bu kolun dışında — onlarda boşluk gerçekten bilerektir.
+    """
+    la = str(p.get('la') or '').strip()
+    if not la or p.get('kabul_ad'):
+        return
+    if ',' in la or ' spp' in la or '×' in la or ' x ' in la:
+        return                      # çoklu takson — boşluk bilerek
+    parca = la.replace('(syn.', ' ').split()
+    if len(parca) < 3:
+        return                      # cins düzeyi ya da otörsüz: başka kolun işi
+    if parca[1].rstrip('.') in ('var', 'subsp', 'ssp', 'f', 'subvar'):
+        return
+    hata.append(
+        f'tek tür ({la}) ama kabul_edilen_ad boş — ad_veri.ADLAR güncellenmemiş '
+        f'olabilir; ad_taslak.py → ad_powo_tamamla.py → ONAY → ad_veri_yaz.py')
+
+
 def etiket_kontrol(p, hata, uyari):
     """Güvence veren etiket + koşula bağlı açık yasak = uyarı.
 
@@ -575,6 +613,7 @@ def main(idler):
         tutarlilik_kontrol(p, hata, uyari)
         etiket_kontrol(p, hata, uyari)
         kanit_gelenek_kontrol(p, uyari)
+        ad_alani_kontrol(p, hata)
     for u in uyari: print('UYARI  ', u)
     for h in hata: print('HATA   ', h)
     atlanan = list(dict.fromkeys(ATLANDI))   # kayıt başına yinelenmesin
