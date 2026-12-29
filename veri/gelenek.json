@@ -30,6 +30,12 @@
   "Anadolu",
   "Antik Akdeniz"
  ],
+ "agackavunu": [
+  "Yahudilik",
+  "Yunanistan",
+  "İran",
+  "Hindistan"
+ ],
  "aguaymanto": [
   "And",
   "Türkiye"
@@ -368,6 +374,9 @@
  "dagcayistachys": [
   "Geleneksel İran tıbbında"
  ],
+ "dagkimyonu": [
+  "İran"
+ ],
  "dagnanesi": [
   "Doğu Anadolu"
  ],
@@ -380,6 +389,11 @@
   "Ege ve Akdeniz",
   "Toroslar",
   "İtalya"
+ ],
+ "dari": [
+  "Çin",
+  "Afrika",
+  "Asya"
  ],
  "daryaprakliokaliptus": [],
  "defne": [
@@ -635,6 +649,9 @@
   "Avrupa",
   "Türkiye",
   "Anadolu"
+ ],
+ "hinttatulasi": [
+  "Çin"
  ],
  "hintyagi": [
   "Avrupa",
@@ -986,6 +1003,9 @@
  "mahonya": [
   "Britanya Kolumbiyası"
  ],
+ "mandalina": [
+  "Çin"
+ ],
  "manyok": [
   "Tropik Amerika, Afrika ve Asya",
   "Afrika",
@@ -1120,6 +1140,12 @@
  ],
  "palosanto": [
   "And"
+ ],
+ "pamuk": [
+  "Amerika Birleşik Devletleri",
+  "Afrika",
+  "Levant",
+  "Hindistan"
  ],
  "papatya": [
   "Anadolu",
@@ -1457,6 +1483,10 @@
  "yarpuz": [
   "Anadolu",
   "Avrupa ve Latin Amerika"
+ ],
+ "yasemin": [
+  "Ürdün",
+  "Sri Lanka"
  ],
  "yenidunya": [
   "Çin",
