@@ -24,6 +24,7 @@ COZUM_GUNU = '2026-12-17'      # 73 adın WCVP'den çözüldüğü gün
 POWO_GUNU = '2026-12-18'       # POWO sayfasından tek tek doğrulananlar
 POWO_GUNU2 = '2026-12-20'      # 19-20 Aralık'ta gelen iki yeni kayıt
 POWO_GUNU3 = '2026-12-26'      # 21-26 Aralık'ta gelen altı yeni kayıt
+POWO_GUNU4 = '2026-12-29'      # 27-29 Aralık'ta gelen üç yeni kayıt
 KIMLIK_GUNU = '2026-12-08'     # powo_kimlik.json'un son güncellendiği gün
 
 # Tek tek karara bağlanan kayıtlar. Beşlinin son öğesi OTORİTE: boşsa POWO.
@@ -87,6 +88,14 @@ ELLE = {
     'hiltit': ('Ferula assa-foetida', 'L.', '', POWO_GUNU3),
     'sahilcami': ('Pinus pinaster', 'Aiton', '', POWO_GUNU3),
     'angelika': ('Angelica archangelica', 'L.', '', POWO_GUNU3),
+    # 27-29 Aralık'ta günde bir kayıt girdi — akış açığının üçüncü tekrarı.
+    # Üçü de POWO'ya tek tek soruldu, üçü de kabul edilen ad, sinonimi yok.
+    #   Panax quinquefolius L. urn:lsid:ipni.org:names:300467-2
+    #   Morus nigra L.         urn:lsid:ipni.org:names:854688-1
+    #   Thuja occidentalis L.  urn:lsid:ipni.org:names:263956-1
+    'amerikanginsengi': ('Panax quinquefolius', 'L.', '', POWO_GUNU4),
+    'karadut': ('Morus nigra', 'L.', '', POWO_GUNU4),
+    'mazi': ('Thuja occidentalis', 'L.', '', POWO_GUNU4),
 }
 
 
