@@ -1289,6 +1289,19 @@
   "w": 960,
   "w500": 500
  },
+ "dari": {
+  "artist": "Ephramac",
+  "auto": true,
+  "b1280": "Panicum miliaceum Botanical Garden Zurich.jpg",
+  "file": "Panicum miliaceum Botanical Garden Zurich.jpg",
+  "h": 1440,
+  "h500": 750,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panicum_miliaceum_Botanical_Garden_Zurich.jpg",
+  "w": 960,
+  "w500": 500
+ },
  "daryaprakliokaliptus": {
   "artist": "Tom Field",
   "auto": false,
@@ -3360,6 +3373,19 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Mahonia_aquifolium_in_Aveyron_(2).jpg",
+  "w": 960,
+  "w500": 500
+ },
+ "mandalina": {
+  "artist": "Jebulon",
+  "auto": true,
+  "b1280": "Mandarinier Gortyne.jpg",
+  "file": "Mandarinier Gortyne.jpg",
+  "h": 1110,
+  "h500": 578,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Mandarinier_Gortyne.jpg",
   "w": 960,
   "w500": 500
  },
