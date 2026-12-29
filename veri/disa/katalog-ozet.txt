@@ -4,7 +4,7 @@ toplam kayıt (katalog): 369
 toplam satır (dosya)  : 369
 kolon                 : 30
 
-kaynak hesabı imzası  : bf3a116ef71528b3
+kaynak hesabı imzası  : 3a3b51727e9328d4
 
 alan doluluk:
   kayit_no                    369/369  %100.0
