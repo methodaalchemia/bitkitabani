@@ -805,4 +805,27 @@ TİTCK tiroit ve hormona bağlı hastalıklarda kullanılmamasını yazıyor.
 
 bitkitabani.com/maca"""),
 
+
+dict(yayin='2027-01-01', yuva='ogle', bitki='defne',
+ metin="""Antik oyunlarda galiplerin başına konan defne tacı, çorbaya attığınız yaprağın ağacından.
+
+Defne, Apollon'un kutsal ağacı sayılırdı. Delphi kâhinlerinin defne yaprağı çiğnediği anlatılır; Pythia oyunlarında galiplere defne tacı verilirdi. Antakya'nın Harbiye semtinin antik adı da Daphne — Apollon tapınağı ve defne korularıyla ünlüydü.
+
+Aynı ağaç Hatay'da bambaşka bir iş görüyor: meyvesinin yağı zeytinyağıyla karıştırılıp defne sabunu yapılıyor. Yaprağı yemeklere atılır, kurusu dolaplara konur, yağı romatizma ağrısına sürülür.
+
+Bilim tarafı ölçülü: yaprağın uçucu yağı laboratuvarda antimikrobiyal etki gösteriyor, ama insan çalışması çok az.
+
+Küçük bir mutfak notu: kuru yaprak bütün hâlde yutulursa boğazda takılabilir, yemekten önce çıkarmakta fayda var.
+
+Kaynaklarıyla: bitkitabani.com/defne""",
+ threads="""Antik oyunlarda galiplerin başına konan defne tacı, çorbaya attığınız yaprağın ağacından.
+
+Defne Apollon'un kutsal ağacıydı; Delphi kâhinlerinin yaprağını çiğnediği anlatılır. Antakya'da Harbiye'nin antik adı da Daphne.
+
+Aynı ağaç Hatay'da sabun oluyor: meyvesinin yağı zeytinyağıyla karıştırılır.
+
+Yaprağın uçucu yağı laboratuvarda antimikrobiyal etki gösteriyor ama insan çalışması çok az.
+
+bitkitabani.com/defne"""),
+
 ]
