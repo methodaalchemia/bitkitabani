@@ -2244,7 +2244,7 @@ Q = [
               'analitik ölçüm için yeterli olmadığını ve yöntemin '
               'yalnız hızlı tarama için kullanılabileceğini '
               'bildirir.',
-        kanit='geleneksel',
+        kanit='sinirli',
         guv='dusuk',
         guvNot='Meyve bir gıdadır ve Avustralya’nın kuzeyinde '
                'geleneksel olarak yenir; bugün ticari olarak '

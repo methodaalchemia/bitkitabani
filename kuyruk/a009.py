@@ -612,7 +612,7 @@ Q = [
               'topluca gözden geçirir; **cins düzeyinde bir '
               'derlemedir ve bulguları tek tek türlere ait '
               'değildir.**',
-        kanit='geleneksel',
+        kanit='sinirli',
         guv='yuksek',
         etk=[
             ['Karaciğere yük bindiren ilaçlar',
