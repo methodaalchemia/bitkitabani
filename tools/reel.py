@@ -26,6 +26,16 @@ GAP = 0.28   # cümleler arası sessizlik (sn)
 #   3. görsel 5 saniyede bir değişiyordu
 # Üçü birden değişiyor. Tarih kapısı, birleştirme zamanlamasından bağımsız
 # olsun diye: 31 Aralık başlık testi ölçümü eski formatla bitsin.
+#
+# ⚠️ AMA bir değişiklik TARİH KAPISININ DIŞINDA ve bilerek öyle bırakıldı:
+# cümle seçimi (`script`) artık kancaya ve "Dikkat etmesi gerekenler"
+# cümlesine yer AYIRIYOR, kırpmayı gövdeden yapıyor. Bu, 1 Ocak'ı beklemez.
+# Sebebi kapıda ölçüldü (29 Aralık, Teknik): eski bütçe uyarı cümlesini
+# sessizce düşürüyordu — uyarı taşıyan kayıt **51/376 idi, 374/376 oldu**;
+# 323 kayıt kazandı, hiçbiri kaybetmedi. Güvenlik metninin kelime bütçesine
+# kurban gitmesi bir format tercihi değil, kusurdur; tarih kapısının arkasında
+# bekletilmez. Kapıya giren başlık "1 Ocak tarih kapısıyla" diyordu ve bu
+# yönüyle yanlıştı; düzeltildi.
 YENI_GUN = datetime.date(2027, 1, 1)
 XF_YENI = 0.18       # hızlı kesmede 0.45'lik geçiş karenin dörtte birini yiyor
 BEAT = 1.8           # hedef görsel değişim aralığı (sn)
