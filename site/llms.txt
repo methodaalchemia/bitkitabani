@@ -339,9 +339,9 @@ Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 - [Limon mersini (Backhousia citriodora F.Muell.)](https://bitkitabani.com/limonmersini/): Dikkat, kanıt: geleneksel
 - [Anason mersini (Syzygium anisatum (Vickery) Craven & Biffin)](https://bitkitabani.com/anasonmersini/): Dikkat, kanıt: geleneksel
 - [Dağ biberi (Tasmannia lanceolata (Poir.) A.C.Sm.)](https://bitkitabani.com/dagbiberi/): Dikkat, kanıt: geleneksel
-- [Kakadu eriği (Terminalia ferdinandiana Exell)](https://bitkitabani.com/kakaduerigi/): Güvenlik notuna bakın, kanıt: geleneksel
+- [Kakadu eriği (Terminalia ferdinandiana Exell)](https://bitkitabani.com/kakaduerigi/): Güvenlik notuna bakın, kanıt: sınırlı
 - [Acı yavşan (Teucrium polium L.)](https://bitkitabani.com/aciyavsan/): Yüksek risk, kanıt: sınırlı
-- [Kısamahmut otu (Teucrium chamaedrys L.)](https://bitkitabani.com/kisamahmutotu/): Yüksek risk, kanıt: geleneksel
+- [Kısamahmut otu (Teucrium chamaedrys L.)](https://bitkitabani.com/kisamahmutotu/): Yüksek risk, kanıt: sınırlı
 - [Dağ çayı (tüylü) (Stachys lavandulifolia Vahl)](https://bitkitabani.com/dagcayistachys/): Dikkat, kanıt: geleneksel
 - [Çalba (Phlomis grandiflora H.S.Thomps.)](https://bitkitabani.com/calba/): Dikkat, kanıt: geleneksel
 - [Misk adaçayı (Salvia sclarea L.)](https://bitkitabani.com/miskadacayi/): Dikkat, kanıt: sınırlı

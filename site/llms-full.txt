@@ -10448,7 +10448,7 @@ Adında "biber" geçer, tadı da biberi andırır, ama biberle akraba değildir:
 
 URL: https://bitkitabani.com/kakaduerigi/
 Familya: Combretaceae · Bölge: Okyanusya · Kullanılan kısım: Meyve (taze, dondurulmuş ya da toz hâlinde)
-Bilimsel kanıt: Geleneksel · Güvenlik: Güvenlik notuna bakın
+Bilimsel kanıt: Sınırlı · Güvenlik: Güvenlik notuna bakın
 
 ### Geleneksel kullanım
 - Besin olarak — C vitamini bakımından zengin bir meyve: Meat Science’ta 2023’te yayımlanan çalışma meyve tozunun bileşimini ölçmüştür: toplam fenol içeriği kuru ağırlıkta 100 gram başına 13,9 gram gallik asit eşdeğeri, C vitamini ise L-askorbik asit olarak 12,05 gram ve dehidroaskorbik asit olarak 0,5 gramdır. Molecules dergisinde aynı yıl yayımlanan çalışma meyve tozunu işlevsel gıda bileşeni olarak değerlendirir ve türün Avustralya’ya özgü olduğunu, yüksek C vitamini ve güçlü antioksidan özellikleriyle ilgi gördüğünü yazar.
@@ -10509,7 +10509,7 @@ Aynı bitkinin hem şeker düşürücü diye içilmesi hem karaciğeri bozması 
 
 URL: https://bitkitabani.com/kisamahmutotu/
 Familya: Lamiaceae · Bölge: Anadolu ve Akdeniz, Avrupa · Kullanılan kısım: Çiçekli dallar ve yaprak — **kullanımı kısıtlanmış bir drogdur**
-Bilimsel kanıt: Geleneksel · Güvenlik: Yüksek risk
+Bilimsel kanıt: Sınırlı · Güvenlik: Yüksek risk
 
 ### Geleneksel kullanım
 - İçki ve baharat olarak — tarihsel kullanım: Biomolecules dergisinde 2021’de yayımlanan Piccolella çalışması, bitkinin baharat olarak ve vermut ile başka likörlerin yapımında şaraba aromasını vermek için kullanıldığını yazar.
