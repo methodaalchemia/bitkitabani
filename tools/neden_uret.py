@@ -76,6 +76,20 @@ def _en_yukle():
     return EN
 
 
+def _gelenek():
+    """id -> onaylanmış gelenek listesi. Yoksa boş sözlük: cümle eski
+    biçimde kurulur, yani onay turu koşmamış depoda davranış değişmez."""
+    import json
+    try:
+        with open(os.path.join(KOK, 'veri', 'gelenek.json'), encoding='utf-8') as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+GELENEK = _gelenek()
+
+
 def _basliklar(kul):
     out, gor = [], set()
     for h, _t in kul or []:
@@ -93,6 +107,16 @@ def cumle(p, kaynak_sayisi, monograf, en_kayit=None):
     # Başlıklar serbest metin ve çoğu "Bölge — endikasyon" biçiminde; tire
     # öncesi kısım alınıyor. Başlık olduğu gibi aktarılıyor, bir dağarcığa
     # çevrilmiyor: çeviri, kaydın söylemediğini söyletme yolu.
+    #
+    # 29 Aralık 2026 — kusur ve düzeltmesi. Bu liste "Amazon; Bugün; Mutfak"
+    # gibi çıkıyordu ve alan dahil etme ölçütü (adı konmuş bir gelenek) diye
+    # okunuyordu: "Bugün" ve "Mutfak" gelenek değil. Başlığı olduğu gibi
+    # aktarmak doğruydu; yanlış olan onu gelenek listesi gibi sunmaktı.
+    # Artık denetlenmiş gelenek listesi ayrı bir cümlede veriliyor
+    # (veri/gelenek.json, `tools/gelenek_al.py` ile onay turundan gelir),
+    # ham başlıklar ise olduğu gibi duruyor. Gelenek bulunmayan kayıtta
+    # cümle bunu açıkça yazar — sessiz kalmak, ölçütün sağlandığı izlenimi
+    # verir.
     basliklar = _basliklar(kul)
     if not basliklar:
         return '', ''
@@ -103,11 +127,22 @@ def cumle(p, kaynak_sayisi, monograf, en_kayit=None):
                                                          'evidence level not stated'))
     mon_tr = f', {monograf} monografı dâhil' if monograf else ''
     mon_en = f', including the {monograf} monograph' if monograf else ''
-    tr = (f'Kayıtlı kullanım bölümleri: {liste}. '
+    gel = GELENEK.get(p['id'])
+    if gel is None:          # onay turundan geçmemiş kayıt
+        gel_tr = gel_en = ''
+    elif gel:
+        gel_tr = f'Belgelenen gelenek: {"; ".join(gel)}. '
+        gel_en = f'Documented tradition: {"; ".join(gel)}. '
+    else:
+        gel_tr = ('Adı konmuş bir gelenek kaydı yok; kayıt laboratuvar ve '
+                  'klinik literatüre dayanıyor. ')
+        gel_en = ('No named tradition is recorded; this record rests on '
+                  'laboratory and clinical literature. ')
+    tr = (f'{gel_tr}Kayıtlı kullanım bölümleri: {liste}. '
           f'{kaynak_sayisi} atıf verilebilir kaynak{mon_tr}. Kanıt: {kanit_tr}.')
     # İngilizce kayıt yoksa İngilizce cümle de yazılmaz — Türkçe başlıkla
     # İngilizce cümle kurmaktansa boş bırakmak doğru.
-    en = (f'Documented use sections: {liste_en}. '
+    en = (f'{gel_en}Documented use sections: {liste_en}. '
           f'{kaynak_sayisi} citable source{"s" if kaynak_sayisi > 1 else ""}{mon_en}. '
           f'Evidence: {kanit_en}.') if liste_en else ''
     return tr, en
