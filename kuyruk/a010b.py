@@ -1,8 +1,8 @@
 # Parti 010 — Asya (veri/parti/p010.txt), 29 Aralık 2026.
 # kuyruk/a010.py 4 Aralık'ta tek kayıtlık 4004 istisnası (peygamber çiçeği)
 # için kullanıldığından partinin kayıtları bu dosyada. Sekiz adaydan YEDİSİ
-# yazıldı; salkım söğüt (Salix babylonica) kardeş tür ölçütünde bekletildi —
-# gerekçe PR gövdesinde ve claude/hat-kayit.md'de.
+# yazıldı; salkım söğüt (Salix babylonica) kardeş tür ölçütünde düştü ve
+# Eda'nın 29 Aralık kararıyla `sogut` kaydında (kuyruk/k2.py) paragraf oldu.
 #
 # Yordam: bitki-kaydi-partisi becerisi + claude/kayit-yazma-global-bitkiler.md.
 # Sekiz adayın sekizi için de:
