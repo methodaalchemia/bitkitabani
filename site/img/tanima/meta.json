@@ -3790,5 +3790,31 @@
  "peygambercicegi:kuru": "yok",
  "mashua:cizim": "yok",
  "mashua:cicek": "yok",
- "mashua:kuru": "yok"
+ "mashua:kuru": "yok",
+ "agackavunu:cizim": "yok",
+ "agackavunu:cicek": "yok",
+ "agackavunu:kuru": "yok",
+ "mandalina:cizim": "yok",
+ "mandalina:cicek": "yok",
+ "mandalina:kuru": "yok",
+ "pamuk:cizim": "yok",
+ "pamuk:cicek": "yok",
+ "pamuk:kuru": "yok",
+ "dagkimyonu:cizim": "yok",
+ "dagkimyonu:cicek": "yok",
+ "dagkimyonu:kuru": "yok",
+ "yasemin:cizim": "yok",
+ "yasemin:cicek": {
+  "file": "Jessamine (Jasminum Officinale), from the Flowers series for Old Judge Cigarettes MET DP822039.jpg",
+  "artist": "Goodwin &amp; Company / Geo. S. Harris and Sons",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jessamine_%28Jasminum_Officinale%29%2C_from_the_Flowers_series_for_Old_Judge_Cigarettes_MET_DP822039.jpg"
+ },
+ "yasemin:kuru": "yok",
+ "hinttatulasi:cizim": "yok",
+ "hinttatulasi:cicek": "yok",
+ "hinttatulasi:kuru": "yok",
+ "dari:cizim": "yok",
+ "dari:cicek": "yok",
+ "dari:kuru": "yok"
 }

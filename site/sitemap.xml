@@ -44,6 +44,7 @@
   <url><loc>https://bitkitabani.com/familya/malvaceae/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bitkitabani.com/familya/moraceae/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bitkitabani.com/familya/myrtaceae/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://bitkitabani.com/familya/oleaceae/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bitkitabani.com/familya/papaveraceae/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bitkitabani.com/familya/pedaliaceae/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bitkitabani.com/familya/piperaceae/</loc><lastmod>2026-12-26</lastmod></url>
@@ -428,6 +429,13 @@
   <url><loc>https://bitkitabani.com/amerikanginsengi/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://bitkitabani.com/img/amerikanginsengi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/karadut/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://bitkitabani.com/img/karadut-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/mazi/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://bitkitabani.com/img/mazi-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/agackavunu/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://bitkitabani.com/img/agackavunu-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/mandalina/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://bitkitabani.com/pamuk/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://bitkitabani.com/img/pamuk-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/dagkimyonu/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://bitkitabani.com/yasemin/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://bitkitabani.com/img/yasemin-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/hinttatulasi/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://bitkitabani.com/dari/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bitkitabani.com/rehber/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bitkitabani.com/blog/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bitkitabani.com/kavram/</loc><lastmod>2026-12-26</lastmod></url>
@@ -886,6 +894,7 @@
   <url><loc>https://bitkitabani.com/en/aciyonca/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/aciyonca-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/adacayi/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/adacayi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/adamotu/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/adamotu-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/en/agackavunu/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://bitkitabani.com/img/agackavunu-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/aguaymanto/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/aguaymanto-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/ahududuyapragi/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/ahududuyapragi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/ajosacha/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/ajosacha-1280.jpg</image:loc></image:image></url>
@@ -1148,9 +1157,11 @@
   <url><loc>https://bitkitabani.com/en/dagbiberi/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/dagbiberi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/dagcayi/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/dagcayi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/dagcayistachys/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/dagcayistachys-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/en/dagkimyonu/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bitkitabani.com/en/dagnanesi/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://bitkitabani.com/en/dagreyhani/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/dagreyhani-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/dagsateri/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/dagsateri-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/en/dari/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bitkitabani.com/en/daryaprakliokaliptus/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/daryaprakliokaliptus-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/defne/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/defne-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/demirdikeni/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/demirdikeni-1280.jpg</image:loc></image:image></url>
@@ -1231,6 +1242,7 @@
   <url><loc>https://bitkitabani.com/en/hibiskus/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/hibiskus-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/hiltit/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/hiltit-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/hindiba/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/hindiba-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/en/hinttatulasi/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bitkitabani.com/en/hintyagi/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/hintyagi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/hodan/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/hodan-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/huacatay/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/huacatay-1280.jpg</image:loc></image:image></url>
@@ -1319,6 +1331,7 @@
   <url><loc>https://bitkitabani.com/en/maca/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/maca-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/mahlep/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/mahlep-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/mahonya/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/mahonya-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/en/mandalina/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://bitkitabani.com/en/manyok/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/manyok-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/mapacho/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/mapacho-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/mashua/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/mashua-1280.jpg</image:loc></image:image></url>
@@ -1353,6 +1366,7 @@
   <url><loc>https://bitkitabani.com/en/ormangulu/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/ormangulu-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/paico/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/paico-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/palosanto/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/palosanto-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/en/pamuk/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://bitkitabani.com/img/pamuk-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/papatya/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/papatya-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/papaya/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/papaya-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/pasiflora/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/pasiflora-1280.jpg</image:loc></image:image></url>
@@ -1673,6 +1687,7 @@
   <url><loc>https://bitkitabani.com/en/yakiotu/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/yakiotu-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/yalanciakasya/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/yalanciakasya-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/yarpuz/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/yarpuz-1280.jpg</image:loc></image:image></url>
+  <url><loc>https://bitkitabani.com/en/yasemin/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://bitkitabani.com/img/yasemin-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/yenidunya/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/yenidunya-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/yerbademi/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/yerbademi-1280.jpg</image:loc></image:image></url>
   <url><loc>https://bitkitabani.com/en/yerfistigi/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://bitkitabani.com/img/yerfistigi-1280.jpg</image:loc></image:image></url>
