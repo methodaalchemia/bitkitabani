@@ -110,6 +110,37 @@ def sade(t):
     return t.translate(_KESME)
 
 
+def _adlar_yukle():
+    """`ad_veri.ADLAR` — kabul edilen adın ASIL kaynağı.
+
+    🔴 29 Aralık 2026, aynı gün ikinci kez. `ad_alani_kontrol` ilk sürümünde
+    `p.get('kabul_ad')` okuyordu. O anahtarı `build.py` `setdefault` ile
+    ekliyor; `kayitlar()` ise `data.json` + `kuyruk.Q` okuyup yalnız `refs.py`
+    ile zenginleştiriyor, `ad_veri`yi hiç karıştırmıyor. Sonuç: alan yalnız
+    eski `data.json` kayıtlarında görünüyor, **bütün kuyruk kayıtlarında boş**.
+    Kol Parti 010'un yedisinde doğru ateş etti ama sebebi doğru değildi; adlar
+    yazıldıktan sonra da ateş etmeye devam etti.
+
+    Sınamam bunu kaçırdı çünkü örneklemdeki sekiz tür kaydının sekizi de
+    `data.json`dandı. Ders: bir kolu sınarken örneklem **her iki kaynaktan** da
+    kayıt içermeli.
+
+    Bu, 17 Aralık'ta bu dosyanın kendi başına gelen hatanın aynısı ve uyarısı
+    `kayitlar()`ın hemen altında yazılı: *denetim, kaydın TAŞIMADIĞI bir alanı
+    okuyordu.* Uyarının iki satır altında tekrarlandı.
+    """
+    try:
+        sys.path.insert(0, KOK)
+        import ad_veri
+        return ad_veri.ADLAR
+    except Exception as hata_:
+        print(f'⚠ ad_veri okunamadı ({hata_}); ad kolu eksik koşacak')
+        return {}
+
+
+_ADLAR = _adlar_yukle()
+
+
 def kayitlar():
     import kuyruk as K
     d = json.load(open(os.path.join(KOK, 'data.json'), encoding='utf-8'))
@@ -539,7 +570,7 @@ def ad_alani_kontrol(p, hata):
     kayıtlar bu kolun dışında — onlarda boşluk gerçekten bilerektir.
     """
     la = str(p.get('la') or '').strip()
-    if not la or p.get('kabul_ad'):
+    if not la or p.get('kabul_ad') or _ADLAR.get(p['id']):
         return
     if ',' in la or ' spp' in la or '×' in la or ' x ' in la:
         return                      # çoklu takson — boşluk bilerek
