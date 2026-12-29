@@ -24,6 +24,7 @@ COZUM_GUNU = '2026-12-17'      # 73 adın WCVP'den çözüldüğü gün
 POWO_GUNU = '2026-12-18'       # POWO sayfasından tek tek doğrulananlar
 POWO_GUNU2 = '2026-12-20'      # 19-20 Aralık'ta gelen iki yeni kayıt
 POWO_GUNU3 = '2026-12-26'      # 21-26 Aralık'ta gelen altı yeni kayıt
+POWO_GUNU4 = '2026-12-29'      # Parti 010 · hinttatulasi
 KIMLIK_GUNU = '2026-12-08'     # powo_kimlik.json'un son güncellendiği gün
 
 # Tek tek karara bağlanan kayıtlar. Beşlinin son öğesi OTORİTE: boşsa POWO.
@@ -87,6 +88,12 @@ ELLE = {
     'hiltit': ('Ferula assa-foetida', 'L.', '', POWO_GUNU3),
     'sahilcami': ('Pinus pinaster', 'Aiton', '', POWO_GUNU3),
     'angelika': ('Angelica archangelica', 'L.', '', POWO_GUNU3),
+    # Parti 010 · hinttatulasi — ad-belirsiz.csv'de iki aday vardı ve otör
+    # ayırmıyordu (ikisi de 'Datura metel L.'): biri [Illegitimate], biri
+    # [Accepted]. Belirsizlik WCVP'nin yerel kopyasındaydı; POWO'nun canlı
+    # sorgusu tek bir kayıt döndürüyor ve o kabul edilen:
+    #   Datura metel L. urn:lsid:ipni.org:names:314739-2  accepted
+    'hinttatulasi': ('Datura metel', 'L.', '', POWO_GUNU4),
 }
 
 
