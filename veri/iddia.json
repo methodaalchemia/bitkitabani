@@ -1,1 +1,1649 @@
-{}
+{
+ "acibiber": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ayrıca ülser, mide iltihabı ve kronik bağırsak iltihabında kaçınılmasını, bitki tozu ve ekstresinin solunmamasını istiyor; eldiven lateksine alerjisi olanlarda çapraz aşırı duyarlılık nedeniyle kullanımını önermiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "aciyonca": [
+  {
+   "alan": "guvNot",
+   "cumle": "Aktif mide ya da oniki parmak bağırsağı ülseri olanlar kullanmamalı — hem AB hem TİTCK monografı bunu yazıyor ve gerekçe doğrudan: bitki acı tadıyla mide salgısını uyararak çalışıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı kanama riski nedeniyle planlanmış ameliyatlardan iki hafta önce bırakılmasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "adacayi": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı 18 yaşından küçüklerde kullanılmasını önermiyor; kan şekerini düşürdüğü için şeker ilacı kullananlarda ilaç dozunun yeniden ayarlanması gerekir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "ahududuyapragi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Bu, bu kayıttaki en önemli cümle, çünkü bitkinin en yaygın kullanımı tam da gebelikte: AB monografı yeterli veri olmadığı için önermiyor, TİTCK monografı ise doğrudan \"kullanılmamalıdır\" diyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ayrıca bitkinin östrojen gibi etki gösterebileceğini yazıyor ve bu nedenle meme, rahim ve yumurtalık kanseri, endometriyozis ya da rahim miyomu olanların kullanmaması gerektiğini belirtiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "akgunluk": [
+  {
+   "alan": "guvNot",
+   "cumle": "NCCIH’ye göre ağızdan kullanım muhtemelen güvenlidir; çalışmalarda günde 1.000 mg’a kadar dozlar 6 aya kadar kullanılmıştır.",
+   "kaynak": [
+    "nccih"
+   ]
+  }
+ ],
+ "alic": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ameliyattan iki hafta önce bırakılmasını yazıyor; yüksek miktarda kullanıldığında uyuşukluk, aritmi, titreme, nefes darlığı ve tansiyon düşüklüğü yapabilir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "aloe": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken kullanılmamasını, 12 yaşından küçüklerde kullanılmamasını yazıyor; böbrek bozukluğu olanlar olası elektrolit dengesizliğine karşı dikkatli olmalı.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "altinkok": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "altinmuhur": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı böbrek rahatsızlığında ve midede akut iltihap varken kullanılmamasını; hipertansiyon, glokom, diyabet ve kalp hastalarının kullanmadan önce hekime danışmasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "ananaspapatyasi": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA’nın tıbbi papatya monografı, papatyagillere aşırı duyarlılığı olanlarda kullanımı kontrendike sayar; bu uyarı yakın akraba olan bu tür için de akılda tutulmalıdır.",
+   "kaynak": [
+    "ema:final-european-union-herbal-monograph-matricaria"
+   ]
+  }
+ ],
+ "anasonmersini": [
+  {
+   "alan": "guvNot",
+   "cumle": "Anetolün kendisi için bir toksikoloji değerlendirmesi vardır: FAO/WHO Gıda Katkı Maddeleri Ortak Uzman Komitesi (JECFA) 51. toplantısında trans-anetolü yeniden değerlendirmiş (WHO Food Additives Series 42, 1999) ve sıçanlarda karaciğer toksisitesini uç nokta alarak 0–2 mg/kg vücut ağırlığı günlük kabul edilebilir alım (ADI) belirlemiştir; bu değer 90 günlük sıçan çalışmasındaki 300 mg/kg/gün gözlenebilir etkisiz düzeyine 200 kat güvenlik etkeni uygulanarak bulunmuştur.",
+   "kaynak": [
+    "inchem:v042je02-htm"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Karanfil (*Syzygium aromaticum*) için yazılmış monograf ve kısıtlamalar bu türe ait değildir: Avrupa İlaç Ajansı’nın *Caryophylli floris aetheroleum* monografı yalnız karanfili kapsar.",
+   "kaynak": [
+    "ema:caryophylli-floris-aetheroleum"
+   ]
+  }
+ ],
+ "arnika": [
+  {
+   "alan": "guvNot",
+   "cumle": "Ağız yoluyla kullanımdan kaçınılmalı — TİTCK monografı bunu açıkça yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Kontakt dermatite sebep olabilir; TİTCK bunu üç ayrı kaynağa dayandırıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "asmayapragi": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı, tıbbi kullanım sırasında hekime başvurulmasını gerektiren durumları ayrıca sayıyor: ciltte iltihap, tromboflebit ya da deri altı sertleşme, şiddetli ağrı, ülser, bir veya iki bacakta ani şişme, kalp ya da böbrek yetmezliği.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "aspir": [
+  {
+   "alan": "guvNot",
+   "cumle": "Gebelikte kullanılmamalı — DSÖ monografı: geleneksel adet söktürücü kullanımı ve rahmi uyarıcı etkisi var; farelerde sulu özüt embriyo kaybına yol açmış.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "atkuyrugu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ayrıca yüksek tansiyonu, büyük deri yaraları, nedeni bilinmeyen akut deri yaraları, yüksek ateşi ve enfeksiyöz hastalığı olanların kullanmadan önce hekime danışmasını istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "avokado": [
+  {
+   "alan": "guvNot",
+   "cumle": "Lateks alerjisi olanlar dikkatli olmalı — TİTCK monografı muz, kestane ve lateksle çapraz tepkiyi, anafilaksi dahil bildiriyor (\"lateks-meyve sendromu\").",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "aynisefa": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ayrıca kullanılan drogun Avrupa Farmakopesi tanımına uygun olmasını istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "baloncicegi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Enjeksiyonla verilmemeli — DSÖ monografının tek uyarısı: özütleri belirgin hemolitik etkilidir (alyuvarları parçalar); ağızdan alındığında saponinler emilmediği için bu sorun olmuyor.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "barutagaci": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ayrıca bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "baykaltakkesi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Gebelikte, emzirirken ve 12 yaş altında kontrendike — DSÖ monografı olası teratojen ve mutajen etkiler ile veri yokluğu nedeniyle.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "bestatmeyvesi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Doz aşımında huzursuzluk, uykusuzluk ve nefes darlığı — DSÖ monografının uyarısı.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "boldo": [
+  {
+   "alan": "guvNot",
+   "cumle": "Askaridol: bitki bu toksik bileşiği içeriyor ve TİTCK monografı ürün içindeki düzeyinin belirlenmesini şart koşuyor; monografa göre askaridol sulu hazırlıklarda bulunmuyor ama etanollü ürünlere geçebiliyor — yani çay ile alkollü ekstre bu bitkide aynı şey değildir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "buyukhiltan": [
+  {
+   "alan": "guvNot",
+   "cumle": "Işığa duyarlılık yapan hastalıklarda, kataraktta, invaziv skuamöz hücreli kanserde, psoralen duyarlılığında ve 12 yaş altında kontrendike; gebelikte, emzirirken, tüberkülozda, karaciğer ve böbrek hastalığında, HIV ve otoimmün hastalıklarda da kontrendike — DSÖ monografı.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "cay": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar bozukluklarında, hipertiroidide, böbrek iltihabında, uykusuzlukta ve göz içi basıncı artışında kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "cayagaci": [
+  {
+   "alan": "guvNot",
+   "cumle": "Hem EMA hem TİTCK monografı bunu açıkça yazıyor: TİTCK \"dahilen veya inhalasyon yoluyla kullanılmamalıdır\" diyor, EMA ağız içi endikasyonunda bile \"yutulmamalı\" koşulunu koruyor.",
+   "kaynak": [
+    "ema:melaleucae-aetheroleum",
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Etkin maddeye ya da kolofoniye (reçine) aşırı duyarlılık olanlar kullanmamalı; TİTCK ayrıca Myrtaceae familyası bitkilerine duyarlı kişilerde haricen kullanımda bile ciddi alerjik tepkiler görülebileceğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "cayirkralicesi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Salisilat bileşiklerine hassasiyeti olanlar kullanmamalı — bu kontrendikasyon hem AB hem TİTCK monografında var ve bitkinin salisilat içeriğinden geliyor; aspirin alerjisi olan biri bu bitkiyi de kullanmamalıdır.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Astımı olanlar kullanmamalı: TİTCK monografı bitkinin solunum güçlüğüne yol açtığının gösterildiğini yazıyor — salisilat duyarlılığı astımla birlikte sık görülür.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ayrıca uzun süreli kullanımda mide-bağırsak tahrişi, kabızlık, demir eksikliği anemisi ve beslenme bozukluğu görülebileceğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "centiyan": [
+  {
+   "alan": "guvNot",
+   "cumle": "Bitki Veratrum album ile karıştırılmamalıdır — TİTCK monografı bu uyarıyı güvenlik bölümüne yazmış ve sebebi ciddi: ak çöpleme (Veratrum album) kuvvetli zehirli bir bitkidir, çiçeksiz hâlde yaprakları sarı centiyanınkine benzer ve Avrupa’da centiyan toplamak isteyenlerin yanlışlıkla ak çöpleme toplayıp zehirlendiği bilinen olaylar vardır.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "cerimoya": [
+  {
+   "alan": "guvNot",
+   "cumle": "EFSA’nın bitkiler külliyatı ise cins düzeyinde bir \"Annona spp.\" girişi taşır ve çerimoyayı adıyla anar.",
+   "kaynak": [
+    "doi:10.2903/j.efsa.2012.2663"
+   ]
+  }
+ ],
+ "chia": [
+  {
+   "alan": "guvNot",
+   "cumle": "EFSA 2019 görüşünde chia tohumunu değerlendirilen kullanım koşullarında güvenli bulmuştur; günde 50 g’ın 12 hafta verildiği 76 kişilik çalışmada tohuma bağlı istenmeyen etki bildirilmemiştir.",
+   "kaynak": [
+    "doi:10.2903/j.efsa.2019.5657"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "EFSA’nın belirlediği tek tehlike alerjidir: iki olgu sunumunda ağızda kaşıntı, yaygın kurdeşen, yüzde şişme, nefes darlığı ve el egzaması tanımlanmıştır.",
+   "kaynak": [
+    "doi:10.2903/j.efsa.2019.5657"
+   ]
+  }
+ ],
+ "cingeveni": [
+  {
+   "alan": "guvNot",
+   "cumle": "DSÖ monografı kontrendikasyon, uyarı ve istenmeyen etki için \"bilgi yok\" yazıyor — bu, güvenli olduğu değil, 1999’da verinin bulunmadığı anlamına gelir.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı asiklovir ve siklofosfamit gibi bağışıklığı baskılayan ilaçlarla ve kan sulandırıcılarla etkileştiğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "cinyuksukotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Kronik karaciğer ve mide-bağırsak hastalığında ve ishalde kontrendike — DSÖ monografı Çin farmakopesinden aktarıyor.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "civanpercemi": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ameliyattan iki hafta önce bırakılmasını, hamilelikte ve emzirirken önerilmediğini yazıyor; antiplatelet ilaçlar, kan sulandırıcılar ve lityumla etkileşir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "corekotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı karaciğer ve böbrek yetmezliğinde kullanılmamasını, altı yaşından küçüklerde önerilmediğini, hamilelikte kullanılmamasını ve emzirirken önerilmediğini yazıyor; tansiyon ilaçları ve kan sulandırıcılarla etkileşebilir.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı altı yaşından küçük çocuklarda kullanılmasını önermiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "cucepalmiye": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı karaciğer hastalarında kullanılmamasını, ameliyattan iki hafta önce bırakılmasını ve katarakt ameliyatında kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı iki aydan uzun kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "cuhacicegi": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK bir de ihtiyatlı bir not düşüyor: beş bitkili bir birleşik üründe (Primulae flos, Gentianae radix, Rumicis herba, Sambuci flos, Verbenae herba) anafilaktik şok bildirilmiş, ama bu etkiden tek başına Primula çiçeklerinin sorumlu tutulamayacağı belirtilmiş — birleşik ürünlerde hangi bileşenin sorumlu olduğunun çoğu zaman bilinemeyeceğinin iyi bir örneği.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "dagnanesi": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organları karaciğer ve böbrektir — kaydın tek hayvan çalışmasının ölçtüğü hasar da böbrektedir; Uluslararası Kanser Araştırmaları Ajansı pulegonu 2B grubunda (insanlar için olası kanserojen) sınıflandırır ve EMA bitkisel ilaçlarda pulegon ile mentofuran toplamı için kabul edilebilir sınırı günde 0,75 mg/kg vücut ağırlığı olarak önerir — 50 kg’lık bir yetişkin için günde 37,5 mg, çocuklarda vücut ağırlığına göre daha az.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Nane için yazılanlar da bu türe ait değildir: katalogdaki [[nane]] kaydının dayandığı EMA monografı *Mentha × piperita* içindir ve bu tür ayrı bir cinstendir.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Buna karşılık pulegon nanede de bulunur: aynı EMA kamu görüşüne göre *M. × piperita* yağının farklı varyetelerinde pulegon yüzde 0,5–4,6, mentofuran ise yüzde 1–9 aralığındadır ve aynı belge yukarıdaki 0,75 mg/kg sınırını pulegon ile mentofuran taşıyan bitkisel ilaçların hepsi için koyar, nane yağından yapılan ürünleri de bu hesabın içinde örnekler.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  }
+ ],
+ "dagreyhani": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşık 10 ml içilmesi orta-ağır zehirlenmeye, 15 ml’den fazlası ölüme yol açmıştır.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "EMA, bitkisel ilaçlarda pulegon ve mentofuran toplamı için kabul edilebilir sınırı günde 0,75 mg/kg vücut ağırlığı olarak önerir; bu, 50 kg’lık bir yetişkin için ömür boyu kullanımda günde 37,5 mg eder ve çocuklarda vücut ağırlığına göre küçülür.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  }
+ ],
+ "daryaprakliokaliptus": [
+  {
+   "alan": "guvNot",
+   "cumle": "Okaliptüs yağı için yazılmış kısıtlamalar bu türe ait değildir: Avrupa İlaç Ajansı’nın okaliptüs yağı monografı *Eucalyptus globulus*, *E. polybractea* ve *E. smithii*’yi kapsar, yaprak monografı ise yalnız *E. globulus*’u; her ikisi de bu türü içermez.",
+   "kaynak": [
+    "ema:eucalypti-aetheroleum",
+    "ema:eucalypti-folium"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Avrupa İlaç Ajansı monografının (EMA/HMPC/320292/2023, bölüm 4.3) kontrendikasyonları şunlardır: okaliptüs yağına ya da 1,8-sineole aşırı duyarlılık; nöbet öyküsü olan çocuklar (ateşli ya da ateşsiz); ve 24 ayın altındaki çocuklar, çünkü 1,8-sineol içeren hazırlıklar, diğer uçucu yağlar gibi, laringospazma yol açabilir.",
+   "kaynak": [
+    "ema:eucalypti-aetheroleum",
+    "ema:eucalypti-folium"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK’nin *Eucalyptus globulus* monografı aynı kuralı daha da ileri götürür: \"Uçucu yağı laringospazma neden olabileceğinden 30 ayın altındaki bebeklerde kesinlikle kullanılmamalıdır\"; aynı monograf haricen kullanımda bebek ve çocukların yüzlerine, özellikle burun çevresine uygulanmamasını da yazar.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Her iki belge de *E. globulus* için (EMA ayrıca *E. polybractea* ve *E. smithii* için) yazılmıştır ve bu türü kapsamaz.",
+   "kaynak": [
+    "ema:eucalypti-aetheroleum",
+    "ema:eucalypti-folium"
+   ]
+  }
+ ],
+ "demirhindi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Kan şekerini düşürebilir — TİTCK monografı diyabet hastalarında kullanılmamasını yazıyor; diyabet ilacıyla birlikte hipoglisemi riski.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "dereotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Gebelikte ve emzirirken kullanılmamalı — DSÖ monografı bunu kesin kontrendikasyon olarak yazıyor: meyve özütleri geleneksel olarak gebeliği önlemek ve doğumu başlatmak için kullanılmış ve teratojen olabileceğine dair veri var.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "devedikeni": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "dulavratotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Anafilaktik şok görülebilir — hem AB hem TİTCK monografı bunu bildiriyor; sıklığı bilinmiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Etkin maddeye ve Asteraceae (papatyagiller) familyası bitkilerine aşırı duyarlılık görülebilir; TİTCK bu familyadan cinsleri tek tek sayıyor: Ambrosia artemisiifolia, A. trifida, Bellis perennis, Chrysanthemum ve Tagetes.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "⚠️ Ad karışması: güzelavrat otu (Atropa belladonna) ile karıştırılmamalı — TİTCK bunu güvenlik uyarılarına yazmış; belladonna kuvvetli zehirli bir bitkidir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "ebegumeci": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "egirkoku": [
+  {
+   "alan": "guvNot",
+   "cumle": "Beta-asaron kemirgenlerde genotoksik ve karaciğerde kanser yapıcı bulunmuştur; Avrupa İlaç Ajansı bitkisel ilaçlardaki asaron miktarının olabildiğince azaltılmasını istiyor.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  }
+ ],
+ "ekinezya": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı sindirim şikâyetleri ve tansiyon düşüklüğü gibi istenmeyen etkilere yol açabildiğini; hamilelikte ve emzirirken önerilmediğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "enginar": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı safra kanalı tıkanıklığı, kolanjit, safra taşı ve karaciğer hastalığı olanların hekim denetiminde kullanmasını yazıyor; hamilelikte ve emzirirken önerilmiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "ergelenhardali": [
+  {
+   "alan": "guvNot",
+   "cumle": "Yüksek dozlarda Digitalis benzeri etkiler — bulantı, kusma, ishal, baş ağrısı ve kalp ritim bozuklukları — görülebilir (TİTCK).",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "esekotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Epilepsi hastaları kullanmamalı (TİTCK) — eşek otu yağının nöbet eşiğini düşürebileceğine dair eski bir kaygı vardır; monograf bunu kesin kontrendikasyon olarak yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "esmersuyosunu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı şu durumlarda kullanılmamasını yazıyor: hipertiroidizm, Graves ya da Basedow hastalığı, Hashimoto tiroiditi, tiroit bezinin kısmen alınmış olması, iyot fazlalığı, halojen duyarlılığı, kanser ve tüberküloz; ayrıca kalp-damar ve koroner hastalıklar, böbrek yetmezliği ve menopoz sonrası osteoporoz.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ameliyattan iki hafta önce bırakılmasını yazıyor; tiroit ilaçları, kan sulandırıcılar, antiplateletler, şeker ilaçları, lityum ve karaciğerde CYP2C8, CYP2C9, CYP2D6, CYP3A4 enzimleriyle metabolize olan ilaçlarla etkileşir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "filiskin": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşık 10 ml içilmesi orta-ağır zehirlenmeye, 15 ml’den fazlası ölüme yol açmıştır.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "EMA, bitkisel ilaçlarda pulegon ve mentofuran toplamı için kabul edilebilir sınırı günde 0,75 mg/kg vücut ağırlığı olarak önerir; bu, 50 kg’lık bir yetişkin için ömür boyu kullanımda günde 37,5 mg eder ve çocuklarda vücut ağırlığına göre küçülür.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  }
+ ],
+ "frenkkimyonu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Uçucu yağı ağızdan doğrudan kullanılmamalı — TİTCK monografının açık hükmü; uçucu yağlar seyreltilerek ve ölçülü dozda kullanılır.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "frenkuzumu": [
+  {
+   "alan": "guvNot",
+   "cumle": "18 yaş altında önerilmiyor; gebelikte ve emzirirken kullanılmamalı (TİTCK, kesin dille).",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "gilaburu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Olgunlaşmamış meyve hafif zehirlenme yapar — TİTCK.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "ginkgo": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "ginseng": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ameliyattan yedi gün önce bırakılmasını yazıyor; yüksek dozda uzun süre kullanıldığında hipertansiyon, uykusuzluk, sinirlilik, çökkünlük, kas sertliği ve ödem görülebilir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "greyfurt": [
+  {
+   "alan": "guvNot",
+   "cumle": "FDA’ya göre greyfurt suyu birçok ilacın kandaki miktarını artırır; örneğin statin düzeyinin yükselmesi karaciğer ve kas hasarı, bunun sonucunda böbrek yetmezliği riskini büyütür.",
+   "kaynak": [
+    "fda:grapefruit-juice-and-some-drugs-dont-mix"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "FDA, ilacı greyfurtla etkileşen kişilerin turunç, şadok (pomelo) ve tangelo da yememesini söyler.",
+   "kaynak": [
+    "fda:grapefruit-juice-and-some-drugs-dont-mix"
+   ]
+  }
+ ],
+ "guarana": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı mide ve on iki parmak bağırsağı ülserinde, hipertansiyon ve aritmi gibi kalp-damar hastalıklarında ve hipertiroidide kullanılmamasını yazıyor; diyabet ve glokom hastaları dikkatli kullanmalı.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "guava": [
+  {
+   "alan": "guvNot",
+   "cumle": "DSÖ monografı tek yan etki bildiriyor: yaprak çayının deriye sürülmesinden sonra bir alerjik dermatit olgusu.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "gul": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA, yeterli veri olmadığı için 12 yaşından küçüklerde kullanılmasını önermez; hamilelikte ve emzirirken de güvenliği bilinmemektedir.",
+   "kaynak": [
+    "ema:rosae-flos"
+   ]
+  }
+ ],
+ "gumusdugme": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı kullanım sırasında ağız ülserleri ve mide-bağırsak şikâyetleri görülebileceğini yazıyor; ağız ülseri gümüş düğmeye özgü, bilinen bir etkidir.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "guneyafrikasardunyasi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Hem EMA hem TİTCK monografı bunu ayrı bir madde olarak yazıyor: karaciğer toksisitesi belirtileri ortaya çıkarsa kullanım derhal durdurulmalı ve hekime başvurulmalıdır.",
+   "kaynak": [
+    "ema:pelargonii-radix",
+    "titck"
+   ]
+  }
+ ],
+ "habanero": [
+  {
+   "alan": "guvNot",
+   "cumle": "Avrupa İlaç Ajansı’nın Capsici fructus monografı (4.4) haricî biber hazırlığının göz çevresine ve mukozalara uygulanmaması gerektiğini yazar; monograf bu türe ait olmasa da bu, kapsaisin taşıyan bütün haricî ürünler için geçerli ortak bir uyarıdır.",
+   "kaynak": [
+    "ema:capsici-fructus"
+   ]
+  }
+ ],
+ "haritaki": [
+  {
+   "alan": "guvNot",
+   "cumle": "DSÖ monografı tek kontrendikasyon veriyor: bitkiye aşırı duyarlılık; yan etki, uyarı ve etkileşim başlıklarında \"bilgi bulunamadı\" yazıyor — bu güvenli olduğu anlamına değil, çalışılmadığı anlamına geliyor.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "hatmi": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken önerilmediğini, ameliyattan iki hafta önce bırakılmasını ve kan pıhtılaşmasını azaltan ilaçlarla etkileştiğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "hayit": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı östrojene duyarlı kanser geçirmiş ya da geçirmekte olanların hekime danışmadan kullanmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "hindiba": [
+  {
+   "alan": "guvNot",
+   "cumle": "Safra taşı olanlar kullanmamalı — TİTCK monografı bitkinin safra kesesi taşı oluşumunu uyarabileceğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "huacatay": [
+  {
+   "alan": "guvNot",
+   "cumle": "Fototoksisiteden ayrı, aile düzeyinde bir aşırı duyarlılık uyarısı da var: TİTCK’in Asteraceae monografları *Tagetes* cinsini aşırı duyarlılık gerekçesiyle adıyla sayar.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "hus": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA 12 yaşından küçüklerde kullanılmasını önermez; hamilelikte ve emzirirken yeterli veri yoktur.",
+   "kaynak": [
+    "ema:betulae-folium"
+   ]
+  }
+ ],
+ "ihlamur": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı lityumla etkileşim bildiriyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "EMA monografisi gebelikte ve emzirirken yeterli veri olmadığı için önermiyor, dört yaşın altındaki çocuklarda soğuk algınlığı için, on iki yaşın altında ise gerginlik için kullanılmıyor.",
+   "kaynak": [
+    "ema:tiliae-flos"
+   ]
+  }
+ ],
+ "isirgan": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı kalp ya da böbrek yetmezliğine bağlı sıvı tutulumu varsa kullanılmamasını yazıyor; hamilelikte ve emzirirken kullanılmamalı.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "ispanak": [
+  {
+   "alan": "guvNot",
+   "cumle": "Bebekler ve küçük çocuklar: 3 aylıktan küçük bebekler nitrat ve nitrite bağlı methemoglobinemiye özellikle duyarlıdır; EFSA’ya göre bir günde 200 gramdan fazla ıspanak yiyen 1–3 yaşındaki çocuklarda risk dışlanamaz ve bakteriyel mide-bağırsak enfeksiyonu olan çocuğa ıspanak verilmez.",
+   "kaynak": [
+    "efsa:contam101209"
+   ]
+  }
+ ],
+ "izlandalikeni": [
+  {
+   "alan": "guvNot",
+   "cumle": "Mide ya da bağırsak ülseri olanlar kullanmamalı; TİTCK monografı likenin sindirim sistemini tahriş edebileceğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "javazerdecali": [
+  {
+   "alan": "guvNot",
+   "cumle": "Mide ülseri ve mide asidi fazlalığı olanlar kullanmamalı (TİTCK).",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Cilde uygulandıktan sonra aşırı güneşe maruz kalınmamalı; az miktarda saç kaybına neden olabilir — bu uyarı yalnızca TİTCK monografında var ve AB monografının hiç cilt kullanımı yok.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kahve": [
+  {
+   "alan": "guvNot",
+   "cumle": "Erişkinde günde 400 mg kafeine kadar (EFSA) güvenli; üstünde çarpıntı, kaygı, uykusuzluk, titreme.",
+   "kaynak": [
+    "doi:10.2903/j.efsa.2015.4102"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Çocuk ve ergende EFSA günde 3 mg/kg sınırı veriyor.",
+   "kaynak": [
+    "doi:10.2903/j.efsa.2015.4102"
+   ]
+  }
+ ],
+ "kaliforniyahashasi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Araç ve makine kullanımı: AB monografı bitkinin bu yeteneği bozabileceğini ve etkilenen hastaların araç ya da makine kullanmaması gerektiğini yazıyor; TİTCK de aynı uyarıyı veriyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kantaron": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı 12 yaşından küçüklerde cilt üzerine, 18 yaşından küçüklerde ağızdan kullanımını önermiyor; gebelikte ve emzirirken kullanılmamalı.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "karahindiba": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı aktif peptik ülseri ve karaciğer rahatsızlığı olanların kullanmamasını, diyabet hastalarının dikkatli kullanmasını yazıyor; karaciğer üzerinde zararlı etki ve bazı ilaçların yarılanma süresinde uzama beklenebilir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "karakafesotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografının gerekçesi açık: pirolizidin alkaloitleri hepatotoksik etkilidir ve tekrarlanan düşük dozları tümör oluşumunu tetiklemektedir.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "karamuk": [
+  {
+   "alan": "guvNot",
+   "cumle": "Yüksek tansiyon, diyabet, glokom ve kalp-damar hastalığı öyküsü olanlar dikkatli kullanmalı — DSÖ monografının genel uyarısı; berberinin kan basıncı ve kan şekeri üzerindeki etkileri ilaçla çakışabilir.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "karanfil": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yüksek miktarda kullanımın genotoksik ve kanserojen etki gösterebileceğini; merkezi sinir sistemi baskılanması, idrar yolu bozuklukları, asidoz, karaciğer işlev bozukluğu, koma, nöbet ve kan şekeri düşüklüğüne yol açabileceğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "karayilan": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken kullanılmamasını, meme kanseri olanların ancak hekim denetiminde kullanmasını yazıyor; seyrek de olsa karaciğer toksisitesi, alerjik deri tepkimeleri ve yüzde, kol ve bacaklarda şişme bildirilmiş.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ayrıca östrojen preparatları, doğum kontrol ilaçları, azatiyoprin, siklosporin, tansiyon ilaçları, amiodaron gibi ritim ilaçları, kan sulandırıcılar, karbamazepin, tamoksifen ve demir içeren ürünlerle etkileştiğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "karniyarik": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı diyabet ve tiroit hastalarının kullanmaması gerektiğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kava": [
+  {
+   "alan": "guvNot",
+   "cumle": "Endojen depresyonda kontrendike (DSÖ).",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "kayiskiran": [
+  {
+   "alan": "guvNot",
+   "cumle": "Kalp ya da böbrek yetmezliğine bağlı ödemlerde kullanılmamalı — TİTCK monografının bu cümlesi idrar söktürücü bitkilerin ortak kontrendikasyonunu anlatıyor: bitki idrar miktarını artırarak çalışıyor ve sıvı alımının kısıtlanması gereken durumlarda bu ters yönde bir müdahaledir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "keciboynuzu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri bulunmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kediotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini, yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kekik": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı geniş deri yaralanmalarında, açık yaralarda, yüksek ateşte, dolaşım bozukluklarında, hormona duyarlı kanser türlerinde, endometriyoziste, kanamalı ağır enfeksiyonlarda ve kalp yetmezliğinde kullanılmamasını yazıyor; uçucu yağıyla tam banyo yüksek tansiyonu olanlara önerilmiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "keten": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken önerilmediğini, şeker ilaçları ve kan sulandırıcılarla etkileştiğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kirlangicotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Avrupa İlaç Ajansı ağızdan kullanımın yarar-zarar dengesini olumsuz buldu; literatür kırlangıçotu hepatotoksisitesini bitkiye bağlı karaciğer hasarının ayrı bir biçimi olarak tanımlıyor ve olgular sarılık ve transaminaz yüksekliğiyle başvuruyor.",
+   "kaynak": [
+    "ema:final-public-statement-chelidonium-majus-l-herba"
+   ]
+  }
+ ],
+ "kirmizikantaron": [
+  {
+   "alan": "guvNot",
+   "cumle": "Peptik ülseri olanlarda kontrendike — hem AB hem TİTCK monografı bunu yazıyor ve gerekçesi doğrudan: bitki acı tadıyla mide salgısını uyararak çalışıyor, açık bir ülsede bu ters yönde bir müdahaledir.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kisnis": [
+  {
+   "alan": "guvNot",
+   "cumle": "Güneşe karşı duyarlılığı artırabilir — TİTCK monografı açık tenlilerde güneş yanığı ve deri kanseri riskinin artabileceğini, güneşten kaçınılması ve koruyucu giyilmesi gerektiğini yazıyor; maydanozgillerin furanokumarin özelliği.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kokuluyonca": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografının bu iki cümlesi bitkinin kumarin kimyasından geliyor ve birlikte okunmalı: pıhtılaşma etkenleri karaciğerde K vitaminine bağlı olarak üretiliyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kola": [
+  {
+   "alan": "guvNot",
+   "cumle": "Mide ve oniki parmak bağırsağı ülseri, hipertansiyon ve aritmi gibi kalp-damar hastalıkları ve hipertiroidizmde kullanılmamalı — hem AB hem TİTCK monografı bunu yazıyor; üçünün de gerekçesi kafeindir.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Kullanım sırasında alkol alınmamalı (TİTCK).",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "koyunotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Bitki materyali olduğu gibi uygulanmamalı ve farmasötik biçimler Avrupa Farmakopesi’ne uygun hazırlanmalı — TİTCK bunu ayrıca yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kudretnari": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı emzirirken kullanılmamasını ve kan şekeri ya da kan yağları düşük olanlarda kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "kusburnu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı diyabet, G6PD eksikliği, hemokromatoz, talasemi ve anemi gibi demir metabolizması bozukluğu olanlarla kalp krizi, orak hücre hastalığı, inme, derin ven trombozu ve akciğer embolisi geçirenlerin kullanmamasını yazıyor; 18 yaşından küçüklerde, hamilelikte ve emzirirken önerilmiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "lavanta": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; aspirin ve varfarin gibi kan sulandırıcılarla ve antiplatelet ilaçlarla birlikte alınmaması öneriliyor, bu ilaçların etkisini artırabilir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "limafasulyesi": [
+  {
+   "alan": "guvNot",
+   "cumle": "EFSA insanda akut siyanür için öldürücü ağızdan dozu kilogram başına 0,5–3,5 mg olarak bildirir ve akut referans dozu kilogram başına 20 mikrogramdır.",
+   "kaynak": [
+    "doi:10.2903/j.efsa.2019.5662"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Yayımlanmış kaynaklarda lima fasulyesine bağlı, ayrıntısı verilmiş bir insan zehirlenmesi olgusu bulunamadı — EFSA’nın 2019 değerlendirmesinin özetindeki cümle zehirlenme kaynağı olarak amigdalin hazırlıkları, acı badem ve manyoku sayar ve lima fasulyesini saymaz; aynı belgenin akut toksisite özetinde listeye kayısı çekirdeği de girer, ama lima fasulyesi orada da yoktur.",
+   "kaynak": [
+    "doi:10.2903/j.efsa.2019.5662"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Ama bu \"zehirlenme olmamış\" demek değildir: Dünya Sağlık Örgütü’nün Gıda Katkı Maddeleri Dizisi 65’inde (siyanojenik glikozitler, 74.",
+   "kaynak": [
+    "inchem:v30je18-htm",
+    "inchem:v65je01-pdf",
+    "inchem:v966je01-pdf"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Çocuklar için ayrı bir değerlendirme vardır ve lima fasulyesini adıyla sayar: aynı WHO Gıda Katkı Maddeleri Dizisi 65’in Tablo 11’i (s.",
+   "kaynak": [
+    "inchem:v30je18-htm",
+    "inchem:v65je01-pdf",
+    "inchem:v966je01-pdf"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Çocuk değeri, yukarıda anılan EFSA akut referans dozunun (kilogram başına 20 µg) üstündedir.",
+   "kaynak": [
+    "doi:10.2903/j.efsa.2019.5662"
+   ]
+  }
+ ],
+ "limonokaliptusu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Ölçülen bileşimde 1,8-sineol baskın değildir, bu yüzden sineol taşıyan okaliptüs yağları için yazılmış bebek kontrendikasyonu — Avrupa İlaç Ajansı monografı 24 aydan küçük çocuklarda kullanımı laringospazm riski nedeniyle kontrendike sayar — doğrudan bu türe ait değildir; yine de bileşim parti parti değiştiği için yağın bebeklerde ve küçük çocuklarda kullanılmaması uygun olur.",
+   "kaynak": [
+    "ema:eucalypti-aetheroleum"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Avrupa İlaç Ajansı’nın okaliptüs yağı monografı *E. globulus*, *E. polybractea* ve *E. smithii*’yi kapsar; bu tür o monografın dışındadır.",
+   "kaynak": [
+    "ema:eucalypti-aetheroleum"
+   ]
+  }
+ ],
+ "maca": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı tiroit rahatsızlığı olanlarda kullanılmamasını yazıyor; meme, rahim ve yumurtalık kanseri, endometriyozis ve rahim miyomu gibi hormona bağlı hastalıklarda ve hormon replasman tedavisinde kullanılmaz.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ayrıca kan sulandırıcı, antiplatelet ve steroit olmayan iltihap giderici ilaçlarla, doğum kontrol haplarıyla ve kan basıncını yükselten ya da hormonal etkili takviyelerle etkileştiğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "mahonya": [
+  {
+   "alan": "guvNot",
+   "cumle": "NCCIH’ye göre berberin gebelikte ve emzirmede güvenli olmayabilir ve bebekler için büyük olasılıkla güvensizdir; bebeklerde beyin hasarına yol açabilen bilirubin birikimiyle ilişkilendirilmiştir.",
+   "kaynak": [
+    "nccih"
+   ]
+  }
+ ],
+ "mate": [
+  {
+   "alan": "guvNot",
+   "cumle": "İçeceğin sıcaklığı ayrı bir konudur ve bu bitkide özellikle önemli: Uluslararası Kanser Araştırmaları Ajansı (IARC) 2016’da çok sıcak içecek içmeyi \"insanlar için muhtemelen kanserojen\" (Grup 2A) sınıfına aldı ve \"çok sıcak\"ı 65 °C’nin üzeri diye tanımladı; aynı değerlendirmede çok sıcak olmayan sıcaklıkta mate içmek sınıflandırılamaz (Grup 3) bulundu.",
+   "kaynak": [
+    "iarc:pr244-e-pdf"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı MAO inhibitörleri, sempatomimetikler, yatıştırıcılar, kinolon antibiyotikleri, östrojenler, lityum, kan sulandırıcılar ve antiplatelet ilaçlar dâhil geniş bir ilaç listesiyle etkileştiğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "melisa": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor; alkol, yatıştırıcı ilaçlar, şeker ilaçları ve tiroit ilaçlarıyla etkileşir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "mersin": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ciddi karaciğer hastalığı, safra kanalı ya da sindirim yolunda iltihabi hastalık varsa içten kullanılmamasını yazıyor; hamilelikte ve emzirirken önerilmiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "mese": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA, 18 yaş altında, hamilelikte ve emzirirken kullanılmasını önermez.",
+   "kaynak": [
+    "ema:final-assessment-report-quercus-robur-l-quercus-",
+    "ema:final-community-herbal-monograph-quercus-robur-l"
+   ]
+  }
+ ],
+ "meyan": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hipertansiyon, böbrek rahatsızlıkları, karaciğer hastalıkları, kalp-damar bozuklukları ve kanda potasyum düşüklüğü durumlarında kullanılmasını önermiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "murver": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "nane": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "nar": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı gövde kabuğu ve kökün alkaloit taşıdığını, yüksek dozda kusma, baş dönmesi, görme bozukluğu ve solunum güçlüğü yapabileceğini yazıyor; geçici görme kaybı birkaç hafta sürebiliyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "niaouli": [
+  {
+   "alan": "guvNot",
+   "cumle": "Çay ağacı yağı için yazılmış monograf ve kısıtlamalar bu türe ait değildir, ama gerekçesi dikkatle yazılmalıdır: Avrupa İlaç Ajansı’nın *Melaleucae aetheroleum* monografı (EMA/HMPC/320930/2012) adında yalnız *Melaleuca alternifolia*’yı değil, *M. linariifolia*, *M. dissitiflora* \"ve/veya diğer *Melaleuca* türlerini\" de sayar.",
+   "kaynak": [
+    "ema:melaleucae-aetheroleum"
+   ]
+  }
+ ],
+ "okaliptus": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı sindirim yolu ve safra kesesi iltihaplarında ve ciddi karaciğer hastalığında içten kullanılmamasını; hamilelikte, emzirirken ve 12 yaşından küçüklerde içten kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "okseotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "olmezcicek": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "papatya": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken güvenliliğinin belirlenmediğini ve yeterli veri olmadığı için bu dönemlerde kullanılmasının önerilmediğini yazıyor; böbrek nakli sonrası uzun süreli kullanımı için ayrıca uyarı veriyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "pelin": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı safra taşı ve safra salgısı sorunu olanlarda, safra kanalı tıkanıklığında, kolanjitte ve karaciğer hastalıklarında kullanımının kontrendike olduğunu; emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "ravent": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ayrıca ağızdan uzun süreli yüksek dozda karaciğer toksisitesi bildiriyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "rezene": [
+  {
+   "alan": "guvNot",
+   "cumle": "Estragol içerdiği için EMA, küçük çocuklarda ve gebelikte uzun süreli kullanımı önermez.",
+   "kaynak": [
+    "ema:european-union-herbal-monograph-foeniculum-vulga",
+    "ema:foeniculi-amari-fructus"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için emzirirken kullanılmasını önermiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "sakayik": [
+  {
+   "alan": "guvNot",
+   "cumle": "Gebelikte kontrendike — DSÖ monografı geleneksel kayıtlara dayanarak düşük yaptırıcı etkiden söz ediyor.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "sakiz": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı 18 yaşından küçüklerde ağızdan, 12 yaşından küçüklerde cilt üzerine kullanılmamasını; hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "sarimsak": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "sarmasik": [
+  {
+   "alan": "guvNot",
+   "cumle": "İki yaşın altındaki çocuklarda kullanılmaz: Avrupa İlaç Ajansı monografı bunu kontrendikasyon olarak yazıyor, gerekçe balgam söktürücülerin solunum belirtilerini ağırlaştırma riski.",
+   "kaynak": [
+    "ema:hederae-helicis-folium"
+   ]
+  }
+ ],
+ "selamotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "Ödem ve tansiyon sorunu olanlar kullanmamalı (TİTCK; sodyum tutulumu gerekçesiyle).",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "serbetciotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA 12 yaşından küçüklerde kullanılmasını önermez; hamilelikte ve emzirirken güvenliği yeterince bilinmemektedir.",
+   "kaynak": [
+    "ema:lupuli-flos"
+   ]
+  }
+ ],
+ "seytanpencesi": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK bitkisel tedavi konusunda eğitimli hekim ya da eczacı denetimi istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "sibiryaginsengi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Uykusuzluk, baş ağrısı, çarpıntı ve taşikardi — TİTCK monografı bunları olabilecek etkiler değil, bitkinin neden olduğu etkiler olarak yazıyor; AB monografı da aynı dördünü sıklığı bilinmeyen istenmeyen etkiler arasında sayıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "İki aydan uzun kullanılmamalı — hem AB hem TİTCK monografında yazan kesin bir süre sınırı.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ayrıca acı ya da baharatlı madde tüketenlerin dikkatli olmasını istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "sigirkuyrugu": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "sinameki": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ayrıca şunları yazıyor: bağırsak tıkanıklığında, iltihaplı bağırsak hastalıklarında (Crohn, ülseratif kolit), apandisitte ve elektrolit eksikliğinde kullanılmaz; böbrek bozukluğu olanlar olası elektrolit dengesizliğine dikkat etmeli; gün aşırı olmak koşuluyla en çok bir hafta önerilir; 18 yaşından küçüklerde ve emzirirken önerilmez.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "sinirliot": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ayrıca bitkinin ishale ve düşük kan basıncına neden olabileceğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ise 18 yaş altında kullanılmasını önermiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "sogan": [
+  {
+   "alan": "guvNot",
+   "cumle": "DSÖ monografı kontrendikasyon olarak yalnızca soğan alerjisini veriyor ve uyarı bildirmiyor; istenmeyen etki olarak alerjik rinokonjunktivit ve kontakt dermatit (özellikle soğan doğrayan mutfak çalışanlarında) bildirilmiş.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "soya": [
+  {
+   "alan": "guvNot",
+   "cumle": "Prostat kanseri olan erkeklerde ve östrojen reseptör-pozitif tümörü olan kadınlarda hekim önermedikçe kullanılmamalı (TİTCK).",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "stevia": [
+  {
+   "alan": "guvNot",
+   "cumle": "Saflaştırılmış steviol glikozitleri JECFA ve EFSA tarafından kabul edilebilir alım düzeyinde güvenli bulunmuş.",
+   "kaynak": [
+    "efsa:1537"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "Yaprak için TİTCK: tansiyon ve diyabet ilacı kullananlar hekim kontrolünde — kan basıncı ve kan şekeri etkisi ilaçla üst üste binebilir.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "tarcin": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı ameliyattan iki hafta önce bırakılmasını ve şeker ilaçlarıyla etkileştiğini yazıyor; hamilelikte ve emzirirken önerilmiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "tasnanesi": [
+  {
+   "alan": "guvNot",
+   "cumle": "EMA’nın pulegon ve mentofuran hakkındaki kamu görüşüne (2016) göre bu maddelerin başlıca hedef organı karaciğerdir; pulegon oranı yüksek yarpuz yağından yaklaşık 10 ml içilmesi orta-ağır zehirlenmeye, 15 ml’den fazlası ölüme yol açmıştır.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "EMA, bitkisel ilaçlarda pulegon ve mentofuran toplamı için kabul edilebilir sınırı günde 0,75 mg/kg vücut ağırlığı olarak önerir; bu, 50 kg’lık bir yetişkin için ömür boyu kullanımda günde 37,5 mg eder ve çocuklarda vücut ağırlığına göre küçülür.",
+   "kaynak": [
+    "ema:public-statement-use-herbal-medicinal-products-c"
+   ]
+  }
+ ],
+ "tavsankulagi": [
+  {
+   "alan": "guvNot",
+   "cumle": "DSÖ monografı: yüksek dozda sedasyon, araç ve makine kullanımında dikkat; alkol ve öteki merkezi sinir sistemi depresanlarıyla sedasyon artabilir; halsizlik ve uyuşukluk sık; gebelikte ve emzirirken kullanılmaz.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "tutun": [
+  {
+   "alan": "guvNot",
+   "cumle": "Tütün bağımlılık yapar ve öldürür — DSÖ’ye göre yılda 7 milyondan fazla insan: akciğer kanseri, KOAH, kalp-damar hastalığı, inme, birçok kanser türü.",
+   "kaynak": [
+    "who:tobacco"
+   ]
+  }
+ ],
+ "ucgul": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK kontrendikasyonları net: hormonal hastalık, östrojen bağımlı kanser ya da ailede bu kanser öyküsü varsa kullanılmaz; protein S eksikliğinde kullanılmaz; ameliyattan iki hafta önce bırakılır; 12 yaş altında, gebelikte ve emzirmede kullanılmaz.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "DSÖ monografı bir efsaneyi de düzeltiyor: çayır üçgülü kumarin içermez, dolayısıyla kan pıhtılaşmasına dair kaygılar temelsizdir (kokulu yonca ile karıştırmadan kaynaklanan bir yanılgı).",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "unadegato": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "yabanicilek": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK ayrıca cerrahi operasyondan iki hafta önce kullanımın kesilmesini istiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "yabanmersini": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yüksek tanen içeriğine bağlı sindirim şikâyetleri ve mide bulantısı görülebileceğini yazıyor — bu özellikle kurutulmuş meyvede anlamlı.",
+   "kaynak": [
+    "titck"
+   ]
+  },
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK 18 yaş altında, gebelikte ve emzirirken kullanılmasını önermiyor; AB monografı ise kurutulmuş meyve için gebelikte ve emzirirken kullanılabileceğini yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "yakiotu": [
+  {
+   "alan": "guvNot",
+   "cumle": "18 yaş altı kullanımı TİTCK monografında kontrendike — kataloğumuzda bu kadar kesin bir yaş ifadesi az bulunur; çoğu monograf \"önerilmez\" der.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "yerfistigi": [
+  {
+   "alan": "guvNot",
+   "cumle": "Dünya Sağlık Örgütü’nün \"Mycotoxins\" bilgi notu, yer fıstığı dahil kabuklu yemişlerin düzenli olarak aflatoksinle bulaştığını yazar; küf izi aranarak gözden geçirilmesini ve küflü, rengi değişmiş ya da buruşmuş görünenlerin atılmasını önerir.",
+   "kaynak": [
+    "who:mycotoxins"
+   ]
+  }
+ ],
+ "yilankoku": [
+  {
+   "alan": "guvNot",
+   "cumle": "Depresyona yol açabilir — DSÖ monografının en ağır uyarısı: ilaç kaynaklı depresyon kesildikten sonra aylarca sürebilir ve intiharla sonuçlanacak kadar ağır olabilir; depresyon belirtisi (çökkünlük, sabah erken uyanma, iştahsızlık, cinsel isteksizlik, kendini küçümseme) başlar başlamaz kesilmeli.",
+   "kaynak": [
+    "iris:42052"
+   ]
+  }
+ ],
+ "yulaf": [
+  {
+   "alan": "guvNot",
+   "cumle": "Çölyak hastalığı olanlar kullanmamalı — TİTCK monografının açık hükmü.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "zencefil": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "zerdecal": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı yeterli veri olmadığı için hamilelikte ve emzirirken kullanılmamasını yazıyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ],
+ "zeytin": [
+  {
+   "alan": "guvNot",
+   "cumle": "TİTCK monografı kalp hastalığı ya da böbrek yetmezliği olanların kullanmamasını yazıyor; hamilelikte ve emzirirken önerilmiyor.",
+   "kaynak": [
+    "titck"
+   ]
+  }
+ ]
+}
