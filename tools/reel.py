@@ -18,6 +18,37 @@ if 'Emel' not in VOICE: VOICE = 'tr-TR-EmelNeural'
 SW, SH, FPS, XF = 1080, 1920, 30, 0.45
 GAP = 0.28   # cümleler arası sessizlik (sn)
 
+# --- 1 Ocak 2027 format değişikliği -------------------------------------
+# Kanalın karnesi akışta tutunma: 29 Aralık ölçümü %33,6 izlemeye kaldı,
+# %66,4 kaydırıp geçti. Teşhis (canlı ardıç videosunun karelerinden):
+#   1. ilk saniye bitkinin adını söylemekle geçiyordu ("Ardıç:")
+#   2. 3. saniyede altyazıda tek başına anlamsız bir parça vardı ("ve tadı ardıç")
+#   3. görsel 5 saniyede bir değişiyordu
+# Üçü birden değişiyor. Tarih kapısı, birleştirme zamanlamasından bağımsız
+# olsun diye: 31 Aralık başlık testi ölçümü eski formatla bitsin.
+#
+# ⚠️ AMA bir değişiklik TARİH KAPISININ DIŞINDA ve bilerek öyle bırakıldı:
+# cümle seçimi (`script`) artık kancaya ve "Dikkat etmesi gerekenler"
+# cümlesine yer AYIRIYOR, kırpmayı gövdeden yapıyor. Bu, 1 Ocak'ı beklemez.
+# Sebebi kapıda ölçüldü (29 Aralık, Teknik): eski bütçe uyarı cümlesini
+# sessizce düşürüyordu — uyarı taşıyan kayıt **51/376 idi, 374/376 oldu**;
+# 323 kayıt kazandı, hiçbiri kaybetmedi. Güvenlik metninin kelime bütçesine
+# kurban gitmesi bir format tercihi değil, kusurdur; tarih kapısının arkasında
+# bekletilmez. Kapıya giren başlık "1 Ocak tarih kapısıyla" diyordu ve bu
+# yönüyle yanlıştı; düzeltildi.
+YENI_GUN = datetime.date(2027, 1, 1)
+XF_YENI = 0.18       # hızlı kesmede 0.45'lik geçiş karenin dörtte birini yiyor
+BEAT = 1.8           # hedef görsel değişim aralığı (sn)
+SOZ_YENI = 45        # kelime bütçesi (eskisi 58)
+AD_SN = 5.0          # künye kartı bu saniyede girer, önce değil
+
+def yeni_format(gun=None):
+    """1 Ocak 2027'den itibaren yeni format. REEL_FORMAT=yeni/eski ile denenebilir."""
+    z = os.environ.get('REEL_FORMAT')
+    if z == 'yeni': return True
+    if z == 'eski': return False
+    return (gun or datetime.date.today()) >= YENI_GUN
+
 def _sent(t):
     """Cümle bölücü. ig2.sentences ile aynı korumayı taşır: "MS 1.", "XI.",
     "1.000" gibi yerlerde kesmez. Kesince seslendirme cümleyi ortasından
@@ -55,14 +86,31 @@ def _ekle(out, aday, kac):
         out.append(s); n += 1
     return n
 
+def _ad_sok(hook, ad):
+    """Kancanın başındaki bitki adı etiketini atar: "Ardıç: cin içkisinin…"
+    → "Cin içkisinin…". Ad etiket değil de cümlenin öznesiyse (｢Ardıç kozalağı
+    …｣) dokunulmaz, yoksa cümle bozulur."""
+    t = (hook or '').strip()
+    k = re.match(r'^\s*' + re.escape(ad) + r'\s*:\s*(.+)$', t, re.I)
+    if k:
+        g = k.group(1).strip()
+        return g[0].upper() + g[1:] if g else t
+    return t
+
 def script(p, m):
     """Konuşma metni: soru/kanca, az bilinen gerçek, gelenek, bilim, dikkat, kapanış. ~58 kelimeyi geçmez (~25-28 sn).
 
     26 Aralık 2026: kanca, gövdedeki ilk cümlenin bitki adı eklenmiş hâli olduğunda
     aynı cümle arka arkaya iki kez seslendiriliyordu (canlıdaki ardıç ve enginar
     videoları). Artık söylenmişe benzeyen cümle atlanıp yerine sıradaki alınıyor."""
+    yeni = yeni_format()
     hook = _clean(m.get('ilk') or m.get('kapak') or p['tr'])
-    if not hook.lower().startswith(p['tr'].lower().split()[0]): hook = f"{p['tr']}: {hook}"
+    if yeni:
+        # Adı baştan söylemek kancayı kancanın tanıtımına çeviriyordu. Ad
+        # künye kartıyla 5. saniyede, sözle de kapanışta geliyor.
+        hook = _ad_sok(hook, p['tr'])
+    elif not hook.lower().startswith(p['tr'].lower().split()[0]):
+        hook = f"{p['tr']}: {hook}"
     parts = [hook]
     if m.get('hikaye'): _ekle(parts, _sent(_clean(m['hikaye'][1])), 2)
     if m.get('gelenek'): _ekle(parts, _sent(_clean(m['gelenek'][1])), 1)
@@ -76,11 +124,22 @@ def script(p, m):
         # "İçilmesi".lower() birleşik noktalı "i̇çilmesi" veriyordu.
         dk = [(d[0].replace('İ', 'i').replace('I', 'ı').lower() + d[1:]).rstrip(' .') for d in dk[:2]]
         parts.append('Dikkat etmesi gerekenler: ' + ' ve '.join(dk) + '.')
-    end = 'Kaynaklarıyla birlikte tamamı Bitki Tabanı’nda.'
-    out, n = [], _words(end)
-    for s in parts:   # sırayla ekle, sınırı aşan cümleyi atla (kanca her zaman kalır)
-        if not out or n + _words(s) <= 58: out.append(s); n += _words(s)
-    return out + [end]
+    # Kapanış: yeni formatta adı burada söylüyoruz — baştan esirgenen ad sonda
+    # gelince ilk kare anlam kazanıyor, tekrar izleme buradan geliyor.
+    end = (f'{p["tr"]}. Tamamı Bitki Tabanı’nda.' if yeni
+           else 'Kaynaklarıyla birlikte tamamı Bitki Tabanı’nda.')
+    butce = SOZ_YENI if yeni else 58
+    # Uyarı cümlesi bütçeye kurban edilmez. 45 kelimelik bütçeyle denendiğinde
+    # 43 kayıttan 36'sında "Dikkat etmesi gerekenler" düşüyordu; süre kazanmak
+    # için güvenlik metni kısaltılmaz. Kanca ve uyarı için yer ayrılır,
+    # kırpma gövdeden (hikâye/gelenek/bilim) yapılır.
+    uyari = parts.pop() if parts and parts[-1].startswith('Dikkat etmesi') else None
+    kanca = parts.pop(0) if parts else ''
+    n = _words(end) + _words(kanca) + (_words(uyari) if uyari else 0)
+    govde = []
+    for s in parts:
+        if n + _words(s) <= butce: govde.append(s); n += _words(s)
+    return [kanca] + govde + ([uyari] if uyari else []) + [end]
 
 # ---------- ses ----------
 async def _tts1(text, path):
@@ -566,9 +625,19 @@ def ass(segs, path, skip_last=True):
     ev = []
     for si, (_, _, _, ws) in enumerate(segs[:-1] if skip_last else segs):
         ch, chunks = [], []
-        for w in ws:   # en çok 3 kelime ya da ~16 harf; noktalamada böl
+        # Eski kural (3 kelime / 16 harf) ekranda "ve tadı ardıç" gibi tek başına
+        # anlamsız parçalar bırakıyordu; 3. saniyede okunacak bir şey yoktu.
+        # Yeni kural: önce noktalama, sonra bağlaç sınırı; 5 kelime / 28 harfe kadar.
+        enc, ench, bag = (5, 28, True) if yeni_format() else (3, 15, False)
+        BAGLAC = ('ve', 'ama', 'ancak', 'çünkü', 'ya', 'ile', 'fakat', 'yani')
+        for i, w in enumerate(ws):
             ch.append(w)
-            if len(ch) >= 3 or sum(len(x[2]) for x in ch) > 15 or re.search(r'[.,;:?!]$', w[2]): chunks.append(ch); ch = []
+            son = re.search(r'[.,;:?!]$', w[2])
+            gelecek = ws[i + 1][2].strip('“”"\'(').lower() if i + 1 < len(ws) else ''
+            # bağlaçtan ÖNCE böl: bağlaç yeni satırın başına gitsin, sonuna değil
+            bagda = bag and len(ch) >= 2 and gelecek in BAGLAC
+            if son or bagda or len(ch) >= enc or sum(len(x[2]) for x in ch) > ench:
+                chunks.append(ch); ch = []
         if ch: chunks.append(ch)
         for k, c in enumerate(chunks):
             st, en = c[0][0], (chunks[k + 1][0][0] if k + 1 < len(chunks) else c[-1][1] + 0.25)
@@ -611,10 +680,14 @@ def frames(p, photos, tmp, credits=''):
             if len(L) <= satir and all(d.textlength(l, font=f) <= _gen for l in L): break
         for l in L[:satir]: d.text((x, y), l, font=f, fill=renk); y += int(b * 1.12)
         return y
-    _y = _yaz(80, 110, _up(p['tr']), 'AlegreyaSans-Bold.ttf', 58, (255, 255, 255), 40)
-    _yaz(80, max(182, _y + 6), p['la'], 'AlegreyaSans-Italic.ttf', 40, (236, 226, 205), 28)
     d.text((80, SH - 150), 'bitkitabani.com', font=_font('AlegreyaSans-Bold.ttf', 42), fill=(240, 226, 196))
     if credits: d.text((80, SH - 88), ('Fotoğraflar: ' + credits)[:110], font=_font('AlegreyaSans-Regular.ttf', 22), fill=(220, 214, 200))
+    # Künye kartsız erken katman: ilk saniyelerde ekranda bitkinin adı yazmaz,
+    # yoksa kanca daha başlamadan cevabı veriyor (ve kılavuzların "ilk kare
+    # kancadır, isim kartı değil" kuralını çiğniyor).
+    ope = os.path.join(tmp, 'ov_erken.png'); ov.save(ope)
+    _y = _yaz(80, 110, _up(p['tr']), 'AlegreyaSans-Bold.ttf', 58, (255, 255, 255), 40)
+    _yaz(80, max(182, _y + 6), p['la'], 'AlegreyaSans-Italic.ttf', 40, (236, 226, 205), 28)
     op = os.path.join(tmp, 'ov.png'); ov.save(op)
     end = _cover(srcs[0], SW, SH).filter(ImageFilter.GaussianBlur(28)); end.paste(Image.new('RGB', (SW, SH), (12, 18, 14)), (0, 0), Image.new('L', (SW, SH), 150))
     d = ImageDraw.Draw(end); f1, f2 = _font('AlegreyaSans-Bold.ttf', 84), _font('AlegreyaSans-Bold.ttf', 64)
@@ -623,10 +696,19 @@ def frames(p, photos, tmp, credits=''):
     d.text((80, y + 40), 'bitkitabani.com', font=f2, fill=(240, 226, 196))
     d.text((80, y + 130), 'Her gün yeni bir bitki · @bitkitabani', font=_font('AlegreyaSans-Regular.ttf', 38), fill=(236, 230, 218))
     ep = os.path.join(tmp, 'end.png'); end.save(ep)
-    return bps, op, ep
+    return bps, op, ope, ep
 
 # her sahnede görüntü sağdan sola kayar (kamera sağa ilerler), hafif yakınlaşmayla
 MOVE = ("1.18+0.06*on/{N}", "(iw-iw/zoom)*(0.5+0.5*sin(PI*on/{N}-PI/2))", "ih/2-(ih/zoom/2)")
+# Yeni formatta vuruş ~1.8 sn. Aynı fotoğraf art arda gelse bile kadraj
+# değişsin diye dört hareket sırayla uygulanır: içeri it, sola kay, sağa kay,
+# yukarıdan aşağı. Dört fotoğraf x dört hareket = tekrar etmeyen 16 kadraj.
+MOVES = [
+    ("1.10+0.10*on/{N}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+    ("1.22", "(iw-iw/zoom)*(on/{N})", "ih/2-(ih/zoom/2)"),
+    ("1.22", "(iw-iw/zoom)*(1-on/{N})", "ih/2-(ih/zoom/2)"),
+    ("1.16+0.05*on/{N}", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*(on/{N})"),
+]
 # sinematik görünüm: sıcak renk, hafif kontrast, vinyet, ince film greni, yumuşak keskinlik
 GRADE = ("eq=contrast=1.06:saturation=1.14:gamma=0.98,colorbalance=rs=0.04:gs=0.01:bs=-0.05:rm=0.03:bm=-0.03,"
          "vignette=angle=PI/4.6:mode=forward,unsharp=5:5:0.4,noise=alls=5:allf=t+u")
@@ -661,29 +743,49 @@ def make(p, m, img_path, out, photos=None):
                 x = meta.get(f"{p['id']}:{tur}"); f = os.path.join(tdir, f"{p['id']}-{tur}.jpg")
                 if isinstance(x, dict) and os.path.exists(f): photos.append(f); cr.append(f"{x.get('artist', '')} ({x.get('license', '')})")
             credits = '; '.join(dict.fromkeys(cr))
-        bps, op, ep = frames(p, photos, tmp, credits)
+        bps, op, ope, ep = frames(p, photos, tmp, credits)
         sub = os.path.join(tmp, 'cap.ass'); ass(segs, sub)
-        # sahneler: her cümle bir hareket; son cümle kapanış kartı
+        yeni = yeni_format()
+        xf = XF_YENI if yeni else XF
         cuts = [s[0] for s in segs] + [total]
-        scenes = [(cuts[0] if i == 0 else cuts[i], cuts[i + 1]) for i in range(len(segs))]
-        scenes[0] = (0, scenes[0][1])
+        if yeni:
+            # Eskiden her cümle bir sahneydi: görüntü ~5 saniyede bir değişiyordu.
+            # Artık son cümleye (kapanış kartı) kadar olan süre ~1.8 sn'lik
+            # vuruşlara bölünüyor; kapanış kartı tek parça kalıyor.
+            son = cuts[len(segs) - 1]
+            k = max(1, round(son / BEAT)); adim = son / k
+            scenes = [(i * adim, (i + 1) * adim) for i in range(k)] + [(son, total)]
+        else:
+            # sahneler: her cümle bir hareket; son cümle kapanış kartı
+            scenes = [(cuts[0] if i == 0 else cuts[i], cuts[i + 1]) for i in range(len(segs))]
+            scenes[0] = (0, scenes[0][1])
         args = ['ffmpeg', '-y', '-loglevel', 'error']; fl = []
         for i, (a, b) in enumerate(scenes):
-            dur = (b - a) + (XF if i < len(scenes) - 1 else 0); N = max(2, int(dur * FPS))
+            dur = (b - a) + (xf if i < len(scenes) - 1 else 0); N = max(2, int(dur * FPS))
             last = i == len(scenes) - 1
             args += ['-i', ep if last else bps[i % len(bps)]]
             if last: fl.append(f"[{i}:v]scale={SW}:{SH},zoompan=z='1+0.03*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s={SW}x{SH}:fps={FPS},setsar=1,format=yuv420p[v{i}]")
             else:
-                z, x, y = (s.format(N=N) for s in MOVE)
+                hrk = MOVES[(i // max(1, len(bps))) % len(MOVES)] if yeni else MOVE
+                z, x, y = (s.format(N=N) for s in hrk)
                 fl.append(f"[{i}:v]zoompan=z='{z}':x='{x}':y='{y}':d={N}:s={SW}x{SH}:fps={FPS},setsar=1,{GRADE},format=yuv420p[v{i}]")
         cur, off = 'v0', scenes[0][1] - scenes[0][0]
         for i in range(1, len(scenes)):
-            o = f'x{i}'; fl.append(f"[{cur}][v{i}]xfade=transition={'slideleft' if i < len(scenes) - 1 else 'fade'}:duration={XF}:offset={off:.2f}[{o}]"); cur = o; off += scenes[i][1] - scenes[i][0]
+            gec = 'fade' if (yeni or i == len(scenes) - 1) else 'slideleft'
+            o = f'x{i}'; fl.append(f"[{cur}][v{i}]xfade=transition={gec}:duration={xf}:offset={off:.2f}[{o}]"); cur = o; off += scenes[i][1] - scenes[i][0]
         n = len(scenes); args += ['-i', op]
         subf = sub.replace('\\', '/').replace(':', '\\:'); fdir = FONTS.replace('\\', '/').replace(':', '\\:')
-        fl.append(f"[{cur}][{n}:v]overlay=0:0:enable='lt(t,{scenes[-1][0]:.2f})'[ov];[ov]subtitles='{subf}':fontsdir='{fdir}',format=yuv420p[vout]")
+        if yeni:
+            args += ['-i', ope]
+            fl.append(f"[{cur}][{n}:v]overlay=0:0:enable='between(t,{AD_SN:.2f},{scenes[-1][0]:.2f})'[ov1];"
+                      f"[ov1][{n + 1}:v]overlay=0:0:enable='lt(t,{AD_SN:.2f})'[ov];"
+                      f"[ov]subtitles='{subf}':fontsdir='{fdir}',format=yuv420p[vout]")
+            ai0 = n + 2
+        else:
+            fl.append(f"[{cur}][{n}:v]overlay=0:0:enable='lt(t,{scenes[-1][0]:.2f})'[ov];[ov]subtitles='{subf}':fontsdir='{fdir}',format=yuv420p[vout]")
+            ai0 = n + 1
         # ses: cümleler kendi zamanlarında + kısık ambiyans
-        ai = n + 1; mix = []
+        ai = ai0; mix = []
         for (st, d, mp3, _) in segs:
             if mp3:
                 args += ['-i', mp3]; ms = int(st * 1000)

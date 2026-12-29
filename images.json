@@ -113,6 +113,19 @@
   "w": 960,
   "w500": 500
  },
+ "agackavunu": {
+  "artist": "de:Benutzer:K reger (Klaus Reger)",
+  "auto": true,
+  "b1280": "Citrus medicus fruit.jpg",
+  "file": "Citrus medicus fruit.jpg",
+  "h": 1280,
+  "h500": 667,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Citrus_medicus_fruit.jpg",
+  "w": 960,
+  "w500": 500
+ },
  "aguaymanto": {
   "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Tamron 28-75mm f/2.8",
   "auto": true,
@@ -2052,6 +2065,19 @@
   "w": 960,
   "w500": 500
  },
+ "hinttatulasi": {
+  "artist": "Satdeep Gill",
+  "auto": true,
+  "b1280": "Datura metel fruit near Bahadurgarh, Patiala district, India 02.jpg",
+  "file": "Datura metel fruit near Bahadurgarh, Patiala district, India 02.jpg",
+  "h": 1438,
+  "h500": 749,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Datura_metel_fruit_near_Bahadurgarh,_Patiala_district,_India_02.jpg",
+  "w": 960,
+  "w500": 500
+ },
  "hintyagi": {
   "artist": "Moonik",
   "auto": true,
@@ -3815,6 +3841,19 @@
   "w": 960,
   "w500": 500
  },
+ "pamuk": {
+  "artist": "H. Zell",
+  "auto": true,
+  "b1280": "Gossypium herbaceum 004.JPG",
+  "file": "Gossypium herbaceum 004.JPG",
+  "h": 1280,
+  "h500": 667,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gossypium_herbaceum_004.JPG",
+  "w": 960,
+  "w500": 500
+ },
  "papatya": {
   "artist": "kallerna",
   "b1280": "Kamomillasaunio (Matricaria recutita).JPG",
@@ -4951,6 +4990,19 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_2751_rbgs11jan.jpg",
+  "w": 960,
+  "w500": 500
+ },
+ "yasemin": {
+  "artist": "C T Johansson",
+  "auto": true,
+  "b1280": "Jasminum officinale-IMG 3470.jpg",
+  "file": "Jasminum officinale-IMG 3470.jpg",
+  "h": 960,
+  "h500": 500,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale-IMG_3470.jpg",
   "w": 960,
   "w500": 500
  },
