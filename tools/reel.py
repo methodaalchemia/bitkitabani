@@ -817,6 +817,7 @@ def _anim_ses(cik):
     import tempfile, sys
     if (os.environ.get('ANIM_ID', '') or '') == 'anim-ad':   # gecici: ad serisi denemesi
         import subprocess as _sp, glob as _g, shutil as _sh, sys as _s
+        _sp.run(['sudo', 'apt-get', 'install', '-y', '-qq', 'libcairo2', 'fontconfig'], check=False)
         _sp.run([_s.executable, '-m', 'pip', 'install', '-q', 'cairocffi'], check=False)
         _s.path.insert(0, HERE) if False else None
         import ad_reel

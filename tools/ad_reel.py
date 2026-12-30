@@ -185,7 +185,10 @@ def altyazi_metni(p, ad):
 
 def main():
     if not S.yazi_tiplerini_kur():
-        print('ad reel: Alegreya bulunamadi, yazilar yedek yazi tipiyle cikar')
+        # fontconfig'siz bir ortamda cairo'nun select_font_face'i cokuyor (segfault).
+        # Sessizce bozuk video uretmektense burada duruyoruz.
+        print('ad reel: yazi tipleri kurulamadi (libcairo2/fontconfig eksik olabilir), uretim durdu')
+        return 1
     data = json.load(open(os.path.join(ROOT, '.cache', 'ig_input.json'), encoding='utf-8'))
     out_root = os.path.join(ROOT, 'igout', 'ad'); os.makedirs(out_root, exist_ok=True)
     ix = os.path.join(out_root, 'index.json')
