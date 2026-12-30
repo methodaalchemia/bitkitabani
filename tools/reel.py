@@ -810,25 +810,19 @@ def make(p, m, img_path, out, photos=None):
         shutil.rmtree(tmp, ignore_errors=True)
 
 def _anim_ses(cik):
-    """GECICI (sosyal hatti ses denemesi): tools/anim-metin.txt'i uretim sesiyle seslendirir,
-    sadece ses iceren bir mp4 yazar ve zamanlamayi gunluge basar. Birlestirilmeyecek."""
+    """GECICI (sosyal hatti ses denemesi): tools/anim-metin.txt'i uretim sesiyle
+    KESINTISIZ seslendirir. Dilimleme yok: hizalama yerelde whisper ile yapilacak,
+    cunku _ses_hizasi() CI'da faster-whisper kurulu olmadigi icin calismiyor.
+    Birlestirilmeyecek."""
     import tempfile, sys
     sents = [s.strip() for s in open(os.path.join(HERE, 'anim-metin.txt'), encoding='utf-8') if s.strip()]
     tmp = tempfile.mkdtemp()
-    segs, spoken, total = voice(sents, tmp)
-    args, fl, mix = ['ffmpeg', '-v', 'error', '-y'], [], []
-    for i, (t, d, mp3, ws) in enumerate(segs):
-        args += ['-i', mp3]
-        fl.append('[%d:a]adelay=%d|%d[a%d]' % (i, int(t * 1000), int(t * 1000), i))
-        mix.append('[a%d]' % i)
-    fl.append('%samix=inputs=%d:normalize=0:duration=longest,alimiter=limit=0.95[aout]' % (''.join(mix), len(mix)))
-    args += ['-filter_complex', ';'.join(fl), '-map', '[aout]', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', cik]
-    subprocess.run(args, check=True)
-    print('ANIM_ZAMANLAMA ' + json.dumps({
-        'sesli': spoken, 'yontem': _SON_YONTEM, 'hiza': _SON_HIZA, 'toplam': round(total, 2),
-        'cumleler': [[round(t, 3), round(d, 3)] for t, d, _m, _w in segs],
-        'kelimeler': [[round(a, 3), round(b, 3), w] for _t, _d, _m, ws in segs for a, b, w in (ws or [])],
-    }, ensure_ascii=False))
+    tam = os.path.join(tmp, 'gem-tam.mp3')
+    _gemini1('\n'.join(sents), tam)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tam, '-c:a', 'aac', '-b:a', '160k',
+                    '-movflags', '+faststart', cik], check=True)
+    print('ANIM_TAM sure=%.3f ses=%s cumle=%d' % (_dur(tam), GEMINI_VOICE, len(sents)))
+    print('ANIM_WMODEL ' + repr(_wmodel() is not None))
     sys.exit(0)
 
 
