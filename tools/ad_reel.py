@@ -40,10 +40,14 @@ def adlar(p):
 
 
 def ilk_cumle(t, en_cok=62):
+    """Ilk cumle, gerekirse kisaltilmis. Kesme noktasinda kalan virgul/iki nokta
+    temizlenir, yoksa "...sanri,." gibi bitiyor."""
     t = re.sub(r'\s+', ' ', (t or '').strip())
     m = re.split(r'(?<=[.!?])\s', t)
     s = m[0] if m else t
-    return s if len(s) <= en_cok else s[:en_cok].rsplit(' ', 1)[0] + '.'
+    if len(s) > en_cok:
+        s = s[:en_cok].rsplit(' ', 1)[0]
+    return s.rstrip(' ,;:.…') + '.'
 
 
 def senaryo(p, ad):
