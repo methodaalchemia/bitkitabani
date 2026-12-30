@@ -459,7 +459,8 @@ Q = [
         ],
         haz='Genç sürgün ilkbaharda toplanıp sebze olarak pişirilir (Karadeniz '
             'mutfağı; tıbbi doz değil). Kök için TİTCK doz vermiyor; '
-            'geleneksel kaynatma 1–2 g kuru kök bir fincan suda. Böbrek '
+            'elimizdeki iki kaynağın hiçbiri de bir doz vermiyor, bu yüzden '
+            'burada doz yazılmıyor. Böbrek '
             'hastalığında, gebelikte ve emzirmede kök kullanılmaz; sürgün besin '
             'olarak ayrı değerlendirilir.',
         bilim='Saparnanın (S. excelsa) insan çalışması yok. Türkiye kaynaklı '
@@ -475,7 +476,9 @@ Q = [
                'saponinler böbrek yükünü artırabilir. Kök mide şikâyeti ve '
                'bulantı yapar. **Digoksin ve lityum** kullananlar kullanmamalı '
                '(aşağıda). 18 yaş altı, gebelik ve emzirmede kök kullanılmaz. '
-               'Genç sürgün besin olarak güvenli, yaygın ve mevsimlik. Dikenli '
+               'TİTCK ayrıca kökün bitkisel tedavi eğitimi almış hekim ve eczacı '
+         'denetiminde kullanılmasını şart koşuyor. '
+         'Genç sürgün besin olarak güvenli, yaygın ve mevsimlik. Dikenli '
                'sarmaşık toplarken deri yaralanır. Güvenlik düzeyi "orta".',
         etk=[
             ['Digoksin',
@@ -557,7 +560,8 @@ Q = [
             prep='The young shoot is gathered in spring and cooked as a '
                  'vegetable (Black Sea cooking; not a medicinal dose). For the '
                  'root the Turkish monograph gives no dose; the traditional '
-                 'decoction is 1–2 g of dried root to a cup of water. The root '
+                 'other source we hold gives one either, so no dose is given here. '
+                 'The root '
                  'is not used in kidney disease, pregnancy or lactation; the '
                  'shoot is assessed separately as food.',
             science='There is no human study of Smilax excelsa. Laboratory '
@@ -573,7 +577,9 @@ Q = [
                    'The root causes stomach complaints and nausea. Not for '
                    'anyone on **digoxin or lithium** (below). The root is not '
                    'used under 18, in pregnancy or lactation. The young shoot '
-                   'is safe, common and seasonal as food. The thorny climber '
+                   'The Turkish monograph also requires that the root be used under the '
+            'supervision of a physician or pharmacist trained in herbal treatment. '
+            'The young shoot is safe, common and seasonal as food. The thorny climber '
                    'scratches the skin when gathered. Safety level Medium.',
             fact='The Spaniards’ syphilis remedy, America’s root-beer flavour, '
                  'the Black Sea’s spring sauté — three lives of one genus on '

@@ -110,6 +110,56 @@ def sade(t):
     return t.translate(_KESME)
 
 
+def _yayinda_yukle():
+    """Yayımlanmış kayıtların kimlikleri — `build.P`.
+
+    30 Aralık 2026. `kayitlar()` 410 kayıt okuyor ama yayımlanan 377: aradaki
+    33'ü ileri tarihli kuyruk kayıtları ve adları yayından ÖNCE yazılıyor.
+    Kol onlarda ateş ederse hazırlıktaki her parti kapıyı tutar, oysa kusur
+    yok. Ölçüldü: şart eklenmeden 34 kayıt, eklendikten sonra 1 — yayında olup
+    adı eksik tek kayıt. Parti 010'un yedisi aynı gün yayına girdiği için bu
+    şartla da yakalanırdı, yani kolun asıl işi korunuyor.
+    """
+    try:
+        sys.path.insert(0, KOK)
+        import build
+        return {q['id'] for q in build.P}
+    except Exception as hata_:
+        print(f'⚠ build.P okunamadı ({hata_}); ad kolu yayın ayrımı yapmayacak')
+        return None
+
+
+_YAYINDA = _yayinda_yukle()
+
+
+def _cok_yukle():
+    """Çoklu takson ölçütü — `ad_taslak.COK`, TEK KAYNAK.
+
+    🔴 30 Aralık 2026, bu kolun DÖRDÜNCÜ yanlış pozitif modu ve sebebi en
+    öğreticisi: ölçütü burada yeniden yazmıştım (virgül, `spp`, `×`). Ama
+    kayıtların bir kısmı çoklu taksonu **Türkçe** yazıyor — `Verbascum thapsus
+    ve diğer`, `Colchicum autumnale ve diğer türler`. Kolum bunları "tek tür +
+    otör" diye okudu ve 11 kayıtta ateş etti; **10'u yanlıştı**, yalnız
+    `saparna` gerçekti.
+
+    Dün bu dosyaya şunu yazmıştım: *tarih kapısı burada taklit edilmiyor,
+    build'in kendisine soruluyor — koşulu ikinci bir yerde kopyalamak bu hata
+    sınıfının kaynağı.* Ertesi gün aynı hatayı yaptım. Ölçüt artık
+    kopyalanmıyor, `ad_taslak.COK`'tan alınıyor; desen değişirse kol da
+    kendiliğinden değişir.
+    """
+    try:
+        sys.path.insert(0, os.path.join(KOK, 'tools'))
+        import ad_taslak
+        return ad_taslak.COK
+    except Exception as hata_:
+        print(f'⚠ ad_taslak.COK okunamadı ({hata_}); ad kolu susacak')
+        return None
+
+
+_COK = _cok_yukle()
+
+
 def _adlar_yukle():
     """`ad_veri.ADLAR` — kabul edilen adın ASIL kaynağı.
 
@@ -572,8 +622,10 @@ def ad_alani_kontrol(p, hata):
     la = str(p.get('la') or '').strip()
     if not la or p.get('kabul_ad') or _ADLAR.get(p['id']):
         return
-    if ',' in la or ' spp' in la or '×' in la or ' x ' in la:
+    if _COK is None or _COK.search(la):
         return                      # çoklu takson — boşluk bilerek
+    if _YAYINDA is not None and p['id'] not in _YAYINDA:
+        return                      # henüz yayında değil: adı yayından önce yazılır
     parca = la.replace('(syn.', ' ').split()
     if len(parca) < 3:
         return                      # cins düzeyi ya da otörsüz: başka kolun işi
