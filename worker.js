@@ -300,8 +300,16 @@ async function thPost(env) {
       const plan = (await pr.json())[day];
       if (!plan || !plan[job]) { st.slot[job] = day; throw new Error('bugün için ' + job + ' metni yok'); }
       const ay = thAyir(plan[job].text, plan[job].bitki ? 'bitkitabani.com/' + plan[job].bitki + '/' : null);
+      let ekLink = ay.link;
+      if (job === 'ad' && plan[job].bitki) {   // bu bitkinin ad videosu YouTube'a çıktıysa yoruma eklenir
+        try {
+          const yt = (await call(env, 'yt:state', 'get')) || {};
+          const vid = (yt.done || {})['ad:' + plan[job].bitki];
+          if (vid) ekLink = (ay.link ? ay.link + ' · ' : '') + 'youtube.com/shorts/' + vid;
+        } catch (e) { /* bağlantı eklenemezse gönderi yine de çıkar */ }
+      }
       const pub = await thPublish(tok, { ...plan[job], text: ay.text });
-      try { await thYorum(tok, pub && pub.id, ay.link); st.yorumHata = null; } catch (e) { st.yorumHata = String(e.message || e).slice(0, 160); }
+      try { await thYorum(tok, pub && pub.id, ekLink); st.yorumHata = null; } catch (e) { st.yorumHata = String(e.message || e).slice(0, 160); }
       if (job === 'ad' && pub && pub.id) { st.adIds = st.adIds || {}; st.adIds[pub.id] = { bitki: plan[job].bitki || null, gun: day }; const ks = Object.keys(st.adIds); if (ks.length > 14) delete st.adIds[ks[0]]; }
       st.slot[job] = day;
     }
@@ -424,9 +432,16 @@ async function ytPost(env, force) {   // günde YT_GUNLUK Shorts, 10:00–22:00 
   if (st.errorAt && Date.now() - st.errorAt < 3 * 3600e3 && !force) return { skipped: 'hata sonrası bekleniyor' };
   try {
     let videoUrl, meta, key, sesYol, sesSlug;
+    // Yöresel ad serisi sırada önce gelir: haftada 3 üretiliyor, biriktirmeden çıksın.
+    const adx = await (await igAsset('ad/index.json')).json().catch(() => ({}));
+    const adBek = Object.keys(adx).filter(k => !(st.done || {})['ad:' + k]);
     const cay = await (await igAsset('cay/index.json')).json().catch(() => ({}));
     const bekleyen = Object.keys(cay).filter(k => !(st.done || {})['cay:' + k]);
-    if (bekleyen.length) {
+    if (adBek.length) {
+      const pid = adBek[0], c = adx[pid];
+      key = 'ad:' + pid; videoUrl = c.reel; sesYol = 'ad/' + pid + '/reel.ses.json'; sesSlug = pid;
+      meta = ytMeta(c.tr, pid, c.caption, null, c.yoresel || '');
+    } else if (bekleyen.length) {
       const pid = bekleyen[0], c = cay[pid];
       key = 'cay:' + pid; videoUrl = c.reel; sesYol = 'cay/' + pid + '/reel.ses.json'; sesSlug = pid; meta = ytMeta(c.tr, pid, c.caption, c.tarif || null, c.yoresel || '');
     } else if (Object.keys(await (await igAsset('yt/index.json')).json().catch(() => ({}))).some(k => !(st.done || {})['yt:' + k])) {

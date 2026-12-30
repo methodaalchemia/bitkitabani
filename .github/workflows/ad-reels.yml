@@ -1,0 +1,72 @@
+name: Yöresel ad serisi (haftada 3)
+# Haftada 3 video: pazartesi, çarşamba, cuma birer tane. Hepsini aynı gün üretmek
+# yerine güne yaymak, worker'ın günde 6 yükleme sınırıyla birlikte videoların
+# haftaya dağılmasını sağlıyor.
+on:
+  schedule:
+    - cron: '41 6 * * 1,3,5'      # 06:41 UTC = 09:41 TR; worker 10:00'dan sonra yükler
+  workflow_dispatch:
+    inputs:
+      limit: { description: 'Bu çalıştırmada üretilecek video sayısı', default: '1' }
+      en_az: { description: 'Gereken en az yöresel ad sayısı', default: '3' }
+concurrency: { group: ad-reels, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  seri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Sistem paketleri
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 fontconfig
+      - name: Python paketleri
+        run: pip install -q pillow edge-tts cairocffi
+      - name: Girdi dosyası
+        run: python3 build.py >/dev/null
+      - name: Önceki videoları geri al
+        continue-on-error: true
+        run: |
+          git clone -q --depth 1 --branch igmedia \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/old || exit 0
+          mkdir -p igout
+          [ -d /tmp/old/ad ] && cp -r /tmp/old/ad igout/ || true
+          ls igout/ad 2>/dev/null | head
+      - name: Video üret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AD_REEL_LIMIT: ${{ inputs.limit || '1' }}
+          AD_REEL_EN_AZ: ${{ inputs.en_az || '3' }}
+        run: python3 tools/ad_reel.py
+      - name: Yayın kapısı
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, 'tools')
+          import reel
+          ix = 'igout/ad/index.json'
+          if not os.path.exists(ix): print('indeks yok, atlanıyor'); raise SystemExit(0)
+          d = json.load(open(ix, encoding='utf-8'))
+          kotu = []
+          for pid in list(d):
+              yol = 'igout/ad/%s/reel.mp4' % pid
+              ok, sebep = reel.kapi(yol, pid)
+              if not ok: kotu.append((pid, sebep)); d.pop(pid)
+          json.dump(d, open(ix, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          for pid, s in kotu: print('KAPI DURDURDU —', pid, '—', s)
+          print('kapıdan geçen:', len(d))
+          PY
+      - name: igmedia dalına yaz
+        run: |
+          [ -d igout/ad ] || exit 0
+          git fetch -q origin igmedia && git worktree add -q /tmp/igm origin/igmedia
+          rm -rf /tmp/igm/ad && cp -r igout/ad /tmp/igm/ad
+          cd /tmp/igm
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add -A
+          git diff --cached --quiet && { echo 'değişiklik yok'; exit 0; }
+          git commit -qm "yöresel ad serisi" && git push -q origin HEAD:igmedia
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ad-reels, path: igout/ad/**/reel.mp4, if-no-files-found: warn }
