@@ -12067,13 +12067,13 @@ Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
 - Amerika ve Avrupa — sarsaparilla: Orta ve Güney Amerika Smilax türlerinin kökü 16. yüzyılda İspanyollar eliyle Avrupa’ya "sarsaparilla" adıyla frengi ilacı olarak geldi, yüzyıllarca "kan temizleyici" sayıldı, 19. yüzyılda kök birası ve tonik şurupların tadı oldu. Çin tıbbında tufuling (S. glabra) ayrı tür ve ayrı drog; gut karışımlarında 2026 sistematik derlemesi var — o veri bu türe ait değil.
 
 ### Hazırlama
-Genç sürgün ilkbaharda toplanıp sebze olarak pişirilir (Karadeniz mutfağı; tıbbi doz değil). Kök için TİTCK doz vermiyor; geleneksel kaynatma 1–2 g kuru kök bir fincan suda. Böbrek hastalığında, gebelikte ve emzirmede kök kullanılmaz; sürgün besin olarak ayrı değerlendirilir.
+Genç sürgün ilkbaharda toplanıp sebze olarak pişirilir (Karadeniz mutfağı; tıbbi doz değil). Kök için TİTCK doz vermiyor; elimizdeki iki kaynağın hiçbiri de bir doz vermiyor, bu yüzden burada doz yazılmıyor. Böbrek hastalığında, gebelikte ve emzirmede kök kullanılmaz; sürgün besin olarak ayrı değerlendirilir.
 
 ### Araştırmalar ne gösteriyor
 Saparnanın (S. excelsa) insan çalışması yok. Türkiye kaynaklı laboratuvar çalışmaları steroidal saponinlerini (2009), antioksidan ve sitotoksik etkisini (2023, glioblastoma hücre hattı) ve sıçanda koruyucu etkisini (2022) bildiriyor — hepsi hücre ve hayvan. Cinsin Çin türü S. glabra için klinik derlemeler var ama tür farklı. "Kan temizleyici" ve frengi geleneğinin kanıtı yok. Kanıt düzeyi "geleneksel".
 
 ### Güvenlik
-Böbrek hastalığı olanlar kökü kullanmamalı — TİTCK; saponinler böbrek yükünü artırabilir. Kök mide şikâyeti ve bulantı yapar. Digoksin ve lityum kullananlar kullanmamalı (aşağıda). 18 yaş altı, gebelik ve emzirmede kök kullanılmaz. Genç sürgün besin olarak güvenli, yaygın ve mevsimlik. Dikenli sarmaşık toplarken deri yaralanır. Güvenlik düzeyi "orta".
+Böbrek hastalığı olanlar kökü kullanmamalı — TİTCK; saponinler böbrek yükünü artırabilir. Kök mide şikâyeti ve bulantı yapar. Digoksin ve lityum kullananlar kullanmamalı (aşağıda). 18 yaş altı, gebelik ve emzirmede kök kullanılmaz. TİTCK ayrıca kökün bitkisel tedavi eğitimi almış hekim ve eczacı denetiminde kullanılmasını şart koşuyor. Genç sürgün besin olarak güvenli, yaygın ve mevsimlik. Dikenli sarmaşık toplarken deri yaralanır. Güvenlik düzeyi "orta".
 
 ### İlaç etkileşimleri
 - Digoksin: TİTCK listesinde. Saponinlerin digoksin emilimini artırabildiği bildirilmiş; dar aralıklı ilaç — birlikte kullanılmaz.
