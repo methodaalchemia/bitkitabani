@@ -143,7 +143,13 @@ def uret(p, hedef):
                            '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
                            hedef + '.gorsel.mp4'], stdin=subprocess.PIPE)
     for f in range(int(sure * S.FPS)):
-        ff.stdin.write(bytes(kare(f / S.FPS).get_data()))
+        # Yuzey bir degiskende TUTULMALI: bytes(kare(...).get_data()) yazarken
+        # yuzey get_data() doner donmez serbest kaliyor ve tampon serbest bellege
+        # bakiyor (yerelde sessizce calisiyor, CI'da segfault).
+        yz = kare(f / S.FPS)
+        yz.flush()
+        ff.stdin.write(bytes(yz.get_data()))
+        del yz
     ff.stdin.close(); ff.wait()
 
     # sesi birlestir: her cumle kendi gecikmesiyle, aralar sessiz
