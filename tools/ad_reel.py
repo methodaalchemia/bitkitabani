@@ -39,7 +39,7 @@ def adlar(p):
     return out
 
 
-def ilk_cumle(t, en_cok=92):
+def ilk_cumle(t, en_cok=62):
     t = re.sub(r'\s+', ' ', (t or '').strip())
     m = re.split(r'(?<=[.!?])\s', t)
     s = m[0] if m else t
@@ -68,35 +68,44 @@ KANIT_AD = {'geleneksel': 'Kanıt: geleneksel', 'sinirli': 'Kanıt: sınırlı',
 
 
 def sahne(i, c, u, t, p, ad):
-    """Sekiz sahne; cizim degismez, etiketler bitkiye gore degisir."""
+    """Sekiz sahne. Bitki bir kez cizilir ve ekranda kalir: sahneler kisa oldugu
+    icin her sahnede yeniden kurmak kadraji bos birakiyordu."""
     gos = ad[:4]
     orta = S.W / 2
-    if i == 0:
-        S.ciz(c, S.sema_bitki, S.UST + S.GUVENLI * 0.38, min(1.0, u / 0.7) * 0.35)
-    elif i == 1:
-        S.ad_listesi(c, gos, min(1.0, u / 0.75))
+    y_bitki = S.UST + S.GUVENLI * 0.30
+    # bitkinin parlakligi: once cizilir, sonra arkaya cekilir, ad kartinda one gelir
+    f = {0: min(1.0, u / 0.8), 1: 1.0, 2: 1.0, 3: 1.0, 4: 1.0, 5: 1.0, 6: 1.0}.get(i, 0.0)
+    solgun = {0: 0.0, 1: 0.58, 2: 0.58, 3: 0.12, 4: 0.12, 5: 0.66, 6: 0.66}.get(i, 1.0)
+    if f > 0:
+        c.push_group()
+        S.ciz(c, S.sema_bitki, y_bitki, f)
+        g = c.pop_group()
+        c.set_source(g); c.paint_with_alpha(max(0.0, 1.0 - solgun))
+
+    if i == 1:
+        S.ad_listesi(c, gos, min(1.0, u / 0.75), y=S.UST + S.GUVENLI * 0.53)
     elif i == 2:
-        S.ad_listesi(c, gos, 1.0, solgun=0.45 * S.yum(u / 0.6))
-        a = S.yum((u - 0.2) / 0.5)                      # adlari tek govdede toplayan cizgi
+        S.ad_listesi(c, gos, 1.0, solgun=0.5 * S.yum(u / 0.6), y=S.UST + S.GUVENLI * 0.53)
+        a = S.yum((u - 0.2) / 0.55)                     # adlari tek govdede toplayan cizgi
         if a > 0.01:
-            y = S.UST + S.GUVENLI * 0.30 - 54
+            y0 = S.UST + S.GUVENLI * 0.53 - 54
             c.set_source_rgba(*S.BAL, 0.5 * a); c.set_line_width(3)
-            c.move_to(orta, y); c.line_to(orta, y + (78 * (len(gos) - 1) + 24) * a); c.stroke()
+            c.move_to(orta, y0); c.line_to(orta, y0 + (78 * (len(gos) - 1) + 24) * a); c.stroke()
     elif i == 3:
-        S.ciz(c, S.sema_bitki, S.UST + S.GUVENLI * 0.34, min(1.0, u / 0.6))
+        S.ad_karti(c, p['tr'], '', S.yum(u / 0.4), y=S.UST + S.GUVENLI * 0.58)
     elif i == 4:
-        S.ciz(c, S.sema_bitki, S.UST + S.GUVENLI * 0.30, 1.0)
-        S.ad_karti(c, p['tr'], p['la'], S.yum(u / 0.4), y=S.UST + S.GUVENLI * 0.70)
+        S.ad_karti(c, p['tr'], p['la'], 1.0, y=S.UST + S.GUVENLI * 0.58)
     elif i == 5:
         S.serit(c, ['yöresel ad tek başına', 'bitkiyi tanımaya yetmiyor'],
-                S.UST + S.GUVENLI * 0.40, S.yum(u / 0.35), S.ZEYTIN)
+                S.UST + S.GUVENLI * 0.56, S.yum(u / 0.35), S.ZEYTIN)
     elif i == 6:
+        # Altyazi zaten uyarinin tamamini okuyor; serit onu tekrarlamasin, tek
+        # kelimelik bir isaret birakir.
         uyari = p.get('guv') in ('orta', 'yuksek') and bool(p.get('guvNot'))
-        S.serit(c, ['dikkat', 'hekiminize ya da eczacınıza danışın'] if uyari
-                else ['kayıt bir öneri değil', 'hekiminize ya da eczacınıza danışın'],
-                S.UST + S.GUVENLI * 0.40, S.yum(u / 0.35),
+        S.serit(c, ['zehirlenme bildirilmiş'] if uyari else ['kayıt bir öneri değil'],
+                S.UST + S.GUVENLI * 0.56, S.yum(u / 0.35),
                 S.KIREMIT if uyari else S.ZEYTIN)
-    else:
+    elif i >= 7:
         S.kapanis(c, u)
 
 
@@ -110,6 +119,12 @@ def uret(p, hedef):
     except Exception as ex:
         shutil.rmtree(tmp, ignore_errors=True)
         print('ad reel: ses alinamadi', p['id'], str(ex)[:160]); return False
+    sesli_segs = [(t0, mp3) for t0, _d, mp3, _ws in segs if mp3 and os.path.exists(mp3)]
+    if len(sesli_segs) < len(segs):
+        print('ad reel: %d/%d cumle seslendirildi' % (len(sesli_segs), len(segs)))
+    if not sesli_segs:
+        shutil.rmtree(tmp, ignore_errors=True)
+        print('ad reel: ses yok, video uretilmedi', p['id']); return False
     bas = [s[0] for s in segs]
     son = segs[-1][0] + segs[-1][1]
     sure = son + KAPANIS
@@ -143,33 +158,40 @@ def uret(p, hedef):
                            '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
                            hedef + '.gorsel.mp4'], stdin=subprocess.PIPE)
     for f in range(int(sure * S.FPS)):
-        ff.stdin.write(bytes(kare(f / S.FPS).get_data()))
+        # Yuzey bir degiskende TUTULMALI: bytes(kare(...).get_data()) yazarken
+        # yuzey get_data() doner donmez serbest kaliyor ve tampon serbest bellege
+        # bakiyor (yerelde sessizce calisiyor, CI'da segfault).
+        yz = kare(f / S.FPS)
+        yz.flush()
+        ff.stdin.write(bytes(yz.get_data()))
+        del yz
     ff.stdin.close(); ff.wait()
 
-    # sesi birlestir: her cumle kendi gecikmesiyle, aralar sessiz
-    args, fl, mix = ['ffmpeg', '-v', 'error', '-y', '-i', hedef + '.gorsel.mp4'], [], []
-    sesli_segs = [(t0, mp3) for t0, _d, mp3, _ws in segs if mp3 and os.path.exists(mp3)]
-    if len(sesli_segs) < len(segs):
-        print('ad reel: %d/%d cumle seslendirildi' % (len(sesli_segs), len(segs)))
-    if not sesli_segs:
-        shutil.rmtree(tmp, ignore_errors=True)
-        os.replace(hedef + '.gorsel.mp4', hedef)
-        print('ad reel: ses yok, sessiz video birakildi', p['id']); return False
+    # Yayin kapisi videonun yaninda birlesik bir ses dosyasi ariyor (reel.ses.mp3),
+    # o yuzden ses once tek dosyaya basilir, sonra videoya bindirilir.
+    ses_yolu = reel._taban(hedef) + '.ses.mp3'
+    args, fl, mix = ['ffmpeg', '-v', 'error', '-y'], [], []
     for n, (t0, mp3) in enumerate(sesli_segs):
         args += ['-i', mp3]
-        fl.append('[%d:a]adelay=%d|%d[a%d]' % (n + 1, int(t0 * 1000), int(t0 * 1000), n))
+        fl.append('[%d:a]adelay=%d|%d[a%d]' % (n, int(t0 * 1000), int(t0 * 1000), n))
         mix.append('[a%d]' % n)
     fl.append('%samix=inputs=%d:normalize=0:duration=longest,apad=whole_dur=%.2f,'
               'afade=t=out:st=%.2f:d=1,alimiter=limit=0.95[aout]'
-              % (''.join(mix), len(mix), sure, sure - 1))
-    args += ['-filter_complex', ';'.join(fl), '-map', '0:v', '-map', '[aout]',
-             '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', hedef]
+              % (''.join(mix), len(mix), sure, max(0.1, sure - 1)))
+    args += ['-filter_complex', ';'.join(fl), '-map', '[aout]', '-b:a', '160k', ses_yolu]
     r = subprocess.run(args, capture_output=True, text=True)
+    if r.returncode != 0:
+        shutil.rmtree(tmp, ignore_errors=True)
+        print('ad reel: ses dosyasi yazilamadi', p['id'], r.stderr[-300:]); return False
+
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', hedef + '.gorsel.mp4', '-i', ses_yolu,
+                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k',
+                        '-movflags', '+faststart', hedef], capture_output=True, text=True)
     shutil.rmtree(tmp, ignore_errors=True)
     try: os.remove(hedef + '.gorsel.mp4')
     except Exception: pass
     if r.returncode != 0:
-        print('ad reel: ses birlesmedi', p['id'], r.stderr[-300:]); return False
+        print('ad reel: ses binmedi', p['id'], r.stderr[-300:]); return False
     return True
 
 
@@ -185,7 +207,10 @@ def altyazi_metni(p, ad):
 
 def main():
     if not S.yazi_tiplerini_kur():
-        print('ad reel: Alegreya bulunamadi, yazilar yedek yazi tipiyle cikar')
+        # fontconfig'siz bir ortamda cairo'nun select_font_face'i cokuyor (segfault).
+        # Sessizce bozuk video uretmektense burada duruyoruz.
+        print('ad reel: yazi tipleri kurulamadi (libcairo2/fontconfig eksik olabilir), uretim durdu')
+        return 1
     data = json.load(open(os.path.join(ROOT, '.cache', 'ig_input.json'), encoding='utf-8'))
     out_root = os.path.join(ROOT, 'igout', 'ad'); os.makedirs(out_root, exist_ok=True)
     ix = os.path.join(out_root, 'index.json')
