@@ -835,7 +835,7 @@ def _anim_ses(cik):
 if __name__ == '__main__':   # deneme: python3 tools/reel.py zencefil out.mp4
     import sys
     sys.path.insert(0, HERE); import ig2
-    if (sys.argv[1] if len(sys.argv) > 1 else '').startswith('anim:'):
+    if (sys.argv[1] if len(sys.argv) > 1 else '').startswith('anim-'):
         _anim_ses(sys.argv[2] if len(sys.argv) > 2 else 'anim-ses.mp4')
     data = json.load(open(os.path.join(ROOT, '.cache', 'ig_input.json'), encoding='utf-8'))
     P = {x['id']: x for x in data['p']}; pid = sys.argv[1] if len(sys.argv) > 1 else 'zencefil'
