@@ -815,7 +815,9 @@ def _anim_ses(cik):
     cunku _ses_hizasi() CI'da faster-whisper kurulu olmadigi icin calismiyor.
     Birlestirilmeyecek."""
     import tempfile, sys
-    sents = [s.strip() for s in open(os.path.join(HERE, 'anim-metin.txt'), encoding='utf-8') if s.strip()]
+    ek = (os.environ.get('ANIM_ID', '') or '').replace('anim-', '')
+    ad = 'anim-metin-%s.txt' % ek if ek.isdigit() else 'anim-metin.txt'
+    sents = [s.strip() for s in open(os.path.join(HERE, ad), encoding='utf-8') if s.strip()]
     tmp = tempfile.mkdtemp()
     tam = os.path.join(tmp, 'gem-tam.mp3')
     _gemini1('\n'.join(sents), tam)
@@ -830,6 +832,7 @@ if __name__ == '__main__':   # deneme: python3 tools/reel.py zencefil out.mp4
     import sys
     sys.path.insert(0, HERE); import ig2
     if (sys.argv[1] if len(sys.argv) > 1 else '').startswith('anim-'):
+        os.environ['ANIM_ID'] = sys.argv[1]
         _anim_ses(sys.argv[2] if len(sys.argv) > 2 else 'anim-ses.mp4')
     data = json.load(open(os.path.join(ROOT, '.cache', 'ig_input.json'), encoding='utf-8'))
     P = {x['id']: x for x in data['p']}; pid = sys.argv[1] if len(sys.argv) > 1 else 'zencefil'
