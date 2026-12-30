@@ -809,9 +809,34 @@ def make(p, m, img_path, out, photos=None):
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
+def _anim_ses(cik):
+    """GECICI (sosyal hatti ses denemesi): tools/anim-metin.txt'i uretim sesiyle seslendirir,
+    sadece ses iceren bir mp4 yazar ve zamanlamayi gunluge basar. Birlestirilmeyecek."""
+    import tempfile, sys
+    sents = [s.strip() for s in open(os.path.join(HERE, 'anim-metin.txt'), encoding='utf-8') if s.strip()]
+    tmp = tempfile.mkdtemp()
+    segs, spoken, total = voice(sents, tmp)
+    args, fl, mix = ['ffmpeg', '-v', 'error', '-y'], [], []
+    for i, (t, d, mp3, ws) in enumerate(segs):
+        args += ['-i', mp3]
+        fl.append('[%d:a]adelay=%d|%d[a%d]' % (i, int(t * 1000), int(t * 1000), i))
+        mix.append('[a%d]' % i)
+    fl.append('%samix=inputs=%d:normalize=0:duration=longest,alimiter=limit=0.95[aout]' % (''.join(mix), len(mix)))
+    args += ['-filter_complex', ';'.join(fl), '-map', '[aout]', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', cik]
+    subprocess.run(args, check=True)
+    print('ANIM_ZAMANLAMA ' + json.dumps({
+        'sesli': spoken, 'yontem': _SON_YONTEM, 'hiza': _SON_HIZA, 'toplam': round(total, 2),
+        'cumleler': [[round(t, 3), round(d, 3)] for t, d, _m, _w in segs],
+        'kelimeler': [[round(a, 3), round(b, 3), w] for _t, _d, _m, ws in segs for a, b, w in (ws or [])],
+    }, ensure_ascii=False))
+    sys.exit(0)
+
+
 if __name__ == '__main__':   # deneme: python3 tools/reel.py zencefil out.mp4
     import sys
     sys.path.insert(0, HERE); import ig2
+    if (sys.argv[1] if len(sys.argv) > 1 else '').startswith('anim:'):
+        _anim_ses(sys.argv[2] if len(sys.argv) > 2 else 'anim-ses.mp4')
     data = json.load(open(os.path.join(ROOT, '.cache', 'ig_input.json'), encoding='utf-8'))
     P = {x['id']: x for x in data['p']}; pid = sys.argv[1] if len(sys.argv) > 1 else 'zencefil'
     img = next((x for x in [os.path.join(ROOT, 'img', f'{pid}-1280.jpg'), os.path.join(ROOT, 'img', f'{pid}-960.jpg')] if os.path.exists(x)), None)
