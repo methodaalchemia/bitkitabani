@@ -817,11 +817,18 @@ def _anim_ses(cik):
     import tempfile, sys
     if (os.environ.get('ANIM_ID', '') or '') == 'anim-ad':   # gecici: ad serisi denemesi
         import subprocess as _sp, glob as _g, shutil as _sh, sys as _s
-        _sp.run(['sudo', 'apt-get', 'install', '-y', '-qq', 'libcairo2', 'fontconfig'], check=False)
+        import faulthandler as _fh; _fh.enable()
+        _p = lambda *a: print(*a, flush=True)
+        _p('AD: apt')
+        _sp.run(['sudo', 'apt-get', 'install', '-y', '-qq', 'libcairo2', 'fontconfig', 'fonts-dejavu-core'], check=False)
+        _p('AD: pip')
         _sp.run([_s.executable, '-m', 'pip', 'install', '-q', 'cairocffi'], check=False)
+        _p('AD: import')
         _s.path.insert(0, HERE) if False else None
         import ad_reel
+        _p('AD: import tamam')
         ad_reel.main()
+        _p('AD: main tamam')
         os.makedirs(os.path.dirname(cik) or '.', exist_ok=True)
         for _f in _g.glob(os.path.join(ROOT, 'igout', 'ad', '*', 'reel.mp4')):
             _sh.copy(_f, os.path.join(os.path.dirname(cik) or '.', os.path.basename(os.path.dirname(_f)) + '.mp4'))

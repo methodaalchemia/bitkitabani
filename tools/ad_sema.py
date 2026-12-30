@@ -29,6 +29,7 @@ def yazi_tiplerini_kur():
         r = subprocess.run(['fc-list'], capture_output=True, text=True, timeout=30)
         if 'Alegreya' in r.stdout: return True
     except Exception: pass
+    print('ad sema: yazi tipleri kuruluyor', flush=True)
     hedef = os.path.expanduser('~/.local/share/fonts')
     os.makedirs(hedef, exist_ok=True)
     kaynak = os.path.join(HERE, 'fonts')
@@ -40,8 +41,11 @@ def yazi_tiplerini_kur():
     except Exception: pass
     try:
         r = subprocess.run(['fc-list'], capture_output=True, text=True, timeout=30)
+        print('ad sema: %d yazi tipi gorundu, Alegreya %s' %
+              (len(r.stdout.splitlines()), 'var' if 'Alegreya' in r.stdout else 'YOK'), flush=True)
         return 'Alegreya' in r.stdout
-    except Exception: return False
+    except Exception as ex:
+        print('ad sema: fc-list calismadi:', ex, flush=True); return False
 
 
 def yum(x): return 0.0 if x <= 0 else (1.0 if x >= 1 else x * x * (3 - 2 * x))
