@@ -133,10 +133,10 @@ def sema_bitki(c, y0, renk, vurgu):
 sema_bitki.YUK = 540
 
 
-def ad_listesi(c, adlar, f, vurgulu=None, solgun=0.0):
+def ad_listesi(c, adlar, f, vurgulu=None, solgun=0.0, y=None):
     """Yoresel adlar alt alta; f oraninda sirayla belirir."""
     n = len(adlar)
-    y0 = UST + GUVENLI * 0.30
+    y0 = y if y is not None else UST + GUVENLI * 0.30
     sans(c, 56)
     for i, ad in enumerate(adlar):
         a = yum((f * n - i) / 0.7)

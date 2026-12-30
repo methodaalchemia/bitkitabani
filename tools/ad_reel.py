@@ -39,7 +39,7 @@ def adlar(p):
     return out
 
 
-def ilk_cumle(t, en_cok=92):
+def ilk_cumle(t, en_cok=62):
     t = re.sub(r'\s+', ' ', (t or '').strip())
     m = re.split(r'(?<=[.!?])\s', t)
     s = m[0] if m else t
@@ -68,35 +68,44 @@ KANIT_AD = {'geleneksel': 'Kanıt: geleneksel', 'sinirli': 'Kanıt: sınırlı',
 
 
 def sahne(i, c, u, t, p, ad):
-    """Sekiz sahne; cizim degismez, etiketler bitkiye gore degisir."""
+    """Sekiz sahne. Bitki bir kez cizilir ve ekranda kalir: sahneler kisa oldugu
+    icin her sahnede yeniden kurmak kadraji bos birakiyordu."""
     gos = ad[:4]
     orta = S.W / 2
-    if i == 0:
-        S.ciz(c, S.sema_bitki, S.UST + S.GUVENLI * 0.38, min(1.0, u / 0.7) * 0.35)
-    elif i == 1:
-        S.ad_listesi(c, gos, min(1.0, u / 0.75))
+    y_bitki = S.UST + S.GUVENLI * 0.30
+    # bitkinin parlakligi: once cizilir, sonra arkaya cekilir, ad kartinda one gelir
+    f = {0: min(1.0, u / 0.8), 1: 1.0, 2: 1.0, 3: 1.0, 4: 1.0, 5: 1.0, 6: 1.0}.get(i, 0.0)
+    solgun = {0: 0.0, 1: 0.58, 2: 0.58, 3: 0.12, 4: 0.12, 5: 0.66, 6: 0.66}.get(i, 1.0)
+    if f > 0:
+        c.push_group()
+        S.ciz(c, S.sema_bitki, y_bitki, f)
+        g = c.pop_group()
+        c.set_source(g); c.paint_with_alpha(max(0.0, 1.0 - solgun))
+
+    if i == 1:
+        S.ad_listesi(c, gos, min(1.0, u / 0.75), y=S.UST + S.GUVENLI * 0.53)
     elif i == 2:
-        S.ad_listesi(c, gos, 1.0, solgun=0.45 * S.yum(u / 0.6))
-        a = S.yum((u - 0.2) / 0.5)                      # adlari tek govdede toplayan cizgi
+        S.ad_listesi(c, gos, 1.0, solgun=0.5 * S.yum(u / 0.6), y=S.UST + S.GUVENLI * 0.53)
+        a = S.yum((u - 0.2) / 0.55)                     # adlari tek govdede toplayan cizgi
         if a > 0.01:
-            y = S.UST + S.GUVENLI * 0.30 - 54
+            y0 = S.UST + S.GUVENLI * 0.53 - 54
             c.set_source_rgba(*S.BAL, 0.5 * a); c.set_line_width(3)
-            c.move_to(orta, y); c.line_to(orta, y + (78 * (len(gos) - 1) + 24) * a); c.stroke()
+            c.move_to(orta, y0); c.line_to(orta, y0 + (78 * (len(gos) - 1) + 24) * a); c.stroke()
     elif i == 3:
-        S.ciz(c, S.sema_bitki, S.UST + S.GUVENLI * 0.34, min(1.0, u / 0.6))
+        S.ad_karti(c, p['tr'], '', S.yum(u / 0.4), y=S.UST + S.GUVENLI * 0.58)
     elif i == 4:
-        S.ciz(c, S.sema_bitki, S.UST + S.GUVENLI * 0.30, 1.0)
-        S.ad_karti(c, p['tr'], p['la'], S.yum(u / 0.4), y=S.UST + S.GUVENLI * 0.70)
+        S.ad_karti(c, p['tr'], p['la'], 1.0, y=S.UST + S.GUVENLI * 0.58)
     elif i == 5:
         S.serit(c, ['yöresel ad tek başına', 'bitkiyi tanımaya yetmiyor'],
-                S.UST + S.GUVENLI * 0.40, S.yum(u / 0.35), S.ZEYTIN)
+                S.UST + S.GUVENLI * 0.56, S.yum(u / 0.35), S.ZEYTIN)
     elif i == 6:
+        # Altyazi zaten uyarinin tamamini okuyor; serit onu tekrarlamasin, tek
+        # kelimelik bir isaret birakir.
         uyari = p.get('guv') in ('orta', 'yuksek') and bool(p.get('guvNot'))
-        S.serit(c, ['dikkat', 'hekiminize ya da eczacınıza danışın'] if uyari
-                else ['kayıt bir öneri değil', 'hekiminize ya da eczacınıza danışın'],
-                S.UST + S.GUVENLI * 0.40, S.yum(u / 0.35),
+        S.serit(c, ['zehirlenme bildirilmiş'] if uyari else ['kayıt bir öneri değil'],
+                S.UST + S.GUVENLI * 0.56, S.yum(u / 0.35),
                 S.KIREMIT if uyari else S.ZEYTIN)
-    else:
+    elif i >= 7:
         S.kapanis(c, u)
 
 
