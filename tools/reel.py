@@ -815,6 +815,17 @@ def _anim_ses(cik):
     cunku _ses_hizasi() CI'da faster-whisper kurulu olmadigi icin calismiyor.
     Birlestirilmeyecek."""
     import tempfile, sys
+    if (os.environ.get('ANIM_ID', '') or '') == 'anim-ad':   # gecici: ad serisi denemesi
+        import subprocess as _sp, glob as _g, shutil as _sh, sys as _s
+        _sp.run([_s.executable, '-m', 'pip', 'install', '-q', 'cairocffi'], check=False)
+        _s.path.insert(0, HERE) if False else None
+        import ad_reel
+        ad_reel.main()
+        os.makedirs(os.path.dirname(cik) or '.', exist_ok=True)
+        for _f in _g.glob(os.path.join(ROOT, 'igout', 'ad', '*', 'reel.mp4')):
+            _sh.copy(_f, os.path.join(os.path.dirname(cik) or '.', os.path.basename(os.path.dirname(_f)) + '.mp4'))
+        print('ANIM_AD bitti')
+        _s.exit(0)
     ek = (os.environ.get('ANIM_ID', '') or '').replace('anim-', '')
     ad = 'anim-metin-%s.txt' % ek if ek.isdigit() else 'anim-metin.txt'
     sents = [s.strip() for s in open(os.path.join(HERE, ad), encoding='utf-8') if s.strip()]
