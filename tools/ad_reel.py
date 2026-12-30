@@ -110,6 +110,12 @@ def uret(p, hedef):
     except Exception as ex:
         shutil.rmtree(tmp, ignore_errors=True)
         print('ad reel: ses alinamadi', p['id'], str(ex)[:160]); return False
+    sesli_segs = [(t0, mp3) for t0, _d, mp3, _ws in segs if mp3 and os.path.exists(mp3)]
+    if len(sesli_segs) < len(segs):
+        print('ad reel: %d/%d cumle seslendirildi' % (len(sesli_segs), len(segs)))
+    if not sesli_segs:
+        shutil.rmtree(tmp, ignore_errors=True)
+        print('ad reel: ses yok, video uretilmedi', p['id']); return False
     bas = [s[0] for s in segs]
     son = segs[-1][0] + segs[-1][1]
     sure = son + KAPANIS
@@ -152,30 +158,31 @@ def uret(p, hedef):
         del yz
     ff.stdin.close(); ff.wait()
 
-    # sesi birlestir: her cumle kendi gecikmesiyle, aralar sessiz
-    args, fl, mix = ['ffmpeg', '-v', 'error', '-y', '-i', hedef + '.gorsel.mp4'], [], []
-    sesli_segs = [(t0, mp3) for t0, _d, mp3, _ws in segs if mp3 and os.path.exists(mp3)]
-    if len(sesli_segs) < len(segs):
-        print('ad reel: %d/%d cumle seslendirildi' % (len(sesli_segs), len(segs)))
-    if not sesli_segs:
-        shutil.rmtree(tmp, ignore_errors=True)
-        os.replace(hedef + '.gorsel.mp4', hedef)
-        print('ad reel: ses yok, sessiz video birakildi', p['id']); return False
+    # Yayin kapisi videonun yaninda birlesik bir ses dosyasi ariyor (reel.ses.mp3),
+    # o yuzden ses once tek dosyaya basilir, sonra videoya bindirilir.
+    ses_yolu = reel._taban(hedef) + '.ses.mp3'
+    args, fl, mix = ['ffmpeg', '-v', 'error', '-y'], [], []
     for n, (t0, mp3) in enumerate(sesli_segs):
         args += ['-i', mp3]
-        fl.append('[%d:a]adelay=%d|%d[a%d]' % (n + 1, int(t0 * 1000), int(t0 * 1000), n))
+        fl.append('[%d:a]adelay=%d|%d[a%d]' % (n, int(t0 * 1000), int(t0 * 1000), n))
         mix.append('[a%d]' % n)
     fl.append('%samix=inputs=%d:normalize=0:duration=longest,apad=whole_dur=%.2f,'
               'afade=t=out:st=%.2f:d=1,alimiter=limit=0.95[aout]'
-              % (''.join(mix), len(mix), sure, sure - 1))
-    args += ['-filter_complex', ';'.join(fl), '-map', '0:v', '-map', '[aout]',
-             '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', hedef]
+              % (''.join(mix), len(mix), sure, max(0.1, sure - 1)))
+    args += ['-filter_complex', ';'.join(fl), '-map', '[aout]', '-b:a', '160k', ses_yolu]
     r = subprocess.run(args, capture_output=True, text=True)
+    if r.returncode != 0:
+        shutil.rmtree(tmp, ignore_errors=True)
+        print('ad reel: ses dosyasi yazilamadi', p['id'], r.stderr[-300:]); return False
+
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', hedef + '.gorsel.mp4', '-i', ses_yolu,
+                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k',
+                        '-movflags', '+faststart', hedef], capture_output=True, text=True)
     shutil.rmtree(tmp, ignore_errors=True)
     try: os.remove(hedef + '.gorsel.mp4')
     except Exception: pass
     if r.returncode != 0:
-        print('ad reel: ses birlesmedi', p['id'], r.stderr[-300:]); return False
+        print('ad reel: ses binmedi', p['id'], r.stderr[-300:]); return False
     return True
 
 
