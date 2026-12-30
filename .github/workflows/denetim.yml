@@ -1,0 +1,57 @@
+name: Günlük yayın denetimi
+# Neden günlük: kuyruk TARİH KAPILI — build yalnız `yayin <= bugün` kayıtlarını
+# yayımlar. Yani canlı kayıt kümesi hiçbir dosya değişmeden, yalnız takvim
+# ilerlediği için büyüyor. PR'da koşan denetim o PR'ın kayıtlarını görür;
+# ertesi gün kendiliğinden yayına giren kaydı kimse denetlemez.
+# yayin_denetim argümansız koşunca `yeni_idler()`e düşüyor ve aracın kendisi
+# "bu denetimin GEÇTİĞİ değil, hiç koşmadığı anlamına gelir" diye yazıyor —
+# bu iş o boşluğu kapatmak için bütün katalogu argüman olarak veriyor.
+on:
+  schedule:
+    - cron: '43 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Bütün katalog denetlensin
+        id: d
+        run: |
+          # ÖLÇÜLDÜ (30 Aralık, 377 kayıt, ~13 dk): NCBI bütün katalog tek
+          # koşuda sorulunca hız sınırı veriyor ve PubMed kolu ATLANDI yazıyor.
+          # Bu bilerek böyle: PMID takvimle bayatlamaz, kayıt yazılırken kapıda
+          # denetlenir. Günlük işin derdi takvimin açtığı boşluk, künye değil.
+          # veri/onbellek git'e girmiyor (belgeler kurumların, depo açık),
+          # bu yüzden EMA/TİTCK kolları ATLANDI yazacak. Araç bunu kendisi
+          # bildiriyor ve o konuda "temiz" demiyor. Takvimle bayatlayan
+          # kollar (ad alanı, kanıt-gelenek, dil, tutarlılık, kaynak,
+          # etiket, tarif) önbelleksiz koşuyor — günlük mesele bunlar.
+          python3 -c "
+          import build, subprocess, sys
+          idler = sorted(p['id'] for p in build.P)
+          print(f'{len(idler)} yayındaki kayıt denetime giriyor', flush=True)
+          sys.exit(subprocess.call(['python3','tools/yayin_denetim.py']+idler))" | tee rapor-denetim.txt
+          exit ${PIPESTATUS[0]}
+        continue-on-error: true
+      - name: Hata varsa kayıt aç
+        if: steps.d.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo 'Günlük denetim canlı kayıtlarda **hata** buldu.'
+            echo
+            echo 'Kuyruk tarih kapılı: aşağıdaki kayıt dün yayına girmiş ve'
+            echo 'hiçbir PR ona dokunmamış olabilir. Teknik hattı baksın.'
+            echo
+            echo '```'
+            tail -60 rapor-denetim.txt
+            echo '```'
+          } > kayit.md
+          gh issue create --title "Günlük yayın denetimi — hata $(date +%Y-%m-%d)" --body-file kayit.md

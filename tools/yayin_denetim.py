@@ -446,19 +446,32 @@ def kaynak_kontrol(p, hata):
         # ve yanlış HATA birleştirmeyi durdurduğu için kendisi bir arıza biçimidir.
         import time as _t
         k = None
+        # 30 Aralık: üç deneme de "NCBI sustu"yu HATA'ya çeviriyordu. PMID 6615758
+        # (Grant 1983, limafasulyesi) böyle HATA verdi; doğrudan tek sorgu aynı
+        # anda künyeyi birebir döndürdü. Ağ arızası veri kusuru değildir — ve
+        # yanlış HATA bu aracın kendi yorumuna göre bir arıza biçimi.
+        # Ayrım cevabın kendisinden yapılıyor: NCBI yanıt verip "böyle kayıt yok"
+        # dediyse HATA, hiç yanıt vermediyse ATLANDI.
+        ncbi_konustu = False
         for _d in range(3):
             r = subprocess.run(['curl', '-sL', '-m', '45', '-A', UA,
                                 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi'
                                 f'?db=pubmed&retmode=json&id={pmid}'], capture_output=True, text=True)
             try:
-                k = json.loads(r.stdout)['result'][pmid]
+                sonuc = json.loads(r.stdout)['result']
+                ncbi_konustu = True          # geçerli JSON geldi: sunucu yanıt verdi
+                k = sonuc[pmid]
                 if k.get('title') or k.get('authors'): break
                 k = None
             except Exception:
                 k = None
             _t.sleep(3 * (_d + 1))
         if not k:
-            hata.append(f'{p["id"]}: PMID {pmid} NCBI\'de doğrulanamadı (üç deneme) — {ad[:60]}')
+            if ncbi_konustu:
+                hata.append(f'{p["id"]}: PMID {pmid} NCBI\'de YOK — {ad[:60]}')
+            else:
+                ATLANDI.append('PubMed künye denetimi — NCBI üç denemede de yanıt '
+                               'vermedi; bu PMID\'ler doğrulanmadı, "temiz" denemez')
             continue
         yil = (k.get('pubdate') or '')[:4]
         yazar = sade((k.get('authors') or [{}])[0].get('name', '')).split()[0] if k.get('authors') else ''
