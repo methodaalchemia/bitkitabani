@@ -1406,6 +1406,18 @@ DESCRIPTION:Meyveler Eylül–Kasım’da\, ilk donlardan sonra yumuşay
 URL:https://bitkitabani.com/kusburnu/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-kuzukulagi@bitkitabani.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Kuzukulağı toplama mevsimi
+DESCRIPTION:Mart–Mayıs’ta genç yapraklar en lezzetli\; yazın kırm
+ ızımsı çiçek başakları\, yaprak sertleşir ve okzalatı artar. htt
+ ps://bitkitabani.com/kuzukulagi/
+URL:https://bitkitabani.com/kuzukulagi/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-lavanta@bitkitabani.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260601

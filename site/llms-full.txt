@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 377 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 378 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -12087,3 +12087,34 @@ Karıştırma riski: ⚠️ Kırmızı meyvesi yenmez. Genç sürgünü toplarke
 
 ### İlginç bilgi
 İspanyolların frengi ilacı, Amerika’nın kök birası tadı, Karadeniz’in bahar kavurması — aynı cinsin üç kıtadaki üç hayatı. TİTCK hepsini tek monografa koymuş: "Smilax sp." Melocanı ormanda toplayan Rizeli ile sarsaparilla şurubu içen Victoria dönemi Londralısı, bilmeden aynı resmî uyarının altında. Kanıt ise ikisi için de yok; mutfak için gerekmiyor.
+
+## Kuzukulağı (Rumex acetosa L.)
+
+URL: https://bitkitabani.com/kuzukulagi/
+Familya: Polygonaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Asya ve Sibirya · Kullanılan kısım: Genç sürgünleri, taze yaprak ve dalları
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve bahar otu: TİTCK monografı taze kısımları listeliyor; uyarıları tek eksende: yaprakların çiğ ve yüksek miktarda tüketilmesi okzalat nedeniyle mide-bağırsak belirtilerine ve böbrek hasarına yol açabilir; böbrek taşı olanlar ve taş riski taşıyanlar kullanmamalı; 18 yaş altı, gebelik ve emzirmede önerilmiyor; etkileşim verisi yok. Anadolu’da kuzukulağı bahar otudur: Karadeniz’den Doğu Anadolu’ya kadar çiğ salataya, ekşi tadıyla yumurtaya, böreğe ve çorbaya girer; halk arasında "kan temizleyici" ve iştah açıcı sayılır. Çocukların kırda çiğnediği ekşi yaprak.
+- Avrupa — oseille ve iskorbüt: Fransız mutfağının oseille çorbası ve somon sosu kuzukulağından; Orta Çağ Avrupa’sında C vitamini kaynağı olarak iskorbüte, ateş düşürücü ve serinletici olarak "ekşi ot" (sour grass). 2015 derlemesi Rumex cinsinin 200 türünden 50’sinin çalışıldığını, sebze ve ilaç olarak hafif diyabet, kabızlık, enfeksiyon, ishal, ödem, sarılık ve deri sorunları için kullanıldığını ve bazı türlerde yüksek okzalik asidin fazla tüketimde böbrek taşı yaptığını yazıyor.
+
+### Hazırlama
+Sebze olarak: genç yaprak çiğ salatada az miktarda, pişmiş olarak çorba ve börekte. Pişirmek okzalatı azaltır ama sıfırlamaz; haşlama suyu dökülür. Tıbbi doz yok (TİTCK vermiyor). Böbrek taşı öyküsü olan hiç yemez; herkes için ölçülü.
+
+### Araştırmalar ne gösteriyor
+Kuzukulağının insan çalışması yok; 2015 cins derlemesi antrakinonlar, flavonoitler ve stilbenoitler üzerine laboratuvar verisini topluyor ve klinik çalışma öncesi güvenlik çalışması istiyor. Asıl tıbbi bilgi toksikolojik: okzalik asit ve okzalatlar kalsiyumu bağlar, böbrekte kalsiyum okzalat taşı yapar; büyük miktarda çiğ yaprakla ölümcül zehirlenme olguları literatürde var. TİTCK’nin uyarısı bu nedenle sebze için alışılmadık ölçüde sert ve yerinde. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Okzalat — çiğ ve çok miktarda yaprak böbrek hasarı ve kalsiyum okzalat taşı yapar; böbrek taşı olan ya da riski taşıyan kullanmamalı (TİTCK). Gut, romatizma ve böbrek yetmezliğinde kaçınılmalı. Demir ve kalsiyum emilimini azaltır. 18 yaş altı, gebelik ve emzirmede tıbbi kullanım önerilmiyor (sebze olarak az miktar ayrı). Pişmiş, ölçülü, mevsimlik sebze olarak yaygın ve güvenli. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Bilinen etkileşim verisi yok (TİTCK): Monograf "yeterli veri yok" diyor. Okzalat nedeniyle kalsiyum ve demir preparatlarının emilimi azalabilir; aralık bırakmak yeterli.
+
+### Doğada
+Nerede yetişir: Avrupa ve Asya’nın nemli çayırları; Türkiye’de her bölgede, özellikle Karadeniz ve Doğu Anadolu çayırları.
+Toplama mevsimi: Mart–Mayıs’ta genç yapraklar en lezzetli; yazın kırmızımsı çiçek başakları, yaprak sertleşir ve okzalatı artar.
+Yöresel adlar: Kuzukulağı (TİTCK); ekşi ot, ekşikulak — yaygın adlar; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Labada / evelik (R. crispus) aynı cins, daha iri ve ekşi olmayan yaprak — ayrı kayıt. Yaban kuzukulağı (Oxalis) ayrı familya, aynı ekşi tat, aynı okzalat. Aslankuyruğu ve ıspanakla karışmaz.
+
+### İlginç bilgi
+Çocukların kırda çiğnediği ekşi yaprak, Fransız şefinin somon sosu — ve TİTCK listesinde "böbrek hasarı" uyarısıyla duran tek bahar otu. Ekşiliğin kaynağı (okzalik asit) hem lezzeti hem tehlikesi. Aynı cinsin labadası köküyle ilaç, kuzukulağı yaprağıyla sebze: Rumex’in iki yüzü.
