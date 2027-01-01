@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 378 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 379 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -12118,3 +12118,36 @@ Karıştırma riski: Labada / evelik (R. crispus) aynı cins, daha iri ve ekşi 
 
 ### İlginç bilgi
 Çocukların kırda çiğnediği ekşi yaprak, Fransız şefinin somon sosu — ve TİTCK listesinde "böbrek hasarı" uyarısıyla duran tek bahar otu. Ekşiliğin kaynağı (okzalik asit) hem lezzeti hem tehlikesi. Aynı cinsin labadası köküyle ilaç, kuzukulağı yaprağıyla sebze: Rumex’in iki yüzü.
+
+## Labada (evelik) (Rumex crispus L.)
+
+URL: https://bitkitabani.com/labada/
+Familya: Polygonaceae · Bölge: Anadolu ve Akdeniz, Avrupa, Kuzey Amerika · Kullanılan kısım: Kökü ve meyveleri (monograf); yaprakları (Anadolu mutfağı)
+Bilimsel kanıt: Geleneksel · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve evelik sarması: TİTCK monografı kök ve meyveyi listeliyor; uyarıları: kök kusmayla birlikte mukoza tahrişi yapabilir; fazla tüketim elektrolit dengesini bozar; kan pıhtılaşma sorunu, bağırsak tıkanıklığı, mide-bağırsak ülseri, böbrek taşı, romatizma ve gut hastaları kullanmamalı; 18 yaş altı, gebelik ve emzirmede önerilmiyor. Etkileşimler: digoksin, varfarin, diüretikler. Anadolu’da ise bitkinin yaprağı yenir: İç ve Doğu Anadolu’da evelik yaprağı kurutulup kışa saklanır, sarma ve dolma yapılır, çorbaya girer; halk hekimliğinde kökü kabızlık ve "kan temizleme" için kaynatılır.
+- Avrupa ve Kuzey Amerika — yellow dock: Avrupa halk hekimliğinde kök hafif müshil, safra artırıcı ve deri (egzama, sedef) ilacı; 19. yüzyıl Amerikan eklektik hekimleri "yellow dock" kökünü kan temizleyici ve kansızlık (demir) için kullandı — kök demir içerir ama miktarı tedavi düzeyinde değil. 2024 derlemesi 224 bileşen (antrakinonlar — emodin, krizofanol; naftalenler, flavonoitler) ve laboratuvar etkilerini (antitümör, antimikrobiyal, antiosteoporotik) topluyor; "toksiktir, alerjik ve trombositopeni yan etkileri vardır" diye kapatıyor.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Geleneksel kök kaynatması: 1–2 g kuru kök bir fincan suda; antrakinonlu müshil olduğundan kısa süreli (bir haftadan az) ve ölçülü. Yaprak sebze olarak pişirilir (haşlama suyu dökülür — okzalat). Gebelikte, böbrek taşında ve gut’ta kullanılmaz.
+
+### Araştırmalar ne gösteriyor
+Labadanın insan çalışması yok; 2024 derlemesi laboratuvar verisini topluyor ve etken madde–etki ilişkisinin kurulmadığını yazıyor. Kökün antrakinonları (emodin, krizofanol) ravent ve sinameki ile aynı müshil mekanizmasını paylaşır — o yüzden TİTCK uyarıları (elektrolit bozukluğu, bağırsak tıkanıklığı, digoksin ve diüretik etkileşimi) uyarıcı müshillerin genel uyarılarıdır. Yaprağın okzalatı kuzukulağı kaydıyla aynı risk. Kanıt düzeyi "geleneksel".
+
+### Güvenlik
+Kullanmaması gerekenler (TİTCK): kan pıhtılaşma sorunu, bağırsak tıkanıklığı, mide-bağırsak ülseri, böbrek taşı, romatizma, gut. Kök kusma ve mukoza tahrişi yapabilir; fazla kullanımda elektrolit (potasyum) kaybı — antrakinonlu müshil kuralı: bir haftadan uzun kullanılmaz. 2024 derlemesi alerjik tepki ve trombositopeni bildiriyor. Yaprak okzalatlı: çiğ ve çok yenmez. 18 yaş altı, gebelik ve emzirmede kullanılmaz. Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Digoksin: TİTCK listesinde. Müshil etkisiyle potasyum kaybı digoksin toksisitesini artırır — uyarıcı müshillerin ortak kuralı.
+- Varfarin: TİTCK listesinde. Monografın pıhtılaşma uyarısıyla birlikte; antrakinonlu bitkilerle INR değişimi bildirilmiş.
+- Diüretikler: TİTCK listesinde. İki yönlü potasyum kaybı; kalp ritmi riski.
+
+### Doğada
+Nerede yetişir: Avrupa kökenli, dünyada kozmopolit yabancı ot; nemli çayırlar, yol kenarları. Türkiye’de her yerde.
+Toplama mevsimi: Yaprak ilkbaharda toplanır (sarma için genç); kıvırcık kenarlı yaprak ayırt edici. Kök sonbaharda sökülür; meyve yaz sonunda kahverengi.
+Yöresel adlar: Evelik, labada (TİTCK); efelek, ilibada — yaygın adlar; yöresel adlar kaynaksız verilmedi.
+Karıştırma riski: Kuzukulağı (R. acetosa) aynı cins, ekşi yapraklı, ayrı kayıt. Diğer Rumex türleri (R. patientia, "labada" diye de yenir) benzer; monograf R. crispus içindir. Ravent kökü aynı antrakinon ailesi, ayrı kayıt.
+
+### İlginç bilgi
+Anadolu’nun sarma yaprağı, Amerikan eklektiklerinin "kan temizleyici" kökü, TİTCK’nin "gut hastası kullanmasın" dediği müshil. Aynı bitkinin yaprağı ile kökü iki ayrı dünya; monograf kökü yazmış, Anadolu yaprağı yiyor. Labada, kataloğumuzda ravent ve sinamekinin köylü kuzeni: aynı antrakinonlar, kaynaksız gelenek.
