@@ -191,10 +191,12 @@ def wrap_block(d, xy, text, fonts, width, max_h, fill, gap=1.3, align='left'):
     Eski hâli ig.block ile aynı hatayı taşıyordu: hiçbir aday sığmazsa en
     küçüğüyle yine de çiziyordu ve metin alttaki bloğun üstüne biniyordu."""
     f = fonts[0]; lines = base.wrap(d, text, f, width); lh = int(f.size * gap)
+    # Boşluksuz uzun sözcük satıra bölünemez: genişliği de denetle.
+    def sigmaz(): return len(lines) * lh > max_h or any(d.textlength(l, font=f) > width for l in lines)
     for f in fonts:
         lines = base.wrap(d, text, f, width); lh = int(f.size * gap)
-        if len(lines) * lh <= max_h: break
-    while len(lines) * lh > max_h and f.size > TABAN:
+        if not sigmaz(): break
+    while sigmaz() and f.size > TABAN:
         f = f.font_variant(size=max(TABAN, f.size - 2))
         lines = base.wrap(d, text, f, width); lh = int(f.size * gap)
     if len(lines) * lh > max_h:
