@@ -375,6 +375,18 @@ DESCRIPTION:Mart–nisanda çiçek açar\, meyveler ağustos–eylülde o
 URL:https://bitkitabani.com/antepfistigi/
 END:VEVENT
 BEGIN:VEVENT
+UID:toplama-aronya@bitkitabani.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:🌿 Aronya toplama mevsimi
+DESCRIPTION:Mayıs’ta beyaz çiçek salkımları\; meyve Ağustos–Eyl
+ ül’de parlak siyah olgunlaşır\, ilk dona kadar dalda kalır. https:/
+ /bitkitabani.com/aronya/
+URL:https://bitkitabani.com/aronya/
+END:VEVENT
+BEGIN:VEVENT
 UID:toplama-arpa@bitkitabani.com
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270601

@@ -1,6 +1,6 @@
 # Bitki Tabanı
 
-> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 379 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
+> Şifalı ve ritüel bitkiler için Türkçe, kaynaklı ve ticari olmayan bir etnobotanik veri tabanı: 380 bitki; Anadolu, Asya, And Dağları, Amazon ve Kuzey Amerika. Her kayıtta geleneksel kullanım, bilimsel kanıt düzeyi, güvenlik ve ilaç etkileşimleri, Türkiye’deki yasal durum ve kaynaklar yer alır. Hazırlayan: Edanaz Tınmazlar. Tıbbi tavsiye değildir.
 
 Alıntı yaparken lütfen bitkinin sayfasını kaynak olarak göster.
 Tıbbi tavsiye değildir. Zehirlenme şüphesinde Türkiye’de Ulusal Zehir Danışma Merkezi: 114.
@@ -12151,3 +12151,37 @@ Karıştırma riski: Kuzukulağı (R. acetosa) aynı cins, ekşi yapraklı, ayr�
 
 ### İlginç bilgi
 Anadolu’nun sarma yaprağı, Amerikan eklektiklerinin "kan temizleyici" kökü, TİTCK’nin "gut hastası kullanmasın" dediği müshil. Aynı bitkinin yaprağı ile kökü iki ayrı dünya; monograf kökü yazmış, Anadolu yaprağı yiyor. Labada, kataloğumuzda ravent ve sinamekinin köylü kuzeni: aynı antrakinonlar, kaynaksız gelenek.
+
+## Aronya (Aronia melanocarpa (Michx.) Elliott)
+
+URL: https://bitkitabani.com/aronya/
+Familya: Rosaceae · Bölge: Kuzey Amerika, Avrupa, Anadolu ve Akdeniz · Kullanılan kısım: Meyvesi
+Bilimsel kanıt: Sınırlı · Güvenlik: Dikkat
+
+### Geleneksel kullanım
+- Türkiye — resmî liste ve yeni tarım: TİTCK monografı meyveyi listeliyor; uyarıları kısa: aktif maddeye ve gülgiller familyasına duyarlılığı olanlar kullanmamalı; kan şekerini düşürebilir. Etkileşimler: antidiyabetikler ve antikoagülanlar ("birlikte alınmamalı"); kemoterapi ilacı trabektedinin etkisini ve yan etkisini artırabilir; CYP3A4 enzim etkinliğini etkileyebilir. Türkiye’de aronya 2012’den sonra Yalova, Bursa, Artvin ve Çanakkale’de dikildi; meyve suyu, kuru meyve ve kapsül olarak "antioksidan" vaadiyle satılıyor.
+- Kuzey Amerika — Potawatomi ve kuş meyvesi: Aronya Kuzey Amerika’nın doğusuna yerli; Potawatomi ve diğer yerli halklar meyvesini soğuk algınlığı çayı ve pemmikan katkısı olarak kullanmış, buruk tadı nedeniyle çoğunlukla kuşlara bırakmış. Rusya ve Polonya’ya 20. yüzyıl başında götürüldü; Sovyet bahçeciliğinde (Miçurin) soğuğa dayanıklı meyve olarak yetiştirildi — bugün Polonya dünyanın en büyük üreticisi, Doğu Avrupa’nın meyve suyu ve şarabı.
+- Meta-analiz: 2019 Phytotherapy Research meta-analizi 7 randomize çalışmayı topladı: aronya tüketimi HDL’yi küçük ölçüde yükseltti, on haftadan kısa çalışmalarda toplam kolesterol ve LDL’yi düşürdü, trigliseridi 300 mg/gün dozda düşürdü — ama diyastolik kan basıncını anlamlı yükseltti (2,5 mmHg) ve iltihap belirteçlerinde (CRP, TNF, IL-1) etki göstermedi. Yazarlar bu tansiyon bulgusunu açıklamıyor; biz olduğu gibi aktarıyoruz.
+
+### Hazırlama
+TİTCK monografı doz vermiyor. Çalışmalarda standardize özüt günde 100–300 mg ya da 100–250 ml meyve suyu, 4–12 hafta. Meyve taze yenmez (buruk), suyu, kurusu ve reçeli yenir. Diyabet ve kan sulandırıcı ilaç kullananlar TİTCK’ye göre birlikte almamalı.
+
+### Araştırmalar ne gösteriyor
+Aronya, antosiyanin ve proantosiyanidin içeriğiyle meyveler arasında en yüksek ölçülen antioksidan kapasitesine sahip — ama laboratuvar antioksidanı klinik sonuç değildir. 2019 meta-analizi (7 çalışma) lipitlerde küçük ve karışık etkiler, diyastolik basınçta beklenmedik bir artış ve iltihapta etki yok buldu; çalışmalar küçük ve kısa. 2025 Nutrients eleştirel derlemesi de kardiyometabolik kanıtı "sınırlı ve tutarsız" diye niteliyor. "Süper meyve" iddiasının klinik karşılığı henüz yok. Kanıt düzeyi "sınırlı" — randomize veri var, yön belirsiz.
+
+### Güvenlik
+Gülgiller alerjisi (elma, şeftali, badem polen-gıda sendromu) olanlar kullanmamalı — TİTCK. Kan şekerini düşürebilir; diyabet ilacıyla birlikte alınmamalı. Antikoagülanla birlikte alınmamalı. Trabektedin (kemoterapi) kullananlar kaçınmalı; CYP3A4 üzerinden başka ilaçlarla etkileşim olası. Meta-analizde diyastolik basınç artışı — tansiyon hastası ölçülü. Meyve suyu asitli ve buruk, mide hassasiyetinde rahatsızlık. Gebelik ve emzirmede veri yok (monograf sessiz). Güvenlik düzeyi "orta".
+
+### İlaç etkileşimleri
+- Antidiyabetikler: TİTCK: birlikte alınmamalı; kan şekeri düşürücü etki üst üste biner.
+- Antikoagülanlar: TİTCK: birlikte alınmamalı; antosiyaninlerin trombosit işlevine etkisi küçük çalışmalarda bildirilmiş.
+- Trabektedin ve CYP3A4 substratları: TİTCK: trabektedinin etkisini ve yan etkisini artırabilir; CYP3A4 inhibisyonu — aynı enzimle yıkılan başka ilaçlar (statinler, bazı antihipertansifler) için kuramsal risk.
+
+### Doğada
+Nerede yetişir: Kuzey Amerika’nın doğusundaki bataklık ve orman kenarları; Polonya, Rusya ve Baltık’ta tarımı. Türkiye’de Yalova, Bursa, Artvin, Çanakkale.
+Toplama mevsimi: Mayıs’ta beyaz çiçek salkımları; meyve Ağustos–Eylül’de parlak siyah olgunlaşır, ilk dona kadar dalda kalır.
+Yöresel adlar: Aronya (TİTCK); kara üzümsü meyve diye de satılır. Yöresel ad yok.
+Karıştırma riski: Kırmızı aronya (A. arbutifolia) ayrı tür. Kuş üzümü, mürver ve yaban mersiniyle "siyah meyve" karışımlarında adı geçer; monograf A. melanocarpa içindir.
+
+### İlginç bilgi
+Kuzey Amerika yerlilerinin kuşlara bıraktığı buruk meyve, Sovyet bahçecisinin soğuğa dayanıklı projesi, Polonya’nın meyve suyu, Türkiye’nin 2010’lar "süper meyvesi". Meta-analiz antioksidan kahramanı için beklenmedik bir satır yazdı: diyastolik tansiyonu yükseltiyor. Laboratuvarda en yüksek antioksidan, klinikte en belirsiz yön — aronya, "antioksidan" sözcüğünün tek başına bir şey söylemediğinin kaydı.
