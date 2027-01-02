@@ -3,7 +3,9 @@ from faster_whisper import WhisperModel
 ad=sys.argv[1]; mp3=sys.argv[2]
 m=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=2)
 sat=[l.strip() for l in open(f'tools/halk-ses/{ad}.txt') if l.strip()]
-seg,_=m.transcribe(mp3,language='tr',word_timestamps=True,initial_prompt=' '.join(sat)[:400])
+import subprocess,numpy as np
+ses=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',mp3,'-f','f32le','-ac','1','-ar','16000','-']),np.float32)
+seg,_=m.transcribe(ses,language='tr',word_timestamps=True,initial_prompt=' '.join(sat)[:400])
 d=[(w.word.strip(),w.start,w.end) for s in seg for w in s.words]
 n=lambda s:re.sub(r'[^a-zçğıöşü0-9]','',s.replace('İ','i').replace('I','ı').lower())
 kel=[dict(c=i,w=w) for i,s in enumerate(sat) for w in s.split()]

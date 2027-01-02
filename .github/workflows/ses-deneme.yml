@@ -10,7 +10,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q faster-whisper
-      - run: for a in mus ocak murver; do python3 tools/halk_hizala.py $a tools/halk-ses/$a.mp3 | tee tools/halk-ses/$a.log; done
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - shell: bash
+        run: for a in mus ocak murver; do python3 tools/halk_hizala.py $a tools/halk-ses/$a.mp3 | tee tools/halk-ses/$a.log || exit 1; done
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
           git add tools/halk-ses && git commit -qm "halk kelime zamanlari" && git push -q origin HEAD:sosyal/halk-ses-gecici
