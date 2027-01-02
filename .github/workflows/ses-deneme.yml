@@ -1,14 +1,16 @@
 name: Ses denemesi (tek video)
-# Yalnızca geçici dalda: 53307106333 koşusunun ses dosyalarını bu dala koyar. main'e birleştirilmez.
+# Yalnızca geçici dalda: ses dosyalarındaki kelimelerin saniyelerini bulur, bu dala yazar. main'e birleştirilmez.
 on: workflow_dispatch
-permissions: { contents: write, actions: read }
+permissions: { contents: write }
 jobs:
   deneme:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: { name: halk-ses, path: tools/halk-ses, run-id: 53307106333, github-token: '${{ github.token }}' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q faster-whisper
+      - run: for a in mus ocak murver; do python3 tools/halk_hizala.py $a tools/halk-ses/$a.mp3 | tee tools/halk-ses/$a.log; done
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add tools/halk-ses && git commit -qm "halk ses dosyalari" && git push -q origin HEAD:sosyal/halk-ses-gecici
+          git add tools/halk-ses && git commit -qm "halk kelime zamanlari" && git push -q origin HEAD:sosyal/halk-ses-gecici
