@@ -824,6 +824,35 @@ def refs(p):
     _cp = p['id'] in IDDIA
     return '<ol class="refs">' + ''.join(((f'<li id="kaynak-{n}">' if _cp else '<li>') + (f'<span class="kind">{e(k)}</span><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' if u else f'<span class="kind">{e(k)}</span><cite>{e(t)}</cite></li>')) for n, (k, t, u) in enumerate(ref_items(p), 1)) + '</ol>'
 
+# 2 Ocak 2027 — taslaktaki cümleler ** işaretsiz tutuluyor (iddia.cumleler),
+# sayfada ise o yıldızlar <strong> oluyor. Cümle kalın bir yerden geçiyorsa
+# düz `in` araması onu bulamıyor ve işaret sessizce basılmıyordu (PR #134'ün
+# 192 bağından 81'i). Burada <strong> etiketleri yok sayılarak aranıyor.
+_IK_ETIKET = re.compile(r'</?strong>')
+IK_YERLESEN = set()
+
+
+def _ik_son(html_, hedef):
+    """hedef'in html_ içinde bittiği konum; arada <strong> etiketi olsa da bulur.
+    Cümle kalın bölümün sonunda bitiyorsa işaret kapanış etiketinden sonra gelir."""
+    i = html_.find(hedef)
+    if i >= 0:
+        son = i + len(hedef)
+    else:
+        aranan = _IK_ETIKET.sub('', hedef)
+        duz_, yer, j = [], [], 0
+        for m in _IK_ETIKET.finditer(html_):
+            duz_.append(html_[j:m.start()]); yer.extend(range(j, m.start())); j = m.end()
+        duz_.append(html_[j:]); yer.extend(range(j, len(html_)))
+        k = ''.join(duz_).find(aranan)
+        if k < 0 or not aranan:
+            return None
+        son = yer[k + len(aranan) - 1] + 1
+    while html_.startswith('</strong>', son):
+        son += len('</strong>')
+    return son
+
+
 def ik(p, alan, html_):
     """Bağlı cümlenin ardına kaynak numarasını basar. Cümle metinde yoksa
     (bağ koptuysa) dokunmaz; tools/iddia_denetim.py onu listeler."""
@@ -834,8 +863,10 @@ def ik(p, alan, html_):
     for d in bag:
         hedef = ev(d['cumle'].strip())
         nlar = sorted({no[k] for k in d.get('kaynak', []) if k in no})
-        if hedef not in html_ or not nlar:
+        son = _ik_son(html_, hedef) if nlar else None
+        if son is None:
             continue
+        IK_YERLESEN.add((p['id'], alan, d['cumle']))
         # Güvenlik notunda kaynak numarası basılır ama KANIT ROZETİ BASILMAZ.
         # Kontrendikasyonun kaynağını göstermek Köse'nin istediği şeydi; yanına
         # "Sınırlı kanıt" ya da "Kanıt yok" yazmak ise tersini yapar — okuyan
@@ -847,7 +878,7 @@ def ik(p, alan, html_):
                  if d.get('kanit') in KAN_AD and alan != 'guvNot' else '')
         isaret = ('<sup class="ik">' + ','.join(f'<a href="#kaynak-{n}" title="Kaynak {n}">{n}</a>' for n in nlar) + '</sup>'
                   + rozet)
-        html_ = html_.replace(hedef, hedef + isaret, 1)
+        html_ = html_[:son] + isaret + html_[son:]
     return html_
 
 # --- dış kimlikler: Taxon düğümünü Wikidata, POWO/IPNI ve GBIF'e bağlar ---
@@ -3327,6 +3358,13 @@ _ik_sorun = sum(len(_ik_denetle(byId[_i], _d, ref_items(byId[_i]))) if _i in byI
                 for _i, _d in IDDIA.items())
 if _ik_sorun:
     print(f'UYARI — iddia–kaynak bağı: {_ik_sorun} sorun. ayrıntı için: python3 tools/iddia_denetim.py')
+# Denetimden geçen ama sayfada yerine oturmayan bağ (metin başka biçimde basılıyor).
+_ik_kacan = sorted((_i, _d['alan'], _d['cumle'][:70]) for _i, _b in IDDIA.items() if _i in byId
+                   for _d in _b if (_i, _d.get('alan'), _d.get('cumle')) not in IK_YERLESEN)
+if _ik_kacan:
+    print(f'UYARI — iddia–kaynak bağı: {len(_ik_kacan)} cümlenin işareti sayfaya basılamadı.')
+    for _k in _ik_kacan[:10]:
+        print('  ', *_k)
 # Türkçeye eklenen bir kısıtlama ya da miktar İngilizceye geçmemişse burada görünür.
 # Derlemeyi durdurmaz: yarım kalan site gönderilmesin diye (24 Kasım 2026 kesintisi).
 try:

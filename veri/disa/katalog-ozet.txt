@@ -4,7 +4,7 @@ toplam kayıt (katalog): 380
 toplam satır (dosya)  : 380
 kolon                 : 30
 
-kaynak hesabı imzası  : cd3077785eff5b5f
+kaynak hesabı imzası  : ecdd599fd97f6fe4
 
 alan doluluk:
   kayit_no                    380/380  %100.0
